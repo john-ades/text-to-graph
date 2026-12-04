@@ -1,0 +1,320 @@
+{
+  "as_of": "2026-12-03",
+  "method": "Bibliographic dates returned by primary ACL and arXiv pages in a manually scoped topical sample from discovery. Metadata pertains to the cited version. Middle of month used only for day calculation when only month available. Excludes vendor manuals. Search intent windows are separately recorded in search-trail.json.",
+  "counts": {
+    "0-90": 13,
+    "91-180": 8,
+    "181-365": 5,
+    "366-730": 4,
+    ">730": 8
+  },
+  "sources": [
+    {
+      "source": "Beyond Static Retrieval: Opportunities and Pitfalls of Iterative Retrieval in GraphRAG",
+      "url": "https://aclanthology.org/2026.emnlp-main.1897/",
+      "publication_date": "2026/10",
+      "date_precision": "month",
+      "days_from_as_of": 49,
+      "stage": "0-90"
+    },
+    {
+      "source": "Read the Route: Attention-Steered Hypergraph Retrieval for Multi-hop RAG",
+      "url": "https://arxiv.org/abs/2610.35412",
+      "publication_date": "2026/10/26",
+      "date_precision": "day",
+      "days_from_as_of": 38,
+      "stage": "0-90"
+    },
+    {
+      "source": "HyperPathsRAG: Multi-Target Path Approximation over Hypergraph Knowledge Graphs for Multi-Hop QA",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1530/",
+      "publication_date": "2026/10",
+      "date_precision": "month",
+      "days_from_as_of": 49,
+      "stage": "0-90"
+    },
+    {
+      "source": "EAGR: Evidence-Guided Adaptive Graph Retrieval",
+      "url": "https://arxiv.org/abs/2611.01910",
+      "publication_date": "2026/11/01",
+      "date_precision": "day",
+      "days_from_as_of": 32,
+      "stage": "0-90"
+    },
+    {
+      "source": "HiddenPathQA: A Benchmark for Knowledge Graph Question Answering When Questions Hide Their Paths",
+      "url": "https://arxiv.org/abs/2611.11802",
+      "publication_date": "2026/11/09",
+      "date_precision": "day",
+      "days_from_as_of": 24,
+      "stage": "0-90"
+    },
+    {
+      "source": "F-GraphRAG: Preserving Fine-Grained Facts in Graph Retrieval-Augmented Generation",
+      "url": "https://aclanthology.org/2026.findings-emnlp.2253/",
+      "publication_date": "2026/10",
+      "date_precision": "month",
+      "days_from_as_of": 49,
+      "stage": "0-90"
+    },
+    {
+      "source": "QueryFlow: Multi-Hop Graph Retrieval with Adaptive Query Evolution",
+      "url": "https://arxiv.org/abs/2611.04625",
+      "publication_date": "2026/11/03",
+      "date_precision": "day",
+      "days_from_as_of": 30,
+      "stage": "0-90"
+    },
+    {
+      "source": "EvLink: Source-Grounded Evidence Linking for Graph RAG",
+      "url": "https://arxiv.org/abs/2609.29695",
+      "publication_date": "2026/08/31",
+      "date_precision": "day",
+      "days_from_as_of": 94,
+      "stage": "91-180"
+    },
+    {
+      "source": "TRACE: An Experiential Framework for Coherent Multi-hop Knowledge Graph Question Answering",
+      "url": "https://aclanthology.org/2026.findings-acl.89/",
+      "publication_date": "2026/7",
+      "date_precision": "month",
+      "days_from_as_of": 141,
+      "stage": "91-180"
+    },
+    {
+      "source": "Retrieving Minimal and Sufficient Reasoning Subgraphs with Graph Foundation Models for Path-aware GraphRAG",
+      "url": "https://arxiv.org/abs/2603.07179",
+      "publication_date": "2026/03/07",
+      "date_precision": "day",
+      "days_from_as_of": 271,
+      "stage": "181-365"
+    },
+    {
+      "source": "Structured Episodic Event Memory",
+      "url": "https://arxiv.org/abs/2601.06411",
+      "publication_date": "2026/01/10",
+      "date_precision": "day",
+      "days_from_as_of": 327,
+      "stage": "181-365"
+    },
+    {
+      "source": "Dynamic Graph Navigation via Triplet Chains for Structure-Aware Retrieval-Augmented Generation",
+      "url": "https://aclanthology.org/2026.findings-acl.1360/",
+      "publication_date": "2026/7",
+      "date_precision": "month",
+      "days_from_as_of": 141,
+      "stage": "91-180"
+    },
+    {
+      "source": "Why Retrieval-Augmented Generation Fails: A Graph Perspective",
+      "url": "https://arxiv.org/abs/2605.14192",
+      "publication_date": "2026/05/13",
+      "date_precision": "day",
+      "days_from_as_of": 204,
+      "stage": "181-365"
+    },
+    {
+      "source": "Breaking the Static Graph: Context-Aware Traversal for Robust Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2602.01965",
+      "publication_date": "2026/02/02",
+      "date_precision": "day",
+      "days_from_as_of": 304,
+      "stage": "181-365"
+    },
+    {
+      "source": "Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees",
+      "url": "https://arxiv.org/abs/2605.18775",
+      "publication_date": "2026/04/21",
+      "date_precision": "day",
+      "days_from_as_of": 226,
+      "stage": "181-365"
+    },
+    {
+      "source": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+      "url": "https://arxiv.org/abs/2501.13956",
+      "publication_date": "2025/01/20",
+      "date_precision": "day",
+      "days_from_as_of": 682,
+      "stage": "366-730"
+    },
+    {
+      "source": "SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs Driven Retrieval-Augmented Generation",
+      "url": "https://aclanthology.org/2025.findings-acl.163/",
+      "publication_date": "2025/7",
+      "date_precision": "month",
+      "days_from_as_of": 506,
+      "stage": "366-730"
+    },
+    {
+      "source": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering",
+      "url": "https://arxiv.org/abs/2402.07630",
+      "publication_date": "2024/02/12",
+      "date_precision": "day",
+      "days_from_as_of": 1025,
+      "stage": ">730"
+    },
+    {
+      "source": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+      "url": "https://arxiv.org/abs/2401.18059",
+      "publication_date": "2024/01/31",
+      "date_precision": "day",
+      "days_from_as_of": 1037,
+      "stage": ">730"
+    },
+    {
+      "source": "STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation",
+      "url": "https://aclanthology.org/2026.acl-long.329/",
+      "publication_date": "2026/7",
+      "date_precision": "month",
+      "days_from_as_of": 141,
+      "stage": "91-180"
+    },
+    {
+      "source": "GRASP: Query-Adaptive Graph Retrieval framework with Cross-Attention Scoring and Path Sufficiency Verification for Question Answering",
+      "url": "https://arxiv.org/abs/2611.19441",
+      "publication_date": "2026/11/14",
+      "date_precision": "day",
+      "days_from_as_of": 19,
+      "stage": "0-90"
+    },
+    {
+      "source": "Query-Aware Spreading Activation for Multi-Hop Retrieval over Knowledge Graphs",
+      "url": "https://arxiv.org/abs/2606.30133",
+      "publication_date": "2026/06/29",
+      "date_precision": "day",
+      "days_from_as_of": 157,
+      "stage": "91-180"
+    },
+    {
+      "source": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+      "url": "https://arxiv.org/abs/2004.12832",
+      "publication_date": "2020/04/27",
+      "date_precision": "day",
+      "days_from_as_of": 2411,
+      "stage": ">730"
+    },
+    {
+      "source": "Super Paths, Better Reasoning: Multi-Hop Knowledge Graphs Reasoning with LLM via Super-Path Ranking and Constraint Verification",
+      "url": "https://aclanthology.org/2026.findings-emnlp.408/",
+      "publication_date": "2026/10",
+      "date_precision": "month",
+      "days_from_as_of": 49,
+      "stage": "0-90"
+    },
+    {
+      "source": "GroundRAG: Evidence-Verified Multi-Hop Reasoning on Lightweight Graphs",
+      "url": "https://aclanthology.org/2026.findings-emnlp.336/",
+      "publication_date": "2026/10",
+      "date_precision": "month",
+      "days_from_as_of": 49,
+      "stage": "0-90"
+    },
+    {
+      "source": "GNN-RAG: Graph Neural Retrieval for Efficient Large Language Model Reasoning on Knowledge Graphs",
+      "url": "https://aclanthology.org/2025.findings-acl.856/",
+      "publication_date": "2025/7",
+      "date_precision": "month",
+      "days_from_as_of": 506,
+      "stage": "366-730"
+    },
+    {
+      "source": "PullNet: Open Domain Question Answering with Iterative Retrieval on Knowledge Bases and Text",
+      "url": "https://aclanthology.org/D19-1242/",
+      "publication_date": "2019/11",
+      "date_precision": "month",
+      "days_from_as_of": 2575,
+      "stage": ">730"
+    },
+    {
+      "source": "Agent Workflow Memory",
+      "url": "https://arxiv.org/abs/2409.07429",
+      "publication_date": "2024/09/11",
+      "date_precision": "day",
+      "days_from_as_of": 813,
+      "stage": ">730"
+    },
+    {
+      "source": "Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval",
+      "url": "https://arxiv.org/abs/2610.37162",
+      "publication_date": "2026/10/27",
+      "date_precision": "day",
+      "days_from_as_of": 37,
+      "stage": "0-90"
+    },
+    {
+      "source": "GAM: Hierarchical Graph-based Agentic Memory for LLM Agents",
+      "url": "https://aclanthology.org/2026.acl-long.1600/",
+      "publication_date": "2026/7",
+      "date_precision": "month",
+      "days_from_as_of": 141,
+      "stage": "91-180"
+    },
+    {
+      "source": "Event-Centric Memory with Query-Aware Graph Augmentation for Long-Term Conversational Agents",
+      "url": "https://arxiv.org/abs/2610.11920",
+      "publication_date": "2026/10/08",
+      "date_precision": "day",
+      "days_from_as_of": 56,
+      "stage": "0-90"
+    },
+    {
+      "source": "FactKG: Fact Verification via Reasoning on Knowledge Graphs",
+      "url": "https://aclanthology.org/2023.acl-long.895/",
+      "publication_date": "2023/7",
+      "date_precision": "month",
+      "days_from_as_of": 1237,
+      "stage": ">730"
+    },
+    {
+      "source": "IndexRAG: Index-Time Reasoning for Multi-Hop Retrieval-Augmented Generation",
+      "url": "https://aclanthology.org/2026.findings-aacl.175/",
+      "publication_date": "2026/11",
+      "date_precision": "month",
+      "days_from_as_of": 18,
+      "stage": "0-90"
+    },
+    {
+      "source": "AnchorMem: Anchored Facts with Associative Contexts for Building Memory in Large Language Models",
+      "url": "https://aclanthology.org/2026.findings-acl.1736/",
+      "publication_date": "2026/7",
+      "date_precision": "month",
+      "days_from_as_of": 141,
+      "stage": "91-180"
+    },
+    {
+      "source": "Query-Aware Graph Attention for Precise Subgraph Retrieval in Knowledge-Augmented Reasoning",
+      "url": "https://aclanthology.org/2026.findings-acl.398/",
+      "publication_date": "2026/7",
+      "date_precision": "month",
+      "days_from_as_of": 141,
+      "stage": "91-180"
+    },
+    {
+      "source": "AMR Similarity Metrics from Principles",
+      "url": "https://aclanthology.org/2020.tacl-1.34/",
+      "date_precision": "year",
+      "publication_date": "2020",
+      "stage": ">730",
+      "days_from_as_of_range": [
+        2163,
+        2528
+      ]
+    },
+    {
+      "source": "HippoRAG 2",
+      "url": "https://arxiv.org/abs/2502.14802",
+      "publication_date": "2025/02/20",
+      "date_precision": "day",
+      "days_from_as_of": 651,
+      "stage": "366-730"
+    },
+    {
+      "source": "SubgraphRAG",
+      "url": "https://arxiv.org/abs/2410.20724",
+      "publication_date": "2024/10/28",
+      "date_precision": "day",
+      "days_from_as_of": 766,
+      "stage": ">730"
+    }
+  ]
+}

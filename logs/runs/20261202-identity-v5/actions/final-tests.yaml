@@ -1,0 +1,8 @@
+command: TTG_TEST_NEO4J=1 .venv/bin/python -m unittest discover -s tests
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: under one minute after validation writer exits
+poll_seconds: 20
+logs: build/identity-v5/final-tests.log
+success: whole test suite passes using evaluation database
+resume: inspect failure, resource state and process exit
+status: completed

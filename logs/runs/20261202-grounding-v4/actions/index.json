@@ -1,0 +1,18 @@
+{
+  "active": [],
+  "completed": [
+    "reset",
+    "regression",
+    "dev",
+    "dev-refinement",
+    "locked",
+    "scale",
+    "final-verification",
+    "restart",
+    "BookNLP-small and LEAMR comparisons",
+    "gold-span diagnostic"
+  ],
+  "deferred_by_gate": [
+    "independent precision certification"
+  ]
+}

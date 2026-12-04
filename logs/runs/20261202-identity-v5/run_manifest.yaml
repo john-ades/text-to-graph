@@ -1,0 +1,7 @@
+mode: detailed
+target: local
+primary_target: supported accepted graph identities / accepted >= 0.99
+promotion_gates: [paired correct yield at least v4, retain previously supported links, ambiguity controls, disputes, independent source-balanced lower bound >= 0.99]
+backup_policy: preserve frozen v4 code paths and results
+stop_allowed_only_if: [evaluated implementation and release evidence or identified missing external evidence]
+dr_skip_reason: implementation of the approved research plan from 2026-12-02, based on 126 searches and the frozen v4 decisions

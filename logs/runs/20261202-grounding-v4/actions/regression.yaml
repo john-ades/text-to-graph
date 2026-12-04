@@ -1,0 +1,9 @@
+target: disposable loopback Neo4j
+command: source build/grounding-v4/env.sh && .venv/bin/python evaluation/persistence/grounding_regression.py --cache build/revisable --output build/grounding-v4/regression.json
+cwd: /Users/john/Developer/text-to-graph
+expected_minutes: 3
+poll_seconds: 30
+log: build/grounding-v4/regression.log
+success: complete prose, audit and controls rows
+failure: exception or nonzero exit
+resume: inspect last complete group and rerun after correction

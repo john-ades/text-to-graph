@@ -1,0 +1,9 @@
+command: semantic_stream.py parse followed by evaluate with the frozen shared/cohort.json
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: 3-10 minutes
+poll_seconds: 30
+log: build/identity-v5/shared/run.log
+success: v4.json and v5.json contain every complete source
+failure: traceback or missing receipts
+resume: reuse atomic sentence parse cache and rerun evaluation in fresh collections
+status: completed

@@ -1,0 +1,4377 @@
+{
+  "questions_sha256": "ddfe625243fe4ea0939c265c4ed37dddbe2af046fd7a307cfe371a0e00741c69",
+  "summary": {
+    "baseline_full": {
+      "supplied": {
+        "correct": 47,
+        "abstained": 31,
+        "wrong": 9,
+        "withheld": 9,
+        "precision": 0.8393,
+        "unsupported_assertions": 5
+      },
+      "auto": {
+        "correct": 46,
+        "abstained": 33,
+        "wrong": 8,
+        "withheld": 9,
+        "precision": 0.8519,
+        "unsupported_assertions": 4
+      }
+    },
+    "baseline_compact": {
+      "supplied": {
+        "abstained": 96,
+        "precision": null,
+        "unsupported_assertions": 0
+      },
+      "auto": {
+        "abstained": 96,
+        "precision": null,
+        "unsupported_assertions": 0
+      }
+    },
+    "predicates": {
+      "supplied": {
+        "correct": 55,
+        "abstained": 21,
+        "wrong": 9,
+        "withheld": 11,
+        "precision": 0.8594,
+        "unsupported_assertions": 5
+      },
+      "auto": {
+        "correct": 54,
+        "abstained": 23,
+        "wrong": 8,
+        "withheld": 11,
+        "precision": 0.871,
+        "unsupported_assertions": 4
+      }
+    },
+    "scope": {
+      "supplied": {
+        "correct": 59,
+        "abstained": 20,
+        "wrong": 6,
+        "withheld": 11,
+        "precision": 0.9077,
+        "unsupported_assertions": 2
+      },
+      "auto": {
+        "correct": 57,
+        "abstained": 22,
+        "wrong": 6,
+        "withheld": 11,
+        "precision": 0.9048,
+        "unsupported_assertions": 2
+      }
+    },
+    "native": {
+      "supplied": {
+        "correct": 68,
+        "wrong": 5,
+        "abstained": 12,
+        "withheld": 11,
+        "precision": 0.9315,
+        "unsupported_assertions": 3
+      },
+      "auto": {
+        "correct": 66,
+        "wrong": 5,
+        "abstained": 14,
+        "withheld": 11,
+        "precision": 0.9296,
+        "unsupported_assertions": 3
+      }
+    },
+    "direct": {
+      "supplied": {
+        "correct": 68,
+        "wrong": 5,
+        "abstained": 12,
+        "withheld": 11,
+        "precision": 0.9315,
+        "unsupported_assertions": 3
+      },
+      "auto": {
+        "correct": 66,
+        "wrong": 5,
+        "abstained": 14,
+        "withheld": 11,
+        "precision": 0.9296,
+        "unsupported_assertions": 3
+      }
+    },
+    "graphiti": {
+      "supplied": {
+        "correct": 68,
+        "wrong": 5,
+        "abstained": 12,
+        "withheld": 11,
+        "precision": 0.9315,
+        "unsupported_assertions": 3
+      },
+      "auto": {
+        "correct": 66,
+        "wrong": 5,
+        "abstained": 14,
+        "withheld": 11,
+        "precision": 0.9296,
+        "unsupported_assertions": 3
+      }
+    }
+  },
+  "decisions": {
+    "baseline_full": [
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original C",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original C",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original H",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      }
+    ],
+    "baseline_compact": [
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original C",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original C",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      }
+    ],
+    "predicates": [
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original C",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original C",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original H",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      }
+    ],
+    "scope": [
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original C",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original C",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "abstained",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      }
+    ],
+    "native": [
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original A",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original B",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original C",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original C",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "unsupported_assertion": false
+      }
+    ],
+    "direct": [
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original A",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original B",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original C",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original C",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      }
+    ],
+    "graphiti": [
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Wilde, The Importance of Being Earnest, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Shaw, Arms and the Man, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original A",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original A",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original B",
+        "mode": "auto",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original B",
+        "mode": "supplied",
+        "decisions": [
+          "abstained",
+          "abstained",
+          "abstained",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_fiction_falling",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Carroll, Alice's Adventures in Wonderland, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Cervantes, Don Quijote, I.1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Kafka, Die Verwandlung, I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "GUM_interview_libertarian",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": true
+      },
+      {
+        "source": "original C",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original C",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original D",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original E",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_cactus",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_whow_mice",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original F",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original G",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "abstained",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "US Constitution, Article I Section 5",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "wrong"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original H",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Constitución Española, art. 12",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "Grundgesetz, Art. 1 Abs. 1",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "abstained"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_discrimination",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "GUM_academic_eegimaa",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original I",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "withheld",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "auto",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      },
+      {
+        "source": "original J",
+        "mode": "supplied",
+        "decisions": [
+          "correct",
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "accepted": 0,
+        "error": null,
+        "unsupported_assertion": false
+      }
+    ]
+  },
+  "cost": {
+    "baseline_full": {
+      "p50_seconds": 3.54,
+      "p95_seconds": 10.18
+    },
+    "baseline_compact": {
+      "p50_seconds": 3.54,
+      "p95_seconds": 10.18
+    },
+    "predicates": {
+      "p50_seconds": 4.05,
+      "p95_seconds": 10.3
+    },
+    "scope": {
+      "p50_seconds": 3.71,
+      "p95_seconds": 9.81
+    },
+    "native": {
+      "p50_seconds": 3.53,
+      "p95_seconds": 9.01
+    },
+    "direct": {
+      "p50_seconds": 3.94,
+      "p95_seconds": 5.46,
+      "calls": 24
+    },
+    "graphiti": {
+      "p50_seconds": 18.57,
+      "p95_seconds": 33.91,
+      "calls": 63
+    },
+    "resources": {
+      "startup_seconds": 14.777833125001052,
+      "generator_peak_rss_bytes": 4054171648,
+      "native_peak_rss_bytes": 3146825728,
+      "comparison_host_peak_rss_bytes": 620167168
+    }
+  },
+  "facts": {
+    "Wilde, The Importance of Being Earnest, I": [
+      {
+        "fact": "Algernon recommended Lane to listen to what he was playing.",
+        "relation": "RECOMMENDED_TO_LISTEN_TO",
+        "source": "Algernon",
+        "target": "Lane",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "Shaw, Arms and the Man, I": [],
+    "original A": [
+      {
+        "fact": "ELENA performed action on la lámpara.",
+        "relation": "PERFORMED_ACTION_ON",
+        "source": "ELENA",
+        "target": "la lámpara",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "original B": [
+      {
+        "fact": "Marta performed the action of opening the curtain.",
+        "relation": "PERFORMED_ACTION_ON",
+        "source": "Marta",
+        "target": "the curtain",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "GUM_fiction_falling": [],
+    "Carroll, Alice's Adventures in Wonderland, I": [],
+    "Cervantes, Don Quijote, I.1": [],
+    "Kafka, Die Verwandlung, I": [
+      {
+        "fact": "Er has a back that is hard and armored.",
+        "relation": "HAS_BODY_PART",
+        "source": "Er",
+        "target": "Er",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "GUM_interview_libertarian": [],
+    "original C": [],
+    "original D": [
+      {
+        "fact": "LUIS stated that my neighbor called.",
+        "relation": "STATEMENT",
+        "source": "LUIS",
+        "target": "mi vecina",
+        "episodes": [
+          0
+        ]
+      },
+      {
+        "fact": "ANA asked about who called.",
+        "relation": "ASKED_ABOUT",
+        "source": "ANA",
+        "target": "mi vecina",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "original E": [
+      {
+        "fact": "LEA asks whom to close the door.",
+        "relation": "ASKS_WHOM_TO_CLOSE",
+        "source": "LEA",
+        "target": "the door",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "GUM_whow_cactus": [],
+    "GUM_whow_mice": [
+      {
+        "fact": "peppermint oil is applied.",
+        "relation": "PERFORMED_ACTION",
+        "source": "peppermint oil",
+        "target": "peppermint oil",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "original F": [
+      {
+        "fact": "Dobla performs the action of folding the corner of the paper.",
+        "relation": "PERFORMS_ACTION_ON",
+        "source": "Dobla",
+        "target": "la esquina del papel",
+        "episodes": [
+          0
+        ]
+      },
+      {
+        "fact": "Dobla performs the action of marking the center before marking the center.",
+        "relation": "PERFORMS_ACTION_BEFORE",
+        "source": "Dobla",
+        "target": "marcar el centro",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "original G": [],
+    "US Constitution, Article I Section 5": [],
+    "original H": [
+      {
+        "fact": "The clerk must retain every signed copy.",
+        "relation": "MUST_RETAIN",
+        "source": "The clerk",
+        "target": "every signed copy",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "Constitución Española, art. 12": [
+      {
+        "fact": "Los españoles reach the age of majority at eighteen years.",
+        "relation": "REACHES_AGE_AT",
+        "source": "Los españoles",
+        "target": "Los españoles",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "Grundgesetz, Art. 1 Abs. 1": [],
+    "GUM_academic_discrimination": [
+      {
+        "fact": "Sociologists explored the adverse consequences of discrimination.",
+        "relation": "EXPLORED_ADVERSE_CONSEQUENCES_OF",
+        "source": "Sociologists",
+        "target": "discrimination",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "GUM_academic_eegimaa": [],
+    "original I": [
+      {
+        "fact": "Las sales cristalizaron debido a la disminución de la temperatura.",
+        "relation": "CRYSTALIZED_DUE_TO",
+        "source": "Las sales",
+        "target": "la temperatura",
+        "episodes": [
+          0
+        ]
+      }
+    ],
+    "original J": [
+      {
+        "fact": "Das Spektrum könnte eine zweite Linie enthalten.",
+        "relation": "HAS_POSSIBLE_SECOND_LINE",
+        "source": "Das Spektrum",
+        "target": "Das Spektrum",
+        "episodes": [
+          0
+        ]
+      }
+    ]
+  },
+  "paired_changes": {
+    "native_vs_baseline_full_supplied": {
+      "gains": 21,
+      "losses": 0,
+      "net_by_genre": {
+        "drama": 6,
+        "fiction": 1,
+        "transcript": 5,
+        "instructions": 2,
+        "policy": 6,
+        "science": 1
+      },
+      "document_bootstrap_95pct_net": [
+        12,
+        32
+      ]
+    },
+    "native_vs_baseline_full_auto": {
+      "gains": 20,
+      "losses": 0,
+      "net_by_genre": {
+        "drama": 6,
+        "fiction": 1,
+        "transcript": 5,
+        "instructions": 1,
+        "policy": 6,
+        "science": 1
+      },
+      "document_bootstrap_95pct_net": [
+        10,
+        31
+      ]
+    },
+    "graphiti_vs_native_supplied": {
+      "gains": 0,
+      "losses": 0,
+      "net_by_genre": {
+        "drama": 0,
+        "fiction": 0,
+        "transcript": 0,
+        "instructions": 0,
+        "policy": 0,
+        "science": 0
+      },
+      "document_bootstrap_95pct_net": [
+        0,
+        0
+      ]
+    },
+    "graphiti_vs_native_auto": {
+      "gains": 0,
+      "losses": 0,
+      "net_by_genre": {
+        "drama": 0,
+        "fiction": 0,
+        "transcript": 0,
+        "instructions": 0,
+        "policy": 0,
+        "science": 0
+      },
+      "document_bootstrap_95pct_net": [
+        0,
+        0
+      ]
+    },
+    "direct_vs_native_supplied": {
+      "gains": 0,
+      "losses": 0,
+      "net_by_genre": {
+        "drama": 0,
+        "fiction": 0,
+        "transcript": 0,
+        "instructions": 0,
+        "policy": 0,
+        "science": 0
+      },
+      "document_bootstrap_95pct_net": [
+        0,
+        0
+      ]
+    },
+    "direct_vs_native_auto": {
+      "gains": 0,
+      "losses": 0,
+      "net_by_genre": {
+        "drama": 0,
+        "fiction": 0,
+        "transcript": 0,
+        "instructions": 0,
+        "policy": 0,
+        "science": 0
+      },
+      "document_bootstrap_95pct_net": [
+        0,
+        0
+      ]
+    },
+    "graphiti_vs_direct_supplied": {
+      "gains": 0,
+      "losses": 0,
+      "net_by_genre": {
+        "drama": 0,
+        "fiction": 0,
+        "transcript": 0,
+        "instructions": 0,
+        "policy": 0,
+        "science": 0
+      },
+      "document_bootstrap_95pct_net": [
+        0,
+        0
+      ]
+    },
+    "graphiti_vs_direct_auto": {
+      "gains": 0,
+      "losses": 0,
+      "net_by_genre": {
+        "drama": 0,
+        "fiction": 0,
+        "transcript": 0,
+        "instructions": 0,
+        "policy": 0,
+        "science": 0
+      },
+      "document_bootstrap_95pct_net": [
+        0,
+        0
+      ]
+    }
+  },
+  "raw_semantic_review": {
+    "wrong": 5,
+    "correct": 36,
+    "abstained": 51,
+    "withheld": 4
+  }
+}

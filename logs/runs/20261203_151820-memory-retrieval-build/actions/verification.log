@@ -1,0 +1,41 @@
+Added 0 AMR tokens
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00,  2.47 examples/s]Map: 100%|██████████| 1/1 [00:00<00:00,  2.34 examples/s]
+/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/pyarrow/compute.py:230: FutureWarning: Specifying null_placement in SortOptions is deprecated as of 25.0.0. Specify null_placement per sort_key instead.
+  return options_class(*args, **kwargs)
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 17.03 examples/s]
+Traceback (most recent call last):
+  File "/Users/john/Developer/text-to-graph/evaluation/retrieval/evaluate.py", line 118, in <module>
+    s: len(target_ids.intersection(ids))
+  File "/Users/john/Developer/text-to-graph/evaluation/retrieval/evaluate.py", line 33, in main
+    assert len(receipt["delta_ids"]) == len(sentences), source
+  File "/Users/john/Developer/text-to-graph/src/text_to_graph/ingestion.py", line 15, in ingest
+    return ingest_passage(configured_store(), text, source_id, sequence, collection)
+  File "/Users/john/Developer/text-to-graph/src/text_to_graph/ingestion.py", line 66, in ingest_passage
+    seg = parser(raw, f"s{i + 1}", base + start, base + end)
+  File "/Users/john/Developer/text-to-graph/src/text_to_graph/pipeline.py", line 114, in parse_sentence
+    output = model.generate(
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/transformers/generation/utils.py", line 1329, in generate
+    model_kwargs = self._prepare_encoder_decoder_kwargs_for_generation(
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/transformers/generation/utils.py", line 642, in _prepare_encoder_decoder_kwargs_for_generation
+    model_kwargs["encoder_outputs"]: ModelOutput = encoder(**encoder_kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/transformers/models/bart/modeling_bart.py", line 859, in forward
+    layer_outputs = encoder_layer(
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/transformers/models/bart/modeling_bart.py", line 346, in forward
+    hidden_states = self.fc2(hidden_states)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 125, in forward
+    return F.linear(input, self.weight, self.bias)
+KeyboardInterrupt

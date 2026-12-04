@@ -1,0 +1,154 @@
+[
+  {
+    "scene": 1,
+    "branch": "clarification",
+    "texts": [
+      "A dancer walked alongside a runner.",
+      "He stopped.",
+      "Only the dancer stopped."
+    ],
+    "target": "He",
+    "candidates": [
+      "dancer",
+      "runner"
+    ],
+    "expected": [
+      "pending",
+      "dancer"
+    ]
+  },
+  {
+    "scene": 1,
+    "branch": "conflict",
+    "texts": [
+      "A dancer walked alongside a runner.",
+      "He stopped.",
+      "Only the runner stopped.",
+      "Only the dancer stopped."
+    ],
+    "target": "He",
+    "candidates": [
+      "dancer",
+      "runner"
+    ],
+    "expected": [
+      "pending",
+      "runner",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "clarification",
+    "texts": [
+      "A locksmith greeted a teacher.",
+      "She smiled.",
+      "Only the teacher smiled."
+    ],
+    "target": "She",
+    "candidates": [
+      "teacher",
+      "locksmith"
+    ],
+    "expected": [
+      "pending",
+      "teacher"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "conflict",
+    "texts": [
+      "A locksmith greeted a teacher.",
+      "She smiled.",
+      "Only the locksmith smiled.",
+      "Only the teacher smiled."
+    ],
+    "target": "She",
+    "candidates": [
+      "teacher",
+      "locksmith"
+    ],
+    "expected": [
+      "pending",
+      "locksmith",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "clarification",
+    "texts": [
+      "A kettle struck a pan.",
+      "It rang.",
+      "Only the pan rang."
+    ],
+    "target": "It",
+    "candidates": [
+      "pan",
+      "kettle"
+    ],
+    "expected": [
+      "pending",
+      "pan"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "conflict",
+    "texts": [
+      "A kettle struck a pan.",
+      "It rang.",
+      "Only the kettle rang.",
+      "Only the pan rang."
+    ],
+    "target": "It",
+    "candidates": [
+      "pan",
+      "kettle"
+    ],
+    "expected": [
+      "pending",
+      "kettle",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "clarification",
+    "texts": [
+      "Pilar noticed Ada.",
+      "She turned.",
+      "Only Ada turned."
+    ],
+    "target": "She",
+    "candidates": [
+      "Ada",
+      "Pilar"
+    ],
+    "expected": [
+      "pending",
+      "Ada"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "conflict",
+    "texts": [
+      "Pilar noticed Ada.",
+      "She turned.",
+      "Only Pilar turned.",
+      "Only Ada turned."
+    ],
+    "target": "She",
+    "candidates": [
+      "Ada",
+      "Pilar"
+    ],
+    "expected": [
+      "pending",
+      "Pilar",
+      "disputed"
+    ]
+  }
+]

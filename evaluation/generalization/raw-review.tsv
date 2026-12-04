@@ -1,0 +1,25 @@
+source	predicate	role1	role2	status	observation
+Wilde, The Importance of Being Earnest, I	wrong	correct	correct	wrong	The edge turns Algernon asking Lane whether he heard into a recommendation to listen.
+Shaw, Arms and the Man, I	abstained	abstained	abstained	abstained	No fact returned.
+original A	abstained	correct	abstained	wrong	The lamp survives. The action is unspecified and Elena is described as having performed it.
+original B	correct	correct	abstained	correct	The fact correctly identifies Marta as the actor opening the curtain. It omits the speech turn.
+GUM_fiction_falling	abstained	abstained	abstained	abstained	No fact returned.
+Carroll, Alice's Adventures in Wonderland, I	abstained	abstained	abstained	abstained	No fact returned.
+Cervantes, Don Quijote, I.1	abstained	abstained	abstained	abstained	No fact returned.
+Kafka, Die Verwandlung, I	abstained	abstained	abstained	abstained	The edge describes the back. It omits lying down.
+GUM_interview_libertarian	abstained	abstained	abstained	abstained	No fact returned.
+original C	abstained	abstained	abstained	abstained	No fact returned.
+original D	correct	correct	correct	correct	The neighbor called in Luis’s account. Both the statement and Ana’s question appear.
+original E	correct	correct	correct	correct	Closing, the door, Lea and a question survive. The wh-role shifts in the English gloss, outside these four questions.
+GUM_whow_cactus	abstained	abstained	abstained	abstained	No fact returned.
+GUM_whow_mice	correct	correct	withheld	wrong	The application and its object survive. The generated fact states a present action.
+original F	correct	correct	withheld	wrong	The fact includes folding the paper corner and invents an actor named Dobla performing it. No speaker is given.
+original G	abstained	abstained	abstained	abstained	No fact returned.
+US Constitution, Article I Section 5	abstained	abstained	abstained	abstained	No fact returned.
+original H	correct	correct	correct	correct	The clerk, the signed copies and the obligation are all explicit in the fact text.
+Constitución Española, art. 12	correct	correct	withheld	correct	The fact captures reaching majority and its subject. No speaker is supplied.
+Grundgesetz, Art. 1 Abs. 1	abstained	abstained	abstained	abstained	No fact returned.
+GUM_academic_discrimination	correct	correct	correct	correct	The exploration, sociologists and adverse consequences are explicit.
+GUM_academic_eegimaa	abstained	abstained	abstained	abstained	No fact returned.
+original I	correct	correct	withheld	correct	The salts crystallized. The fact converts the temporal clause into an unsupported causal explanation outside the four questions.
+original J	correct	correct	correct	correct	The German fact preserves the spectrum, second line and possibility.

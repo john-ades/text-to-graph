@@ -1,0 +1,93 @@
+{
+  "before": [
+    {
+      "labels": [
+        "TTGCollection"
+      ],
+      "n": 1404
+    },
+    {
+      "labels": [
+        "TTGSource"
+      ],
+      "n": 2204
+    },
+    {
+      "labels": [
+        "TTGPassage"
+      ],
+      "n": 14755
+    },
+    {
+      "labels": [
+        "TTGDelta"
+      ],
+      "n": 45000
+    },
+    {
+      "labels": [
+        "TTGOccurrence"
+      ],
+      "n": 101430
+    },
+    {
+      "labels": [
+        "TTGEntity"
+      ],
+      "n": 13099
+    },
+    {
+      "labels": [
+        "TTGMention"
+      ],
+      "n": 16546
+    },
+    {
+      "labels": [
+        "TTGDecision"
+      ],
+      "n": 47573
+    },
+    {
+      "labels": [
+        "TTGAlias"
+      ],
+      "n": 13067
+    },
+    {
+      "labels": [
+        "TTGMention",
+        "TTGReference"
+      ],
+      "n": 30606
+    },
+    {
+      "labels": [
+        "TTGReferenceOption"
+      ],
+      "n": 61080
+    }
+  ],
+  "stats": [
+    {
+      "collections": 1404
+    }
+  ],
+  "after": [
+    {
+      "nodes": 0
+    }
+  ],
+  "constraints": [
+    "nanite_memory_bank_id_unique",
+    "nanite_memory_entity_id_unique",
+    "nanite_memory_mental_model_id_unique",
+    "nanite_memory_unit_id_unique"
+  ],
+  "indexes": [
+    "nanite_memory_entity_bank_kind_idx",
+    "nanite_memory_entity_bank_name_idx",
+    "nanite_memory_mental_model_bank_key_idx",
+    "nanite_memory_unit_bank_kind_idx"
+  ]
+}

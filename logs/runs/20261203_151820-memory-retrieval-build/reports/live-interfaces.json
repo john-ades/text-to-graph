@@ -1,0 +1,185 @@
+{
+  "status": "passed",
+  "started_utc": "2026-12-03T20:28:04.214945+00:00",
+  "collection": "live-interfaces-c4348dbbf3",
+  "qdrant_collection": "ttg_interfaces_c4348dbbf3",
+  "interfaces": {
+    "http": "http://127.0.0.1:18795",
+    "bolt": "bolt://127.0.0.1:18787",
+    "qdrant": "http://127.0.0.1:6333"
+  },
+  "observations": {
+    "server": {
+      "service": "text-to-graph",
+      "api_version": 2,
+      "language": "en",
+      "model": "xfbai/AMRBART-large-finetuned-AMR3.0-AMRParsing-v2",
+      "model_revision": "12f7e78e3dfa6f37ddbbf77c4c152b4fc39bc512",
+      "device": "cpu",
+      "checkpoint_installed": true
+    },
+    "cli_ingestion_http_deltas": {
+      "receipt": {
+        "collection": "live-interfaces-c4348dbbf3",
+        "source_id": "kiln-log",
+        "sequence": 0,
+        "delta_ids": [
+          "2b3ff317894f2d4b9ae1b673f320f4b97c52c736b065245325ade3fd5b15b94c",
+          "ad670814a459312eac6b08b00b70556f9e1179cd311f8152d029f05c0d3c7132"
+        ]
+      },
+      "source": "The kiln cooled. The glaze cracked.",
+      "sentences": [
+        "The kiln cooled.",
+        "The glaze cracked."
+      ]
+    },
+    "before_worker": {
+      "progress": {
+        "collection": "live-interfaces-c4348dbbf3",
+        "revision": null,
+        "indexed_order": 0,
+        "latest_order": 2,
+        "pending": true,
+        "pending_sources": [
+          "kiln-log"
+        ],
+        "procedures_changed": false,
+        "last_error": null
+      },
+      "search_count": 0
+    },
+    "published_cli_http_agreement": {
+      "progress": {
+        "collection": "live-interfaces-c4348dbbf3",
+        "revision": "265ec767f3244cd89f8781610d4e4945",
+        "indexed_order": 2,
+        "latest_order": 2,
+        "pending": false,
+        "pending_sources": [],
+        "procedures_changed": false,
+        "last_error": null,
+        "wait_seconds": 6.203
+      },
+      "query": "The glaze cracked.",
+      "same_complete_json": true,
+      "supported_fact": "ed27c5cc41ae8c57eb2ca4f8ac180c0a517e0c94b5fd74ae42e2bcec7f113bf4",
+      "evidence": {
+        "delta_id": "ad670814a459312eac6b08b00b70556f9e1179cd311f8152d029f05c0d3c7132",
+        "end": 35,
+        "parser_status": "ok",
+        "source_id": "kiln-log",
+        "start": 17,
+        "text": "The glaze cracked."
+      },
+      "seeds_per_lane": {
+        "sparse": 8,
+        "dense": 10,
+        "colbert": 10
+      },
+      "group": {
+        "id": "083cf492837598e11911b11d9ecd03b12de60040e9ecf1a207d48e3a312e6629",
+        "children": [
+          "2b3ff317894f2d4b9ae1b673f320f4b97c52c736b065245325ade3fd5b15b94c",
+          "ad670814a459312eac6b08b00b70556f9e1179cd311f8152d029f05c0d3c7132"
+        ],
+        "leaf_count": 2,
+        "start": 0,
+        "end": 35
+      }
+    },
+    "create_pending": {
+      "collection": "live-interfaces-c4348dbbf3",
+      "revision": "265ec767f3244cd89f8781610d4e4945",
+      "indexed_order": 2,
+      "latest_order": 2,
+      "pending": true,
+      "pending_sources": [],
+      "procedures_changed": true,
+      "last_error": null
+    },
+    "procedure_created": {
+      "progress": {
+        "collection": "live-interfaces-c4348dbbf3",
+        "revision": "4f13de2f75dd4642ad6b811d21c55260",
+        "indexed_order": 2,
+        "latest_order": 2,
+        "pending": false,
+        "pending_sources": [],
+        "procedures_changed": false,
+        "last_error": null,
+        "wait_seconds": 6.915
+      },
+      "result": {
+        "id": "26ead9f76712d66ab286c2e8131d17c920be4a0e6ea77a0ac8dfa6878ff82007",
+        "kind": "procedure",
+        "procedure_id": "kiln-check",
+        "body": "Inspect the glaze for cracks.",
+        "steps": [
+          "Inspect the glaze."
+        ]
+      }
+    },
+    "stale_publication_while_edit_pending": {
+      "progress": {
+        "collection": "live-interfaces-c4348dbbf3",
+        "revision": "4f13de2f75dd4642ad6b811d21c55260",
+        "indexed_order": 2,
+        "latest_order": 2,
+        "pending": true,
+        "pending_sources": [],
+        "procedures_changed": true,
+        "last_error": null
+      },
+      "served": {
+        "id": "26ead9f76712d66ab286c2e8131d17c920be4a0e6ea77a0ac8dfa6878ff82007",
+        "kind": "procedure",
+        "procedure_id": "kiln-check",
+        "body": "Inspect the glaze for cracks.",
+        "steps": [
+          "Inspect the glaze."
+        ]
+      }
+    },
+    "procedure_edited": {
+      "progress": {
+        "collection": "live-interfaces-c4348dbbf3",
+        "revision": "9e59a7bfc9884376b552ce14dd2e1153",
+        "indexed_order": 2,
+        "latest_order": 2,
+        "pending": false,
+        "pending_sources": [],
+        "procedures_changed": false,
+        "last_error": null,
+        "wait_seconds": 6.159
+      },
+      "result": {
+        "id": "26ead9f76712d66ab286c2e8131d17c920be4a0e6ea77a0ac8dfa6878ff82007",
+        "kind": "procedure",
+        "procedure_id": "kiln-check",
+        "body": "Photograph the glaze and record the temperature.",
+        "steps": [
+          "Photograph the glaze.",
+          "Record the temperature."
+        ]
+      }
+    },
+    "procedure_deleted_by_running_watcher": {
+      "progress": {
+        "collection": "live-interfaces-c4348dbbf3",
+        "revision": "c5a6080e81e14fd39e4f6794956d4c73",
+        "indexed_order": 2,
+        "latest_order": 2,
+        "pending": false,
+        "pending_sources": [],
+        "procedures_changed": false,
+        "last_error": null,
+        "wait_seconds": 3.114
+      },
+      "procedure_count": 0,
+      "source_facts_still_present": true
+    }
+  },
+  "owned_http_and_worker_stopped": true,
+  "finished_utc": "2026-12-03T20:31:50.189212+00:00"
+}

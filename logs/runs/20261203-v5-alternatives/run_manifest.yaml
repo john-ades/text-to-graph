@@ -1,0 +1,15 @@
+mode: detailed
+target: local
+primary_target: at_least_0.99_reviewed_precision_and_all_supported_v4_decisions_preserved
+promotion_gates: [historical_controls, 29_and_32_supported_mixed_decisions, both_known_country_bridges, 204_sentence_blind_evaluation, positive_distinct_nontemporal_cross_source_gain_vs_stronger_baseline]
+non_regression_guards: [zero_new_unsupported_cross_source, immutable_receipts, evidence_as_of_commit, preserve_30_100_20_window_yield]
+backup_policy: preserve previous run and baseline policy
+stop_allowed_only_if: [completed_paired_and_blind_evaluation_with_release_decision_or_hard_blocker]
+dr_skip_reason: implementing the approved design and December 2–3 local source-grounded trials using the same models
+frozen_sources_manifest: working/cohorts.sha256
+frozen_implementation: working/frozen.sha256
+cohort_unit: three disjoint pairs of complete GUM works, interleaved sentence by sentence
+arms: [4, 5, local, alternatives]
+review_enforcement: initial accepted identity judged against its primary span and all prefix-visible members
+cross_source_unit: first supported non-calendar, non-scoped identity in each source pair with a separate pooled distinct-identity count
+external_identity_annotations: cohort selection and post-run opportunity analysis only

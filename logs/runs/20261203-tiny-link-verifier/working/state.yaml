@@ -1,0 +1,12 @@
+goal: test the local feasibility and conditional precision of an accept-or-defer decision head
+stage: feasibility evaluation complete
+active_action_ids: []
+last_action: validated numerical parity, tested held-out sources and matched controls, profiled preparation and scoring on 38 local CPU windows
+last_observation: the 2052-parameter verifier reduced fresh false accepts from ten to one while keeping eight of eleven genuine proposed links; the strict cutoff deferred Dvořák
+next_step: investigate stronger task-specific contradiction evidence using real reviewed proposals before allowing automatic writes
+blockers: []
+todo_done: [local context, source inspection, freeze, feature extraction, fitting, calibration, held-out evaluation, latency profile, report and figure]
+todo_active: []
+todo_blocked: []
+evidence_refs: [logs/runs/20261203-tiny-link-verifier/working/inputs.sha256, build/tiny-link-verifier/results.json, build/tiny-link-verifier/cost.json, logs/runs/20261203-tiny-link-verifier/reports/feasibility.md]
+memory_skip_reason: project-local insight and procedure retrieval returned no relevant hits, prior project evaluation used directly

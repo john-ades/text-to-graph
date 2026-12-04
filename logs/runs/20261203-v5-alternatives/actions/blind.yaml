@@ -1,0 +1,7 @@
+command: zsh logs/runs/20261203-v5-alternatives/actions/blind.sh
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: 12-25 minutes
+poll_seconds: 45
+logs: build/v5-alternatives/fresh.log
+success: four independent collections per pair and complete chronological blinded identity packets
+resume: rerun only missing arms from frozen source hashes and untouched parse receipts

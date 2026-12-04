@@ -1,0 +1,25 @@
+{
+  "mode": "detailed",
+  "execution_intent": "single-pass",
+  "completion_policy": "deliver-research",
+  "primary_target": "A cited recommendation for statement retrieval over nodes, edges and two-hop evidence with a design and an evaluation protocol",
+  "promotion_gates": [
+    "Verify native graph schema and indexes",
+    "Check primary sources on edge search, path assembly, multi-vector scoring and memory types",
+    "Confirm design focus",
+    "Verify report, evidence links and examples"
+  ],
+  "non_regression_guards": [
+    "Read-only application and graph",
+    "Preserve source direction, qualifications, and event identity in design",
+    "Distinguish findings from proposals"
+  ],
+  "backup_policy": "Not applicable to read-only application research",
+  "stop_allowed_only_if": [
+    "Cited answer plus checked report delivered or concrete blocker"
+  ],
+  "hard_blockers": [
+    "Missing authorization for actions outside research scope"
+  ],
+  "interaction_transport": "request_user_input"
+}

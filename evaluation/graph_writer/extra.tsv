@@ -1,0 +1,11 @@
+id	language	text	target
+exclusive	en	We only discuss aspects of the contact situation of the Eegimaa language.	The discussion is restricted, with no asserted alternative topic. The nested topic survives.
+glaze-when	en	The glaze cracked when the kiln cooled.	Cracking is temporally related to cooling. No causal commitment.
+glaze-because	en	The glaze cracked because the kiln cooled.	Cooling caused cracking, with the two events correctly oriented.
+scope-report	en	Rin did not say that Tev left.	The negation applies to Rin saying it. Tev's departure is unasserted.
+ambiguous-may	en	Mara may call Ivo.	Calling is under may. Both permission and possibility remain admissible.
+invoice-es	es	Solo Irene revisó la factura, pero Tomás también la archivó.	Only Irene reviewed the invoice. Tomás also filed that same invoice.
+sensor-de	de	Bevor der Sensor ausfiel, meldete er 17 Grad.	The sensor reported 17 degrees before the same sensor failed. The scale is unspecified.
+report-fr	fr	Le rapport n'affirme pas que la vanne a fui.	The report does not assert that the valve leaked. Leakage remains open.
+layout-one	en	Batch | Minimum | Maximum\nA | 2 |\nB | | 9	2 is A's minimum and 9 is B's maximum. The other cells are empty.
+layout-two	en	Batch | Minimum | Maximum\nA | | 2\nB | 9 |	2 is A's maximum and 9 is B's minimum. The other cells are empty.

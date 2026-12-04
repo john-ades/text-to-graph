@@ -1,409 +1,185 @@
-"""Route original source passages and assemble their evidence in document coordinates."""
+"""Extract each English sentence with one shared AMRBART model."""
 
 import os
 import re
-from collections import defaultdict
-from dataclasses import dataclass, field
 from functools import lru_cache
-from importlib.metadata import PackageNotFoundError, version
+from itertools import chain
+from threading import Lock
 
-from . import models
-from .batching import isolated
-from .catalog import LANGUAGES, ROUTES, asset_path
-from .graph import Builder, DocumentGraph
-from .semantics import Interpretation
-from .vocabulary import FRAMES, PROJECTIONS
+import penman
+import pysbd
 
-MAX_PASSAGE_CHARS = 12_000
+from .graph import DocumentGraph, Segment, SemanticGraph, Source
+from .setup import FILES, model_dir
 
-
-def language(text):
-    os.environ.setdefault(
-        "FTLANG_CACHE", str(asset_path("detector/lid.176.ftz").parent)
-    )
-    from ftlangdetect import detect
-
-    first = detect(text=text, low_memory=True)
-    if first["score"] < 0.5 and text.casefold() != text:
-        folded = detect(text=text.casefold(), low_memory=True)
-        if folded["score"] > first["score"]:
-            return {**folded, "original_detection": first, "method": "casefold_recheck"}
-    return first
+PARAGRAPH_BREAK = re.compile(r"(?:\r\n|\r(?!\n)|\n)[^\S\r\n]*(?:\r\n|\r|\n)")
+MODEL_LOCK = Lock()
+DECODER_LIMIT = 1024
 
 
-def regions(text, primary):
-    """Recheck substantive sentences for language switches, retaining contiguous context."""
+class ModelUnavailable(RuntimeError):
+    """The requested local checkpoint or device could not be opened."""
+
+
+def sentence_spans(text: str):
+    segmenter = pysbd.Segmenter(language="en", clean=False, char_span=True)
     start = 0
-    route = primary
-    for block in re.finditer(r"[^\r\n]+", text):
-        paragraph = block[0]
-        paragraph_route = primary
-        if (
-            len(paragraph.split()) >= 6 or len(paragraph.strip()) >= 30
-        ) and paragraph.strip() != text.strip():
-            reading = language(paragraph)
-            if reading["score"] >= 0.5:
-                paragraph_route = reading
-        for match in re.finditer(r"[^.!?。！？؟।]+[.!?。！？؟।]*", paragraph):
-            chosen = paragraph_route
-            if (len(match[0].split()) >= 10 or len(match[0].strip()) >= 48) and match[
-                0
-            ].strip() != paragraph.strip():
-                reading = language(match[0])
-                if reading["score"] >= 0.92:
-                    chosen = reading
-            offset = block.start() + match.start()
-            if route["lang"] != chosen["lang"]:
-                if start < offset:
-                    yield start, offset, route
-                start = offset
-            route = chosen
-    yield start, len(text), route
+    breaks = (match.span() for match in PARAGRAPH_BREAK.finditer(text))
+    for end, next_start in chain(breaks, [(len(text), len(text))]):
+        paragraph = text[start:end]
+        left = start
+        # Detect boundaries on a same-length view so a physical line wrap can
+        # occur inside a sentence. The model always receives the original slice.
+        view = re.sub(r"[\r\n]", " ", paragraph)
+        boundaries = segmenter.segment(view) if view.strip() else ()
+        for boundary in boundaries:
+            right = start + boundary.end
+            if right > end:
+                raise ValueError("Sentence boundary lies outside its source paragraph")
+            if span := _trim(text, left, right):
+                yield span
+            left = right
+        if span := _trim(text, left, end):
+            yield span
+        start = next_start
 
 
-def bounded(text, start, end):
-    # Keep parser and resolver inputs bounded even on a single unpunctuated line.
-    while end - start > MAX_PASSAGE_CHARS:
-        window = text[start : start + MAX_PASSAGE_CHARS]
-        cuts = list(re.finditer(r"[.!?。！？؟।](?=\s)|\n", window))
-        cut = cuts[-1].end() if cuts else max(1, window.rfind(" "))
-        if cut < 1000:
-            cut = len(window)
-        yield start, start + cut
-        start += cut
-    if start < end:
-        yield start, end
+def _trim(text: str, start: int, end: int):
+    while start < end and text[start].isspace():
+        start += 1
+    while end > start and text[end - 1].isspace():
+        end -= 1
+    return (start, end) if start < end else None
+
+
+def device_name() -> str:
+    device = os.environ.get("TEXT_TO_GRAPH_DEVICE", "cpu")
+    if device not in ("cpu", "mps"):
+        raise ModelUnavailable("TEXT_TO_GRAPH_DEVICE must be cpu or mps")
+    return device
 
 
 @lru_cache(maxsize=1)
-def package_versions():
-    packages = {}
-    for name in (
-        "gliner2",
-        "fastcoref",
-        "spacy",
-        "transformers",
-        "fasttext-langdetect",
-    ):
-        try:
-            packages[name] = version(name)
-        except PackageNotFoundError:
-            packages[name] = None
-    return packages
+def _load_model():
+    # Called under MODEL_LOCK, including on the first concurrent requests.
+    path = model_dir()
+    if not all((path / filename).is_file() for filename in FILES):
+        raise ModelUnavailable(f"Run text-to-graph-setup to install AMRBART in {path}")
 
+    import torch
+    from transformers import BartForConditionalGeneration
 
-@dataclass
-class Passage:
-    builder: Builder
-    index: int
-    source: str
-    route: dict
-    doc: object = None
-    clusters: list = field(default_factory=list)
-    sentences: list = field(default_factory=list)
-    predictions: list = field(default_factory=list)
+    from ._amrbart.tokenization_bart import AMRBartTokenizer
 
-    def fail(self, stage, error):
-        self.route["stages"][stage] = {"status": "unavailable", "reason": str(error)}
-        self.builder.graph.profile["status"] = "partial"
-
-
-def prepare(b, index, language_code):
-    text = b.text
-    profile = b.graph.profile
-    profile.update(
-        vocabulary_version="2",
-        status="complete",
-        routes=[],
-        models={"gliner": list(models.GLINER), "coreference": list(models.COREF)},
-        packages=package_versions().copy(),
-    )
-    if not text.strip():
-        return
+    device = device_name()
+    if device == "mps" and not torch.backends.mps.is_available():
+        raise ModelUnavailable("The requested PyTorch MPS device is unavailable")
+    torch.set_num_threads(3)
     try:
-        if language_code:
-            primary = {"lang": language_code, "score": None, "method": "explicit"}
-            parts = [(0, len(text), primary)]
-        else:
-            primary = language(text)
-            parts = list(regions(text, primary))
-        profile["language"] = primary
-    except Exception as exc:  # noqa: BLE001 - record detector failures in the graph
-        parts = [(0, len(text), {"lang": "und", "score": 0})]
-        profile.update(status="partial", language_error=str(exc))
-    for a, z, reading in parts:
-        lang, score = reading["lang"], reading["score"]
-        for start, end in bounded(text, a, z):
-            source = text[start:end]
-            if not source.strip():
-                continue
-            route = {
-                "start": start,
-                "end": end,
-                "language": lang,
-                "score": score,
-                "parser": models.PARSERS.get(lang),
-                "backend": ROUTES.get(lang, {}).get("backend"),
-                "routing_status": "explicit"
-                if score is None
-                else "tentative"
-                if score < 0.5
-                else "detected",
-                "stages": {},
-            }
-            profile["routes"].append(route)
-            yield Passage(b, index, source, route)
-
-
-def parse_group(lang, group):
-    texts = [p.source for p in group]
-    if lang != "en":
-        for p in group:
-            p.route["stages"]["coreference"] = {
-                "status": "unqualified",
-                "language": lang,
-            }
-    try:
-        if lang not in models.PARSERS:
-            raise ValueError(f"No registered parser for {lang}")
-        with models.language_cache().acquire(lang, models.parser) as bundle:
-            parser = bundle.parser
-
-            def parse(items):
-                if len(items) > 1 and hasattr(parser, "pipe"):
-                    return parser.pipe(items, batch_size=len(items))
-                return map(parser, items)
-
-            for p, doc in zip(group, isolated(texts, parse), strict=True):
-                if isinstance(doc, Exception):
-                    p.fail("parser", doc)
-                else:
-                    p.doc = doc
-                    p.route["parser"] = getattr(doc, "parser_name", p.route["parser"])
-                    p.route["stages"]["parser"] = {
-                        "status": "complete",
-                        "version": parser.meta["version"],
-                    }
-            if lang == "en":
-                results = models.coreference_batch(
-                    texts, [p.doc for p in group], bundle
-                )
-                for p, result in zip(group, results, strict=True):
-                    if isinstance(result, Exception):
-                        p.fail("coreference", result)
-                    else:
-                        p.clusters = result
-                        p.route["stages"]["coreference"] = {"status": "complete"}
-    except Exception as exc:  # noqa: BLE001 - capture provider-specific failures under the active stage
-        for p in group:
-            for stage in ("parser", "coreference"):
-                if stage not in p.route["stages"]:
-                    p.fail(stage, exc)
-
-
-def relation_labels(p):
-    if p.doc is None or p.route["language"] not in {"en", "fr", "es"}:
-        frames = PROJECTIONS
-    else:
-        frames = {FRAMES[t.lemma_][0] for t in p.doc if t.lemma_ in FRAMES}
-    return tuple(
-        sorted(
-            {pred.lower() for f in frames for _, pred, _ in PROJECTIONS.get(f, [])}
-            or {"related_to"}
+        tokenizer = AMRBartTokenizer.from_pretrained(path, local_files_only=True)
+        model = (
+            BartForConditionalGeneration.from_pretrained(path, local_files_only=True)
+            .eval()
+            .to(device)
         )
+    except (OSError, ValueError, RuntimeError) as exc:
+        raise ModelUnavailable(f"Could not load AMRBART on {device}: {exc}") from exc
+    return tokenizer, model
+
+
+def warmup():
+    with MODEL_LOCK:
+        _load_model()
+
+
+def parse_sentence(text: str, segment_id: str, start: int, end: int) -> Segment:
+    import torch
+
+    with MODEL_LOCK, torch.inference_mode():
+        tokenizer, model = _load_model()
+        ids = tokenizer.encode(text, verbose=False) + [
+            tokenizer.amr_bos_token_id,
+            tokenizer.mask_token_id,
+            tokenizer.amr_eos_token_id,
+        ]
+        capacity = model.config.max_position_embeddings
+        if len(ids) > capacity:
+            return Segment(
+                segment_id,
+                start,
+                end,
+                "input_limit",
+                detail=f"{len(ids)} encoder tokens exceed {capacity}",
+            )
+        output = model.generate(
+            torch.tensor([ids], device=model.device),
+            num_beams=5,
+            max_length=DECODER_LIMIT,
+            no_repeat_ngram_size=0,
+            min_length=0,
+            length_penalty=1.0,
+            decoder_start_token_id=tokenizer.amr_bos_token_id,
+            eos_token_id=tokenizer.amr_eos_token_id,
+        )[0].tolist()
+        if len(output) >= DECODER_LIMIT:
+            return Segment(
+                segment_id,
+                start,
+                end,
+                "output_limit",
+                detail=f"Reached {DECODER_LIMIT} decoder tokens",
+            )
+        if not output or output[-1] != tokenizer.amr_eos_token_id:
+            return Segment(
+                segment_id, start, end, "invalid", detail="Missing AMR end token"
+            )
+        tokens = [tokenizer.bos_token_id] + [
+            tokenizer.eos_token_id if token == tokenizer.amr_eos_token_id else token
+            for token in output[1:]
+        ]
+        try:
+            native, state, _ = tokenizer.decode_amr(tokens)
+        except (ValueError, penman.exceptions.PenmanError) as exc:
+            return Segment(segment_id, start, end, "invalid", detail=str(exc))
+    if state.name == "BACKOFF":
+        return Segment(
+            segment_id,
+            start,
+            end,
+            "backoff",
+            detail="The decoder returned a placeholder",
+        )
+    if state.name not in ("OK", "FIXED"):
+        return Segment(
+            segment_id,
+            start,
+            end,
+            "invalid",
+            detail=f"Unknown decoder status {state.name}",
+        )
+    try:
+        graph = SemanticGraph.from_penman(penman.encode(native), segment_id)
+    except (ValueError, penman.exceptions.PenmanError) as exc:
+        return Segment(segment_id, start, end, "invalid", detail=str(exc))
+    return Segment(
+        segment_id, start, end, "repaired" if state.name == "FIXED" else "ok", graph
     )
 
 
-def predict_sentences(group):
-    jobs = []
-    for p in group:
-        try:
-            labels = relation_labels(p)
-            p.sentences = (
-                [(s.start_char, s.text) for s in p.doc.sents]
-                if p.doc is not None
-                else [(0, p.source)]
-            )
-        except Exception as exc:  # noqa: BLE001 - a malformed parse can still use the whole-passage extractor
-            p.fail("parser", exc)
-            p.doc = None
-            p.sentences = [(0, p.source)]
-            labels = relation_labels(p)
-        p.predictions = [None] * len(p.sentences)
-        for i, (_, text) in enumerate(p.sentences):
-            jobs.append((text, labels, p, i))
-
-    def run(batch):
-        results = isolated(
-            [(text, labels) for text, labels, _, _ in batch], models.predict_many
-        )
-        for (_, _, p, i), result in zip(batch, results, strict=True):
-            p.predictions[i] = result
-
-    pending = []
-    for job in sorted(jobs, key=lambda job: len(job[0])):
-        # Long sentences may expand to multiple overlapping encoder windows.
-        if len(job[0]) > 384:
-            if pending:
-                run(pending)
-                pending = []
-            run([job])
-        else:
-            pending.append(job)
-            if len(pending) == 4:
-                run(pending)
-                pending = []
-    if pending:
-        run(pending)
-
-
-def passage_batches(passages):
-    group = []
-    characters = 0
-    for passage in passages:
-        length = len(passage.source)
-        if group and (len(group) == 8 or characters + length > MAX_PASSAGE_CHARS):
-            yield group
-            group = []
-            characters = 0
-        group.append(passage)
-        characters += length
-    if group:
-        yield group
-
-
-def extract_many(documents):
-    """Return a DocumentGraph or an exception for each (text, language) pair."""
-    results = [None] * len(documents)
-
-    def passages():
-        for index, (text, code) in enumerate(documents):
-            try:
-                if not isinstance(text, str):
-                    raise TypeError("text must be a string")
-                if code is not None and code not in LANGUAGES:
-                    raise ValueError("Unknown detector language code")
-                builder = Builder(text)
-                results[index] = builder.graph
-                yield from prepare(builder, index, code)
-            except Exception as exc:  # noqa: BLE001 - isolate document preparation failures
-                results[index] = exc
-
-    for group in passage_batches(passages()):
-        languages = defaultdict(list)
-        for p in group:
-            languages[p.route["language"]].append(p)
-        for lang, items in languages.items():
-            parse_group(lang, items)
-        predict_sentences(group)
-        for p in group:
-            try:
-                assemble(p)
-            except Exception as exc:  # noqa: BLE001 - isolate graph assembly failures
-                results[p.index] = exc
-    return results
-
-
-def extract_graph(text: str, *, language_code=None) -> DocumentGraph:
-    graph = extract_many([(text, language_code)])[0]
-    if isinstance(graph, Exception):
-        raise graph
-    return graph
-
-
-def assemble(p):
-    b, doc, clusters, route = p.builder, p.doc, p.clusters, p.route
-    lang, start = route["language"], route["start"]
-    native = lang not in {"en", "fr", "es"}
-    if native:
-        from .native import QUALIFIED
-
-        route["canonical_constructions"] = (
-            ["loan"]
-            if lang in QUALIFIED
-            and doc is not None
-            and route["routing_status"] != "tentative"
-            else []
-        )
-        b.graph.profile["status"] = "partial"
-    candidates = {}
-    proposals = []
-    sense_candidates = {}
-    route["stages"]["gliner"] = {"status": "complete"}
-    for (base, passage), result in zip(p.sentences, p.predictions, strict=True):
-        if isinstance(result, Exception):
-            p.fail("gliner", result)
-            continue
-        try:
-            collect_predictions(
-                b, lang, start, base, passage, result, candidates, proposals
-            )
-            sense_candidates[base] = result.get("predicate_senses", [])
-        except Exception as exc:  # noqa: BLE001 - record malformed provider output for this passage
-            p.fail("gliner", exc)
-    if doc is not None and native:
-        from .native import interpret
-
-        interpret(b, doc, start, lang, qualified=bool(route["canonical_constructions"]))
-    if doc is not None and not native:
-        analysis = Interpretation(b, doc, start, lang, clusters, candidates)
-        analysis.run()
-        for index, event in analysis.events.items():
-            scores = sense_candidates.get(doc[index].sent.start_char, [])
-            if scores:
-                b.nodes[event]["sentence_sense_candidates"] = scores
-    used_spans = {span for node in b.graph.nodes for span in node["evidence"]}
-    for (a, z), prediction in candidates.items():
-        ev = b.span(start + a, start + z, lang)
-        if ev not in used_spans:
-            if doc is None or native:
-                b.node("mention", ev, prediction["type"], mapping_status="candidate")
-            else:
-                b.graph.unresolved.append(
-                    dict(kind="mention_candidate", evidence=[ev], **prediction)
-                )
-    for proposal in proposals:
-        head, tail = proposal["evidence"]
-        for edge in b.graph.edges:
-            if (
-                edge["predicate"] == proposal["predicate"]
-                and head in b.nodes[edge["source"]]["evidence"]
-                and tail in b.nodes[edge["target"]]["evidence"]
-                and set(proposal["evidence"]).issubset(edge["evidence"])
-            ):
-                edge["model_score"] = proposal["score"]
-                break
-        else:
-            b.graph.unresolved.append(proposal)
-
-
-def collect_predictions(b, lang, start, base, passage, result, candidates, proposals):
-    for label, mentions in result.get("entities", {}).items():
-        for m in mentions:
-            a, z = m["start"], m["end"]
-            if passage[a:z] == m["text"]:
-                ev = b.span(start + base + a, start + base + z, lang)
-                prediction = {"type": label.upper(), "score": m["confidence"]}
-                b.spans[ev].setdefault("type_candidates", []).append(prediction)
-                key = (base + a, base + z)
-                if (
-                    key not in candidates
-                    or candidates[key]["score"] < prediction["score"]
-                ):
-                    candidates[key] = prediction
-    for label, pairs in result.get("relation_extraction", {}).items():
-        for pair in pairs:
-            spans = [
-                b.span(start + base + x["start"], start + base + x["end"], lang)
-                for x in (pair["head"], pair["tail"])
-                if passage[x["start"] : x["end"]] == x["text"]
-            ]
-            if len(spans) == 2:
-                proposals.append(
-                    {
-                        "kind": "relation_candidate",
-                        "predicate": label.upper(),
-                        "evidence": spans,
-                        "score": pair.get("confidence"),
-                    }
-                )
+def extract_graph(text: str, language_code: str = "en") -> DocumentGraph:
+    if not isinstance(text, str):
+        raise TypeError("Expected a string of English prose")
+    if language_code != "en":
+        raise ValueError("AMRBART accepts English prose (en)")
+    source = Source.from_text(text)
+    segments = [
+        parse_sentence(text[start:end], f"s{i}", start, end)
+        for i, (start, end) in enumerate(sentence_spans(text), start=1)
+    ]
+    if not segments:
+        return DocumentGraph(source, [], "empty")
+    return DocumentGraph(
+        source,
+        segments,
+        "complete" if all(s.status == "ok" for s in segments) else "partial",
+    )

@@ -1,0 +1,162 @@
+{
+  "model": "numind/NuExtract3-mlx-4bits",
+  "revision": "29c38269f94054282bf9ea97a20dfc6bb8bbefea",
+  "suites": {
+    "shared": {
+      "cases": 88,
+      "complete": 64,
+      "focus_complete": 42,
+      "unsupported": 0,
+      "model_calls": {
+        "nuextract": 1,
+        "nominal_events": 43,
+        "transfer_sense": 9
+      }
+    },
+    "auto": {
+      "cases": 88,
+      "complete": 54,
+      "focus_complete": 35,
+      "unsupported": 0,
+      "model_calls": {
+        "nuextract": 1,
+        "nominal_events": 48,
+        "transfer_sense": 9
+      }
+    },
+    "contrasts": {
+      "cases": 49,
+      "link_hits": 34,
+      "extra_links": 0,
+      "expected_links": 38,
+      "loan_correct": 49,
+      "nominal_hits": 6,
+      "model_calls": {
+        "nuextract": 1,
+        "nominal_events": 45,
+        "transfer_sense": 9
+      }
+    },
+    "news": {
+      "cases": 27,
+      "expected_links": 36,
+      "link_hits": 22,
+      "model_calls": {
+        "nuextract": 0,
+        "nominal_events": 47,
+        "transfer_sense": 3
+      }
+    },
+    "nominal-contrasts": {
+      "cases": 12,
+      "predicted": 11,
+      "expected": 12,
+      "hits": 11,
+      "model_calls": {
+        "nuextract": 0,
+        "nominal_events": 11,
+        "transfer_sense": 0
+      }
+    },
+    "blind-nouns": {
+      "cases": 10,
+      "predicted": 13,
+      "expected": 17,
+      "hits": 8,
+      "model_calls": {
+        "nuextract": 1,
+        "nominal_events": 12,
+        "transfer_sense": 2
+      }
+    },
+    "transfers": {
+      "cases": 44,
+      "expected_roles": 55,
+      "role_hits": 54,
+      "extra_roles": 2,
+      "correct": 43,
+      "model_calls": {
+        "nuextract": 4,
+        "nominal_events": 28,
+        "transfer_sense": 22
+      }
+    },
+    "coverage": {
+      "cases": 89,
+      "parsed": 89,
+      "model_calls": {
+        "nuextract": 0,
+        "nominal_events": 117,
+        "transfer_sense": 1
+      }
+    }
+  },
+  "held_out_documents": {
+    "correct_roles": 19,
+    "expected_roles": 19,
+    "emitted_roles": 19,
+    "unsupported_projections": 0,
+    "emitted_projections": 10,
+    "missing_projections": 0,
+    "unknown_events": 5,
+    "events": 13,
+    "false_merges": 0,
+    "missed_links": 0,
+    "identity_pairs": 3
+  },
+  "benchmark_machine": "Apple A18 Pro, 8 GiB unified memory",
+  "warm_requests_seconds": [
+    {
+      "workload": "short",
+      "batch": 1,
+      "requests": 5,
+      "p50": 0.03255662499577738,
+      "p95": 0.07070924218278378,
+      "bytes_per_graph": 4972,
+      "calls_per_graph": {
+        "nuextract": 0,
+        "nominal_events": 0,
+        "transfer_sense": 0
+      }
+    },
+    {
+      "workload": "short",
+      "batch": 2,
+      "requests": 5,
+      "p50": 0.0356199590023607,
+      "p95": 0.05805645859800279,
+      "bytes_per_graph": 4972,
+      "calls_per_graph": {
+        "nuextract": 0,
+        "nominal_events": 0,
+        "transfer_sense": 0
+      }
+    },
+    {
+      "workload": "noun_dense",
+      "batch": 1,
+      "requests": 5,
+      "p50": 9.748953833972337,
+      "p95": 10.19078114159638,
+      "bytes_per_graph": 18003,
+      "calls_per_graph": {
+        "nuextract": 0,
+        "nominal_events": 2,
+        "transfer_sense": 0
+      }
+    },
+    {
+      "workload": "noun_dense",
+      "batch": 2,
+      "requests": 5,
+      "p50": 19.331136459019035,
+      "p95": 19.44464473320404,
+      "bytes_per_graph": 18003,
+      "calls_per_graph": {
+        "nuextract": 0,
+        "nominal_events": 2,
+        "transfer_sense": 0
+      }
+    }
+  ]
+}

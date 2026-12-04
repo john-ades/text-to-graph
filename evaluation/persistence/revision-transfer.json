@@ -1,0 +1,446 @@
+[
+  {
+    "scene": 1,
+    "branch": "first",
+    "texts": [
+      "A suitcase stood behind a parcel.",
+      "It vanished.",
+      "It was the suitcase that vanished."
+    ],
+    "target": "It",
+    "candidates": [
+      "suitcase",
+      "parcel"
+    ],
+    "expected": [
+      "pending",
+      "suitcase"
+    ]
+  },
+  {
+    "scene": 1,
+    "branch": "second",
+    "texts": [
+      "A suitcase stood behind a parcel.",
+      "It vanished.",
+      "It was the parcel that vanished."
+    ],
+    "target": "It",
+    "candidates": [
+      "suitcase",
+      "parcel"
+    ],
+    "expected": [
+      "pending",
+      "parcel"
+    ]
+  },
+  {
+    "scene": 1,
+    "branch": "neutral",
+    "texts": [
+      "A suitcase stood behind a parcel.",
+      "It vanished.",
+      "The parcel was heavy."
+    ],
+    "target": "It",
+    "candidates": [
+      "suitcase",
+      "parcel"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 1,
+    "branch": "conflict",
+    "texts": [
+      "A suitcase stood behind a parcel.",
+      "It vanished.",
+      "It was the suitcase that vanished.",
+      "It was the parcel that vanished."
+    ],
+    "target": "It",
+    "candidates": [
+      "suitcase",
+      "parcel"
+    ],
+    "expected": [
+      "pending",
+      "suitcase",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "first",
+    "texts": [
+      "A platter rested under a basket.",
+      "It slid.",
+      "It was the basket that slid."
+    ],
+    "target": "It",
+    "candidates": [
+      "basket",
+      "platter"
+    ],
+    "expected": [
+      "pending",
+      "basket"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "second",
+    "texts": [
+      "A platter rested under a basket.",
+      "It slid.",
+      "It was the platter that slid."
+    ],
+    "target": "It",
+    "candidates": [
+      "basket",
+      "platter"
+    ],
+    "expected": [
+      "pending",
+      "platter"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "neutral",
+    "texts": [
+      "A platter rested under a basket.",
+      "It slid.",
+      "The basket might have slid."
+    ],
+    "target": "It",
+    "candidates": [
+      "basket",
+      "platter"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "conflict",
+    "texts": [
+      "A platter rested under a basket.",
+      "It slid.",
+      "It was the basket that slid.",
+      "It was the platter that slid."
+    ],
+    "target": "It",
+    "candidates": [
+      "basket",
+      "platter"
+    ],
+    "expected": [
+      "pending",
+      "basket",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "first",
+    "texts": [
+      "Imani visited Greta.",
+      "She nodded.",
+      "It was Greta that nodded."
+    ],
+    "target": "She",
+    "candidates": [
+      "Greta",
+      "Imani"
+    ],
+    "expected": [
+      "pending",
+      "Greta"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "second",
+    "texts": [
+      "Imani visited Greta.",
+      "She nodded.",
+      "It was Imani that nodded."
+    ],
+    "target": "She",
+    "candidates": [
+      "Greta",
+      "Imani"
+    ],
+    "expected": [
+      "pending",
+      "Imani"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "neutral",
+    "texts": [
+      "Imani visited Greta.",
+      "She nodded.",
+      "Both Greta and Imani nodded."
+    ],
+    "target": "She",
+    "candidates": [
+      "Greta",
+      "Imani"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "conflict",
+    "texts": [
+      "Imani visited Greta.",
+      "She nodded.",
+      "It was Greta that nodded.",
+      "It was Imani that nodded."
+    ],
+    "target": "She",
+    "candidates": [
+      "Greta",
+      "Imani"
+    ],
+    "expected": [
+      "pending",
+      "Greta",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "first",
+    "texts": [
+      "A ribbon hung above a scarf.",
+      "It fluttered.",
+      "It was the scarf that fluttered."
+    ],
+    "target": "It",
+    "candidates": [
+      "scarf",
+      "ribbon"
+    ],
+    "expected": [
+      "pending",
+      "scarf"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "second",
+    "texts": [
+      "A ribbon hung above a scarf.",
+      "It fluttered.",
+      "It was the ribbon that fluttered."
+    ],
+    "target": "It",
+    "candidates": [
+      "scarf",
+      "ribbon"
+    ],
+    "expected": [
+      "pending",
+      "ribbon"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "neutral",
+    "texts": [
+      "A ribbon hung above a scarf.",
+      "It fluttered.",
+      "The ribbon fluttered last summer."
+    ],
+    "target": "It",
+    "candidates": [
+      "scarf",
+      "ribbon"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "conflict",
+    "texts": [
+      "A ribbon hung above a scarf.",
+      "It fluttered.",
+      "It was the scarf that fluttered.",
+      "It was the ribbon that fluttered."
+    ],
+    "target": "It",
+    "candidates": [
+      "scarf",
+      "ribbon"
+    ],
+    "expected": [
+      "pending",
+      "scarf",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 5,
+    "branch": "first",
+    "texts": [
+      "A skater glided around a cyclist.",
+      "He stumbled.",
+      "It was the skater that stumbled."
+    ],
+    "target": "He",
+    "candidates": [
+      "skater",
+      "cyclist"
+    ],
+    "expected": [
+      "pending",
+      "skater"
+    ]
+  },
+  {
+    "scene": 5,
+    "branch": "second",
+    "texts": [
+      "A skater glided around a cyclist.",
+      "He stumbled.",
+      "It was the cyclist that stumbled."
+    ],
+    "target": "He",
+    "candidates": [
+      "skater",
+      "cyclist"
+    ],
+    "expected": [
+      "pending",
+      "cyclist"
+    ]
+  },
+  {
+    "scene": 5,
+    "branch": "neutral",
+    "texts": [
+      "A skater glided around a cyclist.",
+      "He stumbled.",
+      "The cyclist wore a helmet."
+    ],
+    "target": "He",
+    "candidates": [
+      "skater",
+      "cyclist"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 5,
+    "branch": "conflict",
+    "texts": [
+      "A skater glided around a cyclist.",
+      "He stumbled.",
+      "It was the skater that stumbled.",
+      "It was the cyclist that stumbled."
+    ],
+    "target": "He",
+    "candidates": [
+      "skater",
+      "cyclist"
+    ],
+    "expected": [
+      "pending",
+      "skater",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 6,
+    "branch": "first",
+    "texts": [
+      "Lars greeted Teo.",
+      "He blinked.",
+      "It was Lars that blinked."
+    ],
+    "target": "He",
+    "candidates": [
+      "Lars",
+      "Teo"
+    ],
+    "expected": [
+      "pending",
+      "Lars"
+    ]
+  },
+  {
+    "scene": 6,
+    "branch": "second",
+    "texts": [
+      "Lars greeted Teo.",
+      "He blinked.",
+      "It was Teo that blinked."
+    ],
+    "target": "He",
+    "candidates": [
+      "Lars",
+      "Teo"
+    ],
+    "expected": [
+      "pending",
+      "Teo"
+    ]
+  },
+  {
+    "scene": 6,
+    "branch": "neutral",
+    "texts": [
+      "Lars greeted Teo.",
+      "He blinked.",
+      "Teo blinked in another room."
+    ],
+    "target": "He",
+    "candidates": [
+      "Lars",
+      "Teo"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 6,
+    "branch": "conflict",
+    "texts": [
+      "Lars greeted Teo.",
+      "He blinked.",
+      "It was Lars that blinked.",
+      "It was Teo that blinked."
+    ],
+    "target": "He",
+    "candidates": [
+      "Lars",
+      "Teo"
+    ],
+    "expected": [
+      "pending",
+      "Lars",
+      "disputed"
+    ]
+  }
+]

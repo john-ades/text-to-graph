@@ -1,0 +1,9 @@
+cwd: /Users/john/Developer/text-to-graph
+command: OMP_NUM_THREADS=3 build/coref-first/maverick-env/bin/python -u logs/runs/20261203-tiny-link-verifier/actions/extract.py
+expected_duration: 1–5 minutes
+poll_interval_seconds: 25
+log: build/tiny-link-verifier/extract.log
+success_signal: frozen activation file and prior-prediction parity receipt
+failure_signal: checkpoint, token-offset or prediction assertion
+resume: inspect the first failing case and rerun the read-only instrumentation
+status: completed

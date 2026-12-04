@@ -1,0 +1,57 @@
+{
+  "source": "https://shakespeare.mit.edu/macbeth/macbeth.1.1.html",
+  "native": [
+    {
+      "word": "won",
+      "frame": null,
+      "speaker": "Second Witch",
+      "participants": [
+        [
+          "OBJECT",
+          "battle"
+        ]
+      ]
+    },
+    {
+      "word": "calls",
+      "frame": null,
+      "speaker": "Second Witch",
+      "participants": [
+        [
+          "SUBJECT",
+          "Paddock"
+        ]
+      ]
+    }
+  ],
+  "enriched": [
+    {
+      "word": "won",
+      "frame": null,
+      "speaker": "Second Witch",
+      "participants": [
+        [
+          "OBJECT",
+          "battle"
+        ]
+      ]
+    },
+    {
+      "word": "calls",
+      "frame": null,
+      "speaker": "Second Witch",
+      "participants": [
+        [
+          "SUBJECT",
+          "Paddock"
+        ]
+      ]
+    }
+  ],
+  "enrichment": {
+    "status": "complete",
+    "accepted": 0,
+    "candidates": 8,
+    "model": "qwen-local"
+  }
+}

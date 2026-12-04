@@ -1,0 +1,18 @@
+{"stage": "roles_scope", "doc": "control", "results": [["repair", "actor", "Nell", ["Nell"], "correct"], ["repair", "object", "antenna", ["antenna"], "correct"], ["repair", "commitment", "embedded", ["embedded"], "correct"]]}
+{"stage": "roles_scope", "doc": "quotation", "results": [["departed", "speaker", "Iris", ["Iris"], "correct"], ["arrived", "speaker", "Iris", ["Iris"], "correct"]]}
+{"stage": "roles_scope", "doc": "report", "results": [["annunciato", "content", "chiuder\u00e0", ["chiuder\u00e0"], "correct"]]}
+{"stage": "roles_scope", "doc": "reading-test", "results": [["hearing", "nominal", "event", ["event"], "correct"]]}
+{"stage": "roles_scope", "doc": "reading-test", "results": [["hearing", "nominal", "non_event", ["event"], "wrong"]]}
+{"stage": "roles_scope", "doc": "sense-test", "results": [["sneezed", "sense", "ili:i21792", [], "abstain"]]}
+{"stage": "plus_senses", "doc": "control", "results": [["repair", "actor", "Nell", ["Nell"], "correct"], ["repair", "object", "antenna", ["antenna"], "correct"], ["repair", "commitment", "embedded", ["embedded"], "correct"]]}
+{"stage": "plus_senses", "doc": "quotation", "results": [["departed", "speaker", "Iris", ["Iris"], "correct"], ["arrived", "speaker", "Iris", ["Iris"], "correct"]]}
+{"stage": "plus_senses", "doc": "report", "results": [["annunciato", "content", "chiuder\u00e0", ["chiuder\u00e0"], "correct"]]}
+{"stage": "plus_senses", "doc": "reading-test", "results": [["hearing", "nominal", "event", ["event"], "correct"]]}
+{"stage": "plus_senses", "doc": "reading-test", "results": [["hearing", "nominal", "non_event", ["event"], "wrong"]]}
+{"stage": "plus_senses", "doc": "sense-test", "results": [["sneezed", "sense", "ili:i21792", ["ili:i21792"], "correct"]]}
+{"stage": "plus_nouns", "doc": "control", "results": [["repair", "actor", "Nell", ["Nell"], "correct"], ["repair", "object", "antenna", ["antenna"], "correct"], ["repair", "commitment", "embedded", ["embedded"], "correct"]]}
+{"stage": "plus_nouns", "doc": "quotation", "results": [["departed", "speaker", "Iris", ["Iris"], "correct"], ["arrived", "speaker", "Iris", ["Iris"], "correct"]]}
+{"stage": "plus_nouns", "doc": "report", "results": [["annunciato", "content", "chiuder\u00e0", ["chiuder\u00e0"], "correct"]]}
+{"stage": "plus_nouns", "doc": "reading-test", "results": [["hearing", "nominal", "event", ["event"], "correct"]]}
+{"stage": "plus_nouns", "doc": "reading-test", "results": [["hearing", "nominal", "non_event", ["event"], "wrong"]]}
+{"stage": "plus_nouns", "doc": "sense-test", "results": [["sneezed", "sense", "ili:i21792", ["ili:i21792"], "correct"]]}

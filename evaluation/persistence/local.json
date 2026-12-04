@@ -1,0 +1,15 @@
+[
+  {"source":"office","segments":[
+    {"text":"Mira filed a report.","predicate":"file","mentions":[["Mira","worker","ARG0"],["report","paper","ARG1"]]},
+    {"text":"She amended it.","predicate":"amend","mentions":[["She","worker","ARG0"],["it","paper","ARG1"]]}]},
+  {"source":"shop","segments":[
+    {"text":"An engineer inspected a pump.","predicate":"inspect","mentions":[["engineer","engineer","ARG0"],["pump","pump","ARG1"]]},
+    {"text":"The engineer inspected the pump again.","predicate":"inspect","modifier":"again","mentions":[["engineer","engineer","ARG0"],["pump","pump","ARG1"]]}]},
+  {"source":"library","segments":[
+    {"text":"Nora borrowed a book.","predicate":"borrow","mentions":[["Nora","reader","ARG0"],["book","novel","ARG1"]]},
+    {"text":"She returned it.","predicate":"return","mentions":[["She","reader","ARG0"],["it","novel","ARG1"]]}]},
+  {"source":"weather","segments":[
+    {"text":"It rained yesterday.","predicate":"rain","modifier":"yesterday","mentions":[["It",null,null]]}]},
+  {"source":"new-speaker","segments":[
+    {"text":"I found it.","predicate":"find","mentions":[["I",null,"ARG0"],["it",null,"ARG1"]]}]}
+]

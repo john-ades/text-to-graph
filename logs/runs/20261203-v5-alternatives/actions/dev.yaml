@@ -1,0 +1,9 @@
+command: zsh logs/runs/20261203-v5-alternatives/actions/dev.sh
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: 5-10 minutes
+poll_seconds: 30
+logs: build/v5-alternatives/dev.log
+success: two archived stream arms and three single-decision restorations
+resume: inspect per-arm files and start missing arms in isolated collections
+status: completed
+observed: all three causal restorations applied at their nominated earlier spans; comparison in build/v5-alternatives/interventions.json

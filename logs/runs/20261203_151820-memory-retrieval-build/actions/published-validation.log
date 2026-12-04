@@ -1,0 +1,42 @@
+Added 0 AMR tokens
+Mira thanked the engineer who repaired pump P-17. True 55.38828295801068
+Helen visited the city that hosted a festival. True 6.551757624998572
+Nora hired the person who directed the orchestra. True 5.124395165999886
+Rosa planted tulips. True 5.640553709003143
+Leo watered roses. True 14.320837207997101
+Ada delivered a parcel. True 4.158495083000162
+Omar counted six crates. True 3.973351583990734
+Rosa watered lilies. False 3.283069709010306
+Omar delivered a parcel. False 2.7620322909933748
+The orchestra directed Felix. False 3.1244237080099992
+The parcel was delivered by Ada. True 3.008935999998357
+Who watered the roses? True 2.2912527500011493
+The orchestra was directed by the person Nora hired. True 4.563136750002741
+Felix led the orchestra. False 2.725928500003647
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00,  7.78 examples/s]Map: 100%|██████████| 1/1 [00:00<00:00,  6.93 examples/s]
+/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/pyarrow/compute.py:230: FutureWarning: Specifying null_placement in SortOptions is deprecated as of 25.0.0. Specify null_placement per sort_key instead.
+  return options_class(*args, **kwargs)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 31.60 examples/s]
+{
+  "fact": {
+    "hit_at_5": 4,
+    "total": 4
+  },
+  "path": {
+    "hit_at_5": 2,
+    "total": 2
+  },
+  "negative_controls": {
+    "false_support": 0,
+    "total": 3
+  },
+  "incorrect_supported_paths": 0,
+  "paraphrase": {
+    "hit_at_5": 3,
+    "total": 4
+  }
+}

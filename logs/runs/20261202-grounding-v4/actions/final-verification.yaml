@@ -1,0 +1,9 @@
+cwd: /Users/john/Developer/text-to-graph
+target: isolated local Homebrew evaluation server
+command: zsh logs/runs/20261202-grounding-v4/actions/final-verification.sh
+estimated_minutes: 5 after completion of locked evaluation
+poll_seconds: 40
+logs: [build/grounding-v4/final-probe.log, build/grounding-v4/verified-suite.log, build/grounding-v4/leamr-serial.log]
+success: 100 paired streams; public write/read/replay; stable 10000-gap rollback probe; tests pass; comparative outputs collected
+failure: inspect nonzero exit or missing output; retry within isolated server
+resume: restart from first incomplete stage

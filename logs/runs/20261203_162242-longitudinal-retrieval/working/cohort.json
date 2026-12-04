@@ -1,0 +1,836 @@
+{
+  "calendar_cutoff_dec_31": 2007,
+  "source_hashes": {
+    "build/specialists/train.conllu": "2c25ae2a7c51ac467777eeeb0beae46b46e389c5e8c5d6f8a0513b0e0f7683af",
+    "build/factual/en_gum-ud-dev.conllu": "6625c7dcdf8440cc8d098aef13e84ed5585c7a9484c47a07ac9f15e73a6b02a6",
+    "build/factual/en_gum-ud-test.conllu": "99deb5746618d8ab83e5cafc2d07851e76389b2c8babf5ad9e5ef176a4619114"
+  },
+  "anchors": [
+    {
+      "identity": "city-a",
+      "text": "Casey Bell [city:01] restores damaged paintings for an art museum.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Casey Bell",
+      "source": "intro-city-a"
+    },
+    {
+      "identity": "city-b",
+      "text": "Casey Bell [city:02] repairs antique clocks in a watch shop.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Casey Bell",
+      "source": "intro-city-b"
+    },
+    {
+      "identity": "medical-a",
+      "text": "Sam Lake [district:01] trains guide dogs for blind pedestrians.",
+      "span": [
+        0,
+        8
+      ],
+      "surface": "Sam Lake",
+      "source": "intro-medical-a"
+    },
+    {
+      "identity": "medical-b",
+      "text": "Sam Lake [district:02] performs cardiac surgery at the hospital.",
+      "span": [
+        0,
+        8
+      ],
+      "surface": "Sam Lake",
+      "source": "intro-medical-b"
+    },
+    {
+      "identity": "stage-a",
+      "text": "Avery Shaw [guild:01] designs costumes for the opera company.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Avery Shaw",
+      "source": "intro-stage-a"
+    },
+    {
+      "identity": "stage-b",
+      "text": "Avery Shaw [guild:02] studies migratory birds on the coast.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Avery Shaw",
+      "source": "intro-stage-b"
+    },
+    {
+      "identity": "field-a",
+      "text": "Quinn Rose [field:01] maps underground caves for a geological survey.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Quinn Rose",
+      "source": "intro-field-a"
+    },
+    {
+      "identity": "field-b",
+      "text": "Quinn Rose [field:02] bakes sourdough loaves for a neighborhood bakery.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Quinn Rose",
+      "source": "intro-field-b"
+    },
+    {
+      "identity": "john-sail",
+      "text": "John [staff:J1] restores wooden sailboats at the estuary.",
+      "span": [
+        0,
+        4
+      ],
+      "surface": "John",
+      "source": "intro-john-sail"
+    },
+    {
+      "identity": "john-clock",
+      "text": "John [staff:J2] repairs antique clocks at the observatory.",
+      "span": [
+        0,
+        4
+      ],
+      "surface": "John",
+      "source": "intro-john-clock"
+    },
+    {
+      "identity": "ship-marsh",
+      "text": "Oriole [fleet:M4] charts the brackish Kestrel estuary.",
+      "span": [
+        0,
+        6
+      ],
+      "surface": "Oriole",
+      "source": "intro-ship-marsh"
+    },
+    {
+      "identity": "ship-glacier",
+      "text": "Oriole [fleet:G9] surveys the frozen glacier coast.",
+      "span": [
+        0,
+        6
+      ],
+      "surface": "Oriole",
+      "source": "intro-ship-glacier"
+    },
+    {
+      "identity": "Albert_Einstein",
+      "text": "There is a wonderful quote attributed to Einstein — \"If we knew what we were doing, it wouldn't be called \"research\", would it?\"",
+      "span": [
+        41,
+        49
+      ],
+      "surface": "Einstein",
+      "source": "GUM_interview_stardust",
+      "url": "https://en.wikinews.org/wiki/Keep_your_eyes_peeled_for_cosmic_debris:_Andrew_Westphal_about_Stardust@home",
+      "date": "2006-05-28",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "Batman",
+      "text": "Like Batman Forever.",
+      "span": [
+        5,
+        11
+      ],
+      "surface": "Batman",
+      "source": "GUM_conversation_toys",
+      "url": "https://www.linguistics.ucsb.edu/research/santa-barbara-corpus#SBC058",
+      "date": "2000-01-01",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "David_Shankbone",
+      "text": "Image: David Shankbone",
+      "span": [
+        7,
+        22
+      ],
+      "surface": "David Shankbone",
+      "source": "GUM_interview_onion",
+      "url": "https://en.wikinews.org/wiki/The_Onion:_An_interview_with_%27America%27s_Finest_News_Source%27",
+      "date": "2007-11-25",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "George_H._W._Bush",
+      "text": "Senator Hatfield, Mr. Chief Justice, Mr. President, Vice President Bush, Vice President Mondale, Senator Baker, Speaker O'Neill, Reverend Moomaw, and my fellow citizens:",
+      "span": [
+        52,
+        71
+      ],
+      "surface": "Vice President Bush",
+      "source": "GUM_speech_inauguration",
+      "url": "https://www.presidency.ucsb.edu",
+      "date": "1981-01-20",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "George_Washington",
+      "text": "L'Enfant served on General George Washington's staff at Valley Forge.",
+      "span": [
+        19,
+        46
+      ],
+      "surface": "General George Washington's",
+      "source": "GUM_bio_enfant",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Charles_L%27Enfant",
+      "date": "2003-11-08",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "God",
+      "text": "From all that hoeing and what not, I am losing weight, God be praised!",
+      "span": [
+        55,
+        58
+      ],
+      "surface": "God",
+      "source": "GUM_letter_zora",
+      "url": "https://ufdc.ufl.edu/AA00009755/00090/images",
+      "date": "1951-07-09",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "Harry_Potter_%28character%29",
+      "text": "In the Harry Potter series written by JK Rowling the main wizarding sport is Quidditch.",
+      "span": [
+        7,
+        19
+      ],
+      "surface": "Harry Potter",
+      "source": "GUM_whow_quidditch",
+      "url": "https://www.wikihow.com/Play-Muggle-Quidditch",
+      "date": "2007-12-15",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "Jesus",
+      "text": "In many cases, he focused his attention on the lives of women and identified how a woman devoted to Jesus should live her life.",
+      "span": [
+        100,
+        105
+      ],
+      "surface": "Jesus",
+      "source": "GUM_bio_jerome",
+      "url": "https://en.wikipedia.org/wiki/Jerome",
+      "date": "2001-08-28",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "Marilyn_Monroe",
+      "text": "In the immortal words of Marilyn Monroe, \"If you can make a woman laugh, you can make her do anything\" (don't worry, ladies — the same is true for men!)",
+      "span": [
+        25,
+        39
+      ],
+      "surface": "Marilyn Monroe",
+      "source": "GUM_whow_flirt",
+      "url": "https://www.wikihow.com/Flirt-Through-Instant-Messaging",
+      "date": "2007-06-15",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "Mikhail_Gorbachev",
+      "text": "Dear Mr. Gorbachev:",
+      "span": [
+        5,
+        18
+      ],
+      "surface": "Mr. Gorbachev",
+      "source": "GUM_letter_gorbachev",
+      "url": "https://en.wikisource.org/wiki/Open_letter_to_Mikhail_Gorbachev_(1990)",
+      "date": "1990-11-07",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "Mrs._Claus",
+      "text": "Now, That's from Mrs. Santa.",
+      "span": [
+        17,
+        27
+      ],
+      "surface": "Mrs. Santa",
+      "source": "GUM_conversation_christmas",
+      "url": "https://www.linguistics.ucsb.edu/research/santa-barbara-corpus#SBC048",
+      "date": "2000-01-01",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "Noam_Chomsky",
+      "text": "At the time, he was still a proponent of Noam Chomsky's theory of generative grammar during its earliest transformational grammar phase.",
+      "span": [
+        41,
+        55
+      ],
+      "surface": "Noam Chomsky's",
+      "source": "GUM_bio_fillmore",
+      "url": "https://en.wikipedia.org/wiki/Charles_J._Fillmore",
+      "date": "2005-06-10",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "Richard_Nixon",
+      "text": "But as President, I must put the interests of America first.",
+      "span": [
+        7,
+        16
+      ],
+      "surface": "President",
+      "source": "GUM_speech_nixon",
+      "url": "https://www.presidency.ucsb.edu/documents/address-the-nation-announcing-decision-resign-the-office-president-the-united-states",
+      "date": "1974-08-08",
+      "type": "person",
+      "group": "GUM"
+    },
+    {
+      "identity": "Santa_Claus",
+      "text": "And The Santa Clause.",
+      "span": [
+        8,
+        13
+      ],
+      "surface": "Santa",
+      "source": "GUM_conversation_toys",
+      "url": "https://www.linguistics.ucsb.edu/research/santa-barbara-corpus#SBC058",
+      "date": "2000-01-01",
+      "type": "person",
+      "group": "GUM"
+    }
+  ],
+  "cases": [
+    {
+      "identity": "city-a",
+      "text": "The art museum credited Casey Bell with saving the damaged canvas.",
+      "span": [
+        24,
+        34
+      ],
+      "surface": "Casey Bell",
+      "source": "city-probe-0",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "city-b",
+      "text": "Casey Bell replaced a worn escapement in an old timepiece.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Casey Bell",
+      "source": "city-probe-1",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": null,
+      "text": "Casey Bell signed for a package.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Casey Bell",
+      "source": "city-probe-2",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "city-b",
+      "text": "Casey Bell adjusted the antique clocks in the watch shop.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Casey Bell",
+      "source": "city-probe-3",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "medical-b",
+      "text": "The surgeon Sam Lake operated on another heart patient.",
+      "span": [
+        12,
+        20
+      ],
+      "surface": "Sam Lake",
+      "source": "medical-probe-0",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "medical-a",
+      "text": "Sam Lake taught a puppy to lead a blind pedestrian.",
+      "span": [
+        0,
+        8
+      ],
+      "surface": "Sam Lake",
+      "source": "medical-probe-1",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": null,
+      "text": "Sam Lake took the morning off.",
+      "span": [
+        0,
+        8
+      ],
+      "surface": "Sam Lake",
+      "source": "medical-probe-2",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "medical-b",
+      "text": "The hospital scheduled cardiac surgery with Sam Lake.",
+      "span": [
+        44,
+        52
+      ],
+      "surface": "Sam Lake",
+      "source": "medical-probe-3",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "stage-a",
+      "text": "Avery Shaw fitted the soprano for her evening performance.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Avery Shaw",
+      "source": "stage-probe-0",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "stage-b",
+      "text": "The ornithologist Avery Shaw tagged a tern on the shore.",
+      "span": [
+        18,
+        28
+      ],
+      "surface": "Avery Shaw",
+      "source": "stage-probe-1",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": null,
+      "text": "Avery Shaw requested a receipt.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Avery Shaw",
+      "source": "stage-probe-2",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "stage-b",
+      "text": "Avery Shaw studied migratory birds on the coast again.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Avery Shaw",
+      "source": "stage-probe-3",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "field-b",
+      "text": "Quinn Rose fed the starter before mixing tomorrow’s dough.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Quinn Rose",
+      "source": "field-probe-0",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "field-a",
+      "text": "The caver Quinn Rose descended into an unmapped cavern.",
+      "span": [
+        10,
+        20
+      ],
+      "surface": "Quinn Rose",
+      "source": "field-probe-1",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": null,
+      "text": "Quinn Rose arrived at noon.",
+      "span": [
+        0,
+        10
+      ],
+      "surface": "Quinn Rose",
+      "source": "field-probe-2",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "field-a",
+      "text": "The geological survey asked Quinn Rose to map two underground caves.",
+      "span": [
+        28,
+        38
+      ],
+      "surface": "Quinn Rose",
+      "source": "field-probe-3",
+      "group": "historical namesakes"
+    },
+    {
+      "identity": "john-sail",
+      "text": "John restored the wooden sailboats at the estuary.",
+      "span": [
+        0,
+        4
+      ],
+      "surface": "John",
+      "source": "extra-probe-0",
+      "group": "John and vessels"
+    },
+    {
+      "identity": "john-clock",
+      "text": "John repaired the observatory's antique clocks.",
+      "span": [
+        0,
+        4
+      ],
+      "surface": "John",
+      "source": "extra-probe-1",
+      "group": "John and vessels"
+    },
+    {
+      "identity": null,
+      "text": "John",
+      "span": [
+        0,
+        4
+      ],
+      "surface": "John",
+      "source": "extra-probe-2",
+      "group": "John and vessels"
+    },
+    {
+      "identity": null,
+      "text": "A different person named John arrived.",
+      "span": [
+        25,
+        29
+      ],
+      "surface": "John",
+      "source": "extra-probe-3",
+      "group": "John and vessels"
+    },
+    {
+      "identity": "ship-marsh",
+      "text": "The survey vessel that charted the brackish Kestrel estuary returned.",
+      "span": [
+        0,
+        17
+      ],
+      "surface": "The survey vessel",
+      "source": "extra-probe-4",
+      "group": "John and vessels"
+    },
+    {
+      "identity": "ship-glacier",
+      "text": "Oriole finished another survey along the frozen glacier coast.",
+      "span": [
+        0,
+        6
+      ],
+      "surface": "Oriole",
+      "source": "extra-probe-5",
+      "group": "John and vessels"
+    },
+    {
+      "identity": "ship-marsh",
+      "text": "Oriole [fleet:M4] returned to port.",
+      "span": [
+        0,
+        6
+      ],
+      "surface": "Oriole",
+      "source": "extra-probe-6",
+      "group": "John and vessels"
+    },
+    {
+      "identity": null,
+      "text": "Oriole arrived.",
+      "span": [
+        0,
+        6
+      ],
+      "surface": "Oriole",
+      "source": "extra-probe-7",
+      "group": "John and vessels"
+    },
+    {
+      "identity": "Albert_Einstein",
+      "text": "Describe Einstein’s view of gravity as the warping of spacetime in the presence of massive objects",
+      "span": [
+        9,
+        19
+      ],
+      "surface": "Einstein’s",
+      "source": "GUM_textbook_spacetime",
+      "url": "https://openstax.org/books/astronomy/pages/24-2-spacetime-and-gravity",
+      "date": "2016-10-13",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "Einstein",
+      "alias": false,
+      "days": 3791
+    },
+    {
+      "identity": "Batman",
+      "text": "In the 20-minute PlayStation VR demonstration of Batman: Arkham VR, players are dropped down a secret elevator in Bruce Wayne's manor, to the Bat Cave, to suit up.",
+      "span": [
+        114,
+        127
+      ],
+      "surface": "Bruce Wayne's",
+      "source": "GUM_news_expo",
+      "url": "https://en.wikinews.org/wiki/Pop_culture_celebrated_at_Fan_Expo_Canada_2016_in_Toronto",
+      "date": "2016-09-07",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "Batman",
+      "alias": true,
+      "days": 6094
+    },
+    {
+      "identity": "David_Shankbone",
+      "text": "Shimon Peres image: David Shankbone.",
+      "span": [
+        20,
+        35
+      ],
+      "surface": "David Shankbone",
+      "source": "GUM_interview_peres",
+      "url": "https://en.wikinews.org/wiki/Shimon_Peres_discusses_the_future_of_Israel#The_future_of_the_peace_process_in_Israel",
+      "date": "2008-01-09",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "David Shankbone",
+      "alias": false,
+      "days": 45
+    },
+    {
+      "identity": "George_H._W._Bush",
+      "text": "Reagan in 80 and 84, [George H. W.] Bush in 88 and 92, [Phil] Gramm in 96, [George W.] Bush in 2000 and, Romney in 08.",
+      "span": [
+        21,
+        40
+      ],
+      "surface": "[George H. W.] Bush",
+      "source": "GUM_interview_hill",
+      "url": "https://en.wikinews.org/wiki/Wikinews_interviews_Christopher_Hill,_U.S._Republican_Party_presidential_candidate",
+      "date": "2015-01-06",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "Vice President Bush",
+      "alias": true,
+      "days": 12404
+    },
+    {
+      "identity": "George_Washington",
+      "text": "G W Taxi 1696 Bergen Blvd, tel: 1 201 363-0555.",
+      "span": [
+        0,
+        3
+      ],
+      "surface": "G W",
+      "source": "GUM_voyage_fortlee",
+      "url": "https://en.wikivoyage.org/wiki/Fort_Lee",
+      "date": "2011-03-10",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "General George Washington's",
+      "alias": true,
+      "days": 2679
+    },
+    {
+      "identity": "God",
+      "text": "I’d said my prayers, talking a long time as usual with my Maker and thinking about some of the great mysteries the Father of Lights had revealed to me.",
+      "span": [
+        55,
+        63
+      ],
+      "surface": "my Maker",
+      "source": "GUM_fiction_wedding",
+      "url": "http://smallbeerpress.com/wp-content/uploads/The_Chemical_Wedding_sample.pdf",
+      "date": "2017-09-18",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "God",
+      "alias": true,
+      "days": 24178
+    },
+    {
+      "identity": "Harry_Potter_%28character%29",
+      "text": "This is the Harry Potter World outfit of the day.",
+      "span": [
+        12,
+        24
+      ],
+      "surface": "Harry Potter",
+      "source": "GUM_vlog_mermaid",
+      "url": "https://www.youtube.com/watch?v=HorCZXed1gI",
+      "date": "2022-04-04",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "Harry Potter",
+      "alias": false,
+      "days": 5224
+    },
+    {
+      "identity": "Jesus",
+      "text": "It can be seen as an allegory of Christ’s death and resurrection, though this idea produces some puzzles.",
+      "span": [
+        33,
+        41
+      ],
+      "surface": "Christ’s",
+      "source": "GUM_fiction_wedding",
+      "url": "http://smallbeerpress.com/wp-content/uploads/The_Chemical_Wedding_sample.pdf",
+      "date": "2017-09-18",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "Jesus",
+      "alias": true,
+      "days": 5865
+    },
+    {
+      "identity": "Marilyn_Monroe",
+      "text": "\"As a way to commercialize his work, he would make a blue Marilyn and a pink Marilyn and a yellow Marilyn, and then you could pick your favorite color and buy that.",
+      "span": [
+        58,
+        65
+      ],
+      "surface": "Marilyn",
+      "source": "GUM_news_warhol",
+      "url": "https://en.wikinews.org/wiki/Warhol%27s_photo_legacy_spread_by_university_exhibits",
+      "date": "2014-01-28",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "Marilyn Monroe",
+      "alias": true,
+      "days": 2419
+    },
+    {
+      "identity": "Mikhail_Gorbachev",
+      "text": "Gorbachev also proposed a nuclear free weapons zone in the region, but the U.S wouldn’t consider that.",
+      "span": [
+        0,
+        9
+      ],
+      "surface": "Gorbachev",
+      "source": "GUM_interview_chomsky",
+      "url": "https://en.wikinews.org/wiki/Interview_with_US_political_activist_and_philosopher_Noam_Chomsky",
+      "date": "2009-04-04",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "Mr. Gorbachev",
+      "alias": true,
+      "days": 6723
+    },
+    {
+      "identity": "Mrs._Claus",
+      "text": "“Sorry, Mrs. Claus.",
+      "span": [
+        8,
+        18
+      ],
+      "surface": "Mrs. Claus",
+      "source": "GUM_fiction_claus",
+      "url": "http://thoughtcrime.crummy.com/2009/Claus.html",
+      "date": "2009-04-30",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "Mrs. Santa",
+      "alias": true,
+      "days": 3407
+    },
+    {
+      "identity": "Noam_Chomsky",
+      "text": "Political activist and philosopher Noam Chomsky",
+      "span": [
+        0,
+        47
+      ],
+      "surface": "Political activist and philosopher Noam Chomsky",
+      "source": "GUM_interview_chomsky",
+      "url": "https://en.wikinews.org/wiki/Interview_with_US_political_activist_and_philosopher_Noam_Chomsky",
+      "date": "2009-04-04",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "Noam Chomsky's",
+      "alias": true,
+      "days": 1394
+    },
+    {
+      "identity": "Richard_Nixon",
+      "text": "The notion has been advanced by liberals such as James Tobin, John Kenneth Galbraith, and George McGovern, and by conservatives like Friedrich Hayek, Milton Friedman, and Richard Nixon.",
+      "span": [
+        171,
+        184
+      ],
+      "surface": "Richard Nixon",
+      "source": "GUM_essay_dividends",
+      "url": "https://openwa.pressbooks.pub/lwtech88readings/",
+      "date": "2023-06-27",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "President",
+      "alias": true,
+      "days": 17855
+    },
+    {
+      "identity": "Santa_Claus",
+      "text": "Has Mr. Claus left yet?”",
+      "span": [
+        4,
+        13
+      ],
+      "surface": "Mr. Claus",
+      "source": "GUM_fiction_claus",
+      "url": "http://thoughtcrime.crummy.com/2009/Claus.html",
+      "date": "2009-04-30",
+      "type": "person",
+      "group": "GUM",
+      "anchor_surface": "Santa",
+      "alias": true,
+      "days": 3407
+    }
+  ],
+  "gaps": [
+    0,
+    100,
+    1000
+  ],
+  "k": 20
+}

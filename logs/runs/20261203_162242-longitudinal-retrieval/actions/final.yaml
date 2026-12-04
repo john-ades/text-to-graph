@@ -1,0 +1,16 @@
+{
+  "cwd": "/Users/john/Developer/text-to-graph",
+  "command": "HF_HUB_OFFLINE=1 TTG_RESOLVER_VERSION=1 TTG_QDRANT_COLLECTION=ttg_longitudinal_final_162242 NEO4J_URI=bolt://127.0.0.1:18787 .venv/bin/python -u evaluation/retrieval/longitudinal.py evaluate --collection eval-longitudinal-final-162242 --manifest logs/runs/20261203_162242-longitudinal-retrieval/working/final/cohort.json --work logs/runs/20261203_162242-longitudinal-retrieval/working/final",
+  "expected_duration_seconds": 900,
+  "poll_interval_seconds": 30,
+  "log_path": "logs/runs/20261203_162242-longitudinal-retrieval/actions/final.log",
+  "success_signals": [
+    "ready immutable 1,000-registration graph and 44 durable probes"
+  ],
+  "failure_signals": [
+    "traceback, incomplete publication or stalled service"
+  ],
+  "resume_step": "inspect final source-scored stream in fresh graph",
+  "status": "completed",
+  "result": "Type-independent bare names deferred. The contextual Challenger error still occurred before the functional-word change."
+}

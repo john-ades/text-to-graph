@@ -1,0 +1,2118 @@
+{
+  "calibration": {
+    "total": 202,
+    "initial_unrestricted_cues_correct": 145,
+    "grid": [
+      {
+        "weight": 0,
+        "correct": 145,
+        "switches": 15
+      },
+      {
+        "weight": 0.5,
+        "correct": 142,
+        "switches": 7
+      },
+      {
+        "weight": 1,
+        "correct": 143,
+        "switches": 4
+      },
+      {
+        "weight": 2,
+        "correct": 139,
+        "switches": 0
+      },
+      {
+        "weight": 4,
+        "correct": 139,
+        "switches": 0
+      },
+      {
+        "weight": 8,
+        "correct": 139,
+        "switches": 0
+      }
+    ],
+    "selected": {
+      "weight": 0,
+      "correct": 145,
+      "switches": 15
+    },
+    "detector_correct": 139
+  },
+  "test": {
+    "baseline": [
+      {
+        "language": "en",
+        "length": "short",
+        "id": "GUM_fiction_falling-72",
+        "selected": [
+          "en"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "en",
+        "length": "short",
+        "id": "GUM_whow_mice-7",
+        "selected": [
+          "en"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "en",
+        "length": "short",
+        "id": "GUM_news_nasa-25",
+        "selected": [
+          "en"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "en",
+        "length": "medium",
+        "id": "GUM_voyage_oakland-30",
+        "selected": [
+          "en"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "short",
+        "id": "fr-ud-test_00097",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "short",
+        "id": "fr-ud-test_00280",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "short",
+        "id": "fr-ud-test_00036",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "medium",
+        "id": "fr-ud-test_00241",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "medium",
+        "id": "fr-ud-test_00160",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "medium",
+        "id": "fr-ud-test_00231",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "long",
+        "id": "fr-ud-dev_01570",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "long",
+        "id": "fr-ud-test_00135",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "long",
+        "id": "fr-ud-test_00066",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "short",
+        "id": "CESS-CAST-P-19990202-11-s5",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "short",
+        "id": "CESS-CAST-A-20001223-17865-s37",
+        "selected": [
+          "es"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "es",
+        "length": "short",
+        "id": "3LB-CAST-d1-8-s2",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "medium",
+        "id": "3LB-CAST-t5-1-s4",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "medium",
+        "id": "CESS-CAST-P-20010201-69_c-s4",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "medium",
+        "id": "CESS-CAST-P-20011202-118-s4",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "long",
+        "id": "CESS-CAST-P-20010302-12-s3",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "long",
+        "id": "CESS-CAST-P-20010701-4-s2",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "long",
+        "id": "CESS-CAST-AA-20000109-4361-s3",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "short",
+        "id": "test-s854",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "short",
+        "id": "test-s762",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "short",
+        "id": "test-s809",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "medium",
+        "id": "test-s461",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "medium",
+        "id": "test-s294",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "medium",
+        "id": "test-s28",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "long",
+        "id": "test-s559",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "long",
+        "id": "test-s398",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "long",
+        "id": "test-s680",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "short",
+        "id": "quest-662",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "short",
+        "id": "isst_tanl-958",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "short",
+        "id": "isst_tanl-2380",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "medium",
+        "id": "quest-1937",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "medium",
+        "id": "isst_tanl-1134",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "medium",
+        "id": "isst_tanl-1218",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "long",
+        "id": "tut-1928",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "long",
+        "id": "test-215",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "long",
+        "id": "tut-1200",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "short",
+        "id": "test-70",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": false,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "short",
+        "id": "test2-29",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "short",
+        "id": "test2-174",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "da",
+        "length": "medium",
+        "id": "test2-134",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "medium",
+        "id": "test-205",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "medium",
+        "id": "test2-68",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "long",
+        "id": "test-299",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "da",
+        "length": "long",
+        "id": "test-110",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "long",
+        "id": "test-215",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "no",
+        "length": "short",
+        "id": "019511",
+        "selected": [
+          "sv"
+        ],
+        "tentative": true,
+        "correct": false,
+        "alternate": true
+      },
+      {
+        "language": "no",
+        "length": "short",
+        "id": "019207",
+        "selected": [
+          "sv"
+        ],
+        "tentative": false,
+        "correct": false,
+        "alternate": false
+      },
+      {
+        "language": "no",
+        "length": "short",
+        "id": "019387",
+        "selected": [
+          "no"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "no",
+        "length": "medium",
+        "id": "019301",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "no",
+        "length": "medium",
+        "id": "018279",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "no",
+        "length": "medium",
+        "id": "018474",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "no",
+        "length": "long",
+        "id": "019004",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "no",
+        "length": "long",
+        "id": "019108",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "no",
+        "length": "long",
+        "id": "018515",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "short",
+        "id": "2007Kodeks_molchaniya.xml_1",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "short",
+        "id": "2012Kolchak.xml_3",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "short",
+        "id": "2009Kukla_Gitlera.xml_90",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "medium",
+        "id": "2018Kto_za_Trampa.xml_45",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "medium",
+        "id": "2019Pokhozhdeniya_ryadovogo_podpisanta.xml_65",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "medium",
+        "id": "2003Artist_mimansa.xml_258",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "long",
+        "id": "2009Innovatsionnaya_ekonomika.xml_27",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "long",
+        "id": "2010Kovcheg_Zhana_Vanie.xml_126",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "long",
+        "id": "2003Artist_mimansa.xml_184",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "short",
+        "id": "CF769-1",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "short",
+        "id": "CF810-5",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "short",
+        "id": "CP764-1",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "medium",
+        "id": "CF822-6",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "medium",
+        "id": "CP771-2",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "medium",
+        "id": "CF779-1",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "long",
+        "id": "CP867-2",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "long",
+        "id": "CP784-6",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "long",
+        "id": "CF796-4",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "id",
+        "length": "short",
+        "id": "test-s219",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "short",
+        "id": "test-s450",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "id",
+        "length": "short",
+        "id": "test-s467",
+        "selected": [
+          "it"
+        ],
+        "tentative": true,
+        "correct": false,
+        "alternate": false
+      },
+      {
+        "language": "id",
+        "length": "medium",
+        "id": "test-s294",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "medium",
+        "id": "test-s168",
+        "selected": [
+          "id"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "medium",
+        "id": "test-s122",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "long",
+        "id": "test-s461",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "long",
+        "id": "test-s28",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "id",
+        "length": "long",
+        "id": "test-s398",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "short",
+        "id": "xinhua.20030509.0142:p2u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "short",
+        "id": "ummah.20040726.0012:p1u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "short",
+        "id": "xinhua.20030503.0052:p2u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "medium",
+        "id": "ummah.20040715.0039:p1u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "medium",
+        "id": "ummah.20040906.0001:p2u2",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "medium",
+        "id": "ummah.20040809.0076:p22u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "long",
+        "id": "ummah.20040705.0011:p1u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "long",
+        "id": "alhayat.20010204.0082:p1u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "long",
+        "id": "ummah.20040531.0013:p1u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      }
+    ],
+    "candidate": [
+      {
+        "language": "en",
+        "length": "short",
+        "id": "GUM_fiction_falling-72",
+        "selected": [
+          "en"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "en",
+        "length": "short",
+        "id": "GUM_whow_mice-7",
+        "selected": [
+          "en"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "en",
+        "length": "short",
+        "id": "GUM_news_nasa-25",
+        "selected": [
+          "en"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "en",
+        "length": "medium",
+        "id": "GUM_voyage_oakland-30",
+        "selected": [
+          "en"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "short",
+        "id": "fr-ud-test_00097",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "short",
+        "id": "fr-ud-test_00280",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "short",
+        "id": "fr-ud-test_00036",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "medium",
+        "id": "fr-ud-test_00241",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "medium",
+        "id": "fr-ud-test_00160",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "medium",
+        "id": "fr-ud-test_00231",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "long",
+        "id": "fr-ud-dev_01570",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "long",
+        "id": "fr-ud-test_00135",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "fr",
+        "length": "long",
+        "id": "fr-ud-test_00066",
+        "selected": [
+          "fr"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "short",
+        "id": "CESS-CAST-P-19990202-11-s5",
+        "selected": [
+          "es"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "es",
+        "length": "short",
+        "id": "CESS-CAST-A-20001223-17865-s37",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "es",
+        "length": "short",
+        "id": "3LB-CAST-d1-8-s2",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "es",
+        "length": "medium",
+        "id": "3LB-CAST-t5-1-s4",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "medium",
+        "id": "CESS-CAST-P-20010201-69_c-s4",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "medium",
+        "id": "CESS-CAST-P-20011202-118-s4",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "es",
+        "length": "long",
+        "id": "CESS-CAST-P-20010302-12-s3",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "long",
+        "id": "CESS-CAST-P-20010701-4-s2",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "es",
+        "length": "long",
+        "id": "CESS-CAST-AA-20000109-4361-s3",
+        "selected": [
+          "es"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "short",
+        "id": "test-s854",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "short",
+        "id": "test-s762",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "short",
+        "id": "test-s809",
+        "selected": [
+          "de"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "de",
+        "length": "medium",
+        "id": "test-s461",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "medium",
+        "id": "test-s294",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "medium",
+        "id": "test-s28",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "long",
+        "id": "test-s559",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "long",
+        "id": "test-s398",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "de",
+        "length": "long",
+        "id": "test-s680",
+        "selected": [
+          "de"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "short",
+        "id": "quest-662",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "it",
+        "length": "short",
+        "id": "isst_tanl-958",
+        "selected": [
+          "it"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "it",
+        "length": "short",
+        "id": "isst_tanl-2380",
+        "selected": [
+          "it"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "it",
+        "length": "medium",
+        "id": "quest-1937",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "medium",
+        "id": "isst_tanl-1134",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "medium",
+        "id": "isst_tanl-1218",
+        "selected": [
+          "it"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "it",
+        "length": "long",
+        "id": "tut-1928",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "long",
+        "id": "test-215",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "it",
+        "length": "long",
+        "id": "tut-1200",
+        "selected": [
+          "it"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "short",
+        "id": "test-70",
+        "selected": [
+          "it"
+        ],
+        "tentative": true,
+        "correct": false,
+        "alternate": true
+      },
+      {
+        "language": "da",
+        "length": "short",
+        "id": "test2-29",
+        "selected": [
+          "da"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "da",
+        "length": "short",
+        "id": "test2-174",
+        "selected": [
+          "da"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "da",
+        "length": "medium",
+        "id": "test2-134",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "da",
+        "length": "medium",
+        "id": "test-205",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "da",
+        "length": "medium",
+        "id": "test2-68",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "long",
+        "id": "test-299",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "long",
+        "id": "test-110",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "da",
+        "length": "long",
+        "id": "test-215",
+        "selected": [
+          "da"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "no",
+        "length": "short",
+        "id": "019511",
+        "selected": [
+          "sv"
+        ],
+        "tentative": true,
+        "correct": false,
+        "alternate": true
+      },
+      {
+        "language": "no",
+        "length": "short",
+        "id": "019207",
+        "selected": [
+          "sv"
+        ],
+        "tentative": false,
+        "correct": false,
+        "alternate": true
+      },
+      {
+        "language": "no",
+        "length": "short",
+        "id": "019387",
+        "selected": [
+          "no"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "no",
+        "length": "medium",
+        "id": "019301",
+        "selected": [
+          "no"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "no",
+        "length": "medium",
+        "id": "018279",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "no",
+        "length": "medium",
+        "id": "018474",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "no",
+        "length": "long",
+        "id": "019004",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "no",
+        "length": "long",
+        "id": "019108",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "no",
+        "length": "long",
+        "id": "018515",
+        "selected": [
+          "no"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "short",
+        "id": "2007Kodeks_molchaniya.xml_1",
+        "selected": [
+          "ru"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "ru",
+        "length": "short",
+        "id": "2012Kolchak.xml_3",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "short",
+        "id": "2009Kukla_Gitlera.xml_90",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "medium",
+        "id": "2018Kto_za_Trampa.xml_45",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "medium",
+        "id": "2019Pokhozhdeniya_ryadovogo_podpisanta.xml_65",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "medium",
+        "id": "2003Artist_mimansa.xml_258",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "long",
+        "id": "2009Innovatsionnaya_ekonomika.xml_27",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "long",
+        "id": "2010Kovcheg_Zhana_Vanie.xml_126",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ru",
+        "length": "long",
+        "id": "2003Artist_mimansa.xml_184",
+        "selected": [
+          "ru"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "short",
+        "id": "CF769-1",
+        "selected": [
+          "pt"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "pt",
+        "length": "short",
+        "id": "CF810-5",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "short",
+        "id": "CP764-1",
+        "selected": [
+          "pt"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "pt",
+        "length": "medium",
+        "id": "CF822-6",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "medium",
+        "id": "CP771-2",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "medium",
+        "id": "CF779-1",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "long",
+        "id": "CP867-2",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "long",
+        "id": "CP784-6",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "pt",
+        "length": "long",
+        "id": "CF796-4",
+        "selected": [
+          "pt"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "id",
+        "length": "short",
+        "id": "test-s219",
+        "selected": [
+          "id"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "short",
+        "id": "test-s450",
+        "selected": [
+          "id"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "short",
+        "id": "test-s467",
+        "selected": [
+          "it"
+        ],
+        "tentative": true,
+        "correct": false,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "medium",
+        "id": "test-s294",
+        "selected": [
+          "id"
+        ],
+        "tentative": true,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "medium",
+        "id": "test-s168",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "medium",
+        "id": "test-s122",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": true
+      },
+      {
+        "language": "id",
+        "length": "long",
+        "id": "test-s461",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "id",
+        "length": "long",
+        "id": "test-s28",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "id",
+        "length": "long",
+        "id": "test-s398",
+        "selected": [
+          "id"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "short",
+        "id": "xinhua.20030509.0142:p2u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "short",
+        "id": "ummah.20040726.0012:p1u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "short",
+        "id": "xinhua.20030503.0052:p2u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "medium",
+        "id": "ummah.20040715.0039:p1u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "medium",
+        "id": "ummah.20040906.0001:p2u2",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "medium",
+        "id": "ummah.20040809.0076:p22u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "long",
+        "id": "ummah.20040705.0011:p1u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "long",
+        "id": "alhayat.20010204.0082:p1u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      },
+      {
+        "language": "ar",
+        "length": "long",
+        "id": "ummah.20040531.0013:p1u1",
+        "selected": [
+          "ar"
+        ],
+        "tentative": false,
+        "correct": true,
+        "alternate": false
+      }
+    ]
+  }
+}

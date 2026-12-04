@@ -1,0 +1,454 @@
+{
+  "source": {
+    "sha256": "2b3d1b1bffad270b66b6ec46875cd64d96edb2719077bd50b5be667135f77ce7",
+    "data": "eJzzzSxKVCjJSMzLTk0B0qkKqXnpmXmpqUUK5Rn5CkWpBYmZRUCZgtLcAoUAXUNzPQVfZB1e+XpArKOQmAfXqINVl1c+XA/IALBAQU5iXh7IWphFSBq4ANeRM1I=",
+    "encoding": "utf-8+zlib+base64",
+    "offset_unit": "unicode_codepoint"
+  },
+  "segments": [
+    {
+      "id": "s1",
+      "start": 0,
+      "end": 49,
+      "status": "ok",
+      "graph": {
+        "root": "s1.z0",
+        "nodes": [
+          {
+            "id": "s1.z0",
+            "concept": "thank-01"
+          },
+          {
+            "id": "s1.z1",
+            "concept": "person"
+          },
+          {
+            "id": "s1.z2",
+            "concept": "name"
+          },
+          {
+            "id": "s1.z3",
+            "concept": "person"
+          },
+          {
+            "id": "s1.z4",
+            "concept": "engineer-01"
+          },
+          {
+            "id": "s1.z5",
+            "concept": "repair-01"
+          },
+          {
+            "id": "s1.z6",
+            "concept": "pump"
+          },
+          {
+            "id": "s1.z7",
+            "concept": "name"
+          },
+          {
+            "id": "s1.z8",
+            "concept": "pump-01"
+          }
+        ],
+        "edges": [
+          {
+            "source": "s1.z0",
+            "role": ":ARG0",
+            "target": "s1.z1"
+          },
+          {
+            "source": "s1.z1",
+            "role": ":name",
+            "target": "s1.z2"
+          },
+          {
+            "source": "s1.z0",
+            "role": ":ARG1",
+            "target": "s1.z3"
+          },
+          {
+            "source": "s1.z4",
+            "role": ":ARG0",
+            "target": "s1.z3"
+          },
+          {
+            "source": "s1.z5",
+            "role": ":ARG0",
+            "target": "s1.z3"
+          },
+          {
+            "source": "s1.z5",
+            "role": ":ARG1",
+            "target": "s1.z6"
+          },
+          {
+            "source": "s1.z6",
+            "role": ":name",
+            "target": "s1.z7"
+          },
+          {
+            "source": "s1.z8",
+            "role": ":ARG0",
+            "target": "s1.z6"
+          }
+        ],
+        "attributes": [
+          {
+            "source": "s1.z1",
+            "role": ":wiki",
+            "value": "-"
+          },
+          {
+            "source": "s1.z2",
+            "role": ":op1",
+            "value": "\"Mira\""
+          },
+          {
+            "source": "s1.z6",
+            "role": ":wiki",
+            "value": "-"
+          },
+          {
+            "source": "s1.z7",
+            "role": ":op1",
+            "value": "\"P-17\""
+          }
+        ]
+      },
+      "detail": null
+    },
+    {
+      "id": "s2",
+      "start": 50,
+      "end": 66,
+      "status": "ok",
+      "graph": {
+        "root": "s2.z0",
+        "nodes": [
+          {
+            "id": "s2.z0",
+            "concept": "thank-01"
+          },
+          {
+            "id": "s2.z1",
+            "concept": "person"
+          },
+          {
+            "id": "s2.z2",
+            "concept": "name"
+          },
+          {
+            "id": "s2.z3",
+            "concept": "person"
+          },
+          {
+            "id": "s2.z4",
+            "concept": "name"
+          }
+        ],
+        "edges": [
+          {
+            "source": "s2.z0",
+            "role": ":ARG0",
+            "target": "s2.z1"
+          },
+          {
+            "source": "s2.z1",
+            "role": ":name",
+            "target": "s2.z2"
+          },
+          {
+            "source": "s2.z0",
+            "role": ":ARG1",
+            "target": "s2.z3"
+          },
+          {
+            "source": "s2.z3",
+            "role": ":name",
+            "target": "s2.z4"
+          }
+        ],
+        "attributes": [
+          {
+            "source": "s2.z1",
+            "role": ":wiki",
+            "value": "-"
+          },
+          {
+            "source": "s2.z2",
+            "role": ":op1",
+            "value": "\"Mira\""
+          },
+          {
+            "source": "s2.z3",
+            "role": ":wiki",
+            "value": "-"
+          },
+          {
+            "source": "s2.z4",
+            "role": ":op1",
+            "value": "\"Jo\""
+          }
+        ]
+      },
+      "detail": null
+    },
+    {
+      "id": "s3",
+      "start": 67,
+      "end": 103,
+      "status": "ok",
+      "graph": {
+        "root": "s3.z0",
+        "nodes": [
+          {
+            "id": "s3.z0",
+            "concept": "repair-01"
+          },
+          {
+            "id": "s3.z1",
+            "concept": "person"
+          },
+          {
+            "id": "s3.z2",
+            "concept": "name"
+          },
+          {
+            "id": "s3.z3",
+            "concept": "engineer-01"
+          },
+          {
+            "id": "s3.z4",
+            "concept": "pump"
+          },
+          {
+            "id": "s3.z5",
+            "concept": "name"
+          }
+        ],
+        "edges": [
+          {
+            "source": "s3.z0",
+            "role": ":ARG0",
+            "target": "s3.z1"
+          },
+          {
+            "source": "s3.z1",
+            "role": ":name",
+            "target": "s3.z2"
+          },
+          {
+            "source": "s3.z3",
+            "role": ":ARG0",
+            "target": "s3.z1"
+          },
+          {
+            "source": "s3.z0",
+            "role": ":ARG1",
+            "target": "s3.z4"
+          },
+          {
+            "source": "s3.z4",
+            "role": ":name",
+            "target": "s3.z5"
+          }
+        ],
+        "attributes": [
+          {
+            "source": "s3.z1",
+            "role": ":wiki",
+            "value": "-"
+          },
+          {
+            "source": "s3.z2",
+            "role": ":op1",
+            "value": "\"Jo\""
+          },
+          {
+            "source": "s3.z4",
+            "role": ":wiki",
+            "value": "-"
+          },
+          {
+            "source": "s3.z5",
+            "role": ":op1",
+            "value": "\"P-17\""
+          }
+        ]
+      },
+      "detail": null
+    },
+    {
+      "id": "s4",
+      "start": 104,
+      "end": 120,
+      "status": "ok",
+      "graph": {
+        "root": "s4.z0",
+        "nodes": [
+          {
+            "id": "s4.z0",
+            "concept": "thank-01"
+          },
+          {
+            "id": "s4.z1",
+            "concept": "person"
+          },
+          {
+            "id": "s4.z2",
+            "concept": "name"
+          },
+          {
+            "id": "s4.z3",
+            "concept": "person"
+          },
+          {
+            "id": "s4.z4",
+            "concept": "name"
+          }
+        ],
+        "edges": [
+          {
+            "source": "s4.z0",
+            "role": ":ARG0",
+            "target": "s4.z1"
+          },
+          {
+            "source": "s4.z1",
+            "role": ":name",
+            "target": "s4.z2"
+          },
+          {
+            "source": "s4.z0",
+            "role": ":ARG1",
+            "target": "s4.z3"
+          },
+          {
+            "source": "s4.z3",
+            "role": ":name",
+            "target": "s4.z4"
+          }
+        ],
+        "attributes": [
+          {
+            "source": "s4.z1",
+            "role": ":wiki",
+            "value": "-"
+          },
+          {
+            "source": "s4.z2",
+            "role": ":op1",
+            "value": "\"Jo\""
+          },
+          {
+            "source": "s4.z3",
+            "role": ":wiki",
+            "value": "-"
+          },
+          {
+            "source": "s4.z4",
+            "role": ":op1",
+            "value": "\"Mira\""
+          }
+        ]
+      },
+      "detail": null
+    },
+    {
+      "id": "s5",
+      "start": 121,
+      "end": 152,
+      "status": "ok",
+      "graph": {
+        "root": "s5.z0",
+        "nodes": [
+          {
+            "id": "s5.z0",
+            "concept": "plan-01"
+          },
+          {
+            "id": "s5.z1",
+            "concept": "person"
+          },
+          {
+            "id": "s5.z2",
+            "concept": "name"
+          },
+          {
+            "id": "s5.z3",
+            "concept": "repair-01"
+          },
+          {
+            "id": "s5.z4",
+            "concept": "pump"
+          },
+          {
+            "id": "s5.z5",
+            "concept": "name"
+          }
+        ],
+        "edges": [
+          {
+            "source": "s5.z0",
+            "role": ":ARG0",
+            "target": "s5.z1"
+          },
+          {
+            "source": "s5.z1",
+            "role": ":name",
+            "target": "s5.z2"
+          },
+          {
+            "source": "s5.z0",
+            "role": ":ARG1",
+            "target": "s5.z3"
+          },
+          {
+            "source": "s5.z3",
+            "role": ":ARG0",
+            "target": "s5.z1"
+          },
+          {
+            "source": "s5.z3",
+            "role": ":ARG1",
+            "target": "s5.z4"
+          },
+          {
+            "source": "s5.z4",
+            "role": ":name",
+            "target": "s5.z5"
+          }
+        ],
+        "attributes": [
+          {
+            "source": "s5.z1",
+            "role": ":wiki",
+            "value": "-"
+          },
+          {
+            "source": "s5.z2",
+            "role": ":op1",
+            "value": "\"Jo\""
+          },
+          {
+            "source": "s5.z4",
+            "role": ":wiki",
+            "value": "-"
+          },
+          {
+            "source": "s5.z5",
+            "role": ":op1",
+            "value": "\"P-17\""
+          }
+        ]
+      },
+      "detail": null
+    }
+  ],
+  "status": "complete",
+  "schema_version": 2,
+  "language": "en",
+  "model": "xfbai/AMRBART-large-finetuned-AMR3.0-AMRParsing-v2",
+  "model_revision": "12f7e78e3dfa6f37ddbbf77c4c152b4fc39bc512"
+}

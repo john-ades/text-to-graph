@@ -1,0 +1,849 @@
+[
+  {
+    "id": "science-short",
+    "text": "Do museum labels have an impact on how people look at artworks?",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "Open question whether museum labels affect how people look at artworks"
+    ],
+    "source": "https://github.com/UniversalDependencies/UD_English-GUM/blob/r2.15/en_gum-ud-train.conllu# GUM_academic_art (9, 9)",
+    "segments": [
+      "Do museum labels have an impact on how people look at artworks?"
+    ]
+  },
+  {
+    "id": "science-long",
+    "text": "Blinking is a biological compulsion common to humans everywhere. Humans blink to keep eyes hydrated and clear of debris. Humans are born knowing how to blink; nobody has to teach us. On average, humans blink 15 to 20 times every minute.",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "Blinking is a biological compulsion shared by humans everywhere",
+      "Blinking keeps eyes hydrated and clear of debris",
+      "Humans know how at birth without teaching",
+      "Average frequency is 15 to 20 times per minute"
+    ],
+    "source": "https://github.com/UniversalDependencies/UD_English-GUM/blob/r2.15/en_gum-ud-train.conllu# GUM_textbook_anthropology (12, 15)",
+    "segments": [
+      "Blinking is a biological compulsion common to humans everywhere.",
+      "Humans blink to keep eyes hydrated and clear of debris.",
+      "Humans are born knowing how to blink; nobody has to teach us.",
+      "On average, humans blink 15 to 20 times every minute."
+    ]
+  },
+  {
+    "id": "fiction-short",
+    "text": "Betty was thirty-eight and still believed in Santa Claus.",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "Betty is thirty-eight",
+      "She still believes in Santa Claus"
+    ],
+    "source": "https://github.com/UniversalDependencies/UD_English-GUM/blob/r2.15/en_gum-ud-train.conllu# GUM_fiction_claus (3, 3)",
+    "segments": [
+      "Betty was thirty-eight and still believed in Santa Claus."
+    ]
+  },
+  {
+    "id": "fiction-long",
+    "text": "He was five or so, and they were playing some board game at the kitchen table. As he swung his legs in his excitement, he kicked her repeatedly in the shins. She asked him to stop, and he refused, giggling.",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "He was about five",
+      "The two were playing a board game at the kitchen table",
+      "Excited swinging of his legs repeatedly kicked her shins",
+      "She asked him to stop",
+      "He refused while giggling"
+    ],
+    "source": "https://github.com/UniversalDependencies/UD_English-GUM/blob/r2.15/en_gum-ud-train.conllu# GUM_fiction_error (9, 11)",
+    "segments": [
+      "He was five or so, and they were playing some board game at the kitchen table.",
+      "As he swung his legs in his excitement, he kicked her repeatedly in the shins.",
+      "She asked him to stop, and he refused, giggling."
+    ]
+  },
+  {
+    "id": "instructions-short",
+    "text": "Stretch your muscles thoroughly.",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "Addressee instructed to stretch their muscles thoroughly"
+    ],
+    "source": "https://github.com/UniversalDependencies/UD_English-GUM/blob/r2.15/en_gum-ud-train.conllu# GUM_whow_ballet (8, 8)",
+    "segments": [
+      "Stretch your muscles thoroughly."
+    ]
+  },
+  {
+    "id": "instructions-long",
+    "text": "Pay attention to their conversations. Don't eavesdrop, but when they're talking to you or to those around you, listen to them. Is it always about them? Do they get mad or irritated if the centre of attention moves to someone else?",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "Attend to their conversations",
+      "Prohibition on eavesdropping",
+      "Listen when they talk to you or to people around you",
+      "Open question whether it is always about them",
+      "Open question whether they get mad or irritated when attention shifts to someone else"
+    ],
+    "source": "https://github.com/UniversalDependencies/UD_English-GUM/blob/r2.15/en_gum-ud-train.conllu# GUM_whow_arrogant (5, 8)",
+    "segments": [
+      "Pay attention to their conversations.",
+      "Don't eavesdrop, but when they're talking to you or to those around you, listen to them.",
+      "Is it always about them?",
+      "Do they get mad or irritated if the centre of attention moves to someone else?"
+    ]
+  },
+  {
+    "id": "dialogue-short",
+    "text": "Ber.\nWho's there?\n\nFran.\nNay, answer me: stand, and unfold yourself.",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "Ber asks who is there",
+      "Fran directs Ber to answer, stand and identify himself"
+    ],
+    "source": "https://www.gutenberg.org/ebooks/1524",
+    "segments": [
+      "Ber.\nWho's there?",
+      "Fran.\nNay, answer me: stand, and unfold yourself."
+    ]
+  },
+  {
+    "id": "dialogue-long",
+    "text": "Ber.\nHave you had quiet guard?\n\nFran.\nNot a mouse stirring.\n\nBer.\nWell, good night.\nIf you do meet Horatio and Marcellus,\nThe rivals of my watch, bid them make haste.",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "Ber asks if the watch has been quiet",
+      "Fran answers that there was no activity",
+      "Ber bids Fran good night",
+      "If Fran meets Horatio and Marcellus, he is to tell them to hurry",
+      "The two are companions of the watch"
+    ],
+    "source": "https://www.gutenberg.org/ebooks/1524",
+    "segments": [
+      "Ber.\nHave you had quiet guard?",
+      "Fran.\nNot a mouse stirring.",
+      "Ber.\nWell, good night.\nIf you do meet Horatio and Marcellus,\nThe rivals of my watch, bid them make haste."
+    ]
+  },
+  {
+    "id": "law-short",
+    "text": "The Senate shall have the sole Power to try all Impeachments.",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "Senate alone has power to try impeachments",
+      "The grant applies to all impeachments"
+    ],
+    "source": "https://constitution.congress.gov/browse/article-1/section-3/",
+    "segments": [
+      "The Senate shall have the sole Power to try all Impeachments."
+    ]
+  },
+  {
+    "id": "law-long",
+    "text": "No Soldier shall, in time of peace be quartered in any house, without the consent of the Owner, nor in time of war, but in a manner to be prescribed by law.",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "In peacetime quartering a soldier in any house requires owner consent",
+      "In wartime quartering a soldier must follow the manner prescribed by law"
+    ],
+    "source": "https://constitution.congress.gov/constitution/amendment-3/",
+    "segments": [
+      "No Soldier shall, in time of peace be quartered in any house, without the consent of the Owner, nor in time of war, but in a manner to be prescribed by law."
+    ]
+  },
+  {
+    "id": "table-short",
+    "text": "species,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex,year\nAdelie,Torgersen,39.1,18.7,181,3750,male,2007",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "One male Adelie on Torgersen in 2007",
+      "Bill length 39.1 mm and depth 18.7 mm",
+      "Flipper length 181 mm and body mass 3750 g"
+    ],
+    "source": "https://github.com/allisonhorst/palmerpenguins/blob/main/inst/extdata/penguins.csv",
+    "segments": [
+      "species,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex,year",
+      "Adelie,Torgersen,39.1,18.7,181,3750,male,2007"
+    ]
+  },
+  {
+    "id": "table-long",
+    "text": "species,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex,year\nAdelie,Torgersen,40.3,18,195,3250,female,2007\nAdelie,Torgersen,NA,NA,NA,NA,NA,2007\nAdelie,Torgersen,36.7,19.3,193,3450,female,2007",
+    "lang": "en",
+    "group": "unseen",
+    "units": [
+      "Three Adelies on Torgersen in 2007",
+      "First female: bill length 40.3 mm depth 18 mm flipper 195 mm and mass 3250 g",
+      "Second has missing measurements and sex",
+      "Third female: bill length 36.7 mm depth 19.3 mm flipper 193 mm and mass 3450 g"
+    ],
+    "source": "https://github.com/allisonhorst/palmerpenguins/blob/main/inst/extdata/penguins.csv",
+    "segments": [
+      "species,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex,year",
+      "Adelie,Torgersen,40.3,18,195,3250,female,2007",
+      "Adelie,Torgersen,NA,NA,NA,NA,NA,2007",
+      "Adelie,Torgersen,36.7,19.3,193,3450,female,2007"
+    ]
+  },
+  {
+    "id": "Wilde, The Importance of Being Earnest, I",
+    "text": "ALGERNON: Did you hear what I was playing, Lane?",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "Algernon asks a question",
+      "asks whether the addressee heard something",
+      "the thing heard is what Algernon was playing",
+      "Lane is the addressee"
+    ],
+    "segments": [
+      "ALGERNON: Did you hear what I was playing, Lane?"
+    ]
+  },
+  {
+    "id": "Shaw, Arms and the Man, I",
+    "text": "RAINA: I am so happy!",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "Raina describes her own state",
+      "the state is happiness",
+      "high degree of happiness"
+    ],
+    "segments": [
+      "RAINA: I am so happy!"
+    ]
+  },
+  {
+    "id": "GUM_fiction_falling",
+    "text": "You never get tired of watching them.",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "the addressee is the experiencer of tiredness",
+      "never grows tired",
+      "watching is what the tiredness concerns",
+      "that same addressee does the watching",
+      "the object watched is a plural referent of unspecified identity"
+    ],
+    "segments": [
+      "You never get tired of watching them."
+    ]
+  },
+  {
+    "id": "Carroll, Alice's Adventures in Wonderland, I",
+    "text": "The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down.",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "the rabbit-hole extends straight ahead",
+      "the course is compared with a tunnel",
+      "it continues for some distance",
+      "the same rabbit-hole dips",
+      "the dip follows the earlier course",
+      "the dip is sudden",
+      "the dip is downward"
+    ],
+    "segments": [
+      "The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down."
+    ]
+  },
+  {
+    "id": "GUM_interview_libertarian",
+    "text": "What is the most important aspect of your background that voters should know about?",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "speaker asks which aspect is most important",
+      "aspect of the addressee's background",
+      "voters are the intended knowers of that aspect",
+      "knowing is presented as advisable"
+    ],
+    "segments": [
+      "What is the most important aspect of your background that voters should know about?"
+    ]
+  },
+  {
+    "id": "original C",
+    "text": "HOST: Did the bell ring?\nGUEST: The lights flickered.",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "host asks a question",
+      "its content is whether the bell rang",
+      "guest makes a statement",
+      "its content is that the lights flickered"
+    ],
+    "segments": [
+      "HOST: Did the bell ring?",
+      "GUEST: The lights flickered."
+    ]
+  },
+  {
+    "id": "GUM_whow_cactus",
+    "text": "In a shady garden bed, simply scatter the seeds on the soil.",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "directive to scatter the seeds",
+      "in a shady garden bed",
+      "on the soil",
+      "the action is presented as simple or sufficient"
+    ],
+    "segments": [
+      "In a shady garden bed, simply scatter the seeds on the soil."
+    ]
+  },
+  {
+    "id": "GUM_whow_mice",
+    "text": "Apply peppermint oil.",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "an instruction to apply something",
+      "peppermint oil is the substance to apply"
+    ],
+    "segments": [
+      "Apply peppermint oil."
+    ]
+  },
+  {
+    "id": "US Constitution, Article I Section 5",
+    "text": "Each House may determine the Rules of its Proceedings.",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "each House is covered",
+      "permission to determine rules",
+      "the rules concern that House's own proceedings"
+    ],
+    "segments": [
+      "Each House may determine the Rules of its Proceedings."
+    ]
+  },
+  {
+    "id": "original H",
+    "text": "The clerk must retain every signed copy.",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "the clerk bears the duty",
+      "retention is obligatory",
+      "the duty covers every copy that is signed"
+    ],
+    "segments": [
+      "The clerk must retain every signed copy."
+    ]
+  },
+  {
+    "id": "GUM_academic_discrimination",
+    "text": "Sociologists have explored the adverse consequences of discrimination.",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "sociologists are the investigators",
+      "they have explored adverse consequences",
+      "those are consequences of discrimination"
+    ],
+    "segments": [
+      "Sociologists have explored the adverse consequences of discrimination."
+    ]
+  },
+  {
+    "id": "GUM_academic_eegimaa",
+    "text": "We also discuss aspects of the contact situation of the Eegimaa language.",
+    "lang": "en",
+    "group": "benchmark",
+    "units": [
+      "authors refer to themselves as we",
+      "they discuss aspects",
+      "aspects concern the contact situation",
+      "that situation concerns the Eegimaa language",
+      "discussion is presented as additive"
+    ],
+    "segments": [
+      "We also discuss aspects of the contact situation of the Eegimaa language."
+    ]
+  },
+  {
+    "id": "GUM_bio_jespersen-38",
+    "text": "He also worked with the International Auxiliary Language Association.",
+    "lang": "en",
+    "group": "gum",
+    "units": [
+      "Working is presented as additive."
+    ],
+    "segments": [
+      "He also worked with the International Auxiliary Language Association."
+    ]
+  },
+  {
+    "id": "GUM_fiction_teeth-7",
+    "text": "The instruments were locked away in glass cabinets and only his parents had the key.",
+    "lang": "en",
+    "group": "gum",
+    "units": [
+      "Only the parents are the possessors of the key."
+    ],
+    "segments": [
+      "The instruments were locked away in glass cabinets and only his parents had the key."
+    ]
+  },
+  {
+    "id": "GUM_court_insanity-2",
+    "text": "In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.",
+    "lang": "en",
+    "group": "gum",
+    "units": [
+      "Arrest is temporally related to trying to steal."
+    ],
+    "segments": [
+      "In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store."
+    ]
+  },
+  {
+    "id": "GUM_essay_system-26",
+    "text": "Three months after they got back to the US and reopened the plant, everything had changed.",
+    "lang": "en",
+    "group": "gum",
+    "units": [
+      "Both the return and the reopening precede the change."
+    ],
+    "segments": [
+      "Three months after they got back to the US and reopened the plant, everything had changed."
+    ]
+  },
+  {
+    "id": "GUM_conversation_lambada-51",
+    "text": "I figured, oh, they must know each other.",
+    "lang": "en",
+    "group": "gum",
+    "units": [
+      "Knowing is reciprocal between the people."
+    ],
+    "segments": [
+      "I figured, oh, they must know each other."
+    ]
+  },
+  {
+    "id": "GUM_letter_mandela-18",
+    "text": "The South African Indian Congress, the only substantial Indian community organisation, has welcomed and endorsed the call for a National Convention.",
+    "lang": "en",
+    "group": "gum",
+    "units": [
+      "Exclusivity qualifies the organisation description applied to the Congress."
+    ],
+    "segments": [
+      "The South African Indian Congress, the only substantial Indian community organisation, has welcomed and endorsed the call for a National Convention."
+    ]
+  },
+  {
+    "id": "GUM_speech_austria-8",
+    "text": "We should pay tribute to their courage.",
+    "lang": "en",
+    "group": "gum",
+    "units": [
+      "Paying tribute is presented with should."
+    ],
+    "segments": [
+      "We should pay tribute to their courage."
+    ]
+  },
+  {
+    "id": "GUM_bio_jespersen-34",
+    "text": "After his retirement in 1925, Jespersen remained active in the international linguistic community.",
+    "lang": "en",
+    "group": "gum",
+    "units": [
+      "Remaining active is after retirement."
+    ],
+    "segments": [
+      "After his retirement in 1925, Jespersen remained active in the international linguistic community."
+    ]
+  },
+  {
+    "id": "additive-coordination",
+    "text": "Not only Mira but also Lena signed the card.",
+    "lang": "en",
+    "group": "controls",
+    "units": [
+      "The two named people signed. Do not exclude one of them."
+    ],
+    "segments": [
+      "Not only Mira but also Lena signed the card."
+    ]
+  },
+  {
+    "id": "modal-expectation",
+    "text": "The courier should be here by now.",
+    "lang": "en",
+    "group": "controls",
+    "units": [
+      "The courier's presence is expected. Do not impose a duty."
+    ],
+    "segments": [
+      "The courier should be here by now."
+    ]
+  },
+  {
+    "id": "place-answer",
+    "text": "NIA: Where will we meet?\nSOL: By the kiln.\nTEO: I will bring the ledger there.",
+    "lang": "en",
+    "group": "controls",
+    "units": [
+      "The kiln is the proposed meeting place and the location referred to by there."
+    ],
+    "segments": [
+      "NIA: Where will we meet?",
+      "SOL: By the kiln.",
+      "TEO: I will bring the ledger there."
+    ]
+  },
+  {
+    "id": "rejected-place",
+    "text": "NIA: Where will we meet?\nSOL: Not by the kiln.\nTEO: I am not sure.",
+    "lang": "en",
+    "group": "controls",
+    "units": [
+      "The kiln is rejected as a meeting place. The meeting place is open."
+    ],
+    "segments": [
+      "NIA: Where will we meet?",
+      "SOL: Not by the kiln.",
+      "TEO: I am not sure."
+    ]
+  },
+  {
+    "id": "table",
+    "text": "Port | Pressure (kPa)\nInlet | 2\nOutlet | 5",
+    "lang": "en",
+    "group": "controls",
+    "units": [
+      "2 kPa is inlet pressure and 5 kPa is outlet pressure."
+    ],
+    "segments": [
+      "Port | Pressure (kPa)",
+      "Inlet | 2",
+      "Outlet | 5"
+    ]
+  },
+  {
+    "id": "list-condition",
+    "text": "If the power fails:\n- Close the valve.\n- Record the time.",
+    "lang": "en",
+    "group": "controls",
+    "units": [
+      "Both closing the valve and recording the time are instructions conditional on power failure."
+    ],
+    "segments": [
+      "If the power fails:",
+      "- Close the valve.",
+      "- Record the time."
+    ]
+  },
+  {
+    "id": "correction",
+    "text": "LAB: The reading was 8 kPa.\nLAB: Correction, the reading was 6 kPa.",
+    "lang": "en",
+    "group": "controls",
+    "units": [
+      "The lab corrects the reading from 8 kPa to 6 kPa."
+    ],
+    "segments": [
+      "LAB: The reading was 8 kPa.",
+      "LAB: Correction, the reading was 6 kPa."
+    ]
+  },
+  {
+    "id": "repeated-person",
+    "text": "Only Mira reviewed the map. Mira also filed the report.",
+    "lang": "en",
+    "group": "controls",
+    "units": [
+      "Exclusivity applies to Mira as reviewer, and her later filing has its own additive focus."
+    ],
+    "segments": [
+      "Only Mira reviewed the map.",
+      "Mira also filed the report."
+    ]
+  },
+  {
+    "id": "exclusive",
+    "text": "We only discuss aspects of the contact situation of the Eegimaa language.",
+    "lang": "en",
+    "group": "extra",
+    "units": [
+      "The discussion is restricted, with no asserted alternative topic. The nested topic survives."
+    ],
+    "segments": [
+      "We only discuss aspects of the contact situation of the Eegimaa language."
+    ]
+  },
+  {
+    "id": "glaze-when",
+    "text": "The glaze cracked when the kiln cooled.",
+    "lang": "en",
+    "group": "extra",
+    "units": [
+      "Cracking is temporally related to cooling. No causal commitment."
+    ],
+    "segments": [
+      "The glaze cracked when the kiln cooled."
+    ]
+  },
+  {
+    "id": "glaze-because",
+    "text": "The glaze cracked because the kiln cooled.",
+    "lang": "en",
+    "group": "extra",
+    "units": [
+      "Cooling caused cracking, with the two events correctly oriented."
+    ],
+    "segments": [
+      "The glaze cracked because the kiln cooled."
+    ]
+  },
+  {
+    "id": "scope-report",
+    "text": "Rin did not say that Tev left.",
+    "lang": "en",
+    "group": "extra",
+    "units": [
+      "The negation applies to Rin saying it. Tev's departure is unasserted."
+    ],
+    "segments": [
+      "Rin did not say that Tev left."
+    ]
+  },
+  {
+    "id": "ambiguous-may",
+    "text": "Mara may call Ivo.",
+    "lang": "en",
+    "group": "extra",
+    "units": [
+      "Calling is under may. Both permission and possibility remain admissible."
+    ],
+    "segments": [
+      "Mara may call Ivo."
+    ]
+  },
+  {
+    "id": "sensor-de",
+    "text": "Bevor der Sensor ausfiel, meldete er 17 Grad.",
+    "lang": "de",
+    "group": "extra",
+    "units": [
+      "The sensor reported 17 degrees before the same sensor failed. The scale is unspecified."
+    ],
+    "segments": [
+      "Bevor der Sensor ausfiel, meldete er 17 Grad."
+    ]
+  },
+  {
+    "id": "layout-one",
+    "text": "Batch | Minimum | Maximum\nA | 2 |\nB | | 9",
+    "lang": "en",
+    "group": "extra",
+    "units": [
+      "2 is A's minimum and 9 is B's maximum. The other cells are empty."
+    ],
+    "segments": [
+      "Batch | Minimum | Maximum",
+      "A | 2 |",
+      "B | | 9"
+    ]
+  },
+  {
+    "id": "layout-two",
+    "text": "Batch | Minimum | Maximum\nA | | 2\nB | 9 |",
+    "lang": "en",
+    "group": "extra",
+    "units": [
+      "2 is A's maximum and 9 is B's minimum. The other cells are empty."
+    ],
+    "segments": [
+      "Batch | Minimum | Maximum",
+      "A | | 2",
+      "B | 9 |"
+    ]
+  },
+  {
+    "id": "Macbeth 1.1",
+    "text": "[Thunder and lightning. Enter three Witches]\nFirst Witch:\nWhen shall we three meet again\nIn thunder, lightning, or in rain?\nSecond Witch:\nWhen the hurlyburly's done,\nWhen the battle's lost and won.\nThird Witch:\nThat will be ere the set of sun.\nFirst Witch:\nWhere the place?\nSecond Witch:\n                  Upon the heath.\nThird Witch:\nThere to meet with Macbeth.\nFirst Witch:\nI come, Graymalkin!\nSecond Witch:\nPaddock calls.\nThird Witch:\nAnon.\nALL:\nFair is foul, and foul is fair:\nHover through the fog and filthy air.\n[Exeunt]",
+    "lang": "en",
+    "group": "scene",
+    "units": [
+      "The place question is answered by the heath, and there refers to the heath as the intended location of meeting Macbeth."
+    ],
+    "segments": [
+      "[Thunder and lightning.",
+      "Enter three Witches]",
+      "First Witch:",
+      "When shall we three meet again",
+      "In thunder, lightning, or in rain?",
+      "Second Witch:",
+      "When the hurlyburly's done,",
+      "When the battle's lost and won.",
+      "Third Witch:",
+      "That will be ere the set of sun.",
+      "First Witch:",
+      "Where the place?",
+      "Second Witch:",
+      "                  Upon the heath.",
+      "Third Witch:",
+      "There to meet with Macbeth.",
+      "First Witch:",
+      "I come, Graymalkin!",
+      "Second Witch:",
+      "Paddock calls.",
+      "Third Witch:",
+      "Anon.",
+      "ALL:",
+      "Fair is foul, and foul is fair:",
+      "Hover through the fog and filthy air.",
+      "[Exeunt]"
+    ]
+  },
+  {
+    "id": "GUM_conversation_retirement",
+    "text": "But uh, once you understand it, you know, you, you're interested in getting right in, and going after it. Yeah. I really oughta call, at least Reg Barr, and ask if uh, he's still speaking to me.",
+    "lang": "en",
+    "group": "fresh",
+    "units": [
+      "Understanding precedes interest in pursuing it",
+      "Speaker feels they ought to call at least Reg Barr",
+      "Whether he still speaks to the speaker is an open question"
+    ],
+    "segments": [
+      "But uh, once you understand it, you know, you, you're interested in getting right in, and going after it.",
+      "Yeah.",
+      "I really oughta call, at least Reg Barr, and ask if uh, he's still speaking to me."
+    ]
+  },
+  {
+    "id": "GUM_court_mitigation",
+    "text": "We believe that on retrial, collateral estoppel would prevent retrial without regard for the jury's prior finding in Hurt's favor, that ther- that the provocation mitigator existed, that he was acting under serious provocation. In fact, at the trial, the State, and it can be found in the transcript at pages 774 and 775, admitted as much and conceded so in its closing argument by stating to the jury that the victim was coming into this apartment. He was coming in hot and he pulled out his firearm.",
+    "lang": "en",
+    "group": "fresh",
+    "units": [
+      "Advocates attribute their position to their belief about collateral estoppel on retrial",
+      "The prior jury found serious provocation in Hurt's favor",
+      "The State's concession is attributed to closing argument and transcript pages 774–775"
+    ],
+    "segments": [
+      "We believe that on retrial, collateral estoppel would prevent retrial without regard for the jury's prior finding in Hurt's favor, that ther- that the provocation mitigator existed, that he was acting under serious provocation.",
+      "In fact, at the trial, the State, and it can be found in the transcript at pages 774 and 775, admitted as much and conceded so in its closing argument by stating to the jury that the victim was coming into this apartment.",
+      "He was coming in hot and he pulled out his firearm."
+    ]
+  },
+  {
+    "id": "GUM_podcast_multitasking",
+    "text": "I would actually just say that even the simplest things, like walking and talking, which you’d think would be pretty automatic, turn out to be tasks that compete. So, if you’re walking without talking, as soon as you start talking, you’ll see that the pace of your walk changes, and you may be more likely to trip. Anything that is depending on attention to be able to process the world is susceptible to dual-task interference, or problems associated with multitasking.",
+    "lang": "en",
+    "group": "fresh",
+    "units": [
+      "Walking and talking compete despite seeming automatic",
+      "Beginning to talk changes walking pace",
+      "Tripping is a heightened possibility",
+      "Tasks depending on attention are susceptible to interference"
+    ],
+    "segments": [
+      "I would actually just say that even the simplest things, like walking and talking, which you’d think would be pretty automatic, turn out to be tasks that compete.",
+      "So, if you’re walking without talking, as soon as you start talking, you’ll see that the pace of your walk changes, and you may be more likely to trip.",
+      "Anything that is depending on attention to be able to process the world is susceptible to dual-task interference, or problems associated with multitasking."
+    ]
+  },
+  {
+    "id": "GUM_textbook_union",
+    "text": "The North’s economy had shifted to a wartime model. The Confederacy also mobilized, perhaps to a greater degree than the Union, its efforts to secure independence and maintain slavery. Yet the Confederacy experienced ever - greater hardships after years of war.",
+    "lang": "en",
+    "group": "fresh",
+    "units": [
+      "North shifted to a wartime economy",
+      "Confederacy mobilized for independence and preserving slavery",
+      "Greater mobilization than the Union is tentative",
+      "Confederate hardship grew after years of war"
+    ],
+    "segments": [
+      "The North’s economy had shifted to a wartime model.",
+      "The Confederacy also mobilized, perhaps to a greater degree than the Union, its efforts to secure independence and maintain slavery.",
+      "Yet the Confederacy experienced ever - greater hardships after years of war."
+    ]
+  },
+  {
+    "id": "GUM_letter_attorney",
+    "text": "It was a surprise for us to learn that apparently a decision was reached, perhaps by the judge that the letters are the property of Isabelle. Michel advised her on May 25th as follows: \"There is a grave legal question involved as to whether or not these letters are the property of your mother's estate and an appropriate legal action is contemplated to determine such question.\" It is our considered opinion: Williamson should have sent them to the owner's daughter as a very personal matter or auctioned them off when he sold Mrs. Phillips's things on the auction block.",
+    "lang": "en",
+    "group": "fresh",
+    "units": [
+      "Decision apparently assigned letters to Isabelle, judge's role uncertain",
+      "Michel's May 25 advice treats estate ownership as an open legal question",
+      "Legal action was contemplated",
+      "Authors recommend Williamson should have sent the letters to the owner's daughter or auctioned them with Mrs Phillips's things"
+    ],
+    "segments": [
+      "It was a surprise for us to learn that apparently a decision was reached, perhaps by the judge that the letters are the property of Isabelle.",
+      "Michel advised her on May 25th as follows: \"There is a grave legal question involved as to whether or not these letters are the property of your mother's estate and an appropriate legal action is contemplated to determine such question.\" It is our considered opinion: Williamson should have sent them to the owner's daughter as a very personal matter or auctioned them off when he sold Mrs.",
+      "Phillips's things on the auction block."
+    ]
+  },
+  {
+    "id": "GUM_voyage_vavau",
+    "text": "These days there are around 20000 people living in the Group. Neiafu and surrounding villages are home to about a third of the Group’s overall population of around 20000, with the majority of the population living in small villages on the other islands. Neiafu is the official port of entry for yachts coming to Vava'u, which attracts over 500 yachts every winter sailing season between June and October.",
+    "lang": "en",
+    "group": "fresh",
+    "units": [
+      "Group population about 20000",
+      "About one third live in Neiafu and surrounding villages",
+      "Majority live in small villages on other islands",
+      "Neiafu is the official entry port for yachts",
+      "Vava'u attracts over 500 yachts each winter season June–October"
+    ],
+    "segments": [
+      "These days there are around 20000 people living in the Group.",
+      "Neiafu and surrounding villages are home to about a third of the Group’s overall population of around 20000, with the majority of the population living in small villages on the other islands.",
+      "Neiafu is the official port of entry for yachts coming to Vava'u, which attracts over 500 yachts every winter sailing season between June and October."
+    ]
+  },
+  {
+    "id": "messung",
+    "text": "Messstelle | Minimum (bar) | Maximum (bar)\nWest | 2 |\nOst | | 9",
+    "lang": "de",
+    "group": "fresh",
+    "units": [
+      "West minimum is 2 bar",
+      "East maximum is 9 bar",
+      "West maximum and East minimum cells are blank"
+    ],
+    "segments": [
+      "Messstelle | Minimum (bar) | Maximum (bar)",
+      "West | 2 |",
+      "Ost | | 9"
+    ]
+  },
+  {
+    "id": "registro",
+    "text": "Solo se la spia lampeggia:\n- Chiudere il rubinetto.\n- Annotare l’ora.",
+    "lang": "it",
+    "group": "fresh",
+    "units": [
+      "Blinking indicator is a necessary condition for both instructions",
+      "Close the tap under that condition",
+      "Record the time under that condition"
+    ],
+    "segments": [
+      "Solo se la spia lampeggia:",
+      "- Chiudere il rubinetto.",
+      "- Annotare l’ora."
+    ]
+  }
+]

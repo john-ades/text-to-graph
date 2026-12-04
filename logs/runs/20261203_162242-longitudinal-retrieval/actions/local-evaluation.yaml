@@ -1,0 +1,22 @@
+{
+  "command": "HF_HUB_OFFLINE=1 TTG_RESOLVER_VERSION=1 TTG_QDRANT_COLLECTION=ttg_longitudinal_162242 NEO4J_URI=bolt://127.0.0.1:18787 .venv/bin/python -u evaluation/retrieval/longitudinal.py evaluate --collection eval-longitudinal-162242 --manifest logs/runs/20261203_162242-longitudinal-retrieval/working/cohort.json --work logs/runs/20261203_162242-longitudinal-retrieval/working",
+  "cwd": "/Users/john/Developer/text-to-graph",
+  "expected_duration_seconds": 2400,
+  "poll_interval_seconds": 30,
+  "log_path": "logs/runs/20261203_162242-longitudinal-retrieval/actions",
+  "success_signals": [
+    "scored case receipts, graph invariants, summary and figures"
+  ],
+  "failure_signals": [
+    "assertion, traceback or stopped service"
+  ],
+  "resume_step": "inspect individual resume files and retry failed batch",
+  "status": "completed",
+  "chronology": "Query and transaction rollback on identical prefix. Actual stream commits after final delayed probe.",
+  "results": [
+    "working/gap-0.json",
+    "working/gap-100.json",
+    "working/gap-1000.json",
+    "working/durable.json"
+  ]
+}

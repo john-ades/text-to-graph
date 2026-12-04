@@ -1,0 +1,9 @@
+cwd: /Users/john/Developer/text-to-graph
+command: download with fetch_stanza.py, then run predict_stanza.py in the isolated stanza-env
+expected_duration: 1–8 minutes
+poll_interval_seconds: 25
+log: build/coref-first/stanza.log
+success_signal: stanza.jsonl contains all 60 registered case IDs
+failure_signal: model load or source-offset error
+resume: inspect cached resources, verify exact model/offset configuration and rerun model-only inference
+status: completed

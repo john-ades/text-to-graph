@@ -1,0 +1,47 @@
+{
+  "single": {
+    "status": "complete",
+    "accepted": 0,
+    "candidates": 1,
+    "model": "qwen-local"
+  },
+  "first_seconds": 80.52596408399404,
+  "batch_equal": true,
+  "native_absent": true,
+  "nodes": [
+    {
+      "id": "entity:0:3:speaker",
+      "kind": "entity",
+      "label": "ADA",
+      "canonical_id": null,
+      "evidence": [
+        "s:0:3"
+      ]
+    },
+    {
+      "id": "event:7:15",
+      "kind": "event",
+      "label": "repaired",
+      "canonical_id": null,
+      "evidence": [
+        "s:7:15"
+      ],
+      "scope": {
+        "polarity": "positive",
+        "modality": "asserted",
+        "attributed_to": "entity:0:3:speaker",
+        "source_kind": "turn"
+      },
+      "lemma": "repair"
+    },
+    {
+      "id": "entity:20:26",
+      "kind": "entity",
+      "label": "violin",
+      "canonical_id": null,
+      "evidence": [
+        "s:20:26"
+      ]
+    }
+  ]
+}

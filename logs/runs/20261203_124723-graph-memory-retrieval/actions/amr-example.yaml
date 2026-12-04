@@ -1,0 +1,20 @@
+{
+  "action_id": "amr-example",
+  "status": "completed",
+  "kind": "local read-only parser example",
+  "command": "HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TEXT_TO_GRAPH_DEVICE=cpu .venv/bin/text-to-graph < working/example.txt > working/example-parse.json",
+  "cwd": "/Users/john/Developer/text-to-graph",
+  "log_path": "logs/runs/20261203_124723-graph-memory-retrieval/working/example-parse.json",
+  "input": "logs/runs/20261203_124723-graph-memory-retrieval/working/example.txt",
+  "expected_duration_seconds": 35,
+  "poll_interval_seconds": 15,
+  "launch_time": "2026-12-03T17:53:07.806886+00:00",
+  "success_signal": "Five source segments present, each with a parse status and valid JSON",
+  "failure_signal": "Error exit or unparsable JSON",
+  "resume_step": "Inspect native argument directions, shared participant and qualified foil",
+  "access": "No ingestion or graph connection",
+  "checked_at": "2026-12-03T17:54:58.419968+00:00",
+  "exit_code": 0,
+  "sha256": "095dc7c5eeecba1febb6836f676dbcc95976fada706dd8a6264c5e22724b3535",
+  "result": "Five segments parsed. Query has a shared thanked person/repairer. It also has an extra pump-01 predicate absent from the positive example."
+}

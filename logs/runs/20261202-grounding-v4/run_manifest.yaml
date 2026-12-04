@@ -1,0 +1,12 @@
+run_id: 20261202-grounding-v4
+target: local
+mode: detailed
+parent_research_run: 20261202_204110-neo4j-mention-grounding
+project_root: /Users/john/Developer/text-to-graph
+runtime: project .venv, English AMRBART, F-Coref, BGE, spaCy en_core_web_sm 3.8.0 and Homebrew Neo4j
+data_scope: application reset once; all evaluation writes in distinct disposable local servers
+output: build/grounding-v4
+primary_target: improve exact mention recall and evidence-backed participant identity on incremental prose
+gates: [frozen literary offsets and retained links, four fresh disputes, thirteen ambiguity and ungrounded controls, paired development, locked balanced holdout, independent source-balanced precision]
+promotion: opt-in until accuracy and operational gates pass
+evidence: [working/candidate.sha256, actions/reset.json, reports/implementation-and-evaluation.md]

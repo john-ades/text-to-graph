@@ -1,0 +1,15 @@
+id	language	expectation	left	right
+focus	en	different	We also discuss aspects of the contact situation of the Eegimaa language.	We only discuss aspects of the contact situation of the Eegimaa language.
+focus-target	en	different	Only Mira interviewed Lena.	Mira interviewed only Lena.
+quantity	en	different	The clerk must retain each signed copy.	The clerk must retain some signed copy.
+connective	en	different	The lamp dimmed when the motor started.	The lamp dimmed because the motor started.
+sequence	en	different	Nora inspected the box before Lee sealed it.	Nora inspected the box after Lee sealed it.
+manner	en	different	The train descended slowly.	The train descended rapidly.
+negation-target	en	different	Mira did not promise to leave.	Mira promised not to leave.
+polarity	en	different	Nora repaired the tile.	Nora did not repair the tile.
+patient	en	different	Inez repaired the bell.	Inez repaired the clock.
+exception	en	different	The alert sounds if the hatch opens.	The alert sounds unless the hatch opens.
+focus-es	es	different	También revisamos el informe.	Solo revisamos el informe.
+focus-de	de	different	Wir prüfen auch den Bericht.	Wir prüfen nur den Bericht.
+voice	en	equivalent	Nora sold a bicycle to Mina.	A bicycle was sold to Mina by Nora.
+wrapping	en	equivalent	The train descended slowly.	The train descended\nslowly.

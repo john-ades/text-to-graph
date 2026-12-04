@@ -1,0 +1,16 @@
+{
+  "cwd": "/Users/john/Developer/text-to-graph",
+  "command": "HF_HUB_OFFLINE=1 TTG_RESOLVER_VERSION=1 TTG_QDRANT_COLLECTION=ttg_longitudinal_replay_162242 NEO4J_URI=bolt://127.0.0.1:18787 .venv/bin/python -u evaluation/retrieval/longitudinal.py {parse,evaluate} --collection eval-longitudinal-replay-162242 --manifest logs/runs/20261203_162242-longitudinal-retrieval/working/replay/cohort.json --work logs/runs/20261203_162242-longitudinal-retrieval/working/replay",
+  "expected_duration_seconds": 900,
+  "poll_interval_seconds": 30,
+  "log_path": "logs/runs/20261203_162242-longitudinal-retrieval/actions/replay.log",
+  "success_signals": [
+    "ready immutable 1,000-registration graph and 44 durable probes"
+  ],
+  "failure_signals": [
+    "traceback, incomplete publication or stalled service"
+  ],
+  "resume_step": "inspect parsed texts, generation, and saved query offset",
+  "status": "completed",
+  "result": "44 probes complete. Standalone Challenger was mistyped as a company and created an unnecessary independent identity."
+}

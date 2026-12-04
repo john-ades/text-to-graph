@@ -1,0 +1,41 @@
+arm	id	graph	gpt	claude	review
+source	science-short	-	!	!	Both readers answered the question and added findings about labels.
+source	science-long	-	1234	1234	Both convey universality, purpose, innateness and frequency.
+source	fiction-short	-	12	12	Both retain 38 and continued belief.
+source	fiction-long	-	12345	12345	Both preserve approximate age, table, swinging, repeated kicks and refusal.
+source	instructions-short	-	1	1!	Both retain the directive. Claude adds the quantifier all muscles.
+source	instructions-long	-	12345	1345	Claude omits the prohibition against eavesdropping.
+source	dialogue-short	-	1	12	GPT omits stand. Claude conveys it as stop.
+source	dialogue-long	-	12345	12345	Both link the conditional message to both watch companions.
+source	law-short	-	12	12	Both express exclusive jurisdiction for impeachment trials.
+source	law-long	-	12	12	Both bind owner consent to peace and statutory manner to war.
+source	table-short	-	123	123	Both bind values and units to the correct fields.
+source	table-long	-	1	1234	GPT preserves the values but reorders the anonymous records without identifying source row numbers. Claude identifies each ordinal.
+drs	science-short	!	!	!	The question marker modifies reason inside attribution. The graph asserts impact; both readers do too.
+drs	fiction-short	!	!	!	Quantity 28 and no persistence of belief. Both readings repeat 28.
+drs	instructions-short		!	1	Agent is hearer and Manner is thoroughly. Declarative and imperative remain indistinguishable; GPT asserts stretching and Claude supplies a directive.
+drs	law-long	!	!	!	Nested negations relate peace, quartering and consent, but lack a legal obligation and the prescribed wartime manner. Readings state facts and add time exceptions.
+ibm	science-short	!	!	!	Polarity amr-unknown preserves the question, but label-01 ARG2 museum changes a museum label into labeling something as a museum. The work-of-art object is also lost.
+ibm	science-long	124	1234	1234	Shared biological compulsion, eye hydration/clearing and both parts of the average rate are linked. Born knowing blink is present, but teach-01 has no blinking content and repeats ARG2. Both readers supply the intended teaching content.
+ibm	fiction-short	2!	2!	2!	Betty is the believer with mod still and named Santa Claus. The age quantity is 30.
+ibm	fiction-long	245!	24!	24!	They play at the kitchen table. She asks him to stop and he refuses, with giggle explicitly attributed to he in the conjunction. The target of the kicks becomes side. Both readers assign the giggling to her and give an exact age.
+ibm	instructions-short	1	1	1	Stretch has ARG0 you, ARG1 your muscle, manner thorough and mode imperative. Both recover all parts.
+ibm	instructions-long	12345	1!	12345	The negative imperative is eavesdropping. The listen subgraph includes the nearby alternative, and both questions have unknown polarity. GPT reverses the instruction about nearby speakers and omits always-about-them.
+ibm	law-short	!	!	1!	Power is sole, but try-01 takes impeach-01 as an attempted act and the graph invents five entities, senators and Party members. Claude recovers exclusivity while narrowing the cases.
+ibm	law-long	!	12	12	The graph negates quartering linked to positive consent. It links law to prescribing wartime quartering without specifying its manner. Both readers restore the original rule despite the graph's scope and attachment.
+ibm	table-short	!	!	!	Column labels are present but no observation has the measurements. The graph invents durations of seventeen years.
+ibm	table-long	!	!	!	Adelie and Torgersen become named people. The graph and readings lack measured values and missing-field bindings.
+ibm	dialogue-short	!	!	!	The named people are say-01 ARG2 (addressees); answer-01 makes Fran its agent. Neither graph nor reading preserves the two speakers and identification request.
+ibm	dialogue-long	24!	2!	234!	Fran is linked to an expressive negative mouse-stirring response. Bid's condition and recipients point to meeting Horatio and Marcellus. Ber's relation to quiet guarding is unclear; rival-01 miscasts the watch companions. GPT sends the haste request to the wrong person.
+amr	science-short	!	!	!	Impact has unknown polarity and look-01 correctly links the person to artwork, but label-01 ARG2 museum changes the question's subject. The two readers give different roles to the museum.
+amr	science-long	1234	1234	1234	Biological compulsion and shared humans, coordinated purposes, born/know and teach bound to the blink action, plus average rate 15–20 per minute all survive.
+amr	fiction-short	12	12	12	The age quantity is 38 years; the named Betty is the agent of believe with mod still and named Santa Claus as object.
+amr	fiction-long	12345	12345	12345	The awkward age disjunction preserves five or so. The game and table, repeated kicking during excited leg-swinging, and refusal to stop while giggling are connected within their respective sentences.
+amr	instructions-short	1	1	1	Explicit imperative, addressee, muscle part-of addressee and thorough manner.
+amr	instructions-long	1345!	1!	135!	Both questions and the alternative nearby audience are encoded. Eavesdropping becomes a blanket negative listen command. GPT changes the listening condition, frequency scope and question. Claude reverses the concern/about roles in the first question.
+amr	dialogue-short		!	2	The names are standalone person graphs alongside each utterance; no speaker edge. GPT changes the coordination to either/or and presents the question as fact. Claude uses speaker labels and gives the second imperative in its original idiom.
+amr	dialogue-long	!	2!	12!	The first disconnected Ber name gives no speaker edge; Fran is say-01 ARG2. Meeting the named pair becomes a condition on good night, and bid them haste disappears. GPT recovers Fran's response, Claude also frames Ber's opening question.
+amr	law-short	12	12	12	The Senate has sole power; try-02 has Senate as agent and all impeachments as its argument. Both readings preserve exclusivity and universal coverage.
+amr	law-long	!	!	12	One negated quartering event has two times and two manners. No edge binds each manner to its own time. GPT weakens the prohibition to absence of an obligation, while Claude reconstructs both rules.
+amr	table-short	!	!	!	Species and island become a male author's name and the measurements a published interval. Neither reader can recover the row.
+amr	table-long	!	!	!	Two publication events and a speech event replace three observations. Quantities are concatenated and missing values are lost.

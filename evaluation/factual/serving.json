@@ -1,0 +1,419 @@
+{
+  "system": "Apple A18 Pro, 8 GiB",
+  "baseline_timing": [
+    {
+      "workload": "short",
+      "text": "Who lent the camera to Inez?",
+      "first_seconds": 9.019832582998788
+    },
+    {
+      "workload": "short",
+      "batch": 1,
+      "median": 0.03781112498836592,
+      "p95": 0.10321340779191815,
+      "calls": [
+        {
+          "nuextract": 0,
+          "nominal_events": 0,
+          "transfer_sense": 0
+        }
+      ],
+      "bytes": [
+        5004
+      ]
+    },
+    {
+      "workload": "short",
+      "batch": 2,
+      "median": 0.03887812502216548,
+      "p95": 0.05699399139266461,
+      "calls": [
+        {
+          "nuextract": 0,
+          "nominal_events": 0,
+          "transfer_sense": 0
+        }
+      ],
+      "bytes": [
+        5004
+      ]
+    },
+    {
+      "workload": "noun_heavy",
+      "text": "The committee discussed the cancellation, postponement, inspection, renovation, reopening, and sale of the gallery after the review of the permit.",
+      "first_seconds": 14.992969249986345
+    },
+    {
+      "workload": "noun_heavy",
+      "text": "The council discussed the closure, inspection, and reopening of the bridge after the review of the engineer's report.",
+      "first_seconds": 7.64866425000946
+    },
+    {
+      "workload": "noun_heavy",
+      "text": "The association announced the postponement of the election following a debate about the audit and the cancellation of the agreement.",
+      "first_seconds": 9.594299792021047
+    },
+    {
+      "workload": "noun_heavy",
+      "batch": 1,
+      "median": 9.258444750012131,
+      "p95": 10.677292416000274,
+      "calls": [
+        {
+          "nuextract": 0,
+          "nominal_events": 2,
+          "transfer_sense": 0
+        },
+        {
+          "nuextract": 0,
+          "nominal_events": 1,
+          "transfer_sense": 0
+        },
+        {
+          "nuextract": 1,
+          "nominal_events": 1,
+          "transfer_sense": 0
+        }
+      ],
+      "bytes": [
+        18003,
+        15786,
+        17302
+      ]
+    },
+    {
+      "workload": "noun_heavy",
+      "batch": 2,
+      "median": 19.884892999980366,
+      "p95": 21.81740645020618,
+      "calls": [
+        {
+          "nuextract": 0,
+          "nominal_events": 2,
+          "transfer_sense": 0
+        },
+        {
+          "nuextract": 0,
+          "nominal_events": 1,
+          "transfer_sense": 0
+        },
+        {
+          "nuextract": 1,
+          "nominal_events": 1,
+          "transfer_sense": 0
+        }
+      ],
+      "bytes": [
+        18003,
+        15786,
+        17302
+      ]
+    }
+  ],
+  "candidate_timing": [
+    {
+      "workload": "short",
+      "text": "Who lent the camera to Inez?",
+      "first_seconds": 7.625982458994258
+    },
+    {
+      "workload": "short",
+      "batch": 1,
+      "median": 0.030892875016434118,
+      "p95": 0.07837289139861241,
+      "calls": [
+        {
+          "nuextract": 0,
+          "nominal_events": 0,
+          "transfer_sense": 0,
+          "lexical_senses": 0
+        }
+      ],
+      "bytes": [
+        5108
+      ]
+    },
+    {
+      "workload": "short",
+      "batch": 2,
+      "median": 0.026952999993227422,
+      "p95": 0.04698144941357896,
+      "calls": [
+        {
+          "nuextract": 0,
+          "nominal_events": 0,
+          "transfer_sense": 0,
+          "lexical_senses": 0
+        }
+      ],
+      "bytes": [
+        5108
+      ]
+    },
+    {
+      "workload": "noun_heavy",
+      "text": "The committee discussed the cancellation, postponement, inspection, renovation, reopening, and sale of the gallery after the review of the permit.",
+      "first_seconds": 17.17595249999431
+    },
+    {
+      "workload": "noun_heavy",
+      "text": "The council discussed the closure, inspection, and reopening of the bridge after the review of the engineer's report.",
+      "first_seconds": 11.10079270802089
+    },
+    {
+      "workload": "noun_heavy",
+      "text": "The association announced the postponement of the election following a debate about the audit and the cancellation of the agreement.",
+      "first_seconds": 13.882290082983673
+    },
+    {
+      "workload": "noun_heavy",
+      "batch": 1,
+      "median": 15.756643250002526,
+      "p95": 19.66585866661626,
+      "calls": [
+        {
+          "nuextract": 0,
+          "nominal_events": 2,
+          "transfer_sense": 0,
+          "lexical_senses": 1
+        },
+        {
+          "nuextract": 0,
+          "nominal_events": 1,
+          "transfer_sense": 0,
+          "lexical_senses": 1
+        },
+        {
+          "nuextract": 1,
+          "nominal_events": 1,
+          "transfer_sense": 0,
+          "lexical_senses": 1
+        }
+      ],
+      "bytes": [
+        18182,
+        15965,
+        16941
+      ]
+    },
+    {
+      "workload": "noun_heavy",
+      "batch": 2,
+      "median": 31.994109291001223,
+      "p95": 36.431236866611286,
+      "calls": [
+        {
+          "nuextract": 0,
+          "nominal_events": 2,
+          "transfer_sense": 0,
+          "lexical_senses": 1
+        },
+        {
+          "nuextract": 0,
+          "nominal_events": 1,
+          "transfer_sense": 0,
+          "lexical_senses": 1
+        },
+        {
+          "nuextract": 1,
+          "nominal_events": 1,
+          "transfer_sense": 0,
+          "lexical_senses": 1
+        }
+      ],
+      "bytes": [
+        18182,
+        15965,
+        16941
+      ]
+    }
+  ],
+  "baseline_held_out": {
+    "counts": {
+      "correct_roles": 19,
+      "expected_roles": 19,
+      "emitted_roles": 19,
+      "unsupported_projections": 0,
+      "emitted_projections": 10,
+      "missing_projections": 0,
+      "unknown_events": 4,
+      "events": 12,
+      "false_merges": 0,
+      "missed_links": 0,
+      "identity_pairs": 3
+    },
+    "cases": [
+      {
+        "domain": "publishing",
+        "language": "en",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      },
+      {
+        "domain": "commerce",
+        "language": "en",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      },
+      {
+        "domain": "operations",
+        "language": "en",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      },
+      {
+        "domain": "reporting",
+        "language": "en",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      },
+      {
+        "domain": "museum-fr",
+        "language": "fr",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      },
+      {
+        "domain": "museum-es",
+        "language": "es",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      }
+    ],
+    "cached_cold_first_document_seconds": 16.085,
+    "warm_median_seconds": 5.178,
+    "peak_rss_mib": 3334
+  },
+  "candidate_held_out": {
+    "counts": {
+      "correct_roles": 19,
+      "expected_roles": 19,
+      "emitted_roles": 19,
+      "unsupported_projections": 0,
+      "emitted_projections": 10,
+      "missing_projections": 0,
+      "unknown_events": 3,
+      "events": 11,
+      "false_merges": 0,
+      "missed_links": 0,
+      "identity_pairs": 3
+    },
+    "cases": [
+      {
+        "domain": "publishing",
+        "language": "en",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      },
+      {
+        "domain": "commerce",
+        "language": "en",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      },
+      {
+        "domain": "operations",
+        "language": "en",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      },
+      {
+        "domain": "reporting",
+        "language": "en",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      },
+      {
+        "domain": "museum-fr",
+        "language": "fr",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      },
+      {
+        "domain": "museum-es",
+        "language": "es",
+        "status": "complete",
+        "missing_roles": [],
+        "extra_roles": []
+      }
+    ],
+    "cached_cold_first_document_seconds": 16.874,
+    "warm_median_seconds": 6.278,
+    "peak_rss_mib": 3334
+  },
+  "candidate_detector_calibration": {
+    "short": {
+      "cutoff": 0.9,
+      "total": 325,
+      "accepted": 155,
+      "correct": 154,
+      "raw_correct": 264
+    },
+    "medium": {
+      "cutoff": 0.9,
+      "total": 322,
+      "accepted": 211,
+      "correct": 209,
+      "raw_correct": 297
+    },
+    "long": {
+      "cutoff": 0.6,
+      "total": 320,
+      "accepted": 300,
+      "correct": 297,
+      "raw_correct": 308
+    }
+  },
+  "candidate_detector_test": {
+    "short": {
+      "cutoff": 0.9,
+      "total": 315,
+      "accepted": 133,
+      "correct": 130,
+      "raw_correct": 261
+    },
+    "medium": {
+      "cutoff": 0.9,
+      "total": 320,
+      "accepted": 192,
+      "correct": 191,
+      "raw_correct": 300
+    },
+    "long": {
+      "cutoff": 0.6,
+      "total": 294,
+      "accepted": 278,
+      "correct": 275,
+      "raw_correct": 286
+    }
+  },
+  "final_parser_coverage": {
+    "cases": 89,
+    "parsed": 89
+  },
+  "final_tests": {
+    "run": 61,
+    "passed": 61
+  },
+  "final_routing_controls": {
+    "single": {
+      "correct": 21,
+      "total": 28
+    },
+    "mixed": {
+      "correct": 6,
+      "total": 6
+    }
+  }
+}

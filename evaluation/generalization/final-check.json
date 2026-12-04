@@ -1,0 +1,19 @@
+{
+  "question_decisions_reproduced": {
+    "native": 192,
+    "graphiti": 192,
+    "direct": 192
+  },
+  "routes": [
+    "supplied",
+    "auto"
+  ],
+  "method": "Fresh native graphs with saved local model proposals.",
+  "native_p50_seconds": 3.54,
+  "native_p95_seconds": 11.14,
+  "tests_passed": 75,
+  "contextual_frame_controls": [
+    "Temporal following and spatial following",
+    "Winning a prize and winning a battle"
+  ]
+}

@@ -1,0 +1,9 @@
+cwd: /Users/john/Developer/text-to-graph
+target: local fresh Homebrew Neo4j directory with a distinct loopback port
+command: PYTHONPATH=evaluation/persistence .venv/bin/python -c 'from revision_checks import restart_check; print(restart_check(4))'
+estimated_minutes: 3
+poll_seconds: 30
+log: build/grounding-v4/restart.log
+success: same historical and current read across restart; later correction resolved; replay adds no revision
+failure: exception or nonzero exit
+resume: inspect restart.log and retry after recovery

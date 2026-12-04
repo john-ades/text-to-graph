@@ -1,0 +1,9 @@
+status: completed
+command: .venv/bin/python logs/runs/20261203_151820-memory-retrieval-build/actions/probe-interfaces.py
+cwd: /Users/john/Developer/text-to-graph
+expected_duration_seconds: 180
+poll_interval_seconds: 15
+log_path: logs/runs/20261203_151820-memory-retrieval-build/reports/live-interfaces.json
+success_signal: status passed, persisted source and procedure revision evidence, stopped owned HTTP and indexer
+failure_signal: nonzero exit or status failed
+resume_step: inspect probe receipt and interfaces-http.log and interfaces-worker.log

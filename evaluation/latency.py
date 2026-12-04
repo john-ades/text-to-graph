@@ -27,7 +27,7 @@ def documents(count):
     docs = []
     for i in range(count):
         lang, template = templates[i % len(templates)]
-        docs.append({"language": lang, "text": template.format(i + 1)})
+        docs.append({"language": lang, "text": template.format(i + 1), "verbose": True})
     return docs
 
 
@@ -50,8 +50,6 @@ def run(repeats, single_only):
             while not stop.wait(0.05):
                 if os.environ.get("TEXT_TO_GRAPH_BACKEND") == "metal":
                     peak_gpu = max(peak_gpu, torch.mps.driver_allocated_memory())
-                elif os.environ.get("TEXT_TO_GRAPH_BACKEND") == "cuda":
-                    peak_gpu = torch.cuda.max_memory_reserved()
 
         def request(group, batch):
             body = {"documents": group} if batch else group[0]
@@ -136,7 +134,7 @@ def run(repeats, single_only):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--backend", choices=["cpu", "metal", "cuda"], default="cpu")
+    cli.add_argument("--backend", choices=["metal"], default="metal")
     cli.add_argument("--repeats", type=int, default=5)
     cli.add_argument("--single-only", action="store_true")
     args = cli.parse_args()

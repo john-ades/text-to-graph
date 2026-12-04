@@ -1,0 +1,10 @@
+{
+  "todo_active": [],
+  "todo_done": [
+    "read-only evidence audit and corpus count",
+    "primary-source review and search trail",
+    "execution-ready experiment design",
+    "report, figures and artifact verification"
+  ],
+  "todo_blocked": []
+}

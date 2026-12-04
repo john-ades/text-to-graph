@@ -1,0 +1,19 @@
+{
+  "active": [],
+  "active_action_ids": [],
+  "evidence_refs": [
+    "reports/index.md",
+    "reports/final.json",
+    "reports/hierarchy.json",
+    "reports/live-interfaces.json",
+    "actions/regression.log"
+  ],
+  "goal": "Implement and locally verify source-backed hybrid AMR memory retrieval",
+  "last_action": "Validated the final public search, index worker, hierarchy and procedure lifecycle; ran all 89 tests with both live databases",
+  "last_observation": "Held-out supported facts 4/4, paths 2/2, false support 0/3. Additional paraphrases 3/4; the alternate predicate ranked fourth as related. Warm median 4.16 seconds, receipt to publication on one append 0.57 seconds.",
+  "next_step": "Completed local implementation and acceptance",
+  "phase": "completed",
+  "stage": "complete",
+  "updated_at": "2026-12-03T20:42:39+00:00",
+  "completed_at": "2026-12-03T20:42:39.477823+00:00"
+}

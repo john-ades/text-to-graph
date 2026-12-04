@@ -1,0 +1,11 @@
+command: zsh logs/runs/20261203-v5-alternatives/actions/final-evals.sh
+cwd: /Users/john/Developer/text-to-graph
+logs: build/v5-alternatives/final-dev.log, final-windows.log, fresh.log
+expected_duration: 20-40 minutes including wait for frozen input parses
+poll_seconds: 45
+success: checksums verify and all archived, window, regression, test-suite and four-arm held-out files complete
+resume: preserve launched collections; run only missing commands after diagnosing errors
+resumed_command: zsh logs/runs/20261203-v5-alternatives/actions/frozen-evaluation.sh
+replan: historical namesake yield corrected and all earlier positive probes rechecked before scoring fresh sources
+status: completed
+outcome: all three held-out pairs passed provenance checks for all four arms; statistical and yield promotion gates failed

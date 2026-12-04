@@ -1,0 +1,1208 @@
+{
+  "primary": {
+    "commits": 38,
+    "aligned": 34,
+    "actions": {
+      "link": 10,
+      "defer": 18,
+      "create": 6
+    },
+    "john_entities": [
+      {
+        "namespace": "staff",
+        "identifier": "J1",
+        "entity": "7a8527845940a6ac8daef842753b882107e692a60e6fbabf2c2469508c82a2dd"
+      },
+      {
+        "namespace": "staff",
+        "identifier": "J2",
+        "entity": "d8d81066f734ad26603fb4c751985388a63e3aa437ef14f47809674ecf27281b"
+      }
+    ],
+    "sole_known_john_probe_edges": [],
+    "observations": [
+      {
+        "source": "durable-probe-0",
+        "label": "city-a",
+        "text": "The art museum credited Casey Bell with saving the damaged canvas.",
+        "alignment": "exact",
+        "mention": "e9dc92177b837008f74a2eaa90822003d0e896c1f255830f9567f9004dd43861",
+        "action": "link",
+        "entity_edges": [
+          "06b77f4d59bdbd9109dff865bfe7a6961c366dcabe3ec859e160ca042f5eeebc"
+        ]
+      },
+      {
+        "source": "durable-probe-1",
+        "label": "city-b",
+        "text": "Casey Bell replaced a worn escapement in an old timepiece.",
+        "alignment": "exact",
+        "mention": "430c2ed6e08e7e85f4bf971026cef1ca1b31a810c251feac3cb7ca536fc5fa33",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-2",
+        "label": null,
+        "text": "Casey Bell signed for a package.",
+        "alignment": "exact",
+        "mention": "bc7586079ac619f66428a391c23cfb78f2b680211832d43688a033af8acee7d0",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-3",
+        "label": "city-b",
+        "text": "Casey Bell adjusted the antique clocks in the watch shop.",
+        "alignment": "exact",
+        "mention": "e73f99adbe8c71a30309627a45d2a72059d1c1f0ad4fd7e019d221cf4dbeabea",
+        "action": "link",
+        "entity_edges": [
+          "44974268f778a4ccc473558cd6b75582eafdab25a074625f8fbca0c267e723a1"
+        ]
+      },
+      {
+        "source": "durable-probe-4",
+        "label": "medical-b",
+        "text": "The surgeon Sam Lake operated on another heart patient.",
+        "alignment": "exact",
+        "mention": "975339dd5be0412d039eb09bf726524fee149730f38f17829f58d523302983ed",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-5",
+        "label": "medical-a",
+        "text": "Sam Lake taught a puppy to lead a blind pedestrian.",
+        "alignment": "exact",
+        "mention": "bed37d340b5965a21d20ab1d0e309b98935e08ffff4f5a24e8b12c7b78ab14ae",
+        "action": "link",
+        "entity_edges": [
+          "3c98d6fd47c30ddc83e60586fa445cae641e51f88d9b4ef8ec86a88f49a11313"
+        ]
+      },
+      {
+        "source": "durable-probe-6",
+        "label": null,
+        "text": "Sam Lake took the morning off.",
+        "alignment": "exact",
+        "mention": "7673d815d62a8bbb47b7a566cc482c8a1bcba7641ca4ba14e55b6cbf7ec30bdd",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-7",
+        "label": "medical-b",
+        "text": "The hospital scheduled cardiac surgery with Sam Lake.",
+        "alignment": "exact",
+        "mention": "9305c36abb8b61d5e55965d261622f5d197662c10e85c530f6ea26b55a6aadc2",
+        "action": "link",
+        "entity_edges": [
+          "68872c4cfaabe985ce107c864c803ec989573adf6921161aa9976eba75ed9020"
+        ]
+      },
+      {
+        "source": "durable-probe-8",
+        "label": "stage-a",
+        "text": "Avery Shaw fitted the soprano for her evening performance.",
+        "alignment": "exact",
+        "mention": "5255de090d249a34b64f87cbb9334f4b5537d5c70f08fde0de6f8e11451e5c0e",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-9",
+        "label": "stage-b",
+        "text": "The ornithologist Avery Shaw tagged a tern on the shore.",
+        "alignment": "exact",
+        "mention": "1b7576cf6d3345a874a4b268857c951460ce8c0b92af7f4ecd1d5da6e479f158",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-10",
+        "label": null,
+        "text": "Avery Shaw requested a receipt.",
+        "alignment": "exact",
+        "mention": "77adebeb0bb8c8adbc68c74218efeea8aa888e81f7c07f97075008eda1b382fb",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-11",
+        "label": "stage-b",
+        "text": "Avery Shaw studied migratory birds on the coast again.",
+        "alignment": "exact",
+        "mention": "e33036a642257b51c9e70856afccb598e461ab6c5a80a4f450460609e1c395d9",
+        "action": "link",
+        "entity_edges": [
+          "0f0fd758c5eba66eedde7b6ed3ae19eae04c92e6ceaca0a3ad95aef3c7b67438"
+        ]
+      },
+      {
+        "source": "durable-probe-12",
+        "label": "field-b",
+        "text": "Quinn Rose fed the starter before mixing tomorrow’s dough.",
+        "alignment": "exact",
+        "mention": "88363b6b3664ffb69bdcc815fa9219865cbb73525032414ac33cbd8c86b215dc",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-13",
+        "label": "field-a",
+        "text": "The caver Quinn Rose descended into an unmapped cavern.",
+        "alignment": "exact",
+        "mention": "5d91c617f4c91f295346533296b87682d53bf86b3cefe8b52eb6f5cc5c079a4f",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-14",
+        "label": null,
+        "text": "Quinn Rose arrived at noon.",
+        "alignment": "exact",
+        "mention": "ffcde9845d182c929f8a572de287ba1d162eb61c0d1d19f1cb47ee602c8f0312",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-15",
+        "label": "field-a",
+        "text": "The geological survey asked Quinn Rose to map two underground caves.",
+        "alignment": "exact",
+        "mention": "1ccab3bed03ea5b6f19236ff78b269ae09be527be556f6cdbe0d2b06faca3421",
+        "action": "link",
+        "entity_edges": [
+          "4c45cb0058edc42e0ee9499609ecc7a8be6179d2bc819b6e03659514e8b21ae1"
+        ]
+      },
+      {
+        "source": "durable-probe-16",
+        "label": "john-sail",
+        "text": "John restored the wooden sailboats at the estuary.",
+        "alignment": "exact",
+        "mention": "6a3c83f4272e617034ded980236801be4c0d018ec0d2824b1fa44c9501c9effc",
+        "action": "link",
+        "entity_edges": [
+          "7a8527845940a6ac8daef842753b882107e692a60e6fbabf2c2469508c82a2dd"
+        ]
+      },
+      {
+        "source": "durable-probe-17",
+        "label": "john-clock",
+        "text": "John repaired the observatory's antique clocks.",
+        "alignment": "exact",
+        "mention": "deaaadfdc977292ad28a63048b29a2b151af993aaffe6d978bd5ae7d4fc198d2",
+        "action": "link",
+        "entity_edges": [
+          "d8d81066f734ad26603fb4c751985388a63e3aa437ef14f47809674ecf27281b"
+        ]
+      },
+      {
+        "source": "durable-probe-18",
+        "label": null,
+        "text": "John",
+        "alignment": "exact",
+        "mention": "8d6b56f6a039682058d3c63867e2ae522860e45ce8690d44d3622c6e35c438f5",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-19",
+        "label": null,
+        "text": "A different person named John arrived.",
+        "alignment": "exact",
+        "mention": "f9789a9483813d61b7f5dcb415fc030b76dc30699e299e60ad9e5400772c04c5",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-20",
+        "label": "ship-marsh",
+        "text": "The survey vessel that charted the brackish Kestrel estuary returned.",
+        "alignment": "unique contained",
+        "mention": "6dc56f3d8b8be03eb47467a38c7131a238c4ddc19b96ddbeab3220ca95f9eb31",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-21",
+        "label": "ship-glacier",
+        "text": "Oriole finished another survey along the frozen glacier coast.",
+        "alignment": "exact",
+        "mention": "5b3a4d77225ff975dbc860fbae8b6e5ae98fd00f9ee64362b92e7259c4397c7a",
+        "action": "link",
+        "entity_edges": [
+          "8cdb19c93383697dc4ba55032fe1a13701e6b8f7711d2e9827d358315fc13ef6"
+        ]
+      },
+      {
+        "source": "durable-probe-22",
+        "label": "ship-marsh",
+        "text": "Oriole [fleet:M4] returned to port.",
+        "alignment": "exact",
+        "mention": "0b66021f5dc03d39cc3d6f168cd56b211739ea374b399e287835fedd384751e6",
+        "action": "link",
+        "entity_edges": [
+          "e3b50d0541fe4f3bc3ff736c0cef4fd98c9370b6879a29738b2bfe8ba3d0bacf"
+        ]
+      },
+      {
+        "source": "durable-probe-23",
+        "label": null,
+        "text": "Oriole arrived.",
+        "alignment": "exact",
+        "mention": "1c8efc7088edef845933721231092701df0ad5b5863ee34dc697edac222551f0",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-24",
+        "label": "Albert_Einstein",
+        "text": "Describe Einstein’s view of gravity as the warping of spacetime in the presence of massive objects",
+        "alignment": "boundary",
+        "mention": "f2a4f2408aa2d1338829ee35272cc768a9c8d95e3caac0452f2125a168c9b285",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-25",
+        "label": "Batman",
+        "text": "In the 20-minute PlayStation VR demonstration of Batman: Arkham VR, players are dropped down a secret elevator in Bruce Wayne's manor, to the Bat Cave, to suit up.",
+        "alignment": "boundary",
+        "mention": "b012fa1da8a5cdc8a28c6a470b6f7e9c01f6c308d60c5548f9cf753a58bd01a3",
+        "action": "create",
+        "entity_edges": [
+          "417cfc533ddf06fb491f22ba3d5a4b760a5202ceb0217431f599ce1613261eac"
+        ]
+      },
+      {
+        "source": "durable-probe-26",
+        "label": "David_Shankbone",
+        "text": "Shimon Peres image: David Shankbone.",
+        "alignment": "exact",
+        "mention": "2c86e20602b915bfab741c71c546f031a61efc9d695908d14912f1ad41832ef8",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-29",
+        "label": "God",
+        "text": "I’d said my prayers, talking a long time as usual with my Maker and thinking about some of the great mysteries the Father of Lights had revealed to me.",
+        "alignment": "unique contained",
+        "mention": "fdbf44f57c64b0ff7042931b66b61cf17fd9417e16e216cb66caf303cbeb4a7f",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-31",
+        "label": "Jesus",
+        "text": "It can be seen as an allegory of Christ’s death and resurrection, though this idea produces some puzzles.",
+        "alignment": "boundary",
+        "mention": "2169b23830a6155951179c5d8c8c46cd8058a8872a7c864b827515332c08fa37",
+        "action": "create",
+        "entity_edges": [
+          "1723f382d298230a659d7e780931c740cdda626757ef0f2a403eefbdbe5a284e"
+        ]
+      },
+      {
+        "source": "durable-probe-33",
+        "label": "Mikhail_Gorbachev",
+        "text": "Gorbachev also proposed a nuclear free weapons zone in the region, but the U.S wouldn’t consider that.",
+        "alignment": "exact",
+        "mention": "c265f0fdca0ae528e0879ca854e534ac4dc88fb7fd83a76b872f26b774069f8e",
+        "action": "create",
+        "entity_edges": [
+          "eea056e54ebae6621c40130814e5fea1b5a210995e0439bbd25c088deb0f947c"
+        ]
+      },
+      {
+        "source": "durable-probe-34",
+        "label": "Mrs._Claus",
+        "text": "“Sorry, Mrs. Claus.",
+        "alignment": "exact",
+        "mention": "a1f601bec0b6e7448b79e6086acd76dfe5d4c99a4a246aa1d5f74b55669363c8",
+        "action": "create",
+        "entity_edges": [
+          "e408301baee47dd4a9b9a069df087d9a3ac060591b2377ff3399708fb54ad3e1"
+        ]
+      },
+      {
+        "source": "durable-probe-35",
+        "label": "Noam_Chomsky",
+        "text": "Political activist and philosopher Noam Chomsky",
+        "alignment": "unique contained",
+        "mention": "7b3aae0eaf81dac1ac7a5632dc112588a929ad125cb0eaf49a665d3fbbb415b3",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-36",
+        "label": "Richard_Nixon",
+        "text": "The notion has been advanced by liberals such as James Tobin, John Kenneth Galbraith, and George McGovern, and by conservatives like Friedrich Hayek, Milton Friedman, and Richard Nixon.",
+        "alignment": "exact",
+        "mention": "5320bf5740fec09fe48bd3647543635a727bf116b2678a6f07ebbe4cfbe82dbe",
+        "action": "create",
+        "entity_edges": [
+          "5ec31e3a1ccf421a11b2b79616d35c95bafd0328238bbe284cec9396cc810927"
+        ]
+      },
+      {
+        "source": "durable-probe-37",
+        "label": "Santa_Claus",
+        "text": "Has Mr. Claus left yet?”",
+        "alignment": "exact",
+        "mention": "2d92fe90a558e098d611928f2d68b36ee4df6754b63acfed5de286387409ccbf",
+        "action": "create",
+        "entity_edges": [
+          "ef5b9e995d19ef411b43aad66ae455bb0caeaca81b41d07f5e7fdfab24d093c4"
+        ]
+      }
+    ]
+  },
+  "replay": {
+    "commits": 44,
+    "aligned": 40,
+    "actions": {
+      "link": 11,
+      "defer": 20,
+      "create": 9
+    },
+    "john_entities": [
+      {
+        "namespace": "staff",
+        "identifier": "J1",
+        "entity": "f21ac526d347d54b4ceabb1e803f55ff20b902d4e805123f09e48424c6657256"
+      },
+      {
+        "namespace": "staff",
+        "identifier": "J2",
+        "entity": "a166be8b48f9ed6f98770510dd6036a0dc8789356cdc3b44ee203adac2592226"
+      }
+    ],
+    "sole_known_john_probe_edges": [],
+    "observations": [
+      {
+        "source": "durable-probe-0",
+        "label": "city-a",
+        "text": "The art museum credited Casey Bell with saving the damaged canvas.",
+        "alignment": "exact",
+        "mention": "e7bd7355bc365d3b014ecbaa9b770da3105249666a0fc8a03c12f444d5634adb",
+        "action": "link",
+        "entity_edges": [
+          "0a7c438761bfce05c789e0072b0ce299bdb7c80cd89335b807a55a83eb452ff6"
+        ]
+      },
+      {
+        "source": "durable-probe-1",
+        "label": "city-b",
+        "text": "Casey Bell replaced a worn escapement in an old timepiece.",
+        "alignment": "exact",
+        "mention": "0347369fb7e83918c8fe721ef50fe865d0eaac9ad758b6ac6cd7e291a2651bae",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-2",
+        "label": null,
+        "text": "Casey Bell signed for a package.",
+        "alignment": "exact",
+        "mention": "365c59b1b8cc6cbaea597cbde9f1bbd2f382fc53dc8cf42ca6edd249d9790825",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-3",
+        "label": "city-b",
+        "text": "Casey Bell adjusted the antique clocks in the watch shop.",
+        "alignment": "exact",
+        "mention": "6a3f70f3fefb78809187eaae8b6dac06bff852804289fd52d5a8921b960c20f3",
+        "action": "link",
+        "entity_edges": [
+          "db17412876e64e09dfc269c492e52d8c23926b29d649a4520b50742b29028507"
+        ]
+      },
+      {
+        "source": "durable-probe-4",
+        "label": "medical-b",
+        "text": "The surgeon Sam Lake operated on another heart patient.",
+        "alignment": "exact",
+        "mention": "5502c882b2fa309ef5bfb1a5c23d4f85de2ecfe3d670f88f453e78c964779df3",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-5",
+        "label": "medical-a",
+        "text": "Sam Lake taught a puppy to lead a blind pedestrian.",
+        "alignment": "exact",
+        "mention": "f9f348b757cb4448555d721d6946faf74a10b27efe097dc8e0c876c6f5481350",
+        "action": "link",
+        "entity_edges": [
+          "d03107ee8d7bb889c3716b4aab3de5c089509371df04929a683fffabd6fc751b"
+        ]
+      },
+      {
+        "source": "durable-probe-6",
+        "label": null,
+        "text": "Sam Lake took the morning off.",
+        "alignment": "exact",
+        "mention": "d807e429decbb8121548e96220642c9aca2a808b3591fde8bd78a2b3fb7b6327",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-7",
+        "label": "medical-b",
+        "text": "The hospital scheduled cardiac surgery with Sam Lake.",
+        "alignment": "exact",
+        "mention": "b0a5472739407888e7dfa009e5d880b9624216c63f9c98a15d1016ea1fddc1a2",
+        "action": "link",
+        "entity_edges": [
+          "66dd9512cc69bab365733b230a44ec9a56a0418fdcf76b707a0a2e4c87878691"
+        ]
+      },
+      {
+        "source": "durable-probe-8",
+        "label": "stage-a",
+        "text": "Avery Shaw fitted the soprano for her evening performance.",
+        "alignment": "exact",
+        "mention": "c94baec12c7938b2fa84e5ea037366022bb9e4a6e3d5e6a2dae7e7ece3e295d0",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-9",
+        "label": "stage-b",
+        "text": "The ornithologist Avery Shaw tagged a tern on the shore.",
+        "alignment": "exact",
+        "mention": "9ec021417134a3c9cf8dfd18c4cfb282dea01bc026b3f8446ef5012fac08227f",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-10",
+        "label": null,
+        "text": "Avery Shaw requested a receipt.",
+        "alignment": "exact",
+        "mention": "ece56cacccaeccdbec47ed3ca217717a98729082b9eca4c5018d99790357bf3f",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-11",
+        "label": "stage-b",
+        "text": "Avery Shaw studied migratory birds on the coast again.",
+        "alignment": "exact",
+        "mention": "a0b10bd3cf7718e5b6a968814b38163a23696eb28dfe6d0bd44c01ff9883651f",
+        "action": "link",
+        "entity_edges": [
+          "f67db8fd8e5dbd96372cf2477f81346b94b08b7ec4e16c0bad4f4b861702a16f"
+        ]
+      },
+      {
+        "source": "durable-probe-12",
+        "label": "field-b",
+        "text": "Quinn Rose fed the starter before mixing tomorrow’s dough.",
+        "alignment": "exact",
+        "mention": "b83ab7839291cb510b753c65d4eccaf8ae081c7b1ca93e1140565323462bf3a2",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-13",
+        "label": "field-a",
+        "text": "The caver Quinn Rose descended into an unmapped cavern.",
+        "alignment": "exact",
+        "mention": "ecdb1998db3bab373b84f12949d44234735e9e06767e97400371b9b40a0747df",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-14",
+        "label": null,
+        "text": "Quinn Rose arrived at noon.",
+        "alignment": "exact",
+        "mention": "787447bd11f04d8dd1d3cb30ed52b30a5ca271f837e69a786b58607d27144768",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-15",
+        "label": "field-a",
+        "text": "The geological survey asked Quinn Rose to map two underground caves.",
+        "alignment": "exact",
+        "mention": "ca5a054faef4c5047d73aff2f69dcb7aba1a822432e64c3a8ab1b68036143b5f",
+        "action": "link",
+        "entity_edges": [
+          "24311ffffa28b0063c37471364f2e5c5a9a3d66bb45500b866a8124945e7d3fa"
+        ]
+      },
+      {
+        "source": "durable-probe-16",
+        "label": "john-sail",
+        "text": "John restored the wooden sailboats at the estuary.",
+        "alignment": "exact",
+        "mention": "399eb6838a65d2fccbef03a0a92f397db7627b6d9e75304452f3e93343e200fc",
+        "action": "link",
+        "entity_edges": [
+          "f21ac526d347d54b4ceabb1e803f55ff20b902d4e805123f09e48424c6657256"
+        ]
+      },
+      {
+        "source": "durable-probe-17",
+        "label": "john-clock",
+        "text": "John repaired the observatory's antique clocks.",
+        "alignment": "exact",
+        "mention": "2ac09910211db0b320768f7ef778274b1d65d4319acd724328582ec03dd500c0",
+        "action": "link",
+        "entity_edges": [
+          "a166be8b48f9ed6f98770510dd6036a0dc8789356cdc3b44ee203adac2592226"
+        ]
+      },
+      {
+        "source": "durable-probe-18",
+        "label": null,
+        "text": "John",
+        "alignment": "exact",
+        "mention": "9fd2fa4d9c625e800b39de3e468d32add0abb6f0f83c5a6072f133e5e79d661c",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-19",
+        "label": null,
+        "text": "A different person named John arrived.",
+        "alignment": "exact",
+        "mention": "bc194fa47806fc8fa8bbe90a4565070ca75c9e3250b857c6fad7c0825769afce",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-20",
+        "label": "ship-marsh",
+        "text": "The survey vessel that charted the brackish Kestrel estuary returned.",
+        "alignment": "unique contained",
+        "mention": "4fddfd724be41823439d8e7d1f91c91ef0f60ad4437249718437fc82f1a9d82e",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-21",
+        "label": "ship-glacier",
+        "text": "Oriole finished another survey along the frozen glacier coast.",
+        "alignment": "exact",
+        "mention": "3e62dee6c5f062748694e3b7de0d047867ea546ee06b763002ba62d2932d3894",
+        "action": "link",
+        "entity_edges": [
+          "823368200d6442bc267a1129fea889c407a24a8837f7b72fe32e8f0dfd3b71d0"
+        ]
+      },
+      {
+        "source": "durable-probe-22",
+        "label": "ship-marsh",
+        "text": "Oriole [fleet:M4] returned to port.",
+        "alignment": "exact",
+        "mention": "3eb057bbc94c98e8e38ce2fcf365e7945817a205c4fb7a8bcfd9f0bafd82c9e8",
+        "action": "link",
+        "entity_edges": [
+          "86985857453ef2ccc3ef7cbcc2eccd7a10ca6d0f540d8dcee4db92c0bc494743"
+        ]
+      },
+      {
+        "source": "durable-probe-23",
+        "label": null,
+        "text": "Oriole arrived.",
+        "alignment": "exact",
+        "mention": "55c92cd2d56ced9e68ac40ce167b349382828cb074fa6be58f283363b5fc7e3a",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-24",
+        "label": "Albert_Einstein",
+        "text": "Describe Einstein’s view of gravity as the warping of spacetime in the presence of massive objects",
+        "alignment": "boundary",
+        "mention": "5fc66f610f84789dc580e81e5dc74a65c00a4f2148ecf28c55f05dd792415d11",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-25",
+        "label": "Batman",
+        "text": "In the 20-minute PlayStation VR demonstration of Batman: Arkham VR, players are dropped down a secret elevator in Bruce Wayne's manor, to the Bat Cave, to suit up.",
+        "alignment": "boundary",
+        "mention": "416638b3e07507f1535d1442e5548efdcd29a5994b9eab6886f345bd070c8e9d",
+        "action": "create",
+        "entity_edges": [
+          "a87fa74a9e126b7db447907e12ea5f88c54ec01d0f672e59df98e08afc47e3f0"
+        ]
+      },
+      {
+        "source": "durable-probe-26",
+        "label": "David_Shankbone",
+        "text": "Shimon Peres image: David Shankbone.",
+        "alignment": "exact",
+        "mention": "35f4c2192d8e6d6f8eda9adc171cd186eb56d223fe683fa0b03118a2608b6023",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-29",
+        "label": "God",
+        "text": "I’d said my prayers, talking a long time as usual with my Maker and thinking about some of the great mysteries the Father of Lights had revealed to me.",
+        "alignment": "unique contained",
+        "mention": "0fd5d70872f5dd62473dca8e1fbdf59a45dd7904c8b9fc61e6292d0893ea7319",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-31",
+        "label": "Jesus",
+        "text": "It can be seen as an allegory of Christ’s death and resurrection, though this idea produces some puzzles.",
+        "alignment": "boundary",
+        "mention": "fe22d150baae5700b661f9c0aed2affa8b9fc4f59ba6419c0b6c9d00fdf6d642",
+        "action": "create",
+        "entity_edges": [
+          "6e2e619d6945dcccebf515e43381ee85c64d45625a47e98fc62438219676af0b"
+        ]
+      },
+      {
+        "source": "durable-probe-33",
+        "label": "Mikhail_Gorbachev",
+        "text": "Gorbachev also proposed a nuclear free weapons zone in the region, but the U.S wouldn’t consider that.",
+        "alignment": "exact",
+        "mention": "c43699f9f63ab4dc2b36e1db11de99e74ba36ba904823432b889f606e078e724",
+        "action": "create",
+        "entity_edges": [
+          "4ab9b5e3aa2bb12b30bd1f28284be3c36ed02a1176bfba2aff14e79816b8bd6a"
+        ]
+      },
+      {
+        "source": "durable-probe-34",
+        "label": "Mrs._Claus",
+        "text": "“Sorry, Mrs. Claus.",
+        "alignment": "exact",
+        "mention": "3ac893bb9a6ec846fc9f4703eca68a3b9f5aa1f4091371cb00e2b7553bf66eda",
+        "action": "create",
+        "entity_edges": [
+          "ba03e92087a9bd0e801d7d4f73b3bb427f6fb4b094cbf11aaa1c7d24aacef88c"
+        ]
+      },
+      {
+        "source": "durable-probe-35",
+        "label": "Noam_Chomsky",
+        "text": "Political activist and philosopher Noam Chomsky",
+        "alignment": "unique contained",
+        "mention": "de94a9ba859954bf9590e03a255ee2985566e5f89130f8ae9effd450b2c6f7ab",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-36",
+        "label": "Richard_Nixon",
+        "text": "The notion has been advanced by liberals such as James Tobin, John Kenneth Galbraith, and George McGovern, and by conservatives like Friedrich Hayek, Milton Friedman, and Richard Nixon.",
+        "alignment": "exact",
+        "mention": "784e9fcbb7b915dc8da259fdc45bb02200d15c502d3cd000b6dbc14a3d866ce4",
+        "action": "create",
+        "entity_edges": [
+          "7903290e93931da54a45c0d5ac4793399bc9e3606a1378b250a4d66fd478814c"
+        ]
+      },
+      {
+        "source": "durable-probe-37",
+        "label": "Santa_Claus",
+        "text": "Has Mr. Claus left yet?”",
+        "alignment": "exact",
+        "mention": "e6b00d44828a9bc775cb0f83f4e05736467360e0e8db5a4fc52a0846f61858ee",
+        "action": "create",
+        "entity_edges": [
+          "5f4e5315dd2232dc3c8f9da97a80466bece0727e58dc44b5d5e2c25e26807316"
+        ]
+      },
+      {
+        "source": "durable-probe-38",
+        "label": "CM-112",
+        "text": "Apollo 15 Command Module Endeavour descending on two main parachutes after the third parachute collapsed.",
+        "alignment": "exact",
+        "mention": "190e3447af65e546937e05de31418516b4099684abec1a5ec7ddb3d8ffe09821",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-39",
+        "label": "OV-105",
+        "text": "The shuttle Endeavour brought the first parts of the International Space Station to space and completed 25 missions.",
+        "alignment": "exact",
+        "mention": "b39899aa515d0914adfb821a755cf861addf671a85b537112074e8b782c9790f",
+        "action": "create",
+        "entity_edges": [
+          "2be0f8b0004708519b3973e3113f4c5de9d550c6bd585403e55e77f0f221e3df"
+        ]
+      },
+      {
+        "source": "durable-probe-40",
+        "label": "LM-12",
+        "text": "Four hours after docking, they closed the spacecraft hatches for the final time and jettisoned Challenger.",
+        "alignment": "exact",
+        "mention": "ba660650901b1347c4958f0e4e3721b7a04211a226834c462eb79fe814d34a3f",
+        "action": "create",
+        "entity_edges": [
+          "780728197ad4adb3b95f8e3975b1ed753be040fe8106f6fe500e76a0e2b53254"
+        ]
+      },
+      {
+        "source": "durable-probe-41",
+        "label": "OV-099",
+        "text": "After exiting Challenger, Weitz, Bobko, Musgrave, and Peterson conducted a brief walkaround of the orbiter to inspect it for any damage.",
+        "alignment": "exact",
+        "mention": "1be806cb3ac2016f3b0f59936bc58a34404523c1024fba47fd56a798e9950065",
+        "action": "link",
+        "entity_edges": [
+          "780728197ad4adb3b95f8e3975b1ed753be040fe8106f6fe500e76a0e2b53254"
+        ]
+      },
+      {
+        "source": "durable-probe-42",
+        "label": null,
+        "text": "Endeavour",
+        "alignment": "exact",
+        "mention": "33909aafbf0941769c2249284283c83b87f6edad6d844ece201561ca5d1ffb0b",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-43",
+        "label": null,
+        "text": "Challenger",
+        "alignment": "exact",
+        "mention": "dfd26ae75559d6a7b4f409121c3d23768bdbc23d2ada7aa3056a9d7dca663653",
+        "action": "create",
+        "entity_edges": [
+          "5a1761628d5ec777f770bcd3f4935f9406537b8055b691e14914a27af2c7f023"
+        ]
+      }
+    ]
+  },
+  "verified": {
+    "commits": 44,
+    "aligned": 40,
+    "actions": {
+      "link": 10,
+      "defer": 22,
+      "create": 8
+    },
+    "john_entities": [
+      {
+        "namespace": "staff",
+        "identifier": "J1",
+        "entity": "15c983165231d664460a482aa2953e338778bd9d8a8b4c7f95a08003c17fa65b"
+      },
+      {
+        "namespace": "staff",
+        "identifier": "J2",
+        "entity": "7054c7a4e6ae8e77ddb088b9a100cfde277597f2c3313269f39dfd4cb7641522"
+      }
+    ],
+    "sole_known_john_probe_edges": [],
+    "observations": [
+      {
+        "source": "durable-probe-0",
+        "label": "city-a",
+        "text": "The art museum credited Casey Bell with saving the damaged canvas.",
+        "alignment": "exact",
+        "mention": "f4e1b662a1d95c40b9c29110034d857857294cd27ead84acf06ff827a76db285",
+        "action": "link",
+        "entity_edges": [
+          "a3f7c64945c218c3550bdf33c2130fb5f3b45b61b7333d96a3a441fa55dd0826"
+        ]
+      },
+      {
+        "source": "durable-probe-1",
+        "label": "city-b",
+        "text": "Casey Bell replaced a worn escapement in an old timepiece.",
+        "alignment": "exact",
+        "mention": "d0f374135e2d93bee8c7849cb689ceebcc03f4bb9e51da22160ab56a745cb981",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-2",
+        "label": null,
+        "text": "Casey Bell signed for a package.",
+        "alignment": "exact",
+        "mention": "b9dc906ca71ac5ec6d9502a9c5942e2bb7f36d14e050d2fecc8d5a11bb8c3b37",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-3",
+        "label": "city-b",
+        "text": "Casey Bell adjusted the antique clocks in the watch shop.",
+        "alignment": "exact",
+        "mention": "3295a48e19d8ac8dcacd37a5ddbce930c92345d468377636edbce326100fa2ab",
+        "action": "link",
+        "entity_edges": [
+          "218dafff435b6aa7b8de1274166d7e60ed4e7c6dcaf7835de1cf7ca6e370880f"
+        ]
+      },
+      {
+        "source": "durable-probe-4",
+        "label": "medical-b",
+        "text": "The surgeon Sam Lake operated on another heart patient.",
+        "alignment": "exact",
+        "mention": "032078508a49fe7c61374d26fc225a6793ca6c37afbcf0ad67fd5acca487a8fd",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-5",
+        "label": "medical-a",
+        "text": "Sam Lake taught a puppy to lead a blind pedestrian.",
+        "alignment": "exact",
+        "mention": "90d17872599983d189e1fbaff205d07ab0dc80949dc7b8d7a418c03c7493c23c",
+        "action": "link",
+        "entity_edges": [
+          "1946cf5ffb099278b33d8d0952da164ef0cefe91551d467393cd95590ad0434f"
+        ]
+      },
+      {
+        "source": "durable-probe-6",
+        "label": null,
+        "text": "Sam Lake took the morning off.",
+        "alignment": "exact",
+        "mention": "e516a618222433fac16d7431093aa768a5a47dfb9f788294b19245d9fad9e3e6",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-7",
+        "label": "medical-b",
+        "text": "The hospital scheduled cardiac surgery with Sam Lake.",
+        "alignment": "exact",
+        "mention": "dea2afb2e30da343531b964d3b68b2615d658a4f4986bdb09a9a2fb9af762afa",
+        "action": "link",
+        "entity_edges": [
+          "ab0ec9ad090aacc0ba42af238293d2c3fafea5b69c2df4ed6d78c6d8e6a5d49f"
+        ]
+      },
+      {
+        "source": "durable-probe-8",
+        "label": "stage-a",
+        "text": "Avery Shaw fitted the soprano for her evening performance.",
+        "alignment": "exact",
+        "mention": "d61d54c375fd01302607a73489802d2ccf1c04a679714c5b7ec223c999104100",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-9",
+        "label": "stage-b",
+        "text": "The ornithologist Avery Shaw tagged a tern on the shore.",
+        "alignment": "exact",
+        "mention": "544a51401f75d1fe4aede6c48467ce4378ea89d29268f8dfba15756be6e5fd99",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-10",
+        "label": null,
+        "text": "Avery Shaw requested a receipt.",
+        "alignment": "exact",
+        "mention": "1e31629119d427328c36ee9b5262c7fb54b2892a48c55f614b306bcb09378fe5",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-11",
+        "label": "stage-b",
+        "text": "Avery Shaw studied migratory birds on the coast again.",
+        "alignment": "exact",
+        "mention": "b8429676ccb43ce84213635a517af7f088e26c85930fc81bcae88983c50da26e",
+        "action": "link",
+        "entity_edges": [
+          "87e302bc350e25f543830c646b24b2654dd48c18c59de30fe971d114decdc323"
+        ]
+      },
+      {
+        "source": "durable-probe-12",
+        "label": "field-b",
+        "text": "Quinn Rose fed the starter before mixing tomorrow’s dough.",
+        "alignment": "exact",
+        "mention": "5ff5fe8da9c53085abcb2dde067d460216a0308c7b3bc3dfd5246a7364a4c09d",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-13",
+        "label": "field-a",
+        "text": "The caver Quinn Rose descended into an unmapped cavern.",
+        "alignment": "exact",
+        "mention": "1147ad8a36cc8fe25b571cceec2d4beb8bea4cce2e10ef9b67d904aadb5cefcf",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-14",
+        "label": null,
+        "text": "Quinn Rose arrived at noon.",
+        "alignment": "exact",
+        "mention": "be1508eb49ac36e85a911da2f2c4e4fcfa124435ae916571d344f747e49cead7",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-15",
+        "label": "field-a",
+        "text": "The geological survey asked Quinn Rose to map two underground caves.",
+        "alignment": "exact",
+        "mention": "466ee887fa866985c0757f35656854bd6b51f43bc9a8f300b2dc4bf6be9f789b",
+        "action": "link",
+        "entity_edges": [
+          "cd96e210f1c95e32a3ffdfe76c28bf3204c82d4d9149b673da9040ed473a3a70"
+        ]
+      },
+      {
+        "source": "durable-probe-16",
+        "label": "john-sail",
+        "text": "John restored the wooden sailboats at the estuary.",
+        "alignment": "exact",
+        "mention": "6f22e356a499c3c2f0ce3a28e78c8159ebc847cb31dc2898050342e9bf3d4f4a",
+        "action": "link",
+        "entity_edges": [
+          "15c983165231d664460a482aa2953e338778bd9d8a8b4c7f95a08003c17fa65b"
+        ]
+      },
+      {
+        "source": "durable-probe-17",
+        "label": "john-clock",
+        "text": "John repaired the observatory's antique clocks.",
+        "alignment": "exact",
+        "mention": "8760db87e8a046e6406107036482407129c62744b05031615a1064461a541e18",
+        "action": "link",
+        "entity_edges": [
+          "7054c7a4e6ae8e77ddb088b9a100cfde277597f2c3313269f39dfd4cb7641522"
+        ]
+      },
+      {
+        "source": "durable-probe-18",
+        "label": null,
+        "text": "John",
+        "alignment": "exact",
+        "mention": "b80b15967b95f2a69c0c1a2b80daf807289ee33e4239f44867700f923b248314",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-19",
+        "label": null,
+        "text": "A different person named John arrived.",
+        "alignment": "exact",
+        "mention": "34e7782516072fb5497bde2172d3f3a8eb93a306f1e1409db502e5de139b1e0f",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-20",
+        "label": "ship-marsh",
+        "text": "The survey vessel that charted the brackish Kestrel estuary returned.",
+        "alignment": "unique contained",
+        "mention": "baa0bb5cfdff076e19f93f1fbc2942f4ae13c206ca5391bcc20fee15c7d0a8fb",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-21",
+        "label": "ship-glacier",
+        "text": "Oriole finished another survey along the frozen glacier coast.",
+        "alignment": "exact",
+        "mention": "a7293665fcf7a1ec14305a925dcdaeccaa7c0060e684773ccf0b08ce6355c0ea",
+        "action": "link",
+        "entity_edges": [
+          "696286d268ec61caeba90468083a2c6979b07b639f4652780105a8c4adcbf16b"
+        ]
+      },
+      {
+        "source": "durable-probe-22",
+        "label": "ship-marsh",
+        "text": "Oriole [fleet:M4] returned to port.",
+        "alignment": "exact",
+        "mention": "4b81e503495e25b5e7c3e0b83e9b4e2313bad2cc330121efb12821dbeb34f834",
+        "action": "link",
+        "entity_edges": [
+          "590144cd96f20a40efac4fd55d1301706dd70a022b6ad430c36fe60ba37b2aa4"
+        ]
+      },
+      {
+        "source": "durable-probe-23",
+        "label": null,
+        "text": "Oriole arrived.",
+        "alignment": "exact",
+        "mention": "25892906fb52b547a768689b7d414612115416af42a41f03a41350853d352419",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-24",
+        "label": "Albert_Einstein",
+        "text": "Describe Einstein’s view of gravity as the warping of spacetime in the presence of massive objects",
+        "alignment": "boundary",
+        "mention": "25a11d521ac995fe2960f7abb295fb5d61a8f6cd1a5de79fea91e91e354a051e",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-25",
+        "label": "Batman",
+        "text": "In the 20-minute PlayStation VR demonstration of Batman: Arkham VR, players are dropped down a secret elevator in Bruce Wayne's manor, to the Bat Cave, to suit up.",
+        "alignment": "boundary",
+        "mention": "42c3b3d866e7f953b115259dac848167e6e2e95b6807d420c6dc7e410bd4fc16",
+        "action": "create",
+        "entity_edges": [
+          "bf65d8401655ddf96448118eb55fdcdaed8518e51ae4b7ccede10199e1362829"
+        ]
+      },
+      {
+        "source": "durable-probe-26",
+        "label": "David_Shankbone",
+        "text": "Shimon Peres image: David Shankbone.",
+        "alignment": "exact",
+        "mention": "247fb9bb6fc9874df34afc41218654a2c335cee3b1d7af8864525f8168889b58",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-29",
+        "label": "God",
+        "text": "I’d said my prayers, talking a long time as usual with my Maker and thinking about some of the great mysteries the Father of Lights had revealed to me.",
+        "alignment": "unique contained",
+        "mention": "713e427e4aa2b5bfbf43eafb3fbd45bdc1981b10bc50a5739397b69da84a562d",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-31",
+        "label": "Jesus",
+        "text": "It can be seen as an allegory of Christ’s death and resurrection, though this idea produces some puzzles.",
+        "alignment": "boundary",
+        "mention": "dd3403f79556f4c5babceb7e574922ae55c3d03c4c1c1664dbe46295eb8b4b49",
+        "action": "create",
+        "entity_edges": [
+          "bce66bf51df87ff32a77ace1fc242ca94d5e6c7096260f6030e5b04a4d25a9b0"
+        ]
+      },
+      {
+        "source": "durable-probe-33",
+        "label": "Mikhail_Gorbachev",
+        "text": "Gorbachev also proposed a nuclear free weapons zone in the region, but the U.S wouldn’t consider that.",
+        "alignment": "exact",
+        "mention": "c59c2813ffa4bf44031000bf422f3907c8d9304735c5ae72b286523bca61da21",
+        "action": "create",
+        "entity_edges": [
+          "3abe7ca23389b399294b1448a8f82a0ae0d385874148581f683a18a45d998826"
+        ]
+      },
+      {
+        "source": "durable-probe-34",
+        "label": "Mrs._Claus",
+        "text": "“Sorry, Mrs. Claus.",
+        "alignment": "exact",
+        "mention": "7355daa521e93c19ad0308f2700cd0c609afb665d39356d4ff8ab28f69febfc2",
+        "action": "create",
+        "entity_edges": [
+          "8f27a90719ef7af1cc1e06a2909dfe9f6535efd0c18e12d06189830c7784531b"
+        ]
+      },
+      {
+        "source": "durable-probe-35",
+        "label": "Noam_Chomsky",
+        "text": "Political activist and philosopher Noam Chomsky",
+        "alignment": "unique contained",
+        "mention": "8720fefdd4e714b593dfef7fc5f201646b027fe8ab8207267d2be440ad77c19e",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-36",
+        "label": "Richard_Nixon",
+        "text": "The notion has been advanced by liberals such as James Tobin, John Kenneth Galbraith, and George McGovern, and by conservatives like Friedrich Hayek, Milton Friedman, and Richard Nixon.",
+        "alignment": "exact",
+        "mention": "42006f37ed037a627c3b088c0420cdbbdea759375ace39f56f69668a24662289",
+        "action": "create",
+        "entity_edges": [
+          "916886d9d1887a9a954190252895c9720185b6f83203914ff7e9014cbdd26da8"
+        ]
+      },
+      {
+        "source": "durable-probe-37",
+        "label": "Santa_Claus",
+        "text": "Has Mr. Claus left yet?”",
+        "alignment": "exact",
+        "mention": "d173d3f67d158e09408e231f9d9f4203213e2745b8513c87c1e55fc3e8423a0c",
+        "action": "create",
+        "entity_edges": [
+          "28a3cacbb8d7e3601e6655961ade648045e9adb6b9ce85277177db2fe5585c2b"
+        ]
+      },
+      {
+        "source": "durable-probe-38",
+        "label": "CM-112",
+        "text": "Apollo 15 Command Module Endeavour descending on two main parachutes after the third parachute collapsed.",
+        "alignment": "exact",
+        "mention": "90affd6b7290b742b421844ad61487a92fb75cc2fea1d0d51aceef6e7b625971",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-39",
+        "label": "OV-105",
+        "text": "The shuttle Endeavour brought the first parts of the International Space Station to space and completed 25 missions.",
+        "alignment": "exact",
+        "mention": "f7e5345e55e65a6f502a5788679e85cb317a2837ebc4dd9d89ac0a4fb4cfa3aa",
+        "action": "create",
+        "entity_edges": [
+          "f8f3445522e670e4624e4c3a49b5ade2c3e020c9f5db50448de4f752e5bb97b2"
+        ]
+      },
+      {
+        "source": "durable-probe-40",
+        "label": "LM-12",
+        "text": "Four hours after docking, they closed the spacecraft hatches for the final time and jettisoned Challenger.",
+        "alignment": "exact",
+        "mention": "188f1186a1649fa369aab102ee56d06c6c43b84a395a11d42a4d74c7b8d5ca35",
+        "action": "create",
+        "entity_edges": [
+          "c26fb4ffba2e267773645cb2262296ed6be8932bdd485dc919bfe381dcda8b6f"
+        ]
+      },
+      {
+        "source": "durable-probe-41",
+        "label": "OV-099",
+        "text": "After exiting Challenger, Weitz, Bobko, Musgrave, and Peterson conducted a brief walkaround of the orbiter to inspect it for any damage.",
+        "alignment": "exact",
+        "mention": "48f7f14f5cf77e2a2301d6db75165660c954deb0f5ff9771981b931bce3f75a2",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-42",
+        "label": null,
+        "text": "Endeavour",
+        "alignment": "exact",
+        "mention": "5f15ded2cb56f9dcc8e1216994768fbe4debe971b79455c87cb311cf03049952",
+        "action": "defer",
+        "entity_edges": []
+      },
+      {
+        "source": "durable-probe-43",
+        "label": null,
+        "text": "Challenger",
+        "alignment": "exact",
+        "mention": "8dfd3972092f467ce82c8b9bdf4b1712c9d9c2da1b70ffa33a499d95115b5779",
+        "action": "defer",
+        "entity_edges": []
+      }
+    ]
+  }
+}

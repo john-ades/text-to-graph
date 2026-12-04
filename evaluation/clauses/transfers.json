@@ -1,0 +1,343 @@
+[
+  {
+    "lang": "en",
+    "text": "Mara bought a book.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "Mara",
+      "GOODS": "book"
+    }
+  },
+  {
+    "lang": "en",
+    "text": "I did not buy his story.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "en",
+    "text": "Mara gave Eli a book.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "Mara",
+      "ITEM": "book",
+      "RECIPIENT": "Eli"
+    }
+  },
+  {
+    "lang": "en",
+    "text": "Mara gave a speech.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "fr",
+    "text": "Marie a acheté un livre.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "Marie",
+      "GOODS": "livre"
+    }
+  },
+  {
+    "lang": "fr",
+    "text": "Il a vendu du rêve.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "fr",
+    "text": "Marie a donné un livre à Luc.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "Marie",
+      "ITEM": "livre",
+      "RECIPIENT": "Luc"
+    }
+  },
+  {
+    "lang": "fr",
+    "text": "Marie a donné un discours.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "es",
+    "text": "Ana compró un libro.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "Ana",
+      "GOODS": "libro"
+    }
+  },
+  {
+    "lang": "es",
+    "text": "No compro esa historia.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "es",
+    "text": "Ana le dio un libro a Luis.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "Ana",
+      "ITEM": "libro",
+      "RECIPIENT": "Luis"
+    }
+  },
+  {
+    "lang": "es",
+    "text": "Ana dio un discurso.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "de",
+    "text": "Anna kaufte ein Buch.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "Anna",
+      "GOODS": "Buch"
+    }
+  },
+  {
+    "lang": "de",
+    "text": "Anna kauft ihm die Geschichte nicht ab.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "de",
+    "text": "Anna gab Peter ein Buch.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "Anna",
+      "ITEM": "Buch",
+      "RECIPIENT": "Peter"
+    }
+  },
+  {
+    "lang": "de",
+    "text": "Anna gab sich Mühe.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "da",
+    "text": "Anna købte en bog.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "Anna",
+      "GOODS": "bog"
+    }
+  },
+  {
+    "lang": "da",
+    "text": "Jeg køber ikke hans forklaring.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "da",
+    "text": "Anna gav Peter en bog.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "Anna",
+      "ITEM": "bog",
+      "RECIPIENT": "Peter"
+    }
+  },
+  {
+    "lang": "da",
+    "text": "Anna gav et svar.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "it",
+    "text": "Anna ha comprato un libro.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "Anna",
+      "GOODS": "libro"
+    }
+  },
+  {
+    "lang": "it",
+    "text": "Anna vende illusioni.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "it",
+    "text": "Anna ha dato un libro a Luca.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "Anna",
+      "ITEM": "libro",
+      "RECIPIENT": "Luca"
+    }
+  },
+  {
+    "lang": "it",
+    "text": "Anna ha dato una risposta.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "pt",
+    "text": "Ana comprou um livro.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "Ana",
+      "GOODS": "livro"
+    }
+  },
+  {
+    "lang": "pt",
+    "text": "Não compro essa história.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "pt",
+    "text": "Ana deu um livro a Luís.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "Ana",
+      "ITEM": "livro",
+      "RECIPIENT": "Luís"
+    }
+  },
+  {
+    "lang": "pt",
+    "text": "Ana deu uma resposta.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "ru",
+    "text": "Анна купила книгу.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "Анна",
+      "GOODS": "книгу"
+    }
+  },
+  {
+    "lang": "ru",
+    "text": "Он продаёт иллюзии.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "ru",
+    "text": "Анна подарила Ивану книгу.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "Анна",
+      "ITEM": "книгу",
+      "RECIPIENT": "Ивану"
+    }
+  },
+  {
+    "lang": "ru",
+    "text": "Анна дала ответ.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "ar",
+    "text": "اشترت مريم كتابًا.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "مريم",
+      "GOODS": "كتابًا"
+    }
+  },
+  {
+    "lang": "ar",
+    "text": "باع الرجل الأوهام.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "ar",
+    "text": "أعطت مريم خالدًا كتابًا.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "مريم",
+      "ITEM": "كتابًا",
+      "RECIPIENT": "خالدًا"
+    }
+  },
+  {
+    "lang": "ar",
+    "text": "أعطى الرجل جوابًا.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "id",
+    "text": "Maya membeli buku.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "Maya",
+      "GOODS": "buku"
+    }
+  },
+  {
+    "lang": "id",
+    "text": "Ia menjual mimpi.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "id",
+    "text": "Maya memberikan buku kepada Sari.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "Maya",
+      "ITEM": "buku",
+      "RECIPIENT": "Sari"
+    }
+  },
+  {
+    "lang": "id",
+    "text": "Maya memberi jawaban.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "ms",
+    "text": "Sara membeli buku.",
+    "frame": "SALE",
+    "roles": {
+      "BUYER": "Sara",
+      "GOODS": "buku"
+    }
+  },
+  {
+    "lang": "ms",
+    "text": "Dia menjual impian.",
+    "frame": null,
+    "roles": {}
+  },
+  {
+    "lang": "ms",
+    "text": "Sara memberikan buku kepada Amin.",
+    "frame": "GIFT",
+    "roles": {
+      "GIVER": "Sara",
+      "ITEM": "buku",
+      "RECIPIENT": "Amin"
+    }
+  },
+  {
+    "lang": "ms",
+    "text": "Sara memberi jawapan.",
+    "frame": null,
+    "roles": {}
+  }
+]

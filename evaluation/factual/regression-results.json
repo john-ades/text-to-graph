@@ -1,0 +1,2161 @@
+{
+  "paired_cases": 385,
+  "transitions": {
+    "still_correct": 336,
+    "still_failing": 34,
+    "newly_incorrect": 9,
+    "newly_correct": 6
+  },
+  "totals": {
+    "fresh": {
+      "before": {
+        "complete": 16,
+        "unavailable_stages": 0,
+        "cases": 16
+      },
+      "after": {
+        "complete": 16,
+        "unavailable_stages": 0,
+        "cases": 16
+      }
+    },
+    "fresh-auto": {
+      "before": {
+        "complete": 15,
+        "unavailable_stages": 0,
+        "cases": 16,
+        "correct_routes": 15
+      },
+      "after": {
+        "complete": 15,
+        "unavailable_stages": 0,
+        "cases": 16,
+        "correct_routes": 15
+      }
+    },
+    "literal-controls": {
+      "before": {
+        "complete": 3,
+        "unavailable_stages": 0,
+        "cases": 3
+      },
+      "after": {
+        "complete": 3,
+        "unavailable_stages": 0,
+        "cases": 3
+      }
+    },
+    "shared": {
+      "before": {
+        "complete": 88,
+        "unavailable_stages": 0,
+        "cases": 88,
+        "focus_complete": 55,
+        "unsupported": 0
+      },
+      "after": {
+        "complete": 88,
+        "unavailable_stages": 0,
+        "cases": 88,
+        "focus_complete": 55,
+        "unsupported": 0
+      }
+    },
+    "auto": {
+      "before": {
+        "complete": 87,
+        "unavailable_stages": 0,
+        "cases": 88,
+        "correct_routes": 87,
+        "focus_complete": 55,
+        "unsupported": 0
+      },
+      "after": {
+        "complete": 85,
+        "unavailable_stages": 0,
+        "cases": 88,
+        "correct_routes": 87,
+        "focus_complete": 54,
+        "unsupported": 0
+      }
+    },
+    "news": {
+      "before": {
+        "expected_links": 36,
+        "link_hits": 27,
+        "direct": 27,
+        "reachable": 29,
+        "scoped_reachable": 29,
+        "unavailable_stages": 0,
+        "cases": 27
+      },
+      "after": {
+        "expected_links": 36,
+        "link_hits": 27,
+        "direct": 27,
+        "reachable": 29,
+        "scoped_reachable": 29,
+        "unavailable_stages": 0,
+        "cases": 27
+      }
+    },
+    "transfers": {
+      "before": {
+        "expected_roles": 55,
+        "role_hits": 55,
+        "extra_roles": 0,
+        "correct": 44,
+        "unavailable_stages": 0,
+        "cases": 44
+      },
+      "after": {
+        "expected_roles": 55,
+        "role_hits": 55,
+        "extra_roles": 0,
+        "correct": 44,
+        "unavailable_stages": 0,
+        "cases": 44
+      }
+    },
+    "contrasts": {
+      "before": {
+        "link_hits": 38,
+        "extra_links": 0,
+        "expected_links": 38,
+        "loan_correct": 49,
+        "unavailable_stages": 0,
+        "cases": 49,
+        "nominal_hits": 6
+      },
+      "after": {
+        "link_hits": 38,
+        "extra_links": 0,
+        "expected_links": 38,
+        "loan_correct": 49,
+        "unavailable_stages": 0,
+        "cases": 49,
+        "nominal_hits": 6
+      }
+    },
+    "nominal-contrasts": {
+      "before": {
+        "predicted": 12,
+        "expected": 12,
+        "hits": 12,
+        "unavailable_stages": 0,
+        "cases": 12
+      },
+      "after": {
+        "predicted": 12,
+        "expected": 12,
+        "hits": 12,
+        "unavailable_stages": 0,
+        "cases": 12
+      }
+    },
+    "blind-nouns": {
+      "before": {
+        "predicted": 18,
+        "expected": 17,
+        "hits": 13,
+        "audited_expected": 14,
+        "unavailable_stages": 0,
+        "cases": 10
+      },
+      "after": {
+        "predicted": 13,
+        "expected": 17,
+        "hits": 8,
+        "audited_expected": 14,
+        "unavailable_stages": 0,
+        "cases": 10
+      }
+    },
+    "stories": {
+      "before": {
+        "expected_links": 30,
+        "direct": 18,
+        "reachable": 19,
+        "scoped_reachable": 19,
+        "polarity_checked": 66,
+        "wrong_polarity": 2,
+        "agents_checked": 29,
+        "agent_mismatch": 5,
+        "speakers_checked": 7,
+        "speaker_mismatch": 1,
+        "audited_expected": 52,
+        "audited_hits": 38,
+        "expected_nouns": 54,
+        "noun_predictions": 73,
+        "noun_hits": 38,
+        "unavailable_stages": 0,
+        "cases": 32
+      },
+      "after": {
+        "expected_links": 30,
+        "direct": 18,
+        "reachable": 19,
+        "scoped_reachable": 19,
+        "polarity_checked": 66,
+        "wrong_polarity": 2,
+        "agents_checked": 32,
+        "agent_mismatch": 3,
+        "speakers_checked": 7,
+        "speaker_mismatch": 0,
+        "audited_expected": 52,
+        "audited_hits": 42,
+        "expected_nouns": 54,
+        "noun_predictions": 81,
+        "noun_hits": 42,
+        "unavailable_stages": 0,
+        "cases": 32
+      }
+    }
+  },
+  "by_language": {
+    "fresh": {
+      "before": {
+        "en": {
+          "complete": 3,
+          "unavailable_stages": 0,
+          "cases": 3
+        },
+        "de": {
+          "complete": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "fr": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "es": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "da": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ar": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "id": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ms": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "it": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "pt": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ru": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        }
+      },
+      "after": {
+        "en": {
+          "complete": 3,
+          "unavailable_stages": 0,
+          "cases": 3
+        },
+        "de": {
+          "complete": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "fr": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "es": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "da": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ar": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "id": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ms": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "it": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "pt": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ru": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        }
+      }
+    },
+    "fresh-auto": {
+      "before": {
+        "en": {
+          "complete": 3,
+          "unavailable_stages": 0,
+          "cases": 3
+        },
+        "de": {
+          "complete": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "fr": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "es": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "da": {
+          "complete": 0,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ar": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "id": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ms": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "it": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "pt": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ru": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        }
+      },
+      "after": {
+        "en": {
+          "complete": 3,
+          "unavailable_stages": 0,
+          "cases": 3
+        },
+        "de": {
+          "complete": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "fr": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "es": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "da": {
+          "complete": 0,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ar": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "id": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ms": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "it": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "pt": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ru": {
+          "complete": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        }
+      }
+    },
+    "literal-controls": {
+      "before": {
+        "de": {
+          "complete": 3,
+          "unavailable_stages": 0,
+          "cases": 3
+        }
+      },
+      "after": {
+        "de": {
+          "complete": 3,
+          "unavailable_stages": 0,
+          "cases": 3
+        }
+      }
+    },
+    "shared": {
+      "before": {
+        "en": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "fr": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "es": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "de": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ar": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "da": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "id": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "it": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ms": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "pt": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ru": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        }
+      },
+      "after": {
+        "en": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "fr": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "es": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "de": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ar": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "da": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "id": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "it": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ms": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "pt": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ru": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        }
+      }
+    },
+    "auto": {
+      "before": {
+        "en": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "fr": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "es": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "de": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ar": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "da": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "id": {
+          "complete": 7,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "it": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ms": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "pt": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ru": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        }
+      },
+      "after": {
+        "en": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "fr": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "es": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "de": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ar": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "da": {
+          "complete": 6,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 4,
+          "unsupported": 0
+        },
+        "id": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "it": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ms": {
+          "complete": 7,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "pt": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        },
+        "ru": {
+          "complete": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "focus_complete": 5,
+          "unsupported": 0
+        }
+      }
+    },
+    "news": {
+      "before": {
+        "en": {
+          "expected_links": 12,
+          "link_hits": 10,
+          "direct": 10,
+          "reachable": 10,
+          "scoped_reachable": 10,
+          "unavailable_stages": 0,
+          "cases": 9
+        },
+        "es": {
+          "expected_links": 12,
+          "link_hits": 10,
+          "direct": 10,
+          "reachable": 10,
+          "scoped_reachable": 10,
+          "unavailable_stages": 0,
+          "cases": 9
+        },
+        "it": {
+          "expected_links": 12,
+          "link_hits": 7,
+          "direct": 7,
+          "reachable": 9,
+          "scoped_reachable": 9,
+          "unavailable_stages": 0,
+          "cases": 9
+        }
+      },
+      "after": {
+        "en": {
+          "expected_links": 12,
+          "link_hits": 10,
+          "direct": 10,
+          "reachable": 10,
+          "scoped_reachable": 10,
+          "unavailable_stages": 0,
+          "cases": 9
+        },
+        "es": {
+          "expected_links": 12,
+          "link_hits": 10,
+          "direct": 10,
+          "reachable": 10,
+          "scoped_reachable": 10,
+          "unavailable_stages": 0,
+          "cases": 9
+        },
+        "it": {
+          "expected_links": 12,
+          "link_hits": 7,
+          "direct": 7,
+          "reachable": 9,
+          "scoped_reachable": 9,
+          "unavailable_stages": 0,
+          "cases": 9
+        }
+      }
+    },
+    "transfers": {
+      "before": {
+        "en": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "fr": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "es": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "de": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "da": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "it": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "pt": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "ru": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "ar": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "id": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "ms": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        }
+      },
+      "after": {
+        "en": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "fr": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "es": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "de": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "da": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "it": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "pt": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "ru": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "ar": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "id": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        },
+        "ms": {
+          "expected_roles": 5,
+          "role_hits": 5,
+          "extra_roles": 0,
+          "correct": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        }
+      }
+    },
+    "contrasts": {
+      "before": {
+        "en": {
+          "link_hits": 8,
+          "extra_links": 0,
+          "expected_links": 8,
+          "loan_correct": 11,
+          "unavailable_stages": 0,
+          "cases": 11,
+          "nominal_hits": 1
+        },
+        "fr": {
+          "link_hits": 6,
+          "extra_links": 0,
+          "expected_links": 6,
+          "loan_correct": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "nominal_hits": 1
+        },
+        "es": {
+          "link_hits": 6,
+          "extra_links": 0,
+          "expected_links": 6,
+          "loan_correct": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "nominal_hits": 1
+        },
+        "de": {
+          "link_hits": 6,
+          "extra_links": 0,
+          "expected_links": 6,
+          "loan_correct": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "nominal_hits": 1
+        },
+        "id": {
+          "link_hits": 6,
+          "extra_links": 0,
+          "expected_links": 6,
+          "loan_correct": 7,
+          "unavailable_stages": 0,
+          "cases": 7,
+          "nominal_hits": 1
+        },
+        "ru": {
+          "link_hits": 6,
+          "extra_links": 0,
+          "expected_links": 6,
+          "loan_correct": 7,
+          "unavailable_stages": 0,
+          "cases": 7,
+          "nominal_hits": 1
+        }
+      },
+      "after": {
+        "en": {
+          "link_hits": 8,
+          "extra_links": 0,
+          "expected_links": 8,
+          "loan_correct": 11,
+          "unavailable_stages": 0,
+          "cases": 11,
+          "nominal_hits": 1
+        },
+        "fr": {
+          "link_hits": 6,
+          "extra_links": 0,
+          "expected_links": 6,
+          "loan_correct": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "nominal_hits": 1
+        },
+        "es": {
+          "link_hits": 6,
+          "extra_links": 0,
+          "expected_links": 6,
+          "loan_correct": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "nominal_hits": 1
+        },
+        "de": {
+          "link_hits": 6,
+          "extra_links": 0,
+          "expected_links": 6,
+          "loan_correct": 8,
+          "unavailable_stages": 0,
+          "cases": 8,
+          "nominal_hits": 1
+        },
+        "id": {
+          "link_hits": 6,
+          "extra_links": 0,
+          "expected_links": 6,
+          "loan_correct": 7,
+          "unavailable_stages": 0,
+          "cases": 7,
+          "nominal_hits": 1
+        },
+        "ru": {
+          "link_hits": 6,
+          "extra_links": 0,
+          "expected_links": 6,
+          "loan_correct": 7,
+          "unavailable_stages": 0,
+          "cases": 7,
+          "nominal_hits": 1
+        }
+      }
+    },
+    "nominal-contrasts": {
+      "before": {
+        "en": {
+          "predicted": 2,
+          "expected": 2,
+          "hits": 2,
+          "unavailable_stages": 0,
+          "cases": 2
+        },
+        "fr": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "es": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "de": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "da": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "it": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "pt": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ru": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ar": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "id": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ms": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        }
+      },
+      "after": {
+        "en": {
+          "predicted": 2,
+          "expected": 2,
+          "hits": 2,
+          "unavailable_stages": 0,
+          "cases": 2
+        },
+        "fr": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "es": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "de": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "da": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "it": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "pt": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ru": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ar": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "id": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        },
+        "ms": {
+          "predicted": 1,
+          "expected": 1,
+          "hits": 1,
+          "unavailable_stages": 0,
+          "cases": 1
+        }
+      }
+    },
+    "blind-nouns": {
+      "before": {
+        "en": {
+          "predicted": 5,
+          "expected": 6,
+          "hits": 5,
+          "audited_expected": 5,
+          "unavailable_stages": 0,
+          "cases": 3
+        },
+        "es": {
+          "predicted": 4,
+          "expected": 6,
+          "hits": 4,
+          "audited_expected": 5,
+          "unavailable_stages": 0,
+          "cases": 3
+        },
+        "it": {
+          "predicted": 9,
+          "expected": 5,
+          "hits": 4,
+          "audited_expected": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        }
+      },
+      "after": {
+        "en": {
+          "predicted": 3,
+          "expected": 6,
+          "hits": 3,
+          "audited_expected": 5,
+          "unavailable_stages": 0,
+          "cases": 3
+        },
+        "es": {
+          "predicted": 3,
+          "expected": 6,
+          "hits": 2,
+          "audited_expected": 5,
+          "unavailable_stages": 0,
+          "cases": 3
+        },
+        "it": {
+          "predicted": 7,
+          "expected": 5,
+          "hits": 3,
+          "audited_expected": 4,
+          "unavailable_stages": 0,
+          "cases": 4
+        }
+      }
+    },
+    "stories": {
+      "before": {
+        "en": {
+          "expected_links": 10,
+          "direct": 7,
+          "reachable": 8,
+          "scoped_reachable": 8,
+          "polarity_checked": 29,
+          "wrong_polarity": 1,
+          "agents_checked": 14,
+          "agent_mismatch": 3,
+          "speakers_checked": 2,
+          "speaker_mismatch": 0,
+          "audited_expected": 16,
+          "audited_hits": 13,
+          "expected_nouns": 16,
+          "noun_predictions": 22,
+          "noun_hits": 13,
+          "unavailable_stages": 0,
+          "cases": 11
+        },
+        "es": {
+          "expected_links": 10,
+          "direct": 5,
+          "reachable": 5,
+          "scoped_reachable": 5,
+          "polarity_checked": 32,
+          "wrong_polarity": 1,
+          "agents_checked": 12,
+          "agent_mismatch": 1,
+          "speakers_checked": 2,
+          "speaker_mismatch": 0,
+          "audited_expected": 17,
+          "audited_hits": 11,
+          "expected_nouns": 18,
+          "noun_predictions": 25,
+          "noun_hits": 11,
+          "unavailable_stages": 0,
+          "cases": 11
+        },
+        "it": {
+          "expected_links": 10,
+          "direct": 6,
+          "reachable": 6,
+          "scoped_reachable": 6,
+          "polarity_checked": 5,
+          "wrong_polarity": 0,
+          "agents_checked": 3,
+          "agent_mismatch": 1,
+          "speakers_checked": 3,
+          "speaker_mismatch": 1,
+          "audited_expected": 19,
+          "audited_hits": 14,
+          "expected_nouns": 20,
+          "noun_predictions": 26,
+          "noun_hits": 14,
+          "unavailable_stages": 0,
+          "cases": 10
+        }
+      },
+      "after": {
+        "en": {
+          "expected_links": 10,
+          "direct": 7,
+          "reachable": 8,
+          "scoped_reachable": 8,
+          "polarity_checked": 29,
+          "wrong_polarity": 1,
+          "agents_checked": 14,
+          "agent_mismatch": 3,
+          "speakers_checked": 2,
+          "speaker_mismatch": 0,
+          "audited_expected": 16,
+          "audited_hits": 12,
+          "expected_nouns": 16,
+          "noun_predictions": 27,
+          "noun_hits": 12,
+          "unavailable_stages": 0,
+          "cases": 11
+        },
+        "es": {
+          "expected_links": 10,
+          "direct": 5,
+          "reachable": 5,
+          "scoped_reachable": 5,
+          "polarity_checked": 32,
+          "wrong_polarity": 1,
+          "agents_checked": 10,
+          "agent_mismatch": 0,
+          "speakers_checked": 2,
+          "speaker_mismatch": 0,
+          "audited_expected": 17,
+          "audited_hits": 15,
+          "expected_nouns": 18,
+          "noun_predictions": 29,
+          "noun_hits": 15,
+          "unavailable_stages": 0,
+          "cases": 11
+        },
+        "it": {
+          "expected_links": 10,
+          "direct": 6,
+          "reachable": 6,
+          "scoped_reachable": 6,
+          "agents_checked": 8,
+          "agent_mismatch": 0,
+          "polarity_checked": 5,
+          "wrong_polarity": 0,
+          "speakers_checked": 3,
+          "speaker_mismatch": 0,
+          "audited_expected": 19,
+          "audited_hits": 15,
+          "expected_nouns": 20,
+          "noun_predictions": 25,
+          "noun_hits": 15,
+          "unavailable_stages": 0,
+          "cases": 10
+        }
+      }
+    }
+  },
+  "changed_cases": [
+    {
+      "suite": "auto",
+      "lang": "da",
+      "text": "Låner Ida et kort til Lars?",
+      "before": {
+        "complete": 1,
+        "focus_complete": 1,
+        "unsupported": 0,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "complete": 0,
+        "focus_complete": 0,
+        "unsupported": 0,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "da",
+        "da"
+      ],
+      "seconds": [
+        0.0032,
+        4.3656
+      ],
+      "issues": [
+        [],
+        [
+          "incorrect scope",
+          "missing or ambiguous event",
+          "missing role"
+        ]
+      ],
+      "result": "newly_incorrect"
+    },
+    {
+      "suite": "auto",
+      "lang": "da",
+      "text": "Ida tiltrådte som leder i foreningen.",
+      "before": {
+        "complete": 1,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "complete": 0,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "da",
+        "da"
+      ],
+      "seconds": [
+        3.5722,
+        7.4862
+      ],
+      "issues": [
+        [],
+        [
+          "incorrect scope",
+          "missing or ambiguous event",
+          "missing role"
+        ]
+      ],
+      "result": "newly_incorrect"
+    },
+    {
+      "suite": "auto",
+      "lang": "id",
+      "text": "Rina meminjamkan peta kepada Dedi.",
+      "before": {
+        "complete": 0,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "complete": 1,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "ms",
+        "id"
+      ],
+      "seconds": [
+        6.4864,
+        2.7262
+      ],
+      "issues": [
+        [
+          "incorrect scope",
+          "missing or ambiguous event",
+          "missing role"
+        ],
+        []
+      ],
+      "result": "newly_correct"
+    },
+    {
+      "suite": "auto",
+      "lang": "ms",
+      "text": "Amin menyertai kelab sebagai jurulatih.",
+      "before": {
+        "complete": 1,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "complete": 0,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "ms",
+        "ms"
+      ],
+      "seconds": [
+        2.7378,
+        7.2063
+      ],
+      "issues": [
+        [],
+        [
+          "incorrect scope",
+          "missing or ambiguous event",
+          "missing role"
+        ]
+      ],
+      "result": "newly_incorrect"
+    },
+    {
+      "suite": "blind-nouns",
+      "lang": "en",
+      "text": "DaimlerChrysler has sold 80.1 % of its stake in Chrysler , retaining the other 19.9 % , for joint ventures and other agreements and partnerships .",
+      "before": {
+        "predicted": 3,
+        "expected": 3,
+        "hits": 3,
+        "audited_expected": 3,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "predicted": 1,
+        "expected": 3,
+        "hits": 1,
+        "audited_expected": 3,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "en",
+        "en"
+      ],
+      "seconds": [
+        9.9314,
+        14.0829
+      ],
+      "noun_predictions": [
+        [
+          "ventures",
+          "agreements",
+          "partnerships"
+        ],
+        [
+          "ventures"
+        ]
+      ],
+      "result": "newly_incorrect"
+    },
+    {
+      "suite": "blind-nouns",
+      "lang": "it",
+      "text": "DaimlerChrysler Corporation ha annunciato l' intenzione di cedere il Gruppo Chrysler a Cerberus Capital Management , società di private equity con sede a New York , per 7,4 miliardi di dollari .",
+      "before": {
+        "predicted": 1,
+        "expected": 1,
+        "hits": 1,
+        "audited_expected": 1,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "predicted": 0,
+        "expected": 1,
+        "hits": 0,
+        "audited_expected": 1,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "it",
+        "it"
+      ],
+      "seconds": [
+        7.7209,
+        13.0009
+      ],
+      "noun_predictions": [
+        [
+          "intenzione"
+        ],
+        []
+      ],
+      "result": "newly_incorrect"
+    },
+    {
+      "suite": "stories",
+      "lang": "en",
+      "text": "Emails exchanged among United States Air Force officials regarding a USD$ 23 billion dollar deal with aircraft manufacturer Boeing have been entered into the public record .",
+      "before": {
+        "expected_links": 0,
+        "direct": 0,
+        "reachable": 0,
+        "scoped_reachable": 0,
+        "polarity_checked": 1,
+        "wrong_polarity": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 1,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "expected_links": 0,
+        "direct": 0,
+        "reachable": 0,
+        "scoped_reachable": 0,
+        "polarity_checked": 1,
+        "wrong_polarity": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 2,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "en",
+        "en"
+      ],
+      "seconds": [
+        6.6093,
+        11.8101
+      ],
+      "noun_predictions": [
+        [
+          "deal"
+        ],
+        [
+          "Emails",
+          "deal"
+        ]
+      ],
+      "result": "newly_incorrect"
+    },
+    {
+      "suite": "stories",
+      "lang": "it",
+      "text": "Le e-mail intercorse tra i funzionari dell' Aeronautica militare degli Stati Uniti e il produttore di aeromobili Boeing in merito a un contratto da 23 miliardi di dollari sono state iscritte nell' archivio pubblico .",
+      "before": {
+        "expected_links": 0,
+        "direct": 0,
+        "reachable": 0,
+        "scoped_reachable": 0,
+        "audited_expected": 1,
+        "audited_hits": 0,
+        "expected_nouns": 1,
+        "noun_predictions": 2,
+        "noun_hits": 0,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "expected_links": 0,
+        "direct": 0,
+        "reachable": 0,
+        "scoped_reachable": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 1,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "it",
+        "it"
+      ],
+      "seconds": [
+        11.2477,
+        16.2318
+      ],
+      "noun_predictions": [
+        [
+          "e-mail",
+          "merito"
+        ],
+        [
+          "contratto"
+        ]
+      ],
+      "result": "newly_correct"
+    },
+    {
+      "suite": "stories",
+      "lang": "es",
+      "text": "Esto ha sido consecuencia de los acontecimientos que se han sucedido en el mundo financiero , incluyendo el rescate por parte del gobierno estadounidense del sector financiero con 700.000 millones de dólares .",
+      "before": {
+        "expected_links": 0,
+        "direct": 0,
+        "reachable": 0,
+        "scoped_reachable": 0,
+        "polarity_checked": 2,
+        "wrong_polarity": 0,
+        "audited_expected": 2,
+        "audited_hits": 2,
+        "expected_nouns": 2,
+        "noun_predictions": 2,
+        "noun_hits": 2,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "expected_links": 0,
+        "direct": 0,
+        "reachable": 0,
+        "scoped_reachable": 0,
+        "polarity_checked": 2,
+        "wrong_polarity": 0,
+        "audited_expected": 2,
+        "audited_hits": 2,
+        "expected_nouns": 2,
+        "noun_predictions": 3,
+        "noun_hits": 2,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "es",
+        "es"
+      ],
+      "seconds": [
+        7.2578,
+        8.6858
+      ],
+      "noun_predictions": [
+        [
+          "acontecimientos",
+          "rescate"
+        ],
+        [
+          "consecuencia",
+          "acontecimientos",
+          "rescate"
+        ]
+      ],
+      "result": "newly_incorrect"
+    },
+    {
+      "suite": "stories",
+      "lang": "en",
+      "text": "In a Wednesday media event , Apple Inc. released a new lineup of MacBook Air laptops and the 2011 version of the company 's iLife software suite .",
+      "before": {
+        "expected_links": 0,
+        "direct": 0,
+        "reachable": 0,
+        "scoped_reachable": 0,
+        "polarity_checked": 1,
+        "wrong_polarity": 0,
+        "agents_checked": 1,
+        "agent_mismatch": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 2,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "expected_links": 0,
+        "direct": 0,
+        "reachable": 0,
+        "scoped_reachable": 0,
+        "polarity_checked": 1,
+        "wrong_polarity": 0,
+        "agents_checked": 1,
+        "agent_mismatch": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 1,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "en",
+        "en"
+      ],
+      "seconds": [
+        7.471,
+        9.249
+      ],
+      "noun_predictions": [
+        [
+          "media",
+          "event"
+        ],
+        [
+          "event"
+        ]
+      ],
+      "result": "newly_correct"
+    },
+    {
+      "suite": "stories",
+      "lang": "it",
+      "text": "Nel corso di un evento mediatico tenutosi mercoledì , Apple Inc . ha presentato una nuova linea di computer portatili MacBook Air e la versione 2011 della suite software iLife della società .",
+      "before": {
+        "expected_links": 0,
+        "direct": 0,
+        "reachable": 0,
+        "scoped_reachable": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 3,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "expected_links": 0,
+        "direct": 0,
+        "reachable": 0,
+        "scoped_reachable": 0,
+        "agents_checked": 1,
+        "agent_mismatch": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 1,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "it",
+        "it"
+      ],
+      "seconds": [
+        10.9644,
+        12.9999
+      ],
+      "noun_predictions": [
+        [
+          "corso",
+          "evento",
+          "mercoledì"
+        ],
+        [
+          "evento"
+        ]
+      ],
+      "result": "newly_correct"
+    },
+    {
+      "suite": "stories",
+      "lang": "en",
+      "text": "General Motors Corporation ( GM ) , an American automaker which has filed for bankruptcy protection , announced on Friday that the Penske Automotive Group ( PAG ) was selected to purchase Saturn Corporation .",
+      "before": {
+        "expected_links": 1,
+        "direct": 1,
+        "reachable": 1,
+        "scoped_reachable": 1,
+        "polarity_checked": 3,
+        "wrong_polarity": 0,
+        "agents_checked": 1,
+        "agent_mismatch": 0,
+        "audited_expected": 2,
+        "audited_hits": 2,
+        "expected_nouns": 2,
+        "noun_predictions": 2,
+        "noun_hits": 2,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "expected_links": 1,
+        "direct": 1,
+        "reachable": 1,
+        "scoped_reachable": 1,
+        "polarity_checked": 3,
+        "wrong_polarity": 0,
+        "agents_checked": 2,
+        "agent_mismatch": 0,
+        "audited_expected": 2,
+        "audited_hits": 1,
+        "expected_nouns": 2,
+        "noun_predictions": 2,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "en",
+        "en"
+      ],
+      "seconds": [
+        5.6544,
+        24.4767
+      ],
+      "noun_predictions": [
+        [
+          "bankruptcy",
+          "protection"
+        ],
+        [
+          "bankruptcy",
+          "Friday"
+        ]
+      ],
+      "result": "newly_incorrect"
+    },
+    {
+      "suite": "stories",
+      "lang": "it",
+      "text": "General Motors Corporation ( GM ) , una casa automobilistica americana che ha presentato istanza di tutela per fallimento , ha annunciato venerdì che Penske Automotive Group ( PAG ) è stato selezionata per l' acquisto di Saturn Corporation .",
+      "before": {
+        "expected_links": 1,
+        "direct": 1,
+        "reachable": 1,
+        "scoped_reachable": 1,
+        "polarity_checked": 1,
+        "wrong_polarity": 0,
+        "audited_expected": 4,
+        "audited_hits": 4,
+        "expected_nouns": 4,
+        "noun_predictions": 5,
+        "noun_hits": 4,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "expected_links": 1,
+        "direct": 1,
+        "reachable": 1,
+        "scoped_reachable": 1,
+        "polarity_checked": 1,
+        "wrong_polarity": 0,
+        "audited_expected": 4,
+        "audited_hits": 4,
+        "expected_nouns": 4,
+        "noun_predictions": 4,
+        "noun_hits": 4,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "it",
+        "it"
+      ],
+      "seconds": [
+        12.2282,
+        13.3617
+      ],
+      "noun_predictions": [
+        [
+          "istanza",
+          "tutela",
+          "fallimento",
+          "venerdì",
+          "acquisto"
+        ],
+        [
+          "istanza",
+          "tutela",
+          "fallimento",
+          "acquisto"
+        ]
+      ],
+      "result": "newly_correct"
+    },
+    {
+      "suite": "stories",
+      "lang": "en",
+      "text": "Ford Motor Company CEO Alan Mulally has reported that Ford will rename the Ford Five Hundred to the Taurus for the 2008 model year , when a facelifted model is expected to be launched to improve the lackluster sales of the outgoing model .",
+      "before": {
+        "expected_links": 2,
+        "direct": 2,
+        "reachable": 2,
+        "scoped_reachable": 2,
+        "polarity_checked": 3,
+        "wrong_polarity": 0,
+        "agents_checked": 2,
+        "agent_mismatch": 0,
+        "speakers_checked": 1,
+        "speaker_mismatch": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 1,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "expected_links": 2,
+        "direct": 2,
+        "reachable": 2,
+        "scoped_reachable": 2,
+        "polarity_checked": 3,
+        "wrong_polarity": 0,
+        "agents_checked": 2,
+        "agent_mismatch": 0,
+        "speakers_checked": 1,
+        "speaker_mismatch": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 2,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "en",
+        "en"
+      ],
+      "seconds": [
+        8.7322,
+        14.9044
+      ],
+      "noun_predictions": [
+        [
+          "sales"
+        ],
+        [
+          "year",
+          "sales"
+        ]
+      ],
+      "result": "newly_incorrect"
+    },
+    {
+      "suite": "stories",
+      "lang": "es",
+      "text": "El director ejecutivo de Ford Motor Company Alan Mulally ha declarado que el Ford Five Hundred se llamará Taurus en el modelo del 2008 , cuando , según las previsiones , se lance el modelo actualizado para incrementar las deslucidas ventas del modelo saliente .",
+      "before": {
+        "expected_links": 1,
+        "direct": 1,
+        "reachable": 1,
+        "scoped_reachable": 1,
+        "polarity_checked": 2,
+        "wrong_polarity": 0,
+        "agents_checked": 1,
+        "agent_mismatch": 0,
+        "speakers_checked": 1,
+        "speaker_mismatch": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 3,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "after": {
+        "expected_links": 1,
+        "direct": 1,
+        "reachable": 1,
+        "scoped_reachable": 1,
+        "polarity_checked": 2,
+        "wrong_polarity": 0,
+        "agents_checked": 1,
+        "agent_mismatch": 0,
+        "speakers_checked": 1,
+        "speaker_mismatch": 0,
+        "audited_expected": 1,
+        "audited_hits": 1,
+        "expected_nouns": 1,
+        "noun_predictions": 1,
+        "noun_hits": 1,
+        "unavailable_stages": 0
+      },
+      "routes": [
+        "es",
+        "es"
+      ],
+      "seconds": [
+        7.8765,
+        10.4834
+      ],
+      "noun_predictions": [
+        [
+          "previsiones",
+          "modelo",
+          "ventas"
+        ],
+        [
+          "ventas"
+        ]
+      ],
+      "result": "newly_correct"
+    }
+  ]
+}

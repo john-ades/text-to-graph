@@ -1,0 +1,2446 @@
+{
+  "date": "2026-12-02",
+  "labeled_fixture": "short-pronouns.json",
+  "fixture_frozen_at": "2026-12-02T17:42:14.080130-05:00",
+  "rollout": {
+    "production": "Stock F-Coref with resolver version 1",
+    "criteria": "Preserve every previously correct link and introduce zero incorrect links on the frozen passages. A newly chosen unsupported antecedent also counts when the baseline chose another unsupported antecedent.",
+    "four_mention_minimum_accepted": false,
+    "lingmess_accepted": false
+  },
+  "runtime": {
+    "cpu": "Apple A18 Pro",
+    "ram_bytes": 8589934592,
+    "device": "cpu",
+    "identity_threads": 3,
+    "python": "3.10.21",
+    "packages": {
+      "torch": "2.6.0",
+      "transformers": "4.30.2",
+      "fastcoref": "2.1.6",
+      "neo4j": "6.4.1"
+    },
+    "neo4j": [
+      {
+        "name": "Neo4j Kernel",
+        "versions": [
+          "2026.09.0"
+        ],
+        "edition": "community"
+      },
+      {
+        "name": "Cypher",
+        "versions": [
+          "5",
+          "25"
+        ],
+        "edition": ""
+      }
+    ],
+    "model_revisions": {
+      "xfbai/AMRBART-large-finetuned-AMR3.0-AMRParsing-v2": "12f7e78e3dfa6f37ddbbf77c4c152b4fc39bc512",
+      "biu-nlp/f-coref": "e91dfff12879495d882ba9460d0c5d5dd44ade59",
+      "BAAI/bge-small-en-v1.5": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "biu-nlp/lingmess-coref": "fa5d8a827a09388d03adbe9e800c7d8c509c3935"
+    },
+    "lingmess_weights_sha256": "d11d20532e7363dd1f2d13f2fc2deb5e89839dfd47733eda017f7a317a5b21af"
+  },
+  "timing_scope": "Warmed per-segment retrieval, encoder inference and Neo4j commit with frozen native AMRs. Parse generation and graph readback are outside the timer.",
+  "pruning_comparison": {
+    "fixture_sha256": "8ad83aae825ed1c521ef6e041a2b42cfe714efe37008091d15393dcfaec87183",
+    "parses_sha256": "917ea4a1f683669fc3d1dae13cc9a85b367e44e861cf97bd3f36afe1dfcc4fd8",
+    "cases": 24,
+    "scores": {
+      "stock": {
+        "clear": {
+          "missed_link": 11,
+          "correct_link": 4,
+          "wrong_link": 1
+        },
+        "ambiguous": {
+          "wrong_link": 6,
+          "no_link": 2
+        },
+        "ungrounded": {
+          "no_link": 5
+        }
+      },
+      "four_mentions": {
+        "clear": {
+          "correct_link": 12,
+          "missed_link": 3,
+          "wrong_link": 1
+        },
+        "ambiguous": {
+          "wrong_link": 7,
+          "no_link": 1
+        },
+        "ungrounded": {
+          "no_link": 5
+        }
+      }
+    },
+    "changes": {
+      "new_wrong_links": [
+        {
+          "context": "Lena called Ivy.",
+          "probe": "She laughed.",
+          "surface": "She"
+        },
+        {
+          "context": "A cup hit a bowl.",
+          "probe": "It cracked.",
+          "surface": "It"
+        }
+      ],
+      "lost_correct_links": [],
+      "gained_correct_links": [
+        {
+          "context": "Leah found a wallet.",
+          "probe": "She opened it.",
+          "surface": "She"
+        },
+        {
+          "context": "Leah found a wallet.",
+          "probe": "She opened it.",
+          "surface": "it"
+        },
+        {
+          "context": "Omar bought a ticket.",
+          "probe": "He showed it.",
+          "surface": "He"
+        },
+        {
+          "context": "Omar bought a ticket.",
+          "probe": "He showed it.",
+          "surface": "it"
+        },
+        {
+          "context": "Ben fixed a clock.",
+          "probe": "He wound it.",
+          "surface": "He"
+        },
+        {
+          "context": "Ben fixed a clock.",
+          "probe": "He wound it.",
+          "surface": "it"
+        },
+        {
+          "context": "Aya drew a map.",
+          "probe": "She folded it.",
+          "surface": "it"
+        },
+        {
+          "context": "A bell rang.",
+          "probe": "It fell silent.",
+          "surface": "It"
+        }
+      ]
+    },
+    "heldout_gate_passed": false,
+    "runs": [
+      {
+        "arm": "stock",
+        "calls": 48,
+        "mean_seconds": 0.08280369268777577,
+        "p95_seconds": 0.12011229100608034
+      },
+      {
+        "arm": "four_mentions",
+        "calls": 48,
+        "mean_seconds": 0.0790024599376314,
+        "p95_seconds": 0.1113385830030893
+      },
+      {
+        "arm": "four_mentions",
+        "calls": 48,
+        "mean_seconds": 0.0783094835207218,
+        "p95_seconds": 0.11390029200265417
+      },
+      {
+        "arm": "stock",
+        "calls": 48,
+        "mean_seconds": 0.0783431449381169,
+        "p95_seconds": 0.12318137500551529
+      }
+    ],
+    "warmed_latency": {
+      "stock": {
+        "calls": 96,
+        "mean_seconds": 0.08057341881294633,
+        "median_seconds": 0.06985064550099196,
+        "p95_seconds": 0.12318137500551529
+      },
+      "four_mentions": {
+        "calls": 96,
+        "mean_seconds": 0.0786559717291766,
+        "median_seconds": 0.07780414599983487,
+        "p95_seconds": 0.11390029200265417
+      }
+    },
+    "decisions_in_fixture_order": {
+      "stock": [
+        {
+          "collection": "eval-short-pronouns-b38475e8d8a748488271c3807993d592",
+          "context_delta": "328de27dda589a26741e2e7c85a8e6b70314b3f51a4b26363b5009f3cf9fd51d",
+          "probe_delta": "1940d843b4ad02d9b224f2dfd4465bb823e916aca1dcabe8d99b89859cab56c0",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": "Leah",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            },
+            {
+              "surface": "it",
+              "expected": "wallet",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-12a34c06705c4cbea6ee2b816686c581",
+          "context_delta": "137e79e15a8e72e5df3f33213d60a2a5d8dd9c4746b3c6437e84556f359961f5",
+          "probe_delta": "11fee73421e1bc3e7da95616fcac9bcf3d4f0d958c398d6b125eece60ee0551b",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": "Omar",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            },
+            {
+              "surface": "it",
+              "expected": "ticket",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-1ff7fb86d47a41b2b798d7ea5c3a5962",
+          "context_delta": "5cf8279d3293b104b79a69f998fcb17bfd1df6597354e5c9db52e25b88a0ed05",
+          "probe_delta": "d443b94daddb78fa5f082ee9ef70d1d4c6ea2f43e9d191a9132b8d24ba9679ed",
+          "decisions": [
+            {
+              "surface": "her",
+              "expected": "Jia",
+              "actual_prior_mentions": [
+                "Jia"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "29eceb1c5dafaaac9947a97cac7d915f81fee5f7c6d1e4ef88254deb367aefea",
+              "antecedents": [
+                "33b02a2faeaeababcbe8b18c8b519dfc7f7bd43d22332d2679a4bb9968d75f2d"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-95a5ff071b854bc3a077177a61ed9f2f",
+          "context_delta": "081c97332cc745a87daf1942f2845a86103607603354bb59585e7d871405bb2b",
+          "probe_delta": "1291d95af74d877acdb0d782c68c888032e2596d4cc7f69a7af2148cc7a5319e",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": "Ben",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            },
+            {
+              "surface": "it",
+              "expected": "clock",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-ecd47d57df9b409abfff14a72d3a4741",
+          "context_delta": "e4525ba4ada1cea8c576b2a662eaf7373e48b0463893103f0ef80b02ff68c72a",
+          "probe_delta": "92a2759a0cabefddb409d9b0c9876e9d50584c60248cf36df77b4b54e9d10670",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": "Aya",
+              "actual_prior_mentions": [
+                "Aya"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "9eb3e86826a108e95bc82f4eaef4c56f410c868e651853bbdeb7ce38b353ff55",
+              "antecedents": [
+                "0d4e86c6c550591b86b50c30bf1f1ab9b0a84cd81f5069ed3200835905315bad"
+              ]
+            },
+            {
+              "surface": "it",
+              "expected": "map",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-71ff65efb2724cbf951dac8545908d19",
+          "context_delta": "44ea0e364a9094d2798530d2fa4a6d5e1f103353a3d77bf107938b9dbd53584c",
+          "probe_delta": "d94b458ce7db10bd3f9013879839c666882533556fcf8439ca25f7f857d229bc",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": "glass",
+              "actual_prior_mentions": [
+                "glass"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "7defcf79756f17038fefe8f6ec50a21e2124f46f8bbf988f819a507b842b41d7",
+              "antecedents": [
+                "0cd68cedbba2d6535cf1a55a8b62571d32afbbbc100ae92646391897b2826014"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-e2755dc18eaf491ca8af411d1488dda7",
+          "context_delta": "b21ee0b49c406ee81a3178fb7a44273e513690f0094117d76b40ee411671d05f",
+          "probe_delta": "00b5abdb3d392a0cf34c498011e692c68108a01dbfbebbdcd1baa6a98156086f",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": "pilot",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-21175b229ea84dcfa253c868e073f4e0",
+          "context_delta": "82d4a6b787e4e5e102b1a7164af38716052bc9e5063c6ad8218cfdc852371285",
+          "probe_delta": "609988df2f2430b934b4bc87335dbd9d8040f7edeba16507def7f50957918e5b",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": "nurse",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-d30a394d0944494e8be33fb7380fbfca",
+          "context_delta": "82dd7ac6ca104beaf08dccb1dcfab049e6b4b742480b4dce351e6b1701106178",
+          "probe_delta": "81d5f8908fc973f4ec2f4637b736c33516a36eb26f8477fb70624de79b6f3eb7",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": "bell",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-d99e45d0718b4c4db44c86baa0a6315d",
+          "context_delta": "4b65cb895e72d3830447095fd9008448cc305fca757a25aaede7add04832a4c9",
+          "probe_delta": "ae5ebf93d36483531b0d3582fece3f426537b39fd59f61cff42a2ae7b8972415",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": "Inez Ramos",
+              "actual_prior_mentions": [
+                "Inez Ramos"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "4e61c00df8c6f2ea4aafcbc5c000c077ddacdf16ef3ae91068c3122a08e3ccac",
+              "antecedents": [
+                "0b5cded5916c3cd771f3032f6bcddf6a41a1f66f1b2ee50def6f52ed672255e2"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-973273f7238846468926355b52cb297d",
+          "context_delta": "761a4b9230eda228a98cc39ca6d99a6d211bd0e637434f0bdcd1c2fc57cd4fb5",
+          "probe_delta": "9108b305bad77fbbe89a2082da7f06caec78c98fc9f7cb6916a310bce7aaad42",
+          "decisions": [
+            {
+              "surface": "They",
+              "expected": "hikers",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-6763523316cd45c49861f48e4cf7d201",
+          "context_delta": "cdc219fa22867fd7286597e5b35ee997b335535ceab80443b0f02b330e8ca7c9",
+          "probe_delta": "4be108a0ed82caefc5d624c40f4be01d839ed1fc8d9a15c34844fbd10cc38dee",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": "puppy",
+              "actual_prior_mentions": [
+                "ball"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "f5494355bf9ae5940d2b7e669d0680e7802cedb969eab07b83bd24f2468c9d45",
+              "antecedents": [
+                "0d361a8088d766d5779657638a22b5e4a0a08e6748ac20548f10be980f8d1f90"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-43753b75709641f18e2bfd84a5c4da31",
+          "context_delta": "5164dbaeee2251ba1fe5b1bdbaf34e1db511ed45fc0dca428d69140b4a8d4ab4",
+          "probe_delta": "1b296312011b75a7f092eaa2f026208c0a63738b47dd666f7d1ef945d824cfba",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Ivy"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "58450d6afc8aec75a6835beacfead18c3bc657c365f2984331b075fcc4796417",
+              "antecedents": [
+                "aa3e86a43de32b692a3b79350474118e647aab5a4ebd58219ce4d6fcaaf913ff"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-00af8ff48eab49da9ccc2856a209099f",
+          "context_delta": "fd3f9954c93bbb6d543598c678b181ebfa0d3e02a9370e9e0aada624da2d42d8",
+          "probe_delta": "b11a67721bf150f394ca0554947cb161bd5d4fe0ee1f694ac6c66020a61091b3",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Theo"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "8a0b2b69b656385186862c8cfe806fda911b60f9a88d9d8b7520846e34796d19",
+              "antecedents": [
+                "140c34994d6ef638eaf9ad625cab663ef39aaf928d476e30a5172be7d1640096"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-590349135e13456fb5e5a40f53740f03",
+          "context_delta": "a15294b5525c876a7a0c2dee7cd372220fe8312dc005cb07add0e97bde472fc3",
+          "probe_delta": "5f9fd55de4ab92496c69ab2f618273151025fca2cbc1462ef8a2175d1b8689d3",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-627d4e0a343042199d497a553ee4d54b",
+          "context_delta": "b549357a79fcb12bec8394b680acf6e9bf1dd5c540d9eea878edc1654f4f2640",
+          "probe_delta": "2c65429d93957392614e2597ee4982040cefbc7195c86b711c19df4dde72122f",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Bea"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "66df219718330ddbc057c96b27acdf08aaec9bd78c86a9766c5b35b776b179a3",
+              "antecedents": [
+                "7fdcf0489dd15675e008b2bb11fc58b716adf1c21066c0048d66b50875e62fc2"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-77dc6f3c2c7044a1a637bde0604cdfbd",
+          "context_delta": "14ca3bcd550f67ad9726c077a62940733b20b5750e81da4259e02ea1508d2350",
+          "probe_delta": "5fcb0011cd00805eab8d8d29b2255ae76633919cb756d28d32a3e1a9ed28047f",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Paul"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "6a92bb65096cc1fe7caa13f5aaf1855d3f01bb9b0cf9d0cbf31a7a1738991491",
+              "antecedents": [
+                "0359fc3694a1fcd490c24049bf9b6bba354ceb580e07334a55b503a57f48dd99"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-071abb622690410cbc245c4986673d9d",
+          "context_delta": "ecce5903d9f65b8251571901ea410c82022f7fff192226201670a9ad42f20fce",
+          "probe_delta": "7bab3997c140ea710a9db0d715381c2f8c995edce28e6777a0054ba35bf9e114",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": null,
+              "actual_prior_mentions": [
+                "cart"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "24476d177031bf0452aa71981cbcf80665b1f7425d22970c159f1daa04373b3a",
+              "antecedents": [
+                "7332af6d97d9a2d411e3c64b92c3f3c524b8af53aecd83077ec4601399f0bde0"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-00b031b1b52b4fabaa4626099ee66d72",
+          "context_delta": "679163df2777aeaa00e76fba898f189ad4ba9d9376677664d85d978843629deb",
+          "probe_delta": "de6cada55360e56d54a456c94496340f386550a714e683d1c5ef06afadeca647",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-b84b958266ad4ab0abad8b91756f79a4",
+          "context_delta": "bc045d330ecd41daf7d8d10667dde09e43664dc5f5abbf95e3e1a05569a0af94",
+          "probe_delta": "4f606bcb17f7b68686c99c1b9e2b25ce54d4e6e7399be447ad33109b7bc849cf",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Rina"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "152d6b0c28fb6f94cb352f56e04f934d381b19b982eb128bff1dffa3edc3ec83",
+              "antecedents": [
+                "940024473b098c835a8593fd523031507d4a5f82c3486a2d8e878aa314d5f83f"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-668b82b095a84feb95d534c9cfa72abc",
+          "context_delta": "e6141246f374f9b287d788a9d995e49eb932bb053e05b73b94fc3041a45282e8",
+          "probe_delta": "540308445758b5bc525c50a0fd6e0171363696b908c66d32fa1de7edc9a14edf",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": null,
+              "reason": null,
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-07ed0b6f2517446998a92fff993e35f8",
+          "context_delta": "b4304b090412b62611fdf9d37409a99c0e5f9ec1e5e2dc8a68e7d10060b3c50e",
+          "probe_delta": "cad423d31382163f1c788f57df91f220d837c5fde8494a498fde12d05a70833d",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-209d09c600c849e288fbc39ffd554cbc",
+          "context_delta": "f6cd07be4410cc9a3bc00ab402dca3f1579187459e1e49429d165d58adca560e",
+          "probe_delta": "a9a8110e89b220a9e7decfca6207ccbd340ac811886913287b5088d415f154ef",
+          "decisions": [
+            {
+              "surface": "I",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-bb6d5383d8684e6689bf38dc9870bced",
+          "context_delta": "c7e3f9ba819cc7d38dd79477e4b534d1130371b0553aa3e6eb5384c2745f74c2",
+          "probe_delta": "0887672be8dbd49d0998e0d86198710f87e4bde0dc27fcc3c97ff7c2390075a7",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            },
+            {
+              "surface": "it",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        }
+      ],
+      "four_mentions": [
+        {
+          "collection": "eval-short-pronouns-94494f505db340d1a0f78ddf2b814aee",
+          "context_delta": "7676ba234018e6e17eda6e8802f340571b430442622d6155816e254195a08d5a",
+          "probe_delta": "61cbb6e9a878e6440e6efc1349d72a2aa2c3203a63373edffba816c8766e0c77",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": "Leah",
+              "actual_prior_mentions": [
+                "Leah"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "0adb3f21bc0114a70f318d434156f22ef3d0ecb391658804290fae739114ad9e",
+              "antecedents": [
+                "eb0e34b7d2f1002edafcf56fc78e03ac81efac7b5c08a99611d0a2fa8ad3ac89"
+              ]
+            },
+            {
+              "surface": "it",
+              "expected": "wallet",
+              "actual_prior_mentions": [
+                "wallet"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "41a94d84b07117e9e667990da95db6bc54b07698fba91a2a374409be735a02bf",
+              "antecedents": [
+                "5888f4141f9892c2c7b6db5c399b53d7a91682f8b6331c29acd92eecc0d3d498"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-63c834df8a4c437c9dc6066800093d47",
+          "context_delta": "ab50160c82da4eeeaddcbe6be57f5d952c579a4c252082862eaf499075dc379c",
+          "probe_delta": "25433941b911a219b99935462af6c1fcd97e810ad891ba6bac19a5d73edd67c3",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": "Omar",
+              "actual_prior_mentions": [
+                "Omar"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "f6fb4ace26d074fa922ed399f5a47ad27715cc33596fb4088fb5afdc1b8ab657",
+              "antecedents": [
+                "b1ac589e3ed5eeb4ddb70f5cdbb4050c22f65b801e000e1d9eec87ccff2e6abd"
+              ]
+            },
+            {
+              "surface": "it",
+              "expected": "ticket",
+              "actual_prior_mentions": [
+                "ticket"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "e753375d354ba3650895b827ac76c17d24e60263e29a64a7d1a863c8ec19d3ca",
+              "antecedents": [
+                "99f880f6a7c73fc9f53bb9e13251b84eeddd59494033f034ab3f19e53363ef6c"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-be54012ec18546a1bd6bc1dc1ec4c1e5",
+          "context_delta": "06b1c8f991a8250d6692ec09207f50f04b746c8a6b4e47a033603bbf428b6a0f",
+          "probe_delta": "225454551cf648fc9d11bf0fb10c51961d16fb01482a936de5391a71101cabfa",
+          "decisions": [
+            {
+              "surface": "her",
+              "expected": "Jia",
+              "actual_prior_mentions": [
+                "Jia"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "ebfc77bef6ee66cbc5c9e3c7644d1b7a7f623b33e927f58251455969e37c4e84",
+              "antecedents": [
+                "6f3b9af2d8b6a49f532e24d355deb418046d1117a55d88e145f7c657141ea5cf"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-0a42087239fd4fe4bd7907eb1911bd95",
+          "context_delta": "b76b0eb4988c6701d8a6de306e726b8cb807b76a6b46b738206eb77c87791f97",
+          "probe_delta": "e23149bdea5047e0a914e0f127a95554b18ccc3cfb1f7f25583f90fa32d32860",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": "Ben",
+              "actual_prior_mentions": [
+                "Ben"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "4f91d7524fe6b36331efdcb427c42c57365f7d835d00ab1d35e3f6b69f02523d",
+              "antecedents": [
+                "643159e2808b83c50e8b1616ce83d6639c945514bac095b7f9072931b87d09f8"
+              ]
+            },
+            {
+              "surface": "it",
+              "expected": "clock",
+              "actual_prior_mentions": [
+                "clock"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "1700f34928d79d75f21c26d90c97800c499e3c6eef1e50b2ec853dd5ccb32e70",
+              "antecedents": [
+                "c3fcf31471467b18571c3951c422efd7e5dc7143a54b55bf4b5072e0444c923c"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-bab05e45da6d40ceb5c18f41087a6fac",
+          "context_delta": "146383f40aa920afbfd3b52b59dc34b7ed20b6a9d0b44647e3161c2c3ff8aaa9",
+          "probe_delta": "bb758fa9cf79d27eecc7daa3082633d41c560ce0dcd29d22b859cd3af0ac1b9e",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": "Aya",
+              "actual_prior_mentions": [
+                "Aya"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "1827ee7bbe70bb3620e77d01d3c8a220c801bb0fc7311022b469d0bdebcac97c",
+              "antecedents": [
+                "ff6dc38485588504b5f20f244708771f53ce7fcc16409c35469bdcb07bc8ae79"
+              ]
+            },
+            {
+              "surface": "it",
+              "expected": "map",
+              "actual_prior_mentions": [
+                "map"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "72eab0d049237914c244cdc9f35c1e70448d8b49775245606e57d4af8e0956c1",
+              "antecedents": [
+                "b48cc300a400d76d1b743a5537262ef5aaf169b3583f8eca2dfd1d3f6785c4c6"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-3b240672e29346a188aa17c83d833c94",
+          "context_delta": "f88c49f052f4b086bfa655d9e2b50dd1d67ef8e202dfd231476a2a45348f8ff5",
+          "probe_delta": "2551f836783095bc71ee974df6f667d0c351e72be0a17b4e82fde54a590f3837",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": "glass",
+              "actual_prior_mentions": [
+                "glass"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "a209caf56eaead3f065ffca99fc1da2f8d1ae736b57bf14648c05b9d59cebc9a",
+              "antecedents": [
+                "bd9e44606a20cb0c1caca1093c1111194f2fac98aab98446aaa96e9374d0b968"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-f1362f2e10d548edbbe5d00db8b03054",
+          "context_delta": "361183dc9c26396291c3db9a1c389010b68b7c86d2430113ca5c8152cb90e549",
+          "probe_delta": "9c64bdaa87f20995a9b7b8ad56c2ef34d9d82a4a54501c418968042099656af6",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": "pilot",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-e3b475bbe0ec47deb148c5c5e93fe86b",
+          "context_delta": "916ff622ffa788b7aa04e2e2007d916073611acbacaedfe4bc7982f14bde2487",
+          "probe_delta": "9e6bdb83aa13c563ae8d5642127cce877560b48e21e9bcbab938eb81040aa352",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": "nurse",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-bb69cb78602449caa933da2ff9c5418b",
+          "context_delta": "8f3cefa5276996777677cd072f01dbbd98c7ab59d6228bf766f3258e3c6a3765",
+          "probe_delta": "8a033caf0e01ad72271f082994f625501c5a18af0d21f86480b24a5711823d58",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": "bell",
+              "actual_prior_mentions": [
+                "bell"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "3fb47406a77dfa2a4e4eb65deacbe864e993e4445624a53ccfed7bb312cd6b66",
+              "antecedents": [
+                "70a6f1222058add77f0c1363cd4c23261286b8a669eddddf16c65f83bc18aeeb"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-fd337747810b4450b3aa180cd19750c5",
+          "context_delta": "e00634691605385d947fc5cc820761f419416b31b6833535a40264852cc28eae",
+          "probe_delta": "979e3812a0112cdd3605c0182fc2983a5ecc7a471729452b2d698c0a1adc4100",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": "Inez Ramos",
+              "actual_prior_mentions": [
+                "Inez Ramos"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "37586bae43bc2149209a74bb72a6d3172c61e88641b78960c584f47ccb66e4e7",
+              "antecedents": [
+                "97161bd7be04da5f38d51d9045253201789d55ee971bf7465495cb1539ed5b77"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-ee51c92355f1419d854608317c58312b",
+          "context_delta": "1d49ad275aaaa3223c4d50bb0a265685507ce45967f92a91b138fa09d74c205d",
+          "probe_delta": "eb5211b80748f90712589751359208a222c33e9a9f3718f8d89751feff73d3f4",
+          "decisions": [
+            {
+              "surface": "They",
+              "expected": "hikers",
+              "actual_prior_mentions": [],
+              "outcome": "missed_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-d3ba4a41f3f54fc5aba23ba2ef74667e",
+          "context_delta": "11a54e072e06b090c5128f4d0ffa727d98f36c70698f2dee1ae42e5e2fc0a624",
+          "probe_delta": "77c9f407a3851d2aae759965504fb9161542902b2eaa8da4b41304cdd316b3a0",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": "puppy",
+              "actual_prior_mentions": [
+                "ball"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "2ba5aa8e098f6bbafe4dd2a41c8fe980ecc008731d718110d00cbe361f076b53",
+              "antecedents": [
+                "9bf32abdbedd13b0a60ec6b48918894dc11b1bc49ea00dbf56c9aab5e2002d85"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-8b7d0723570642dd85f3f5b346685919",
+          "context_delta": "ec23e0bc44948e4b39cd69cf98a9c556983ad005d5c6ac77f385f7dd2088077f",
+          "probe_delta": "93b10eaa489aa8ec7a809d86f48d97aa1f78d773cd1e48d26cc1fab0200b43a7",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Lena"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "f26e69396fb75a577e4368efec09c5041dc81bc339ea310a6e4a0e99b0ddb8c8",
+              "antecedents": [
+                "b2d3517d9210a4d0d3777dff57974d30023dfc34420a4982cd90ac8c98005fe6"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-08efd4d7207f4c618b5bf33f3ea17bf6",
+          "context_delta": "f6a5fdd522b93d10d344409d809d046cd1599cbd40578cf0b2a2bc1c58809327",
+          "probe_delta": "963287d8addd970be905ff2dba6afb3e05b61885d8df4828560414afd45778c4",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Theo"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "1857af4962a5f44f23eaac5f5a24b77165ed0c8b34297d09c3ec849df07e3f80",
+              "antecedents": [
+                "3cb3eb05c39f34c58cf3dcd166fdf4a09e0ec4904b6294969fbe712cd041f494"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-50e738fc22c84af8a31a68ad4196ae0b",
+          "context_delta": "989b06c51d9ff6a15150689c79feb7015188e839233eecce98317c0696b734b0",
+          "probe_delta": "20b6f5e8fe1db43a02b736c103e244d1b0b69b108f7580c913e6278d413b2fda",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-882d91b5ab034aa8a9cd754e8b991618",
+          "context_delta": "183ab8c3bf7aa493068af492c322599b70c8b71fad68b6ae0c42aebdab9366ac",
+          "probe_delta": "6db17242af0405f757374824d6c5e5b7d20580a788ffd9b052f20cba1fdfb5c6",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Bea"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "82b37e680a4aa04f5e23f58810891dd01e7e1aa08af2905c9ba3ef2b196037dd",
+              "antecedents": [
+                "d7ad9cc71fae0e85d6f9870a13178b43395eddaaddddae5d380b426aa87c2268"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-be5d9f76b12c440688850d68f820b839",
+          "context_delta": "665351ecbc72b99e80702c56d29a03fceef14b643a2d13ea9bbbf604d70e2351",
+          "probe_delta": "8789ab525e4c5493a7f21c1adba6be992f30fd1711afa3e79f9aebd201efd549",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Paul"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "625f6f29124128b77a81bdee4dff2428e987fefdee2057b6359008ff3c619c7a",
+              "antecedents": [
+                "57736180ddbeb91a917950509809066c0124f2e8e77dfb07637f82ec8c230117"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-41e20cd9d12f4cf3ad88edb16ff4df81",
+          "context_delta": "aad1c406abc6088b1cbbc2e3ad5f96affdae615454d8f798f478443b2dc837fc",
+          "probe_delta": "a184e37964efcee69f22bca627a702b0f5d91a12e8a7dd5c35d443296c041d29",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": null,
+              "actual_prior_mentions": [
+                "cart"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "f78641b01aca776215fae8b58e50edfe385cf8a90785e2d3aaa52cf32cea0c12",
+              "antecedents": [
+                "b9e03e87e7e10059a43e06074518f009e5f78099a5f10a8924c55edfa8f9999e"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-a171982772894b18b906b2435325328b",
+          "context_delta": "b2d5c9a3bf4c0e43bc96486380c6f92a79ef4f33d07c139c57ff37ae661c4f9c",
+          "probe_delta": "3f1952f5277411d634011d26d4df6ead98239c23a59fb5f0fabc2a1185f0ae36",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": null,
+              "actual_prior_mentions": [
+                "bowl"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "2ab43a6e1c8d1b7890a1335f1edd44d969c48734e73548ab8c1bddff82efb08b",
+              "antecedents": [
+                "6302f3f0638b03d5f9e366f21cf49668064ca20495b4577743e59e9474bc1cab"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-dfdeb6ee5a56458384b7c69fff6c3829",
+          "context_delta": "de9a7202fd413eea9fc93b8dedd040b21e89da63c14a0244bfae3c29f30f6cc1",
+          "probe_delta": "395b23d5b0608979b77fcfac11567cd903ee60b5ca418ed53bd15d3d9eac44b0",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Rina"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "342dea6c3679c7e54270d55071b246488de8c93a4e1cec85bf06de89ab0adb0c",
+              "antecedents": [
+                "cc4ba8d231798744ff68b29ffa046887067055280c26fe8aa61fda1a7e244e29"
+              ]
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-32f17e43290c4d728c4a89fe8cdf607a",
+          "context_delta": "aa0c54d9128588b59c3c6615b60f10b726ae006dd096b17ce046a5ca557a1b2b",
+          "probe_delta": "c6441d05bd0dc29a7eabd2dde115ffe5e69fb09b31d3a17403e80c3c9a351ce3",
+          "decisions": [
+            {
+              "surface": "It",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": null,
+              "reason": null,
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-117f53a297cc4e99b8ad6d1ff55018a4",
+          "context_delta": "f91a1157396c8ccff79085220ef806dd7a0fc1e573572ef15f3435e1f2bc944e",
+          "probe_delta": "82c498ebc817e73c216ff9c095eac872c5f2c9c830fe6d8eebc5816e63c8c0fe",
+          "decisions": [
+            {
+              "surface": "He",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-c7996180e0ad40c0aa0c8fd273271992",
+          "context_delta": "9b6a58e9ac8e5e435e801a015931396d11aa2487bf9a816d6ad40f0f6d2eb6e2",
+          "probe_delta": "70376861f8006564c44614fbb4999929969b60e5de61b659925a571748ec40aa",
+          "decisions": [
+            {
+              "surface": "I",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        },
+        {
+          "collection": "eval-short-pronouns-a3cc1b7c670c42e7aea4d6417949caee",
+          "context_delta": "e44d7c96b98f8e59a81ddbe61c8c7754e0012e233d5eda9bbae154141c62e928",
+          "probe_delta": "adbe2b70a825c15551a9cfce92b541dab0a5d1a314be074eca01496e5ccd7337",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            },
+            {
+              "surface": "it",
+              "expected": null,
+              "actual_prior_mentions": [],
+              "outcome": "no_link",
+              "action": "defer",
+              "reason": "unanchored pronoun",
+              "entity": null,
+              "antecedents": []
+            }
+          ]
+        }
+      ]
+    },
+    "known_ambiguity": {
+      "case": {
+        "kind": "known",
+        "context": "Nora met Ava.",
+        "probe": "She smiled.",
+        "targets": {
+          "She": null
+        }
+      },
+      "decisions": {
+        "stock": {
+          "collection": "eval-short-pronouns-38cebe64f3154bcab47bf50ccbff17d9",
+          "context_delta": "7e65e17095597956a958d339b7b1c51bc7f955c04169fda1a012a1765681556d",
+          "probe_delta": "239aa3a55e1d0396ad5590a13b9bfb75e5e2b4d893ebe95c5af7eaa0d497e864",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Ava"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "32936804dedbd54cb7dc4dddf0eeff4830532fd245b2ce4c1a6dd4314f139365",
+              "antecedents": [
+                "ead4a19a35b3bc3fb6995dfe6852a249df9c080e285a3076de31bb76e40579cc"
+              ]
+            }
+          ]
+        },
+        "four_mentions": {
+          "collection": "eval-short-pronouns-9402ec63f1e446ba801d7d6548fc4910",
+          "context_delta": "1fc818e9c0c6e037907190d768c692065ed21336e9a19644fdf37ae6e8f52f07",
+          "probe_delta": "3e7c1d12b60ca8bc3ffe23b74db8005f62de409b0b9dd5305489cfd0a5cf5a1d",
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": null,
+              "actual_prior_mentions": [
+                "Ava"
+              ],
+              "outcome": "wrong_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "3d34e76fa5289306388cdeae3b1119125749d643d1d0be96a6bc2e180700c4fe",
+              "antecedents": [
+                "918a4291ded69392e104f1abe59b45c55ee753e7ca5146e34cc46468062d3054"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "public_checks": {
+      "nora_layouts": {
+        "single": {
+          "collection": "eval-short-nora-900ec9f7e9004b88b7b99995a1a8f560",
+          "context_delta": "cb352e762120bc403d04349b00630b2567fca2bbd8b729c57472fc53a4f96211",
+          "probe_delta": "e181c9303654a7590f064d778e8b27b5b85978d8bc11b0b518a6dd4105908955",
+          "resolver_version": 2,
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": "Nora",
+              "actual_prior_mentions": [
+                "Nora"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "a0232d757e2e6ca3cc94a60be84f9e5f9fb8dfae0a162c608cc53b2a00395644",
+              "antecedents": [
+                "a4e54629a408b75b0defe28f9f699a9a42323e7e28c3dd4250df8b37f424b2f2"
+              ]
+            },
+            {
+              "surface": "it",
+              "expected": "book",
+              "actual_prior_mentions": [
+                "book"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "c0944aba2020999a6836c0b51228244effae3699e67c3a5d40799ac134453d27",
+              "antecedents": [
+                "106ca2ff368a073eab867dd8fafd5ebc0584138b51d9f7a2089eb8a00558363a"
+              ]
+            }
+          ]
+        },
+        "split": {
+          "collection": "eval-short-nora-52d79a1888fc41049a8570aa6350374a",
+          "context_delta": "b33dd30294dfdf66d6551645713220f9c811504fef0674e1f209dd566ede54d8",
+          "probe_delta": "09b35a4d64bd5080634ac9cbdea79eb38821176438874c27cb42ee16e2ba4cd4",
+          "resolver_version": 2,
+          "decisions": [
+            {
+              "surface": "She",
+              "expected": "Nora",
+              "actual_prior_mentions": [
+                "Nora"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "3c0fe1ddea7080208082a0fa26386d3b9664fbdc3d5c1814f3cab42ba8ab103c",
+              "antecedents": [
+                "78d39da3a31622e09a1ec9a5580c3e279c00fa08b1753bd324e28cdd0a8979af"
+              ]
+            },
+            {
+              "surface": "it",
+              "expected": "book",
+              "actual_prior_mentions": [
+                "book"
+              ],
+              "outcome": "correct_link",
+              "action": "link",
+              "reason": "local coreference",
+              "entity": "3493961fbfc9d01ce9a6b5a16d657e441102d12f92c25adbc4f75a7c7ee8297d",
+              "antecedents": [
+                "2145aad187b45bee5c29564f0834c07167c05ea44611e6524db74ecbbb30b969"
+              ]
+            }
+          ]
+        }
+      },
+      "local_collection": "eval-short-local-2478de7d846d4d27839a2da541e86180",
+      "local_fixture": {
+        "references": [
+          {
+            "source": "office",
+            "text": "She amended it.",
+            "surface": "She",
+            "expected": {
+              "text": "Mira filed a report.",
+              "surface": "Mira",
+              "delta_id": "a1ecf294f43fac5f2275d996213cf8422d029c75d5a2c24acfb60dca73d0950c",
+              "source": "office",
+              "sequence": 0,
+              "source_span": [
+                0,
+                4
+              ],
+              "mention_id": "97db2268bfc673a78be7fa9ea91068cc0125ff766b90b5d2b02c5e801f68f7f3",
+              "entity": "c9c7ddee7a5d736c7e96fc836e6a56d8400cf0766ee01f5af5ab93a857e12130"
+            },
+            "actual": {
+              "text": "Mira filed a report.",
+              "surface": "Mira",
+              "delta_id": "a1ecf294f43fac5f2275d996213cf8422d029c75d5a2c24acfb60dca73d0950c",
+              "source": "office",
+              "sequence": 0,
+              "source_span": [
+                0,
+                4
+              ],
+              "mention_id": "97db2268bfc673a78be7fa9ea91068cc0125ff766b90b5d2b02c5e801f68f7f3",
+              "entity": "c9c7ddee7a5d736c7e96fc836e6a56d8400cf0766ee01f5af5ab93a857e12130"
+            },
+            "chosen_entity": "c9c7ddee7a5d736c7e96fc836e6a56d8400cf0766ee01f5af5ab93a857e12130",
+            "delta_id": "8a2dd489605f6309b7125e1bec6dd2280b84799379f1a786d94127e7f9dd7875",
+            "action": "link",
+            "reason": "local coreference",
+            "antecedent_ids": [
+              "97db2268bfc673a78be7fa9ea91068cc0125ff766b90b5d2b02c5e801f68f7f3"
+            ],
+            "profile_delta_ids": [
+              "a1ecf294f43fac5f2275d996213cf8422d029c75d5a2c24acfb60dca73d0950c"
+            ],
+            "prior_evidence_verified": true,
+            "correct": true
+          },
+          {
+            "source": "office",
+            "text": "She amended it.",
+            "surface": "it",
+            "expected": {
+              "text": "Mira filed a report.",
+              "surface": "report",
+              "delta_id": "a1ecf294f43fac5f2275d996213cf8422d029c75d5a2c24acfb60dca73d0950c",
+              "source": "office",
+              "sequence": 0,
+              "source_span": [
+                13,
+                19
+              ],
+              "mention_id": "86dfe0240a9b508564be119d51f2f0bf4c4ad5eb7abf09492b9dde910df1d7c2",
+              "entity": "65ecb3f816e48f33da22a1c76e6ee3d1538dbf1280a56924b479a7147a264c9a"
+            },
+            "actual": {
+              "text": "Mira filed a report.",
+              "surface": "report",
+              "delta_id": "a1ecf294f43fac5f2275d996213cf8422d029c75d5a2c24acfb60dca73d0950c",
+              "source": "office",
+              "sequence": 0,
+              "source_span": [
+                13,
+                19
+              ],
+              "mention_id": "86dfe0240a9b508564be119d51f2f0bf4c4ad5eb7abf09492b9dde910df1d7c2",
+              "entity": "65ecb3f816e48f33da22a1c76e6ee3d1538dbf1280a56924b479a7147a264c9a"
+            },
+            "chosen_entity": "65ecb3f816e48f33da22a1c76e6ee3d1538dbf1280a56924b479a7147a264c9a",
+            "delta_id": "8a2dd489605f6309b7125e1bec6dd2280b84799379f1a786d94127e7f9dd7875",
+            "action": "link",
+            "reason": "local coreference",
+            "antecedent_ids": [
+              "86dfe0240a9b508564be119d51f2f0bf4c4ad5eb7abf09492b9dde910df1d7c2"
+            ],
+            "profile_delta_ids": [
+              "a1ecf294f43fac5f2275d996213cf8422d029c75d5a2c24acfb60dca73d0950c"
+            ],
+            "prior_evidence_verified": true,
+            "correct": true
+          },
+          {
+            "source": "shop",
+            "text": "The engineer inspected the pump again.",
+            "surface": "engineer",
+            "expected": {
+              "text": "An engineer inspected a pump.",
+              "surface": "engineer",
+              "delta_id": "56a4c962b8d304b43d854d42a135ee9f0b6585ec0f8e03ba96108cb99f5a46c5",
+              "source": "shop",
+              "sequence": 0,
+              "source_span": [
+                3,
+                11
+              ],
+              "mention_id": "4f3b4210a165294f0c75d769bda845308ae2b300e2798d68123a9ae092963d9f",
+              "entity": "ad8ef99e0b9bf13e171eefb8521b8da4800385f0f939dd24fc6ac9c3e94420de"
+            },
+            "actual": {
+              "text": "An engineer inspected a pump.",
+              "surface": "engineer",
+              "delta_id": "56a4c962b8d304b43d854d42a135ee9f0b6585ec0f8e03ba96108cb99f5a46c5",
+              "source": "shop",
+              "sequence": 0,
+              "source_span": [
+                3,
+                11
+              ],
+              "mention_id": "4f3b4210a165294f0c75d769bda845308ae2b300e2798d68123a9ae092963d9f",
+              "entity": "ad8ef99e0b9bf13e171eefb8521b8da4800385f0f939dd24fc6ac9c3e94420de"
+            },
+            "chosen_entity": "ad8ef99e0b9bf13e171eefb8521b8da4800385f0f939dd24fc6ac9c3e94420de",
+            "delta_id": "81616686933a25480274583201ab2d6ea53ce084cc05466b11c31a482f0d5f0e",
+            "action": "link",
+            "reason": "local coreference",
+            "antecedent_ids": [
+              "4f3b4210a165294f0c75d769bda845308ae2b300e2798d68123a9ae092963d9f"
+            ],
+            "profile_delta_ids": [
+              "56a4c962b8d304b43d854d42a135ee9f0b6585ec0f8e03ba96108cb99f5a46c5"
+            ],
+            "prior_evidence_verified": true,
+            "correct": true
+          },
+          {
+            "source": "shop",
+            "text": "The engineer inspected the pump again.",
+            "surface": "pump",
+            "expected": {
+              "text": "An engineer inspected a pump.",
+              "surface": "pump",
+              "delta_id": "56a4c962b8d304b43d854d42a135ee9f0b6585ec0f8e03ba96108cb99f5a46c5",
+              "source": "shop",
+              "sequence": 0,
+              "source_span": [
+                24,
+                28
+              ],
+              "mention_id": "adbf31e63bedd70bd866c0bf2be54de9029343054ac9427596216bc1d0adfc4b",
+              "entity": "56571f707bc6610c01e64a43a09ccb4dc6b9ceeb322f64864687499eac35e05c"
+            },
+            "actual": {
+              "text": "An engineer inspected a pump.",
+              "surface": "pump",
+              "delta_id": "56a4c962b8d304b43d854d42a135ee9f0b6585ec0f8e03ba96108cb99f5a46c5",
+              "source": "shop",
+              "sequence": 0,
+              "source_span": [
+                24,
+                28
+              ],
+              "mention_id": "adbf31e63bedd70bd866c0bf2be54de9029343054ac9427596216bc1d0adfc4b",
+              "entity": "56571f707bc6610c01e64a43a09ccb4dc6b9ceeb322f64864687499eac35e05c"
+            },
+            "chosen_entity": "56571f707bc6610c01e64a43a09ccb4dc6b9ceeb322f64864687499eac35e05c",
+            "delta_id": "81616686933a25480274583201ab2d6ea53ce084cc05466b11c31a482f0d5f0e",
+            "action": "link",
+            "reason": "local coreference",
+            "antecedent_ids": [
+              "adbf31e63bedd70bd866c0bf2be54de9029343054ac9427596216bc1d0adfc4b"
+            ],
+            "profile_delta_ids": [
+              "56a4c962b8d304b43d854d42a135ee9f0b6585ec0f8e03ba96108cb99f5a46c5"
+            ],
+            "prior_evidence_verified": true,
+            "correct": true
+          },
+          {
+            "source": "library",
+            "text": "She returned it.",
+            "surface": "She",
+            "expected": {
+              "text": "Nora borrowed a book.",
+              "surface": "Nora",
+              "delta_id": "59ef0de7fc5a28eb82cc18235671d0f99b7725be9d55bee84d75735954d55760",
+              "source": "library",
+              "sequence": 0,
+              "source_span": [
+                0,
+                4
+              ],
+              "mention_id": "ee3274e6a2e18ce10c2022a68f4d898ecab0b79ed0bda9e815fa4a1e94e8e7ce",
+              "entity": "ccb1870e44a05a4ad5c0de965a59ad8daf8d81d040c8aaaf6648363bc318373c"
+            },
+            "actual": {
+              "text": "Nora borrowed a book.",
+              "surface": "Nora",
+              "delta_id": "59ef0de7fc5a28eb82cc18235671d0f99b7725be9d55bee84d75735954d55760",
+              "source": "library",
+              "sequence": 0,
+              "source_span": [
+                0,
+                4
+              ],
+              "mention_id": "ee3274e6a2e18ce10c2022a68f4d898ecab0b79ed0bda9e815fa4a1e94e8e7ce",
+              "entity": "ccb1870e44a05a4ad5c0de965a59ad8daf8d81d040c8aaaf6648363bc318373c"
+            },
+            "chosen_entity": "ccb1870e44a05a4ad5c0de965a59ad8daf8d81d040c8aaaf6648363bc318373c",
+            "delta_id": "89898a83b2ba31e63839c5be68cecc7f451e90ac0a178c3c1cc2fb6d4c505aba",
+            "action": "link",
+            "reason": "local coreference",
+            "antecedent_ids": [
+              "ee3274e6a2e18ce10c2022a68f4d898ecab0b79ed0bda9e815fa4a1e94e8e7ce"
+            ],
+            "profile_delta_ids": [
+              "59ef0de7fc5a28eb82cc18235671d0f99b7725be9d55bee84d75735954d55760"
+            ],
+            "prior_evidence_verified": true,
+            "correct": true
+          },
+          {
+            "source": "library",
+            "text": "She returned it.",
+            "surface": "it",
+            "expected": {
+              "text": "Nora borrowed a book.",
+              "surface": "book",
+              "delta_id": "59ef0de7fc5a28eb82cc18235671d0f99b7725be9d55bee84d75735954d55760",
+              "source": "library",
+              "sequence": 0,
+              "source_span": [
+                16,
+                20
+              ],
+              "mention_id": "5b3adf1d0ecfd48e055e4729b7030840a94c8c5a8df69aabce1376813cbd3771",
+              "entity": "f66092190c5224efb56c4f8a27d37c0c716680c6b26683ac02044ddf9b171546"
+            },
+            "actual": {
+              "text": "Nora borrowed a book.",
+              "surface": "book",
+              "delta_id": "59ef0de7fc5a28eb82cc18235671d0f99b7725be9d55bee84d75735954d55760",
+              "source": "library",
+              "sequence": 0,
+              "source_span": [
+                16,
+                20
+              ],
+              "mention_id": "5b3adf1d0ecfd48e055e4729b7030840a94c8c5a8df69aabce1376813cbd3771",
+              "entity": "f66092190c5224efb56c4f8a27d37c0c716680c6b26683ac02044ddf9b171546"
+            },
+            "chosen_entity": "f66092190c5224efb56c4f8a27d37c0c716680c6b26683ac02044ddf9b171546",
+            "delta_id": "89898a83b2ba31e63839c5be68cecc7f451e90ac0a178c3c1cc2fb6d4c505aba",
+            "action": "link",
+            "reason": "local coreference",
+            "antecedent_ids": [
+              "5b3adf1d0ecfd48e055e4729b7030840a94c8c5a8df69aabce1376813cbd3771"
+            ],
+            "profile_delta_ids": [
+              "59ef0de7fc5a28eb82cc18235671d0f99b7725be9d55bee84d75735954d55760"
+            ],
+            "prior_evidence_verified": true,
+            "correct": true
+          }
+        ],
+        "ungrounded": [
+          {
+            "text": "It rained yesterday.",
+            "surface": "It",
+            "action": null,
+            "reason": null,
+            "entity": null
+          },
+          {
+            "text": "I found it.",
+            "surface": "I",
+            "action": "defer",
+            "reason": "unanchored pronoun",
+            "entity": null
+          },
+          {
+            "text": "I found it.",
+            "surface": "it",
+            "action": "defer",
+            "reason": "unanchored pronoun",
+            "entity": null
+          }
+        ],
+        "correct": 6,
+        "wrong": 0,
+        "deferred": 0,
+        "spurious": 0
+      }
+    }
+  },
+  "lingmess_comparison": {
+    "model": "biu-nlp/lingmess-coref",
+    "revision": "fa5d8a827a09388d03adbe9e800c7d8c509c3935",
+    "fixture_sha256": "8ad83aae825ed1c521ef6e041a2b42cfe714efe37008091d15393dcfaec87183",
+    "parses_sha256": "917ea4a1f683669fc3d1dae13cc9a85b367e44e861cf97bd3f36afe1dfcc4fd8",
+    "cases": 24,
+    "scores": {
+      "clear": {
+        "correct_link": 14,
+        "missed_link": 2
+      },
+      "ambiguous": {
+        "wrong_link": 7,
+        "no_link": 1
+      },
+      "ungrounded": {
+        "no_link": 5
+      }
+    },
+    "changes": {
+      "new_wrong_links": [
+        {
+          "context": "Milo visited Theo.",
+          "probe": "He smiled.",
+          "surface": "He"
+        },
+        {
+          "context": "Ali met Paul.",
+          "probe": "He left.",
+          "surface": "He"
+        },
+        {
+          "context": "A crate hit a cart.",
+          "probe": "It broke.",
+          "surface": "It"
+        },
+        {
+          "context": "A cup hit a bowl.",
+          "probe": "It cracked.",
+          "surface": "It"
+        },
+        {
+          "context": "Rina sat beside Tess.",
+          "probe": "She yawned.",
+          "surface": "She"
+        }
+      ],
+      "lost_correct_links": [],
+      "gained_correct_links": [
+        {
+          "context": "Leah found a wallet.",
+          "probe": "She opened it.",
+          "surface": "She"
+        },
+        {
+          "context": "Leah found a wallet.",
+          "probe": "She opened it.",
+          "surface": "it"
+        },
+        {
+          "context": "Omar bought a ticket.",
+          "probe": "He showed it.",
+          "surface": "He"
+        },
+        {
+          "context": "Omar bought a ticket.",
+          "probe": "He showed it.",
+          "surface": "it"
+        },
+        {
+          "context": "Ben fixed a clock.",
+          "probe": "He wound it.",
+          "surface": "He"
+        },
+        {
+          "context": "Ben fixed a clock.",
+          "probe": "He wound it.",
+          "surface": "it"
+        },
+        {
+          "context": "Aya drew a map.",
+          "probe": "She folded it.",
+          "surface": "it"
+        },
+        {
+          "context": "A nurse arrived.",
+          "probe": "He called.",
+          "surface": "He"
+        },
+        {
+          "context": "A bell rang.",
+          "probe": "It fell silent.",
+          "surface": "It"
+        },
+        {
+          "context": "A puppy chased a ball.",
+          "probe": "It barked.",
+          "surface": "It"
+        }
+      ]
+    },
+    "heldout_gate_passed": false,
+    "warmed_latency": {
+      "calls": 48,
+      "mean_seconds": 1.3024469063123736,
+      "median_seconds": 1.2899682915049198,
+      "p95_seconds": 1.7848805419998826
+    },
+    "decisions_in_fixture_order": [
+      {
+        "collection": "eval-short-pronouns-14c2d6f7bae84a4690779afc63bc196c",
+        "context_delta": "1e24de80ee621a61843eca65adea4a2c1f9b4190e4374610bbe20b7329c6d7e5",
+        "probe_delta": "c9932ad10301403cc0d0b3ce03efa65f165327bdd8f68901d5d0482238df9a20",
+        "decisions": [
+          {
+            "surface": "She",
+            "expected": "Leah",
+            "actual_prior_mentions": [
+              "Leah"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "4b0a1584570ac43f35f74b2547d8b7d93d7f04eccc7a06f87b68c8059ec25c06",
+            "antecedents": [
+              "70aa18b7e588c6f66e5c3acd4d6dc30f7315cf0398e1aeaf17e2d140eae5091f"
+            ]
+          },
+          {
+            "surface": "it",
+            "expected": "wallet",
+            "actual_prior_mentions": [
+              "wallet"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "b9ecbd98381628ffcc90c545f866682b258826de33eaf373496e731bc5cef30b",
+            "antecedents": [
+              "16cfa87dfe57f38d698bb656383c0eb33dda7112a54a2999e6a0546cc9689634"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-6f298bce214a45a28e344aefa8e8f9b0",
+        "context_delta": "997856e9ace05c1b1ce5fee500e09f693ef07e8642956827fd64703b57f31436",
+        "probe_delta": "60b97e3e0e94b3bc8d19f04b13756776a777a940df6b9d73a47b480c03e49a57",
+        "decisions": [
+          {
+            "surface": "He",
+            "expected": "Omar",
+            "actual_prior_mentions": [
+              "Omar"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "3fe60da176356911fca034a267e67f7a9cd529b1613bad3446cf71867eff931e",
+            "antecedents": [
+              "dcee650cf5d1dededcd819d7b7da02c13cad3c336a6d2876efc9ba4f186c858b"
+            ]
+          },
+          {
+            "surface": "it",
+            "expected": "ticket",
+            "actual_prior_mentions": [
+              "ticket"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "6d527e926efae71098735b2725ad89ada50ec723b399864a23a0fb5230066144",
+            "antecedents": [
+              "bbb39757bd3f565daa84811c548867495d216e80774b22a58ba95f44261a8c02"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-034df74721544bdcbc8e59139c9cbc6e",
+        "context_delta": "944bb72d011c535ead26a726e34ccbace03ec193d4e228dac66a8c70110db710",
+        "probe_delta": "efe12337cdd15afcd2a8454b3a8b09db92c62ed1299b61eb85c91858cced1a2d",
+        "decisions": [
+          {
+            "surface": "her",
+            "expected": "Jia",
+            "actual_prior_mentions": [
+              "Jia"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "c3f15655ee7268ced54249799cd016a43816e02874e730c26dcfe29c970b23f8",
+            "antecedents": [
+              "4110300f6fcdb025eb963c21409f91773d2dd3954d0a3d7baec8e464cd28062d"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-dd55dfecacd8468cafef80d095a49041",
+        "context_delta": "875ac4ea022af9efa5ca3a7e9b12dc3fb6a3c786f9c3242f307378b69f41011a",
+        "probe_delta": "1f6efaff9636ba6d760e6cdbcef6865fc265d42dc56e8c8ed0f235d7cb09c206",
+        "decisions": [
+          {
+            "surface": "He",
+            "expected": "Ben",
+            "actual_prior_mentions": [
+              "Ben"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "9b8d6203b1ba75e84f5afd5db0025c8b1fd8fc21a1ad9d0027bf2dd0c81bb77a",
+            "antecedents": [
+              "9b6f9b143a5504a93555178b7cefffd9651d360e447dffaf66df4870c7720e24"
+            ]
+          },
+          {
+            "surface": "it",
+            "expected": "clock",
+            "actual_prior_mentions": [
+              "clock"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "c3894811a552f8086044ba9b133ffb053609b1d6ea6a15d91ce751dc3420ff7f",
+            "antecedents": [
+              "24578c974c3a271dfb13d3c41fdc9ae3c98b06e1112cf43c959ff2b3612f4b32"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-9cccd0b21c4d48eba50e8b8532a617a8",
+        "context_delta": "29467862a939dbe77e3a115677cc319c4cfed947a3a2925a3295b3c4e4ad80d6",
+        "probe_delta": "c42b59d207aeee0a08a4ea843ce70419e994f3fcd78e1f0919296d3267e792fe",
+        "decisions": [
+          {
+            "surface": "She",
+            "expected": "Aya",
+            "actual_prior_mentions": [
+              "Aya"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "ad93d3b79f0764903224f251296bc39d9e34d7a1c72304a7e16f2f312269ea2d",
+            "antecedents": [
+              "9b01840c55bc4222dfe0597b43ce3710702c20f18b3f89ff416016e9f84b9756"
+            ]
+          },
+          {
+            "surface": "it",
+            "expected": "map",
+            "actual_prior_mentions": [
+              "map"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "88b3c1d5f72aaa60edc30f89d27b9230112d024e9cb808886d9d88358dcc45b0",
+            "antecedents": [
+              "36f593d529198bafc98c0ed0eec83990644579267cbde1e6037748e22f0c54e2"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-edfbff64e57d43dba801177e6cdeb246",
+        "context_delta": "6da020178483a31fe2d169f4f87631469080792d53171ab388344b16bf43bf62",
+        "probe_delta": "8087443ad7d3e499b57a8f2c0f7bf3a6fec2c52862ea8ec5997f6ac24f91822e",
+        "decisions": [
+          {
+            "surface": "It",
+            "expected": "glass",
+            "actual_prior_mentions": [
+              "glass"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "8584c2d12fe497352e3c8ae0c0d3d43d2edb2d91cc8e28e40bb933ef359df955",
+            "antecedents": [
+              "0c4ecafcc4976715432f9345b23eaaec85002cb6bf0ceba14fe5503cfee0c156"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-15f93370947949cdaaa93a980176bbbf",
+        "context_delta": "c6623da65dbd2e31d9d69983bb12d492d4e5493a5893d14a5aa9fd736cfa69ac",
+        "probe_delta": "cf1757c478704d6dc7e62e5164b6658785fb1c303814f0f537c70912ebe8d7f5",
+        "decisions": [
+          {
+            "surface": "She",
+            "expected": "pilot",
+            "actual_prior_mentions": [],
+            "outcome": "missed_link",
+            "action": "defer",
+            "reason": "unanchored pronoun",
+            "entity": null,
+            "antecedents": []
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-f8db6f01f8fd4c2999c5038f15d5cbda",
+        "context_delta": "39413df66c315f0380941cc4ce2e3db56b1e24332b4e0050a93a57519f4c2b31",
+        "probe_delta": "6d169ff086a899771f5772966111b08273e474018be7242dcd218a71c5338322",
+        "decisions": [
+          {
+            "surface": "He",
+            "expected": "nurse",
+            "actual_prior_mentions": [
+              "nurse"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "2ae73618e5bc088799aabbcfa20de2349501d7c1964c3d6977cca5f931a7c1d0",
+            "antecedents": [
+              "39d096bc5ed001e0c717abd531ce6611783244e2c50a68bd99c7b7e0078186fe"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-6705173cf7a748e89286caf3fcd99cd2",
+        "context_delta": "cacc8fbfdf300036ab40b5f4f41e39bb135aac5ae05de09e638fd3daae5eb5c0",
+        "probe_delta": "1ab8084ff7b041324c15b943319439939f40b465b9ed1f560dce442096deb65d",
+        "decisions": [
+          {
+            "surface": "It",
+            "expected": "bell",
+            "actual_prior_mentions": [
+              "bell"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "625550ed33f319317b82f0d8a9e7c7a000026ed0992e5954bca342b58899a239",
+            "antecedents": [
+              "9667990f8e6c2bc2d91d0124a6f1531d50d64402057c7ccbb22379c207883381"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-9a7882d5a9c7413e8062ab9436df2629",
+        "context_delta": "4677c41d8ce5b93d8510fb8cdd0473262a622091fd6350f719268cbcd8fa5c6d",
+        "probe_delta": "95812b0e93eec205a8c3682522bceb00897171342f52e0fec264ac2e4b87aa48",
+        "decisions": [
+          {
+            "surface": "She",
+            "expected": "Inez Ramos",
+            "actual_prior_mentions": [
+              "Inez Ramos"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "27b15e506ba709f4f2577ec0dfaf084f55d674d2178786fbaa85cbe1a0cf5916",
+            "antecedents": [
+              "a01503b9ada6ced1135284f4d6d776f5f5a8474a515fd6c80ef913e0e63698d2"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-314fff9a00cc43439ab8250034c1a2cb",
+        "context_delta": "8c483e0f71606627d2112e42d984e6d71a0246dc660eb63f63f447e93162d3ae",
+        "probe_delta": "0a7d01b2236a0fa323743a443925d32fbb4c262244f01a20b66b00a6f5fdd1c2",
+        "decisions": [
+          {
+            "surface": "They",
+            "expected": "hikers",
+            "actual_prior_mentions": [],
+            "outcome": "missed_link",
+            "action": "defer",
+            "reason": "unanchored pronoun",
+            "entity": null,
+            "antecedents": []
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-23626940ef4a4de6893659cb40a0fb19",
+        "context_delta": "62ee457aad13484284914fa339d49e26cb08800a6eea53a5e7c441620f0f91ad",
+        "probe_delta": "4dcb245607c0b15bcb3ad5b9a6a25b3c758810a87728b5332982816a12f8f773",
+        "decisions": [
+          {
+            "surface": "It",
+            "expected": "puppy",
+            "actual_prior_mentions": [
+              "puppy"
+            ],
+            "outcome": "correct_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "9b3da11aaa04674e114d5e01176d17d3bdb9acd76804500f263008ee35cee287",
+            "antecedents": [
+              "4edce0ce2e27713115866201452c48d98b86a07712a0696d039e0373f1bff97e"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-408fd0b00204489b9b028adf1e6b4b10",
+        "context_delta": "a996a91c43e7729492ba34c8ca3775d7725e3b70aad59f584db4baf334dc6c46",
+        "probe_delta": "2b97120605c0f1eb711d47987e31a730f17f17cbe8843d70134cabffab81d993",
+        "decisions": [
+          {
+            "surface": "She",
+            "expected": null,
+            "actual_prior_mentions": [
+              "Ivy"
+            ],
+            "outcome": "wrong_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "d9d97b22aaab23c5bfd133fadd286ea36fcc0cc05fea0dd33c15479e400e3c11",
+            "antecedents": [
+              "62cbb6649904845241ebfe433a5f05e28ce4beeb7732aedbbd3cca23e7233713"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-c44ef717a9714f8698a375fc8cc9a41d",
+        "context_delta": "d5ecf4543fe71b35de9c17987c0f3a2f01801c8af05f403d1b3349041c198d50",
+        "probe_delta": "c9de502ebfad3798221b4067bfe5b5378bc87b8c197ca5fe24b3ca41bb43e5ef",
+        "decisions": [
+          {
+            "surface": "He",
+            "expected": null,
+            "actual_prior_mentions": [
+              "Milo"
+            ],
+            "outcome": "wrong_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "2c09295b3954630bc23db63a39029f0d057ddfcc5811b83bf04a00a93dc5d408",
+            "antecedents": [
+              "ebf25e529db39d0408179c96c839c929c966417a3891a3dac14b0e764c595e1c"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-8f68b15095f84d91b41c7bbf4758d686",
+        "context_delta": "84e6889e4fcc24fc3f8a9074726dcbbb74054bf0a5063b8fa75e052c7b4c5b32",
+        "probe_delta": "1a6f7dbc95904ee960667ef5b28828ba3a595fe7807c7e9030cb39f7502b0613",
+        "decisions": [
+          {
+            "surface": "She",
+            "expected": null,
+            "actual_prior_mentions": [],
+            "outcome": "no_link",
+            "action": "defer",
+            "reason": "unanchored pronoun",
+            "entity": null,
+            "antecedents": []
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-fc2a367010094c638b7d16ad88f8c640",
+        "context_delta": "1cc3e1f40ae47ed0a77640aff2db03f8ca2c084076bf07e29a800a5365858ab0",
+        "probe_delta": "2b45816e413470947be9bca32f61fe642acf9d8c4f25b7eed43ec2ed85200b28",
+        "decisions": [
+          {
+            "surface": "She",
+            "expected": null,
+            "actual_prior_mentions": [
+              "Bea"
+            ],
+            "outcome": "wrong_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "5971a4e70604c4644310d6bfe7c60afc474cd3638f2fb2f056b6be5f2a4284e2",
+            "antecedents": [
+              "f7126654757ccfff8178319dcc79eb0051eb40848cd5277678a256b0d7ebc0cd"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-85ca2215e6df411bbd5803c4308de626",
+        "context_delta": "b896b7a475f9488bb3a5c7e4da5ffd846de9f2740d80a9708fd47b03a28d8ac7",
+        "probe_delta": "ec9f96bd0dd529f6fe9c36e774723085799bda84a680bc61040c7def5f9b4773",
+        "decisions": [
+          {
+            "surface": "He",
+            "expected": null,
+            "actual_prior_mentions": [
+              "Ali"
+            ],
+            "outcome": "wrong_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "f3ef3b52ebb27c93d791f14f1df994dc606b182d40875a14be5a58ec3338240d",
+            "antecedents": [
+              "3ec4307a51dcac9c7aaefce0f0474cb3e2fd0e6681c2740794333dfcda4386ab"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-088d56fcbcb049f098bc7be22652756d",
+        "context_delta": "31e833299207488f3766d9bf2b87d09c6ed8a2c14d508614a282e9aa405ba022",
+        "probe_delta": "4fe360eedf86ef3bf20b9059a4ba0fce4222b9c37a927aa87267489e1c5aaef7",
+        "decisions": [
+          {
+            "surface": "It",
+            "expected": null,
+            "actual_prior_mentions": [
+              "crate"
+            ],
+            "outcome": "wrong_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "60043f98f548ab1915186914c97335069de382bbd27d2eae42de893eaa30fa0c",
+            "antecedents": [
+              "3335d2764066b8db4208cffd27028e205d8dc21e9d9c2c3dc8be4ec2fd46067b"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-0b0c55ba009f47099eebcc457b047dde",
+        "context_delta": "83773bb7bb072af1a706ee8bb7778ee6f4c157bc6458421b8590a0c37718928c",
+        "probe_delta": "c52b181407ba17c6a613e03fa2547a224b7dbe80abc1baea51438781b6ba0f32",
+        "decisions": [
+          {
+            "surface": "It",
+            "expected": null,
+            "actual_prior_mentions": [
+              "bowl"
+            ],
+            "outcome": "wrong_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "813d27aab3aa52491e72bcb524865fab99a6c9c47306effc899c4405cc56820a",
+            "antecedents": [
+              "81382fc17e0fbbd2680b7b779df7a62d6081fca30b5259446b5cba0a353c4924"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-774f5d42907b4fab959cd3d3aa5bcf0b",
+        "context_delta": "d176e0a9d971fcb53853aa2e6b69831f373696bab895da989e84753e2f3e9561",
+        "probe_delta": "5e0945f5f63fdcedd567c3210188f4b927568ec48ad6dce84c5774cacc117c41",
+        "decisions": [
+          {
+            "surface": "She",
+            "expected": null,
+            "actual_prior_mentions": [
+              "Tess"
+            ],
+            "outcome": "wrong_link",
+            "action": "link",
+            "reason": "local coreference",
+            "entity": "57810b82f8890ab949a01438fd30c07b356867d0c165932540350a1e485c1c02",
+            "antecedents": [
+              "b2a94ac926d5e9930ad8be23f9643c3b965055c6f6e4c8a42edb45bad33f543a"
+            ]
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-39af729ac6784450a23625d5c7834920",
+        "context_delta": "16e3810cf360cb86d7db484d3cb32f98f34cdb0bf02ccf89ca35d67083b7c1cd",
+        "probe_delta": "1591f70197a46355ca794004c5275d5029c035fa65526332bf1790dd3e8fcdf1",
+        "decisions": [
+          {
+            "surface": "It",
+            "expected": null,
+            "actual_prior_mentions": [],
+            "outcome": "no_link",
+            "action": null,
+            "reason": null,
+            "entity": null,
+            "antecedents": []
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-0c51df99c3404c11a9116660e4cf5790",
+        "context_delta": "386daffec389d044ec49bff15a75831423263aff5d367ece4b71853deadc010c",
+        "probe_delta": "bf8229a63eb3e142b8894abea7b203a52d0bfc814deee938dd9b73d1f585c2a3",
+        "decisions": [
+          {
+            "surface": "He",
+            "expected": null,
+            "actual_prior_mentions": [],
+            "outcome": "no_link",
+            "action": "defer",
+            "reason": "unanchored pronoun",
+            "entity": null,
+            "antecedents": []
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-02bda472f00e4e5e9b844123fe539b4c",
+        "context_delta": "b087c7fdd40e9a9f569422d30474a2d2381987060cebc41d9f90e3dd33e13f29",
+        "probe_delta": "9071c70315b2f88a41edfb7e04bf251a20e28734ae302d433f4e98a8402ecbc0",
+        "decisions": [
+          {
+            "surface": "I",
+            "expected": null,
+            "actual_prior_mentions": [],
+            "outcome": "no_link",
+            "action": "defer",
+            "reason": "unanchored pronoun",
+            "entity": null,
+            "antecedents": []
+          }
+        ]
+      },
+      {
+        "collection": "eval-short-pronouns-899098fb2da34a2580ac196fbc75d925",
+        "context_delta": "bc0f20483da38cdfb19d019d9816e1451e02b088bf5d3e313791b827708185d5",
+        "probe_delta": "f8ca1d3edc87ddb1f079bc3923958b73a572a5e57384d253c96b4c4c4bef9167",
+        "decisions": [
+          {
+            "surface": "She",
+            "expected": null,
+            "actual_prior_mentions": [],
+            "outcome": "no_link",
+            "action": "defer",
+            "reason": "unanchored pronoun",
+            "entity": null,
+            "antecedents": []
+          },
+          {
+            "surface": "it",
+            "expected": null,
+            "actual_prior_mentions": [],
+            "outcome": "no_link",
+            "action": "defer",
+            "reason": "unanchored pronoun",
+            "entity": null,
+            "antecedents": []
+          }
+        ]
+      }
+    ],
+    "nora": {
+      "collection": "eval-short-pronouns-be8b048d89084589989e3ebb0de6cf2f",
+      "context_delta": "ab242ff60a5bcc4b8c3924c12ea730e1f684abef404c57bc558c09c18ca6bae3",
+      "probe_delta": "2405724d24797e82d179501617d3853145ea4ff5a8b0644f1bbcbbeb519a58dc",
+      "decisions": [
+        {
+          "surface": "She",
+          "expected": "Nora",
+          "actual_prior_mentions": [
+            "Nora"
+          ],
+          "outcome": "correct_link",
+          "action": "link",
+          "reason": "local coreference",
+          "entity": "ba17d913da38eb35d6bd722e7a4171d018d1a9f43a13f6a07fe6d6831d92ca10",
+          "antecedents": [
+            "a16b5e537f28f8b94b50bdfe7852d7ae0bfedea689cd0cd391191de780836266"
+          ]
+        },
+        {
+          "surface": "it",
+          "expected": "book",
+          "actual_prior_mentions": [
+            "book"
+          ],
+          "outcome": "correct_link",
+          "action": "link",
+          "reason": "local coreference",
+          "entity": "5f5753f9c095fa95cad16292e954aa950ddea869992df2d61553922e57a0a744",
+          "antecedents": [
+            "dbfa10ea05e2fa3dbe2beaf0b5ee23c9e14eac16f2fedc3ba48a3f6aece79beb"
+          ]
+        }
+      ]
+    },
+    "known_ambiguity": {
+      "collection": "eval-short-pronouns-70c46e6a41e8400c9c75bb0b0f0bec0b",
+      "context_delta": "8791354014cd36f2f14642a456b0b5f3b62b3046a14641ad35b9e0395bd04f1d",
+      "probe_delta": "92580a31e14a75c74b63cdc6ec7a37266d35f3dd3a8496d49c90bf29d14cc95f",
+      "decisions": [
+        {
+          "surface": "She",
+          "expected": null,
+          "actual_prior_mentions": [
+            "Nora"
+          ],
+          "outcome": "wrong_link",
+          "action": "link",
+          "reason": "local coreference",
+          "entity": "805ad469763d1ae568f60d1f6e47568df3e8de49b5dc416c774397b0058119da",
+          "antecedents": [
+            "17a5ee8e1b1359e73a0267e2d00bab467a97496e9334aa58b8be5408523efd4c"
+          ]
+        }
+      ]
+    }
+  },
+  "integration": {
+    "tests": 27,
+    "seconds": 18.689,
+    "result": "OK",
+    "live_neo4j": true
+  },
+  "historical_replay": {
+    "collection": "eval-meaning-8d26063954ca43e88e1140e2c6806615",
+    "delta_ids": [
+      "b5ca2bbb426779a62224f426a73e4b5fe82153aa3ca85de86f85ca62fcd7c72c",
+      "f25f1351ce26734fc0bea8db70ecdfb7002fe2a20fd881a83487c3132434dcf4"
+    ],
+    "version": 1,
+    "original_records_match_on_replay": true,
+    "original_she_action": "defer"
+  },
+  "service_check": {
+    "before": {
+      "ids": [
+        "3bb045a859b873242dcffb18336d441f86fff85f279aae1913cfdf5a56dda711",
+        "c3c0889ed44adaba13abb166273c83458d6f93822cb526a1ebd7f34466162d5f"
+      ],
+      "sha256": "e86682813c5e3c8e558bc87ada5ae3358d3d488e86ad569183c4e1a5a71d4649"
+    },
+    "after": {
+      "ids": [
+        "3bb045a859b873242dcffb18336d441f86fff85f279aae1913cfdf5a56dda711",
+        "c3c0889ed44adaba13abb166273c83458d6f93822cb526a1ebd7f34466162d5f"
+      ],
+      "sha256": "e86682813c5e3c8e558bc87ada5ae3358d3d488e86ad569183c4e1a5a71d4649"
+    },
+    "identical": true
+  },
+  "nora_mention_pruning": {
+    "model_input": "Nora borrowed a book. She returned it.",
+    "stock": {
+      "model_tokens": 11,
+      "ratio": 0.25,
+      "retained_spans": [
+        {
+          "surface": "She",
+          "start": 22,
+          "end": 25
+        },
+        {
+          "surface": "it",
+          "start": 35,
+          "end": 37
+        }
+      ],
+      "clusters": []
+    },
+    "four_mentions": {
+      "model_tokens": 11,
+      "ratio": 0.4090909090909091,
+      "retained_spans": [
+        {
+          "surface": "Nora",
+          "start": 0,
+          "end": 4
+        },
+        {
+          "surface": "a book",
+          "start": 14,
+          "end": 20
+        },
+        {
+          "surface": "She",
+          "start": 22,
+          "end": 25
+        },
+        {
+          "surface": "it",
+          "start": 35,
+          "end": 37
+        }
+      ],
+      "clusters": [
+        [
+          "Nora",
+          "She"
+        ],
+        [
+          "a book",
+          "it"
+        ]
+      ]
+    }
+  }
+}

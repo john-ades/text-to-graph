@@ -1,0 +1,146 @@
+[
+  {
+    "lang": "en",
+    "text": "The evacuation of the school took two hours.",
+    "gold": [
+      [
+        [
+          4,
+          14
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "fr",
+    "text": "L’évacuation de l’école a duré deux heures.",
+    "gold": [
+      [
+        [
+          2,
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "text": "La evacuación de la escuela duró dos horas.",
+    "gold": [
+      [
+        [
+          3,
+          13
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "de",
+    "text": "Die Evakuierung der Schule dauerte zwei Stunden.",
+    "gold": [
+      [
+        [
+          4,
+          15
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "da",
+    "text": "Evakueringen af skolen varede to timer.",
+    "gold": [
+      [
+        [
+          0,
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "text": "L’evacuazione della scuola è durata due ore.",
+    "gold": [
+      [
+        [
+          2,
+          13
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "pt",
+    "text": "A evacuação da escola durou duas horas.",
+    "gold": [
+      [
+        [
+          2,
+          11
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "ru",
+    "text": "Эвакуация школы длилась два часа.",
+    "gold": [
+      [
+        [
+          0,
+          9
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "ar",
+    "text": "استغرق إخلاء المدرسة ساعتين.",
+    "gold": [
+      [
+        [
+          7,
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "id",
+    "text": "Evakuasi sekolah berlangsung selama dua jam.",
+    "gold": [
+      [
+        [
+          0,
+          8
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "ms",
+    "text": "Pemindahan penduduk mengambil masa dua jam.",
+    "gold": [
+      [
+        [
+          0,
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "text": "The printed review described a review that lasted two hours.",
+    "gold": [
+      [
+        [
+          31,
+          37
+        ]
+      ]
+    ]
+  }
+]

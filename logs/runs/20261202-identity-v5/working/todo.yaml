@@ -1,0 +1,3 @@
+todo_done: [implementation, paired trials, source-disjoint validation, blind review, regression suite, HTTP probe, local service cleanup]
+todo_active: []
+release_blocked: [correct-yield loss, independent certification cohort unavailable]

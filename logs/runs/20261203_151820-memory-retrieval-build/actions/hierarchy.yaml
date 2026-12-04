@@ -1,0 +1,11 @@
+status: completed
+started_at: 2026-12-03T15:31:45-05:00
+action: Cross-passage episode hierarchy with pinned real encoders
+command: OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 NEO4J_URI=bolt://127.0.0.1:18787 .venv/bin/python logs/runs/20261203_151820-memory-retrieval-build/actions/probe-hierarchy.py
+cwd: /Users/john/Developer/text-to-graph
+expected_duration_seconds: 360
+poll_interval_seconds: 30
+log_path: /tmp/ttg-abit-hierarchy-probe.log
+success_signal: reports/hierarchy.json, verified old replay and physical ordered leaf coverage
+failure_signal: nonzero exit, assertion failure or missing hierarchy receipt
+resume_step: inspect probe output, private evaluation collection and hierarchy receipt

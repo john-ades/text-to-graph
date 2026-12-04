@@ -1,0 +1,9 @@
+command: zsh logs/runs/20261202-identity-v5/actions/paired.sh
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: 5-15 minutes
+poll_seconds: 30
+logs: build/identity-v5/{dev,locked,regression}.log
+success: all 130 paired sources and extended regression complete
+failure: traceback or process exits nonzero
+resume: inspect last complete source and restart affected split on new isolated collections
+status: completed

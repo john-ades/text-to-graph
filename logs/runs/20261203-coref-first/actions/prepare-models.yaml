@@ -1,0 +1,9 @@
+cwd: /Users/john/Developer/text-to-graph
+command: .venv/bin/python logs/runs/20261203-coref-first/actions/fetch.py
+expected_duration: 1–8 minutes
+poll_interval_seconds: 30
+log: build/coref-first/fetch.log
+success_signal: checkpoint hash and HF revision recorded in model-files.json
+failure_signal: exception or download stops growing with no progress
+resume: inspect log and cached checkpoint, retry the verified revision
+status: completed

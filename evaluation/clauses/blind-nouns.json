@@ -1,0 +1,178 @@
+[
+  {
+    "lang": "en",
+    "article": "128016",
+    "text": "The airline , which is the third largest in China , signed the agreement in Paris on June 15 .",
+    "gold": [
+      [
+        [
+          63,
+          72
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "article": "31965",
+    "text": "General Motors Corporation ( GM ) has posted its first annual loss since 1992 .",
+    "gold": [
+      [
+        [
+          38,
+          44
+        ]
+      ],
+      [
+        [
+          62,
+          66
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "article": "68899",
+    "text": "DaimlerChrysler has sold 80.1 % of its stake in Chrysler , retaining the other 19.9 % , for joint ventures and other agreements and partnerships .",
+    "gold": [
+      [
+        [
+          92,
+          97
+        ],
+        [
+          98,
+          106
+        ]
+      ],
+      [
+        [
+          117,
+          127
+        ]
+      ],
+      [
+        [
+          132,
+          144
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "128016",
+    "text": "El 15 de junio , la compañía aérea , la tercera más grande de China , firmó un acuerdo en París .",
+    "gold": [
+      [
+        [
+          79,
+          86
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "31965",
+    "text": "Logotipo de General Motors General Motors Corporation ( GM ) ha publicado pérdidas anuales por primera vez desde 1992 .",
+    "gold": [
+      [
+        [
+          64,
+          73
+        ]
+      ],
+      [
+        [
+          74,
+          82
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "68899",
+    "text": "DaimlerChrysler ha vendido el 80,1 % de su participación en Chrysler , y se ha quedado con el restante 19,9 % , para empresas conjuntas y otros acuerdos y asociaciones .",
+    "gold": [
+      [
+        [
+          117,
+          125
+        ]
+      ],
+      [
+        [
+          144,
+          152
+        ]
+      ],
+      [
+        [
+          155,
+          167
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "128016",
+    "text": "La compagnia aerea , terza per dimensioni in Cina , ha firmato l' accordo a Parigi il 15 giugno .",
+    "gold": [
+      [
+        [
+          66,
+          73
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "107785",
+    "text": "Steve Jobs , il CEO di Apple , ha annunciato lo sviluppo a una conferenza di sviluppatori , dove ha promosso l' iPhone commentando : \" Appena un anno dopo il lancio di iPhone , stiamo presentando il nuovo iPhone 3G che è due volte più veloce alla metà del prezzo \" .",
+    "gold": [
+      [
+        [
+          158,
+          164
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "31965",
+    "text": "General Motors Corporation ( GM ) ha presentato la sua prima perdita annuale dal 1992 .",
+    "gold": [
+      [
+        [
+          61,
+          68
+        ]
+      ],
+      [
+        [
+          37,
+          47
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "68899",
+    "text": "DaimlerChrysler Corporation ha annunciato l' intenzione di cedere il Gruppo Chrysler a Cerberus Capital Management , società di private equity con sede a New York , per 7,4 miliardi di dollari .",
+    "gold": [
+      [
+        [
+          45,
+          55
+        ]
+      ]
+    ]
+  }
+]

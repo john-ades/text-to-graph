@@ -1,202 +1,219 @@
 # Text to Graph
 
-Text to Graph turns a UTF-8 document into a JSON graph of entities, events, and relationships. Each edge links back to the words that support it. For example, a sentence about a sale can answer “Who bought Beacon?” and show where the buyer was named.
+Text to Graph takes English prose, sends each intact sentence through AMRBART, and returns the model’s native concepts, relationships and values. The CLI, HTTP API and Python library use the same extractor. Inference runs locally on an Apple Silicon Mac. [AMRBART checkpoint](https://huggingface.co/xfbai/AMRBART-large-finetuned-AMR3.0-AMRParsing-v2) · [Authors’ decoder](https://github.com/goodbai-nlp/AMRBART/tree/37e5742411e74d4269c33e8f2c5f5a8a0ed51241)
 
-## Install once
+## Run locally
 
-**Model setup downloads about 17.5 GiB into `.cache/text-to-graph/` at the root of your clone.** Git ignores this directory. Allow additional space for the Python environment, its spaCy packages, and temporary downloads.
-
-1. Install `uv` using the instructions for your operating system. [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/)
-2. From the cloned project directory, let `uv` create the Python 3.12 environment and install the locked dependencies.
-
-   ```sh
-   uv sync
-   ```
-
-3. Run the model installer. If you already have models in `~/.cache/text-to-graph`, stop the server and move that folder to the project's `.cache/text-to-graph/` before this step. If you previously set `TEXT_TO_GRAPH_MODEL_DIR`, unset it to select the project default.
-
-   ```sh
-   uv run text-to-graph-setup
-   ```
-
-   Setup verifies each file against the inventory and finishes with `Ready. 89 language routes staged.` If interrupted, run the same command again to resume.
-
-## Extract your first graph
-
-Open two terminals in the project directory.
-
-**Terminal 1 — start the local server** and leave it running. It listens on `127.0.0.1:8000` and loads the language models into memory on the first request.
+Install uv, then run the following from the project root. Setup verifies the six checkpoint files and downloads about 1.53 GiB on a fresh installation. Subsequent extraction works offline. [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/)
 
 ```sh
-uv run text-to-graph-server
-```
-
-The server automatically selects Metal on supported Apple Silicon. To pin a device or warm models before the first request, see [Inference devices](#inference-devices).
-
-**Terminal 2 — submit a sentence.** The CLI prints the graph as JSON.
-
-```sh
-uv run text-to-graph "On Monday, Harbor Robotics sold Beacon to Northstar Labs."
-```
-
-Find the edge with `"predicate": "BOUGHT"`. Match its `source` and `target` IDs to `nodes` to read **Northstar Labs → BOUGHT → Beacon**. Its `source_event` identifies the `SALE`. Follow its `evidence` IDs to find “sold”, “Northstar Labs”, and “Beacon” in the original sentence.
-
-### Process a file, call the API, or use Python
-
-**File.** In a shell such as Bash or Zsh, redirect your UTF-8 document into the CLI and save the JSON output to a file.
-
-```sh
+uv sync --locked
+uv run text-to-graph-setup
+uv run text-to-graph "You never get tired of watching them."
+uv run text-to-graph --penman "We only discuss aspects of the contact situation."
 uv run text-to-graph < document.txt > graph.json
 ```
 
-**HTTP.** Send the same document directly to the running server. The request also accepts an optional `language` code.
+On a checkout with the previous specialist trial, `uv run text-to-graph-setup --from-dir build/specialists/amr-model` installs the same verified checkpoint offline. The default cache is `.cache/text-to-graph/amrbart`. Set `TEXT_TO_GRAPH_MODEL_DIR` before setup and extraction to choose a different cache root.
 
-```sh
-curl http://127.0.0.1:8000/v1/graph \
-  -H 'Content-Type: application/json' \
-  -d '{"text":"On Monday, Harbor Robotics sold Beacon to Northstar Labs."}'
-```
+## Read the result
 
-**Python.** Start the project interpreter with `uv run python`. The library runs inference in the current process with its own model cache, so you can use it independently of the server.
+The JSON document contains ordered `segments`. Each segment has source offsets, a decoder status, and a graph with a root, concept nodes, labeled edges and literal attributes. Within a document, `s1.z0` identifies a node in the first segment and `s2.z0` identifies a different node in the second. A repeated target ID inside one graph represents the same participant. AMR argument labels take their meaning from the predicate they belong to.
+
+For “You never get tired of watching them,” the root is `tire-03`. Its `:ARG1` points to `watch-01`, and both predicates have an `:ARG0` pointing to the same `you` node. The root carries `:polarity -` and a `:time` edge to `ever`. The object of watching is `they`. PENMAN renders these same relationships as a readable graph.
+
+The `source` field stores the exact UTF-8 document once, compressed with zlib and encoded in base64. Segment offsets count Unicode code points, starting at zero and excluding the end. They identify the entire input to that parse. Attribute values preserve PENMAN spelling, including quotation marks for strings. `penman.constant.evaluate(attribute.value)` decodes a literal for use in Python.
 
 ```python
 from text_to_graph import extract_graph
 
-graph = extract_graph("Blue Hour was written by Nia Voss.")
-print(graph.edges)
+doc = extract_graph("You never get tired of watching them.")
+sentence = doc.segments[0]
+print(doc.source.text()[sentence.start:sentence.end])
+print(sentence.graph.edges)
+print(doc.to_penman())
 ```
 
-## Batch HTTP API
+A document marked `complete` has an ordinary decoder result for every segment. Check `partial` documents for a repaired graph or for a segment with a missing graph and an explanation. The input and output limits are each 1,024 model tokens, including model delimiters. Overlong sentences retain their full evidence span. An empty or whitespace-only document has status `empty`.
 
-`POST /v1/graph/batch` accepts **1–32 documents** and returns their graphs in one response. Supply a `text` string for each document. Set `language` when you know the detector code, or omit it to detect the language from that document. You can mix languages in one batch.
+## Serve repeated requests
+
+The standalone CLI loads the model for each invocation. The Python library and local API reuse it within a process. Start the API once to submit successive documents.
 
 ```sh
-curl -sS http://127.0.0.1:8000/v1/graph/batch \
+uv run text-to-graph-server --preload
+```
+
+In another terminal, either use `uv run text-to-graph --port 8000 --penman "The glaze cracked when the kiln cooled."` or call HTTP directly.
+
+```sh
+curl -sS http://127.0.0.1:8000/v2/graph \
   -H 'Content-Type: application/json' \
-  -d '{
-    "documents": [
-      {"text": "Blue Hour was written by Nia Voss.", "language": "en"},
-      {"text": "El museo prestó un telescopio a Lucía."}
-    ]
-  }'
+  -d '{"text":"The glaze cracked when the kiln cooled."}'
 ```
 
-Read `results` in input order. Each entry has a zero-based `index`. On success, `results[i].graph` has the same fields as the response from `POST /v1/graph`. Evidence offsets refer to that input's `text`. If a model stage was unavailable, the entry still contains a graph with `graph.profile.status` set to `"partial"`.
+`POST /v2/graph` treats `text` as English prose. It accepts the optional declarations `language: "en"` and `format: "prose"`. Use `?output=penman` for a graph-only reading. `POST /v2/graph/batch` accepts `{"documents":[{"text":"..."}, ...]}` with 1–32 items. Each result carries its input index and either a document graph or an error. `GET /health` reports the checkpoint revision, installation status and selected device.
 
-Check each entry even when the request returns **HTTP 200**. An invalid document or an extraction failure produces an `error` for that index, and the other documents keep their results. For example, sending an unknown language code on the second document produces the following entry in `results`.
+CPU is the default on Apple Silicon and the device used for the scored parser comparison. Set `TEXT_TO_GRAPH_DEVICE=mps` before starting the CLI or Python process to use the Apple GPU, or start the server with `--device mps`.
 
-```json
-{"index": 1, "error": {"code": "invalid_document", "message": "Unknown detector language code"}}
-```
+## Build a persistent graph
 
-A per-document processing failure uses the code `extraction_failed`. If `documents` is missing, is not an array, or falls outside the 1–32 limit, the server returns **HTTP 422** for the whole request. For larger inputs, send groups of up to 32 documents. The service groups passages by language, predicts up to four short sentences together, and processes long sentences in overlapping windows.
-
-## Read the graph
-
-| Field | What to look for |
-| --- | --- |
-| `nodes` | Entities, values, and events with document-local IDs. A recognized concept or event has a `canonical_id`, such as `SALE`. |
-| `edges` | Directed relationships between nodes. Event roles identify participants such as the buyer. Derived relationships such as `BOUGHT` point to their source event. |
-| `evidence` | Quoted source text with character offsets. In Python, `text[start:end]` reproduces the quote. |
-| `unresolved` | Ambiguous references, unfamiliar predicates, and suggestions awaiting confirmation. |
-| `profile` | Detected language, parser routes, model versions, and completion status. Inspect the routes when the status is `partial`. |
-| `revision` | SHA-256 digest of the original UTF-8 input. |
-
-Check `scope` when interpreting an event or a derived edge. For example, “offered to sell” can produce a sale with prospective modality. Scope also records negation, attribution, and conditions.
-
-## Project map
-
-| Part | Responsibility |
-| --- | --- |
-| [Project configuration](pyproject.toml) · [Python version](.python-version) · [Dependency lock](uv.lock) | Define the package and its three commands, select Python 3.12, and pin the dependency versions that `uv` installs. |
-| [CLI and Python entry points](src/text_to_graph/__init__.py) · [HTTP server](src/text_to_graph/server.py) | Expose `extract_graph` to Python and let the CLI submit documents to a persistent local server. |
-| [Installer](src/text_to_graph/setup.py) · [Catalog loader](src/text_to_graph/catalog.py) · [Model inventory](src/text_to_graph/catalog.json) | Map languages to parsers and locate, download, and verify the files used during inference. |
-| [Extraction pipeline](src/text_to_graph/pipeline.py) · [Model loading](src/text_to_graph/models.py) · [Language cache](src/text_to_graph/cache.py) | Detect the language and route passages to a parser. GLiNER proposes entities and relationships, FastCoref resolves English references, and the cache reuses models across requests. |
-| [Parser adapters](src/text_to_graph/native.py) | Adapt language-specific parsers to common token and sentence records. The package includes readers for [Amharic](src/text_to_graph/amharic.py), [Egyptian Arabic](src/text_to_graph/egyptian.py), and [Malay](src/text_to_graph/malay.py), plus small [Amharic feature tables](src/text_to_graph/amharic_features.json.gz) and [Stanza resource metadata](src/text_to_graph/stanza_resources.json). |
-| [Semantics](src/text_to_graph/semantics.py) · [Vocabulary](src/text_to_graph/vocabulary.py) · [Graph records](src/text_to_graph/graph.py) | Assign event roles and scope, map them to shared predicates, and assemble nodes and edges with source evidence. |
-| [Tests](tests/) · [Evaluation scripts and samples](evaluation/) | Check extraction and service behavior, compare predictions with hand-labeled readings, and exercise each parser on native text. |
-| [Design proposal](docs/proj-proposal.md) | Explains the design rationale and the intended readings of the seven [example paragraphs](evaluation/example_paragraphs.txt). |
-
-## Language coverage and server options
-
-The detector recognizes **176 language codes** and **89** have a local parser. Relation coverage depends on the language and construction. Tests cover lending and borrowing in Arabic, Danish, English, French, German, Indonesian, Italian, Malay, Portuguese, Russian, and Spanish. English cases also cover sales, authorship, and reported events.
-
-| Task | Command |
-| --- | --- |
-| List parsers and tested constructions by language | `uv run text-to-graph-setup --list` |
-| Set the input language explicitly | `uv run text-to-graph --language id "Ani meminjamkan buku kepada Budi."` |
-| Inspect server health and loaded languages | `curl http://127.0.0.1:8000/health` |
-| Preload languages on the running server | `uv run text-to-graph --preload ar id` |
-| Start with English preloaded and room for eight languages | `uv run text-to-graph-server --preload en --max-loaded-languages 8` |
-
-The server keeps up to four languages in memory by default and evicts the least recently used idle language when the cache fills. English and its coreference model share a slot, as do both Chinese script variants. Set the default with `TEXT_TO_GRAPH_MAX_LOADED_LANGUAGES` or override it with the server flag. To use a different port, pass the same `--port` value to the server and CLI. HTTP clients can preload languages by posting `{"languages":["ar","id"]}` to `/v1/languages/preload`.
-
-## Inference devices
-
-The server and Python library select one backend per process. The default, `auto`, tries Apple Metal first, then CUDA, then CPU. Metal requires both MLX Metal and PyTorch MPS. If you explicitly request `metal` or `cuda` and it is unavailable, the server reports an error at startup.
-
-| Backend | GLiNER encoder | GLiNER extraction heads | English coreference (FastCoref) | Language parsers |
-| --- | --- | --- | --- | --- |
-| `metal` | MLX on Apple GPU (FP32) | PyTorch CPU | PyTorch MPS | CPU |
-| `cuda` | PyTorch CUDA | PyTorch CUDA | PyTorch CUDA | CPU |
-| `cpu` | PyTorch CPU | PyTorch CPU | PyTorch CPU | CPU |
-
-For an Apple Silicon deployment, use `--backend metal` to require the Apple GPU. Add `--warmup` to run GLiNER before accepting requests. Pair it with `--preload en` to load the English parser and warm FastCoref as well. The Metal encoder uses the existing checkpoint and caps MLX's reusable-buffer cache at 64 MiB.
+Run `uv sync --locked` and `uv run text-to-graph-setup --identity` to install the pinned F-Coref and BGE checkpoints. The ingest client connects to Neo4j at `bolt://127.0.0.1:7687` and uses the `neo4j` database by default. Set `NEO4J_USERNAME` and `NEO4J_PASSWORD` in the environment or in the ignored `.env` in the working directory. `NEO4J_URI` and `NEO4J_DATABASE` override the connection defaults. First ingestion creates the TTG constraints and search indexes. The filtered vector index requires Neo4j 2026.01 or newer with Cypher 25. Verification used Homebrew Community 2026.09.0.
 
 ```sh
-uv run text-to-graph-server --backend metal --preload en --warmup
+uv run text-to-graph-server --port 8000
 ```
 
-You can also set `TEXT_TO_GRAPH_BACKEND` before starting the server or a Python process that calls `extract_graph`. An explicit server flag overrides the environment setting. Both HTTP endpoints and the CLI use the device selected by the running server.
+In a second terminal, append two passages to the same source. Using the running service reuses the loaded models.
 
 ```sh
-TEXT_TO_GRAPH_BACKEND=cpu uv run text-to-graph-server
+uv run text-to-graph --ingest --port 8000 --source-id office --sequence 0 'Mira filed a report.'
+uv run text-to-graph --ingest --port 8000 --source-id office --sequence 1 'She amended it.'
 ```
 
-To verify which device each stage uses, query the running server. With `jq` installed, this prints just the `inference` field from `GET /health`.
+`POST /v2/ingest` accepts `text`, `source_id`, `sequence` (default zero), and `collection` (default `default`). Supply complete passages in order and include any whitespace belonging to the original source. Retry an interrupted submission with the identical text and sequence. Each parsed sentence commits individually. The receipt gives its `delta_ids` in order. A conflicting submission returns HTTP 409 with the next expected sequence. A passage containing only whitespace advances the source position and produces an empty receipt.
+
+Read a receipt's segment with `GET /v2/deltas/{delta_id}`. Python callers can import `ingest` and `get_delta` from `text_to_graph`. Segment offsets and mention `source_start` / `source_end` count Unicode code points across the concatenated source. Mention `start` / `end` index the returned segment text. Each new delta has a monotonically increasing `collection_order`. The original AMR, parser status, and decision history remain available when a later passage resolves an earlier mention.
+
+Identities can recur across all documents in a collection. Pass `--collection` for independent material. An explicit identifier immediately following a grounded name, such as `Mira [staff:E7]`, identifies the namespace and local ID. The resolver also recognizes scoped possessive asset tags, such as `North Mill’s feed pump P-17`, when the parser grounds the asset. Global retrieval uses aliases, full-text and vector search, and graph neighbors. F-Coref uses the current segment and up to six recent segments from the same source. It can revisit deferred mentions in that window when an anchored reference provides new evidence. Repeated spellings with ambiguous AMR alignments remain in the native graph and source text. Each accepted mention links to a canonical entity. Event occurrences retain their individual AMR nodes.
+
+A document containing only `John` can bring previously seen Johns into search results. If the writer finds a namesake, it keeps that mention unresolved, even when only one John is known. Linking a one-word name requires evidence beyond a reranker score or shared words such as “after” and “for.” A scoped observation such as `John [staff:J2]` can link to the earlier `staff:J2` record. The [cross-document evaluation](logs/runs/20261203_162242-longitudinal-retrieval/reports/index.md) measures candidate retrieval and committed links separately.
+
+To find the original evidence for a canonical entity in Neo4j Browser, set `$entity_id` to the ID in a link or create decision and run the following query.
+
+```cypher
+MATCH (e:TTGEntity {id: $entity_id})<-[:TTG_REFERS_TO]-(m:TTGMention)
+MATCH (d:TTGDelta)-[:TTG_MENTION]->(m)
+MATCH (s:TTGSource)-[:TTG_PASSAGE]->(p:TTGPassage)-[:TTG_DELTA]->(d)
+RETURN s.name AS source, d.sequence AS sequence, m.surface AS mention,
+       substring(p.text, d.start - p.base, d.end - d.start) AS passage
+ORDER BY source, sequence, d.ordinal, m.start
+```
+
+Stock F-Coref (version 1) is the default. Set `TTG_RESOLVER_VERSION=3` on the writer to enable revisable third-person references. For “A cup hit a bowl. It cracked,” the original crack event points to the pronoun occurrence. Its mention exposes a `resolution` with `state`, the active `entity`, candidate IDs, candidate aliases and supporting mention IDs. A pending reference can have zero, one or several candidates. Only a resolved reference has a `TTG_REFERS_TO` edge. Candidate edges run through `TTG_OPTION` and `TTG_CANDIDATE_ENTITY`.
+
+Later segments of the same source can clarify a reference outside F-Coref’s context window. When the writer recognizes competing explicit claims it marks the reference `disputed`. A recognized correction selects the new identity. Read the original delta again for the current state. Its `decisions` list preserves the revisions, their collection order and the evidence offsets. Previously ingested deltas retain their recorded resolver version. The evaluation documents cases where the writer missed a claim and left an incorrect link active. [Revision evaluation](evaluation/persistence/revision-report.md)
+
+The persistence evaluation includes the archived AMR round trip, chronological identity tests, the long-stream retrieval test, and the experimental GLiNER comparison. [Results and reproduction](evaluation/persistence/README.md)
+
+
+### Source-paired identity verification (v5, experimental)
+
+Start a local writer with `TTG_RESOLVER_VERSION=5 uv run --extra grounding text-to-graph-server` after installing the AMRBART, identity and grounding models. Version 5 keeps the historical mention anchor and adds an optional `quotation` pair of absolute Unicode offsets. Alternative phrases share the same decision.
+
+For an initial proposed link, read `mentions[].decisions[0].verification` using `GET /v2/deltas/{id}`. A supported decision records the proposed entity, the method, and a witness with its earlier delta ID, mention ID and absolute offsets. Fetch the witness delta and subtract its segment start to highlight the passage. When the model scored an antecedent pair, the audit includes its raw logit, its margin over the strongest scored alternative or the null choice, and how each span aligned. These values are model scores. An insufficient verdict leaves a pending mention and keeps its proposed entity available in the audit. Explicit later clarifications use the existing revision and as-of read interface.
+
+The release evaluation measures independently reviewed identity support, correct links per source, and exact quotation accuracy. The source-balanced certification protocol starts at 400 accepting sources. [Evaluation commands](evaluation/persistence/README.md#semantic-identity-evaluation)
+
+To try the alternative identity policy, set both environment variables when starting the writer.
 
 ```sh
-curl -sS http://127.0.0.1:8000/health | jq '.inference'
+TTG_RESOLVER_VERSION=5 TTG_V5_POLICY=alternatives uv run --extra grounding text-to-graph-server
 ```
 
-On Metal the field contains the following values.
+This policy checks which earlier entity the text identifies through a full or shortened name, an explicit description, or a calendar expression. A country can link across sources when each independently names and identifies it as a country. An AMR `:wiki` label can retrieve a candidate. A new link based on an ordinary cross-source name requires additional evidence in the prose. Competing supported readings leave the mention pending.
 
-```json
-{"backend":"metal","gliner_encoder":"mlx","gliner_heads":"cpu","english_coreference":"mps","parser":"cpu"}
+Each v5 delta exposes its `resolver_policy`. For a link supported by an alternative reading, the verification record includes the target and witness offsets, the two readings and the reason for the match. The passage records its policy before its first segment, so an interrupted retry uses the original policy. Setting only `TTG_RESOLVER_VERSION=5` selects the baseline verifier.
+
+### Span-grounded resolver (v4, opt-in)
+
+Install the pinned English tagger with `uv sync --locked --extra grounding`, then start the writer with `TTG_RESOLVER_VERSION=4 uv run --extra grounding text-to-graph-server`. Install the existing AMRBART and identity checkpoints as described above. Version 1 is the default. Selecting version 4 applies to newly committed deltas. Replaying an existing receipt returns its original IDs and evidence.
+
+Each v4 mention ID is derived from the delta ID and its two Unicode character offsets. Pronouns, noun heads, full phrases, names and F-Coref proposals can survive a missing AMR. A full phrase can share its identity decision with its head through `primary_id`. The response gives the source detector in `proposals` and the attachment evidence in `alignments`. An empty alignment and a null `node` mean the writer observed a span without a supported AMR node. Each aligned edge includes its ordinal in the returned native graph. A decision can be pending, resolved, disputed or nonreferential. Focused assertions appear in the delta’s `claims` with the participant span, source, observed polarity and modality, and available tense, time or attributed speaker. Qualified observations remain available for inspection.
+
+Pass `as_of` as a collection commit order to reconstruct the published evidence at that point, for example `get_delta(delta_id, as_of=3)` or `GET /v2/deltas/{delta_id}?as_of=3`. A cutoff before publication returns Python `None` or HTTP 404. The latest decision on each mention gives the supported identity. A disputed reference has no active identity and its decision history identifies each competing assertion and evidence delta.
+
+To read current identity and all available source spans in Cypher, supply a receipt's `$delta` parameter.
+
+```cypher
+MATCH (d:TTGDelta {id:$delta})-[:TTG_MENTION]->(m)
+OPTIONAL MATCH (m)-[:TTG_HEAD_MENTION]->(head)
+WITH d,m,coalesce(head,m) AS primary
+OPTIONAL MATCH (primary)-[:TTG_REFERS_TO]->(e:TTGEntity)
+RETURN m.surface,d.start+m.start AS source_start,d.start+m.end AS source_end,e.id AS entity
+ORDER BY source_start,source_end
 ```
 
-### Local HTTP benchmark
+To read the participant claims visible through `$as_of` for a v4 mention, supply its `$mention` ID. Each revision points to the source passage that supported it.
 
-The benchmark starts a fresh localhost server with staged weights. It alternates batches and sequential requests over the same short English, French, and Spanish documents, with explicit language codes. Throughput includes JSON serialization and transport. Run it with the backend used in deployment.
+```cypher
+MATCH (m:TTGMention {id:$mention})
+OPTIONAL MATCH (m)-[:TTG_HEAD_MENTION]->(h)
+WITH coalesce(h,m) AS primary
+MATCH (primary)-[:TTG_DECISION]->(r),(evidence:TTGDelta {id:r.evidence})
+WHERE evidence.collection_order <= $as_of
+RETURN r.revision,r.state,r.entity,r.claims,r.asserted_entity,evidence.id,
+       r.source_start,r.source_end
+ORDER BY r.revision
+```
+
+## Search graph memories
+
+Search takes an English sentence and returns ranked concepts, directed AMR triples, event facts, two-hop paths, sentence episodes, episode groups and procedures. For example, ingest “Mira thanked Jo.” and “Jo, an engineer, repaired pump P-17.” and search for “Mira thanked the engineer who repaired pump P-17.” The two-fact result identifies the person bound to both events and cites each source sentence.
+
+Use the Neo4j connection configured above. Start Qdrant and install the pinned model weights once. The server option starts a background worker that also discovers passages ingested before retrieval was installed.
 
 ```sh
-uv run python evaluation/latency.py --backend metal --repeats 5
-uv run python evaluation/latency.py --backend cpu --repeats 5
+uv sync --locked
+uv run text-to-graph-setup --identity --retrieval
+docker compose -f compose.retrieval.yaml up -d
+uv run text-to-graph-server --with-indexer
 ```
 
-On an Apple A18 Pro Mac with 8 GiB of unified memory, a paired CPU check alternated the previous single endpoint (commit `7360338`) and the updated endpoint on the same loaded models. Across 64 requests per version, median latency went from 205 to 191 ms and p95 went from 358 to 321 ms.
+In another terminal, write the two sentences, check publication progress, then search.
 
-Five repeats on the same Mac produced the following warm HTTP measurements. Each latency is for a complete batch request.
+```sh
+uv run text-to-graph --port 8000 --ingest --collection demo --source-id workshop \
+  "Mira thanked Jo. Jo, an engineer, repaired pump P-17."
+curl -sS 'http://127.0.0.1:8000/v2/index/progress?collection=demo'
+uv run text-to-graph --port 8000 --search --collection demo --kind path --k 5 \
+  "Mira thanked the engineer who repaired pump P-17."
+```
 
-| Backend | Documents | Sequential docs/s | Batch docs/s | Batch p50 / p95 (s) |
-| --- | ---: | ---: | ---: | ---: |
-| Metal | 1 | 8.19 | 8.26 | 0.121 / 0.143 |
-| Metal | 8 | 5.77 | 6.76 | 1.184 / 1.342 |
-| Metal | 32 | 6.0 | 6.54 | 4.891 / 5.185 |
-| CPU | 1 | 5.38 | 5.51 | 0.182 / 0.186 |
-| CPU | 8 | 5.03 | 5.55 | 1.441 / 1.456 |
-| CPU | 32 | 4.88 | 5.4 | 5.922 / 5.962 |
+Ingest returns once Neo4j commits. Search reads the latest complete revision. While a collection catches up, the progress response includes `pending`, `pending_sources`, `procedures_changed`, `latest_order`, `indexed_order`, and the published `revision`. Before first publication, search returns an empty result list and a null revision. To run the worker as a separate process use `uv run text-to-graph-indexer`. For a single pass use `uv run text-to-graph-indexer --once --collection demo`. Qdrant listens on the loopback interface at port 6333. Set `TTG_QDRANT_URL` and `TTG_QDRANT_COLLECTION` consistently on reader and worker to override its address or physical collection.
 
-The first request took 10.25 s on Metal and 12.86 s on CPU with models staged on disk and warmup disabled. Peak process RSS was 2622 MiB on Metal and 2823 MiB on CPU. Sampled Metal driver allocations peaked at 3252 MiB. RSS and driver allocations can overlap in unified memory.
+The Python and HTTP interfaces accept the same search parameters. Omit `kinds` to search all memory types, or select from `concept`, `triple`, `fact`, `path`, `episode`, `group` and `procedure`. The CLI accepts repeated `--kind` arguments.
 
-CPU throughput varied between runs. In a second five-repeat trial, eight documents ran at 2.83 docs/s in batch and 2.90 sequentially. At 32 documents that trial reached 3.63 docs/s in batch and 3.30 sequentially. CUDA hardware qualification is pending.
+```python
+from text_to_graph import indexing_progress, search_memory
 
-## Tests and evaluation
+print(indexing_progress("demo"))
+result = search_memory("Mira thanked the engineer who repaired pump P-17.",
+                       collection="demo", k=5, kinds=["path"])
+for path in result["results"]:
+    print(path["path_type"], path["match_status"], path["evidence"])
+```
 
-Run these from the project directory after installation.
+```sh
+curl -sS http://127.0.0.1:8000/v2/search -H 'Content-Type: application/json' \
+  -d '{"text":"Mira thanked Jo.","collection":"demo","k":5,"kinds":["fact","triple"]}'
+```
 
-| Command | What it checks |
-| --- | --- |
-| `uv run python -m unittest discover -s tests` | Graph extraction, evidence offsets, CLI and API behavior, model setup, and cache eviction. |
-| `uv run python evaluation/held_out.py` | Roles, relationships, and scope for six hand-labeled English, French, and Spanish documents. |
-| `uv run python evaluation/languages.py ar id` | Parser annotations and offsets, with batch parity checks on routes with batched parsers. Omit the codes to check all 89 parser routes. |
+**Edges and traversal.** The worker indexes native node–role–node triples and event records containing the predicate, directed participants and qualifiers. At query time the English parser supplies the pattern. Normalized sparse terms, BGE dense vectors and ColBERT token vectors each search the published index independently. Reciprocal rank fusion provides starting points. Traversal assembles two-edge paths from stored occurrences or a resolved common entity. Returned native paths include original edge orientations. Two-fact paths identify their facts, shared bindings and sentence evidence. MiniLM scores crowded traversal choices and reranks finalists. Model weights are pretrained. `supported` reports a structural match to the stored parse, `partial` identifies an incomplete binding or constraint, and `related` denotes a retrieved candidate. The parser and the upstream identity decisions affect those judgments.
+
+**Episode hierarchy.** Each sentence is an episode. ABIT clusters the ordered sentence embeddings for one source across its passages. The dense representation of an internal group is its centroid. Its representative sentence supplies the display text and source evidence. Each group exposes its ordered `children`, `representative_id`, `leaf_count` and source offsets. In Neo4j, follow `TTG_EPISODE_CHILD` and its `ordinal` from a published group to its children, then `TTG_EPISODE_DELTA` from a leaf to the original sentence.
+
+To inspect the immediate children in Neo4j Browser, set `$revision` to the search response's `indexed_revision` and `$group` to the group's returned `id`.
+
+```cypher
+MATCH (:TTGRetrievalGeneration {id: $revision})-[:TTG_USES_BLOCK]->(:TTGRetrievalBlock)
+      -[:TTG_RECORD]->(g:TTGEpisodeGroup {record_id: $group})
+MATCH (g)-[edge:TTG_EPISODE_CHILD]->(child:TTGRetrievalRecord)
+OPTIONAL MATCH (child)-[:TTG_EPISODE_DELTA]->(d:TTGDelta)
+RETURN edge.ordinal AS position, child.kind AS kind, child.record_id AS child_id, d.id AS delta_id
+ORDER BY position
+```
+
+**Procedures.** The worker also indexes existing Neo4j `:Procedure` nodes. Supply a stable string `id` that is unique within its `collection`, plus string `name` and `text`. Optional `preconditions` and `steps` are ordered string lists. Procedure hits return the original text in `body`, plus `procedure_id`, `name`, `preconditions` and `steps`. External edits and deletions take effect at the next publication, including in collections that contain only procedures.
+
+**Current operating limits.** ColBERT performs an exact scan within the selected revision. Search loads the published collection's graph records into memory to expand edges. The worker reuses unchanged vectors when it publishes a new snapshot. Each retained revision still consumes Qdrant storage. Size and latency measurements for the local acceptance corpus are in the [retrieval evaluation](logs/runs/20261203_151820-memory-retrieval-build/reports/index.md).
+
+## Meaning and evaluation
+
+AMRBART supplies the semantic relationships. The surrounding code finds English sentence boundaries, assigns document-local IDs and serializes the model’s output. Text files should contain prose. CSV tables require row and column bindings, and dialogue can require links across turns. This sentence model proposes one reading per segment. It can miss a qualification or choose the wrong attachment even when every segment decodes successfully.
+
+In the earlier two-reader evaluation, both readers recovered all graded meaning from AMRBART on 5 of 12 unseen passages. The input included two CSV tables and two dialogue excerpts. The result measures this challenge set using its frozen segments. [Specialist comparison and blind-reader protocol](evaluation/specialists/README.md)
+
+During the transition, both CPU and MPS reproduced the saved graphs on five short cases covering *also/only*, *when/because*, and *never getting tired of watching*. The JSON representation also round-tripped all 121 archived sentence graphs with their roots and AMR triples intact. Re-parsing the ten non-table passages from the earlier unseen set reproduced the archived graphs on eight. The sentence splitter divided the two Hamlet excerpts differently, including treating speaker abbreviations as sentences. [Regression tests](tests/test_pipeline.py) · [Saved native graphs](evaluation/specialists/amr.jsonl)
+
+Run the active suite with `uv run --locked python -m unittest discover -s tests -v`. Installing the checkpoint enables the live model tests. The previous multilingual implementation, Python environment specification, v1 API, and tests are preserved in the [legacy project](legacy/README.md).

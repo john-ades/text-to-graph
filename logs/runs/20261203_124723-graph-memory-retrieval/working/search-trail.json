@@ -1,0 +1,3168 @@
+{
+  "as_of": "2026-12-03",
+  "design_focus": "Matching input AMRBART concepts and relations, with a compact learned traversal policy. Corpus returned objects include nodes, directed facts and two-fact paths.",
+  "depth": "default-auditable for a bounded design decision; additional targeted search after user clarified traversal policy",
+  "n_queries": 96,
+  "query_counts": {
+    "frontier and verification scout": 8,
+    "0-90": 16,
+    "91-180": 15,
+    "181-365": 12,
+    "366-730": 12,
+    ">730": 12,
+    "capabilities": 4,
+    "models": 2,
+    "AMR": 4,
+    "corroboration": 3,
+    "frame-docs": 2,
+    "support": 2,
+    "statement evaluation": 2,
+    "policy evidence": 2
+  },
+  "followup_comparisons": [
+    {
+      "scope": "Follow-up comparison of next-edge reranking, learned stopping and complete-path reranking",
+      "queries": [
+        "knowledge graph traversal learned policy vs per step cross-encoder edge reranking next hop stop action KGQA study 2026 graph retrieval reranker path scores",
+        "GRASP query adaptive graph retrieval same scorer learned stopping fixed hop ablation candidate edge scoring limitations November 2026",
+        "2026 KG graph traversal cross encoder reranking candidate edges existing reranker relation and history beam search subgraph question answering controlled comparison",
+        "Beam Retrieval General End-to-end Retrieval for Multi-Hop Question Answering rerank partial hypotheses cross encoder each hop original paper QA",
+        "knowledge graph question answering beam search pretrained cross encoder scores path extensions BERT iterative relation Path ranking evidence freebase KGQA",
+        "Simple is Effective SubgraphRAG ICLR 2025 MLP directional distance graph structural features baseline cosine MLP without DDE triple recall KGQA original paper",
+        "graph traversal learned policy beam search versus enumeration exhaustive two hops retrieval path candidate budget KG QA rank full paths semantic structure"
+      ],
+      "checked_sources": [
+        "https://aclanthology.org/2024.naacl-long.96/",
+        "https://arxiv.org/html/2611.19441v1",
+        "https://arxiv.org/abs/2410.20724"
+      ],
+      "finding": "Beam Retrieval ranks partial passage chains. GRASP reports separate edge-score and stop-gate ablations on MedKGent-KG. Neither is a direct comparison on this project's AMR paths."
+    }
+  ],
+  "groups": [
+    {
+      "round": "scout",
+      "stage": "frontier and verification scout",
+      "queries": [
+        "knowledge graph retrieval natural language retrieve triples reasoning paths subgraph retrieval 2026 relation-aware multi-hop entity linking September October November 2026",
+        "2026 graph RAG indexing triplets vs reasoning paths semantic retrieval relation polarity KG multi hop June July August 2026",
+        "2026 empirical evaluation graph-based retrieval augmented generation graph traversal retrieval limitations multi hop hard negative direction graph retrieval",
+        "HippoRAG 2 query to triple linking dense retrieval recognition memory personalized PageRank original paper"
+      ],
+      "returned_sources": [
+        {
+          "title": "GraphRAG Best Practices: A Modular Evaluation Framework and Regulatory Case Study, 2026",
+          "url": "https://journals.sagepub.com/doi/full/10.3233/SSW260013"
+        },
+        {
+          "title": "datasets/public_ai_memory/papers/11_hipporag2.md · quantellence/public_ai_memory_slice at 918530f",
+          "url": "https://huggingface.co/datasets/quantellence/public_ai_memory_slice/blob/918530f68bc37defc36c48c1a11e2912282e01f4/datasets/public_ai_memory/papers/11_hipporag2.md"
+        },
+        {
+          "title": "Beyond Static Retrieval: Opportunities and Pitfalls of Iterative Retrieval in GraphRAG",
+          "url": "https://aclanthology.org/2026.emnlp-main.1897/"
+        },
+        {
+          "title": "Read the Route: Attention-Steered Hypergraph Retrieval for Multi-hop RAG",
+          "url": "https://arxiv.org/abs/2610.35412"
+        },
+        {
+          "title": "Direction-aware graph traversal for efficient multi-hop retrieval-augmented generation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0952197626016672"
+        },
+        {
+          "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models",
+          "url": "https://cdn.jsdelivr.net/gh/LuYF-Lemon-love/paper-is-all-you-need/papers/00072-HippoRAG2.pdf#page=4"
+        },
+        {
+          "title": "# IndexRAG: Index-Time Reasoning for Multi-Hop Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.findings-aacl.175.pdf#page=1"
+        },
+        {
+          "title": "Beyond Pruning: Harnessing Off-Path Triples for Knowledge Graph Question Answering with LLMs",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0020025526008467"
+        },
+        {
+          "title": "The Reasoning Bottleneck in Graph-RAG: Structured Prompting and Context Compression for Multi-Hop QA",
+          "url": "https://arxiv.org/abs/2603.14045"
+        },
+        {
+          "title": "Graph Retrieval-Augmented Generation: A Survey",
+          "url": "https://doi.org/10.1145/3777378"
+        },
+        {
+          "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+          "url": "https://arxiv.org/abs/2405.14831"
+        },
+        {
+          "title": "RAG vs. GraphRAG: A Systematic Evaluation and Key Insights",
+          "url": "https://borowiecki.dev/pdf/2502.11371#page=2"
+        },
+        {
+          "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+          "url": "https://www.proceedings.com/content/079/079017-1902open.pdf#page=5"
+        },
+        {
+          "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models",
+          "url": "https://cdn.jsdelivr.net/gh/LuYF-Lemon-love/paper-is-all-you-need/papers/00072-HippoRAG2.pdf#page=8"
+        },
+        {
+          "title": "When Do Multimodal and Graph-Augmented RAG Help? A Controlled Evaluation for Document Question Answering",
+          "url": "https://arxiv.org/abs/2607.16604"
+        },
+        {
+          "title": "HippoRAG/src/hipporag/HippoRAG.py at main · OSU-NLP-Group/HippoRAG · GitHub",
+          "url": "https://github.com/OSU-NLP-Group/HippoRAG/blob/main/src/hipporag/HippoRAG.py"
+        },
+        {
+          "title": "Breaking the Static Graph: Context-Aware Traversal for Robust",
+          "url": "https://openreview.net/pdf?id=XSdGv3K4H6#page=3"
+        },
+        {
+          "title": "RealKGC: Relation-constrained large language models for inductive knowledge graph completion",
+          "url": "https://www.sciencedirect.com/science/article/pii/S095070512601141X"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "A model-driven knowledge graph treatment for process-centric cyber threat mitigation",
+          "url": "https://doi.org/10.1007/s10115-026-02819-w"
+        },
+        {
+          "title": "Temporal-spatial reasoning over hypergraph knowledge structures for multimodal retrieval-augmented generation",
+          "url": "https://www.nature.com/articles/s41598-026-63525-9"
+        },
+        {
+          "title": "RAG Needs a Map: Using GraphRAG to Retrieve Connected Context — Nyah Macklin, Neo4j - YouTube",
+          "url": "https://www.youtube.com/watch?v=LJ2a9nX3vlo"
+        },
+        {
+          "title": "Beyond Retrieval: Adding a Reasoning Layer to RAG with Neo4j - YouTube",
+          "url": "https://www.youtube.com/watch?v=gJRDUemGEho"
+        },
+        {
+          "title": "Graph RAG retrieval is good enough. The bottleneck is reasoning.",
+          "url": "https://www.reddit.com/r/Rag/comments/1s0nzzx/graph_rag_retrieval_is_good_enough_the_bottleneck/"
+        },
+        {
+          "title": "How do you determine whether traditional RAG is better or worse than a context graph?",
+          "url": "https://www.reddit.com/r/Rag/comments/1xuu906/how_do_you_determine_whether_traditional_rag_is/"
+        },
+        {
+          "title": "Your GraphRAG isn't hallucinating. It's following the wrong edge.",
+          "url": "https://www.reddit.com/r/Rag/comments/1u88ka9/your_graphrag_isnt_hallucinating_its_following/"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        },
+        {
+          "title": "This new technique could improve AI output accuracy by 80% - and tackle hallucinations once and for all",
+          "url": "https://www.itpro.com/business/data-and-insights/this-new-technique-could-improve-ai-output-accuracy-by-80-percent-and-tackle-hallucinations-once-and-for-all"
+        },
+        {
+          "title": "Workshop, Sep 19: pairing an AI Model API with a graph-backed retrieval layer",
+          "url": "https://www.reddit.com/r/reAPIOfficial/comments/1wibfut/workshop_sep_19_pairing_an_ai_model_api_with_a/"
+        },
+        {
+          "title": "Entity linking",
+          "url": "https://en.wikipedia.org/wiki/Entity_linking"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        },
+        {
+          "title": "Researchers poison their own data when stolen by an AI to ruin results",
+          "url": "https://www.techradar.com/pro/security/researchers-poison-their-own-data-when-stolen-by-an-ai-to-ruin-results"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        }
+      ]
+    },
+    {
+      "round": "scout",
+      "stage": "frontier and verification scout",
+      "queries": [
+        "2026 knowledge graph QA retrieve direction aware triples paths retriever graph RAG multi vector relation candidates benchmarks",
+        "2026 KGQA graph retriever two hop exact path evidence retrieval verbalized triples inverted index KG question answering",
+        "SubgraphRAG Simple yet Effective Approach input query triple retrieval entity distance directional encoding G-Retriever edge prizes graph",
+        "Neo4j Cypher vector indexes relationships full text relationship search Qdrant ColBERT multivector MaxSim official documentation"
+      ],
+      "returned_sources": [
+        {
+          "title": "Vector indexes - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/indexes/search-indexes/vector-indexes/"
+        },
+        {
+          "title": "Limitations - Operations Manual",
+          "url": "https://neo4j.com/docs/operations-manual/current/authentication-authorization/limitations/"
+        },
+        {
+          "title": "SEARCH - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/clauses/search/"
+        },
+        {
+          "title": "Index configuration - Operations Manual",
+          "url": "https://neo4j.com/docs/operations-manual/current/performance/index-configuration/"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "HyperPathsRAG: Multi-Target Path Approximation over Hypergraph Knowledge Graphs for Multi-Hop QA",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1530/"
+        },
+        {
+          "title": "Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation",
+          "url": "https://arxiv.org/abs/2410.20724"
+        },
+        {
+          "title": "Indexes and constraints - Neo4j GraphQL Library",
+          "url": "https://neo4j.com/docs/graphql/current/directives/indexes-and-constraints/"
+        },
+        {
+          "title": "Hybrid search - Developer Guides",
+          "url": "https://neo4j.com/developer/genai-ecosystem/hybrid-search/"
+        },
+        {
+          "title": "PaGLR: A path-aware GNN-LLM framework for evidence-grounded multi-hop knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-00763-x"
+        },
+        {
+          "title": "SPIMP-RAG: structure-prior injected message passing for low-budget triple retrieval in LLM-based knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-00999-7"
+        },
+        {
+          "title": "Neo4j Vector Index and Search - Developer Guides",
+          "url": "https://neo4j.com/developer/genai-ecosystem/vector-search/"
+        },
+        {
+          "title": "Graph Retrieval-Augmented Generation: A Survey",
+          "url": "https://doi.org/10.1145/3777378"
+        },
+        {
+          "title": "The Reasoning Bottleneck in Graph-RAG: Structured Prompting and Context Compression for Multi-Hop QA",
+          "url": "https://arxiv.org/abs/2603.14045"
+        },
+        {
+          "title": "EAGR: Evidence-Guided Adaptive Graph Retrieval",
+          "url": "https://arxiv.org/abs/2611.01910"
+        },
+        {
+          "title": "Clearing the FoG: Training KG Agents to Retrieve the Evidence Behind Their Answers",
+          "url": "https://borowiecki.dev/pdf/2610.37405#page=16"
+        },
+        {
+          "title": "HiddenPathQA: A Benchmark for Knowledge Graph Question Answering When Questions Hide Their Paths",
+          "url": "https://arxiv.org/abs/2611.11802"
+        },
+        {
+          "title": "ARTICLE IN PRESS",
+          "url": "https://www.nature.com/articles/s41598-026-59526-3_reference.pdf#page=4"
+        },
+        {
+          "title": "Figure 3: Overview of the proposed *G-Retriever*: 1) Indexing: Graphs are indexed for efficient query processing; 2) Retrieval: The most semantically relevant nodes and edges are retrieved, conditioned on the query; 3) Subgraph Construction: A connected subgraph is extracted, covering as many relevant nodes and edges as possible while maintaining a manageable graph size; 4) Generation: An answer is generated using a ‘graph prompt’, a textualized graph, and the query.",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/efaf1c9726648c8ba363a5c927440529-Paper-Conference.pdf#page=6"
+        },
+        {
+          "title": "Neo4j-5-whats-new.pdf",
+          "url": "https://go.neo4j.com/rs/710-RRC-335/images/Whats-New-in-Neo4j-5.pdf#page=3"
+        },
+        {
+          "title": "G-Retriever: Retrieval-Augmented Generation for",
+          "url": "https://proceedings.nips.cc/paper_files/paper/2024/file/efaf1c9726648c8ba363a5c927440529-Paper-Conference.pdf#page=7"
+        },
+        {
+          "title": "# Dynamic Graph Navigation via Triplet Chains for Structure-Aware Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.findings-acl.1360.pdf#page=1"
+        },
+        {
+          "title": "GraphRAG vs Vector RAG for AI Agents (Live Demo) - YouTube",
+          "url": "https://www.youtube.com/watch?v=BxWThe97rNg"
+        },
+        {
+          "title": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding | Xiaoxin He - YouTube",
+          "url": "https://www.youtube.com/watch?v=YVIhl8AkfJ4"
+        },
+        {
+          "title": "Graph + vector RAG: when the extra hop actually helps, and when it's just extra latency",
+          "url": "https://www.reddit.com/r/Rag/comments/1y6yim9/graph_vector_rag_when_the_extra_hop_actually/"
+        },
+        {
+          "title": "This new technique could improve AI output accuracy by 80% - and tackle hallucinations once and for all",
+          "url": "https://www.itpro.com/business/data-and-insights/this-new-technique-could-improve-ai-output-accuracy-by-80-percent-and-tackle-hallucinations-once-and-for-all"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        },
+        {
+          "title": "Knowledge graph embedding",
+          "url": "https://en.wikipedia.org/wiki/Knowledge_graph_embedding"
+        },
+        {
+          "title": "I replaced Neo4j with pure vector search for Graph RAG",
+          "url": "https://www.reddit.com/r/Rag/comments/1sb62jc/i_replaced_neo4j_with_pure_vector_search_for/"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        },
+        {
+          "title": "Cypher (query language)",
+          "url": "https://en.wikipedia.org/wiki/Cypher_%28query_language%29"
+        },
+        {
+          "title": "Graph Query Language",
+          "url": "https://en.wikipedia.org/wiki/Graph_Query_Language"
+        },
+        {
+          "title": "Neo4j",
+          "url": "https://en.wikipedia.org/wiki/Neo4j"
+        }
+      ]
+    },
+    {
+      "round": "round1",
+      "stage": "0-90",
+      "queries": [
+        "graph RAG query to evidence 2026 entity relation network iterative bridge retrieval exact relations EMNLP 2026 after:2026-09-03",
+        "index time multi-hop retrieval 2026 IndexRAG offline cross-document facts Hotpot exact paths after:2026-09-03",
+        "graph RAG retrieval benchmarks faithfulness evidence paths relation direction pruning hubs EMNLP NeurIPS 2026 after:2026-09-03",
+        "2026 ACL retrieval proposition event frames roles graph fact verification claim retrieval evidence after:2026-09-03"
+      ],
+      "returned_sources": [
+        {
+          "title": "# IndexRAG: Index-Time Reasoning for Multi-Hop Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.findings-aacl.175.pdf#page=1"
+        },
+        {
+          "title": "F-GraphRAG: Preserving Fine-Grained Facts in Graph Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.findings-emnlp.2253/"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1058v1.pdf#page=7"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "A study on the GraphRAG semantic retrieval algorithm for multimodal data",
+          "url": "https://link.springer.com/article/10.1007/s44163-026-02023-3"
+        },
+        {
+          "title": "QueryFlow: Multi-Hop Graph Retrieval with Adaptive Query Evolution",
+          "url": "https://arxiv.org/abs/2611.04625"
+        },
+        {
+          "title": "Graph Retrieval-Augmented Generation: A Survey",
+          "url": "https://doi.org/10.1145/3777378"
+        },
+        {
+          "title": "EvLink: Source-Grounded Evidence Linking for Graph RAG",
+          "url": "https://arxiv.org/abs/2609.29695"
+        },
+        {
+          "title": "GraphRAG Best Practices: A Modular Evaluation Framework and Regulatory Case Study, 2026",
+          "url": "https://journals.sagepub.com/doi/full/10.3233/SSW260013"
+        },
+        {
+          "title": "IndexRAG: Bridging Facts for Cross-Document Reasoning at Index Time",
+          "url": "https://www.alphaxiv.org/abs/2603.16415v1"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1058v2.pdf#page=12"
+        },
+        {
+          "title": "From capability to assertability: epistemic regulation of LLM-mediated claim presentation",
+          "url": "https://link.springer.com/content/pdf/10.1007/s10676-026-09922-0.pdf#page=7"
+        },
+        {
+          "title": "Table 2: Retrieval (Recall@2 and evidence recall) and QA (accuracy) performance on multi-hop OOD datasets.",
+          "url": "https://aclanthology.org/2026.aacl-long.204.pdf#page=8"
+        },
+        {
+          "title": "CONSIST: Learning Minimal Sufficient Evidence Graphs for GraphRAG via Nash-Guided Optimization",
+          "url": "https://neurips.cc/media/neurips-2026/Slides/154710.pdf#page=1"
+        },
+        {
+          "title": "TopoGraphRAG-Bench",
+          "url": "https://richardlrc.github.io/TopoGraphRAG-Bench/"
+        },
+        {
+          "title": "Corpus-Guided Dual-Path Propagation for Graph Retrieval-Augmented Generation",
+          "url": "https://arxiv.org/abs/2609.37661"
+        },
+        {
+          "title": "Workshop on Multimodal Augmented Generation via Multimodal Retrieval (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/magmar-2026/"
+        },
+        {
+          "title": "[Paper Note] TopoGraphRAG-Bench: Evaluating Multimodal GraphRAG on Layout-Grounded Evidence Reasoning",
+          "url": "https://en.papernotes.org/NeurIPS2026/vlm_reasoning/topographrag-bench_evaluating_multimodal_graphrag_on_layout-grounded_evidence_re/"
+        },
+        {
+          "title": "The 1st Workshop for Research on Agent Language Models (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/realm-2026/"
+        },
+        {
+          "title": "EAGR: Evidence-Guided Adaptive Graph Retrieval",
+          "url": "https://arxiv.org/abs/2611.01910"
+        },
+        {
+          "title": "A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+          "url": "https://www.mdpi.com/2504-2289/9/12/320"
+        },
+        {
+          "title": "[Paper Note] SemFlowRAG: Directed Semantic Flow from Abstraction to Evidence for Complex Reasoning",
+          "url": "https://en.papernotes.org/EMNLP2026/information_retrieval/semflowrag_directed_semantic_flow_from_abstraction_to_evidence_for_complex_reaso/"
+        },
+        {
+          "title": "RAG Needs a Map: Using GraphRAG to Retrieve Connected Context — Nyah Macklin, Neo4j - YouTube",
+          "url": "https://www.youtube.com/watch?v=LJ2a9nX3vlo"
+        },
+        {
+          "title": "[논문세미나]Relink: Constructing Query-Driven Evidence Graph On-the-Fly for GraphRAG - YouTube",
+          "url": "https://www.youtube.com/watch?v=d2nEBkekPZg"
+        },
+        {
+          "title": "Graph + vector RAG: when the extra hop actually helps, and when it's just extra latency",
+          "url": "https://www.reddit.com/r/Rag/comments/1y6yim9/graph_vector_rag_when_the_extra_hop_actually/"
+        },
+        {
+          "title": "How do you determine whether traditional RAG is better or worse than a context graph?",
+          "url": "https://www.reddit.com/r/Rag/comments/1xuu906/how_do_you_determine_whether_traditional_rag_is/"
+        },
+        {
+          "title": "Graph RAG Explained: What It Is, How It Works, and When You Actually Need It",
+          "url": "https://www.reddit.com/r/Rag/comments/1vxtgh5/graph_rag_explained_what_it_is_how_it_works_and/"
+        },
+        {
+          "title": "GraphRAG: A Practitioner's Guide to 6 Advanced Architectural Patterns",
+          "url": "https://www.reddit.com/r/LLMDevs/comments/1wwi04j/graphrag_a_practitioners_guide_to_6_advanced/"
+        }
+      ]
+    },
+    {
+      "round": "round1",
+      "stage": "91-180",
+      "queries": [
+        "knowledge graph retrieval statement similarity subgraph evidence RAG June July August 2026 natural language relation paths",
+        "2026 ACL findings relation-aware graph retrieval triple scoring multi-hop subgraph multi-hop QA June July August",
+        "2026 graph retrieval facts vs chunks controlled evaluation July August 2026 knowledge graph RAG paths retrieval",
+        "2026 ColBERT late interaction role reversal negation word order retrieval hard negatives July ACL SIGIR 2026"
+      ],
+      "returned_sources": [
+        {
+          "title": "RAG vs. GraphRAG: A Systematic Evaluation and Key Insights",
+          "url": "https://borowiecki.dev/pdf/2502.11371#page=2"
+        },
+        {
+          "title": "RAG vs. GraphRAG: A Systematic Evaluation and Key Insights",
+          "url": "https://borowiecki.dev/pdf/2502.11371#page=11"
+        },
+        {
+          "title": "TRACE: An Experiential Framework for Coherent Multi-hop Knowledge Graph Question Answering",
+          "url": "https://aclanthology.org/2026.findings-acl.89/"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "Exploring the Capabilities and Limits of Late Interaction",
+          "url": "https://downloads.webis.de/publications/papers/schlatt_2026d.pdf#page=2"
+        },
+        {
+          "title": "Table 7: QA results with a subgraph baseline. Just giving the subgraph underperforms the document baselines.",
+          "url": "https://aclanthology.org/2026.aacl-long.204.pdf#page=18"
+        },
+        {
+          "title": "Working Notes on Late Interaction Dynamics: Analyzing",
+          "url": "https://openreview.net/pdf?id=85a1LK7Unu#page=1"
+        },
+        {
+          "title": "ColBERT late interaction · Algorithm",
+          "url": "https://algorithm.tamnd.com/colbert/"
+        },
+        {
+          "title": "# STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.acl-long.329.pdf#page=1"
+        },
+        {
+          "title": "Query-Aware Graph Attention for Precise Subgraph Retrieval in Knowledge-Augmented Reasoning",
+          "url": "https://papers.cool/venue/2026.findings-acl.398%40ACL"
+        },
+        {
+          "title": "EvLink: Source-Grounded Evidence Linking for Graph RAG",
+          "url": "https://arxiv.org/abs/2609.29695"
+        },
+        {
+          "title": "RAG, CAG, KAG and retrieval methods compared, 2026",
+          "url": "https://pournasserian.com/writing/rag-cag-kag-retrieval-methods-2026"
+        },
+        {
+          "title": "When Do Multimodal and Graph-Augmented RAG Help? A Controlled Evaluation for Document Question Answering",
+          "url": "https://arxiv.org/abs/2607.16604"
+        },
+        {
+          "title": "GraphRAG vs RAG: When Knowledge Graphs Improve Retrieval | Bay Information Systems",
+          "url": "https://www.bayis.co.uk/library/111-graph-rag.html"
+        },
+        {
+          "title": "A query-aware multi-path knowledge graph fusion approach for enhancing retrieval-augmented insgeneration in large language models",
+          "url": "https://doi.org/10.1016/j.eswa.2026.131932"
+        },
+        {
+          "title": "Retrieving Minimal and Sufficient Reasoning Subgraphs with Graph Foundation Models for Path-aware GraphRAG",
+          "url": "https://arxiv.org/abs/2603.07179"
+        },
+        {
+          "title": "Stop graphing everything: When GraphRAG actually beats vector RAG | VentureBeat",
+          "url": "https://venturebeat.com/ai/stop-graphing-everything-when-graphrag-actually-beats-vector-rag?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Smart KG-RAG: Smart Knowledge Graph Guided Retrieval Augmentation",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0925231226019727"
+        },
+        {
+          "title": "A Survey of Query Routing Between Semantic and Knowledge-Graph Retrieval for Retrieval-Augmented Generation",
+          "url": "https://www.preprints.org/manuscript/202611.2078"
+        },
+        {
+          "title": "RAG vs AI Memory - YouTube",
+          "url": "https://www.youtube.com/watch?v=_AZI1KJTA-w"
+        },
+        {
+          "title": "RAG Needs a Map: Using GraphRAG to Retrieve Connected Context — Nyah Macklin, Neo4j - YouTube",
+          "url": "https://www.youtube.com/watch?v=LJ2a9nX3vlo"
+        },
+        {
+          "title": "Researchers poison their own data when stolen by an AI to ruin results",
+          "url": "https://www.techradar.com/pro/security/researchers-poison-their-own-data-when-stolen-by-an-ai-to-ruin-results"
+        },
+        {
+          "title": "This new technique could improve AI output accuracy by 80% - and tackle hallucinations once and for all",
+          "url": "https://www.itpro.com/business/data-and-insights/this-new-technique-could-improve-ai-output-accuracy-by-80-percent-and-tackle-hallucinations-once-and-for-all"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        },
+        {
+          "title": "Patrick Lewis",
+          "url": "https://time.com/7012883/patrick-lewis/"
+        }
+      ]
+    },
+    {
+      "round": "round1",
+      "stage": "181-365",
+      "queries": [
+        "March April May 2026 exact multi hop subgraph retrieval knowledge graph benchmark missing bridge retrieval relation semantics",
+        "January February March May 2026 graph RAG edge retrieval graph reasoning embedding index relation paths evidence facts factuality faithfulness",
+        "2026 ICLR graph retrieval augmented generation dynamic graph traversal recall evidence paths sentence node retrieval",
+        "2026 episodic procedural semantic memory event graph hierarchy retrieval source provenance action scripts January through May 2026"
+      ],
+      "returned_sources": [
+        {
+          "title": "Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/584f32ccf76d73b85fa2053e795df697-Abstract-Conference.html"
+        },
+        {
+          "title": "The Small-Model Graph-RAG Gap Is a Faithfulness Gap",
+          "url": "https://webhome.cs.uvic.ca/~thomo/papers/cikm2026-faithfulness.pdf#page=1"
+        },
+        {
+          "title": "Direction-aware graph traversal for efficient multi-hop retrieval-augmented generation",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0952197626016672"
+        },
+        {
+          "title": "Structured Episodic Event Memory",
+          "url": "https://arxiv.org/abs/2601.06411"
+        },
+        {
+          "title": "Published as a workshop paper in Lifelong Agent @ ICLR 2026",
+          "url": "https://openreview.net/pdf/e603bb94ba56c1a58e3f4093bd1a2a81f9c4d402.pdf#page=5"
+        },
+        {
+          "title": "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6c9e01d6cefbbf4cdd265032550e767f-Abstract-Conference.html"
+        },
+        {
+          "title": "Episodic events are flexibly encoded in both integrated and separated neural representations",
+          "url": "https://www.nature.com/articles/s41467-026-68473-6?trk=public_post_comment-text"
+        },
+        {
+          "title": "Graph Retrieval-Augmented Generation: A Survey",
+          "url": "https://doi.org/10.1145/3777378"
+        },
+        {
+          "title": "Dynamic Graph Navigation via Triplet Chains for Structure-Aware Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.findings-acl.1360/"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2026",
+          "url": "https://openreview.net/pdf?id=mCtfkypdm6#page=3"
+        },
+        {
+          "title": "Why Retrieval-Augmented Generation Fails: A Graph Perspective",
+          "url": "https://arxiv.org/abs/2605.14192"
+        },
+        {
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://aclanthology.org/2026.findings-aacl.218.pdf#page=2"
+        },
+        {
+          "title": "Structured Episodic Event Memory",
+          "url": "https://www.sciencestack.ai/paper/2601.06411"
+        },
+        {
+          "title": "Breaking the Static Graph: Context-Aware Traversal for Robust Retrieval-Augmented Generation",
+          "url": "https://arxiv.org/abs/2602.01965"
+        },
+        {
+          "title": "Under review as a conference paper at ICLR 2026",
+          "url": "https://openreview.net/pdf?id=0xlI09pvBs#page=10"
+        },
+        {
+          "title": "Enriching subgraph retrieval with attribute values for complex question answering over knowledge graph",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950705126011342"
+        },
+        {
+          "title": "RAG vs. GraphRAG: A Systematic Evaluation and Key Insights",
+          "url": "https://borowiecki.dev/pdf/2502.11371#page=2"
+        },
+        {
+          "title": "Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees",
+          "url": "https://arxiv.org/abs/2605.18775"
+        },
+        {
+          "title": "[Paper Note] Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees",
+          "url": "https://en.papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/"
+        },
+        {
+          "title": "SPARQL-Planned Single-Hop Traversal over a Live Knowledge Graph for Multi-Hop Question Answering",
+          "url": "https://arcxiv.org/abs/2611.31771"
+        },
+        {
+          "title": "Bridge-Aware Reinforced Compositional Exploration and Decomposition for Biomedical Multi-Hop Answering",
+          "url": "https://www.mdpi.com/2504-4990/8/10/317"
+        },
+        {
+          "title": "Temporal-spatial reasoning over hypergraph knowledge structures for multimodal retrieval-augmented generation",
+          "url": "https://www.nature.com/articles/s41598-026-63525-9"
+        },
+        {
+          "title": "11: Graph RAG – Retrieval Augmented Generation (CS6101 WING.NUS) - YouTube",
+          "url": "https://www.youtube.com/watch?v=EVGq5Xzor4E"
+        },
+        {
+          "title": "RAG Explained: From BM25 to Agentic RAG | Stanford CS329Z Lecture 3 with Diyi Yang - YouTube",
+          "url": "https://www.youtube.com/watch?v=psLc-46GqY0"
+        },
+        {
+          "title": "Event perception",
+          "url": "https://en.wikipedia.org/wiki/Event_perception"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        },
+        {
+          "title": "Researchers poison their own data when stolen by an AI to ruin results",
+          "url": "https://www.techradar.com/pro/security/researchers-poison-their-own-data-when-stolen-by-an-ai-to-ruin-results"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        },
+        {
+          "title": "This new technique could improve AI output accuracy by 80% - and tackle hallucinations once and for all",
+          "url": "https://www.itpro.com/business/data-and-insights/this-new-technique-could-improve-ai-output-accuracy-by-80-percent-and-tackle-hallucinations-once-and-for-all"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        }
+      ]
+    },
+    {
+      "round": "round1",
+      "stage": "366-730",
+      "queries": [
+        "HippoRAG 2 From RAG to Memory query to triple linking query to node ablation ICML site:proceedings.mlr.press",
+        "SubgraphRAG simple yet effective approach knowledge graph question answering retrieve triplet directional distance encoding ICLR 2025 arXiv official repository",
+        "Zep Temporal Knowledge Graph Architecture for Agent Memory episodic semantic community edges timestamp original paper",
+        "2025 retrieval graph memory QA edge provenance event representation graph Graphiti knowledge graph edge search full text BM25"
+      ],
+      "returned_sources": [
+        {
+          "title": "Published as a conference paper at ICLR 2025",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/11e1900e680f5fe1893a8e27362dbe2c-Paper-Conference.pdf#page=1"
+        },
+        {
+          "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models",
+          "url": "https://proceedings.mlr.press/v267/gutierrez25a.html"
+        },
+        {
+          "title": "Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation",
+          "url": "https://arxiv.org/abs/2410.20724"
+        },
+        {
+          "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+          "url": "https://arxiv.org/abs/2501.13956"
+        },
+        {
+          "title": "SubgraphRAG/README.md at main · Graph-COM/SubgraphRAG · GitHub",
+          "url": "https://github.com/Graph-COM/SubgraphRAG/blob/main/README.md"
+        },
+        {
+          "title": "ZEP: A Temporal Knowledge Graph Architecture for Agent Memory",
+          "url": "https://storage.ghost.io/c/79/c4/79c4903e-2432-4c0e-b8c8-c8988fef71ec/content/files/2025/01/ZEP__USING_KNOWLEDGE_GRAPHS_TO_POWER_LLM_AGENT_MEMORY_2025011700.pdf#page=1"
+        },
+        {
+          "title": "SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs Driven Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2025.findings-acl.163/"
+        },
+        {
+          "title": "Published at ICLR 2025 Workshop on Foundation Models in the Wild.",
+          "url": "https://openreview.net/pdf/3d6316e9ddb0363c737bcb6661104589374b1b3a.pdf#page=3"
+        },
+        {
+          "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+          "url": "https://research.elamur.ai/free/en/papers/rasmussen-2025-zep-temporal-knowledge-graph-architecture/"
+        },
+        {
+          "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory · ArXivSignals",
+          "url": "https://arxivsignals.io/papers/2501.13956"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs Driven Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2025.findings-acl.163.pdf#page=1"
+        },
+        {
+          "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+          "url": "https://arxiv.org/abs/2404.16130"
+        },
+        {
+          "title": "Simple Is Effective: The Roles of Graphs and Large Language Models in  Knowledge-Graph-Based Retrieval-Augmented Generation",
+          "url": "https://www.alphaxiv.org/abs/2410.20724"
+        },
+        {
+          "title": "Selection Integrity for LLM Graph Memory: An Accumulability Criterion for Information-Flow-Blind Retrieval",
+          "url": "https://borowiecki.dev/pdf/2606.12290#page=1"
+        },
+        {
+          "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+          "url": "https://www.researchgate.net/publication/388402077_Zep_A_Temporal_Knowledge_Graph_Architecture_for_Agent_Memory"
+        },
+        {
+          "title": "Graph Retrieval-Augmented Generation: A Survey",
+          "url": "https://doi.org/10.1145/3777378"
+        },
+        {
+          "title": "GraphTrace: A Modular Retrieval Framework Combining Knowledge Graphs and Large Language Models for Multi-Hop Question Answering",
+          "url": "https://doi.org/10.3390/computers14090382"
+        },
+        {
+          "title": "SG-RAG MOT: SubGraph Retrieval Augmented Generation with Merging and Ordering Triplets for Knowledge Graph Multi-Hop Question Answering",
+          "url": "https://doi.org/10.3390/make7030074"
+        },
+        {
+          "title": "DualGraphRAG: A Dual-View Graph-Enhanced Retrieval-Augmented Generation Framework for Reliable and Efficient Question Answering",
+          "url": "https://doi.org/10.3390/app16052221"
+        },
+        {
+          "title": "When Does Execution Provenance Help Agent Memory Retrieval?",
+          "url": "https://arxiv.cnoctave.top/pdf/2609.25913#page=4"
+        },
+        {
+          "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory - YouTube",
+          "url": "https://www.youtube.com/watch?v=NBZGieN8S6E"
+        },
+        {
+          "title": "Module 2E — Meet Graphiti & Zep | Temporal & Agent-Memory Graphs - YouTube",
+          "url": "https://www.youtube.com/watch?v=eDw7ZRdk4gc"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        },
+        {
+          "title": "How SLMs and knowledge graphs supercharge AI",
+          "url": "https://www.techradar.com/pro/how-slms-and-knowledge-graphs-supercharge-ai"
+        }
+      ]
+    },
+    {
+      "round": "round1",
+      "stage": ">730",
+      "queries": [
+        "RoG reasoning on graphs faithful interpretable large language models KG relation paths ICLR 2024 instantiate",
+        "G-Retriever Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering edge prizes virtual nodes PCST NeurIPS",
+        "RAPTOR recursive abstractive processing tree organized retrieval collapsed tree nodes leaf ICLR 2024",
+        "AMR semantic graph similarity S2match graded matching roles Smatch semantic textual similarity ACL subgraph matching"
+      ],
+      "returned_sources": [
+        {
+          "title": "Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/3e2aeb66481dd63a32421bf032b70384-Abstract-Conference.html"
+        },
+        {
+          "title": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/efaf1c9726648c8ba363a5c927440529-Abstract.html"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2024",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/8a2acd174940dbca361a6398a4f9df91-Paper-Conference.pdf#page=1"
+        },
+        {
+          "title": "G-Retriever: Retrieval-Augmented Generation for",
+          "url": "https://proceedings.nips.cc/paper_files/paper/2024/file/efaf1c9726648c8ba363a5c927440529-Paper-Conference.pdf#page=7"
+        },
+        {
+          "title": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering",
+          "url": "https://arxiv.org/abs/2402.07630"
+        },
+        {
+          "title": "Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning",
+          "url": "https://arxiv.org/abs/2310.01061"
+        },
+        {
+          "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+          "url": "https://arxiv.org/abs/2401.18059"
+        },
+        {
+          "title": "Reasoning on Graphs: Faithful and Interpretable Large language",
+          "url": "https://research-repository.griffith.edu.au/server/api/core/bitstreams/699235b6-7cc0-4a19-8fe9-7d0435abb982/content#page=6"
+        },
+        {
+          "title": "# Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning",
+          "url": "https://shiruipan.github.io/publication/iclr-24-luo/iclr-24-luo.pdf#page=1"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2024",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/8a2acd174940dbca361a6398a4f9df91-Paper-Conference.pdf#page=5"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2024",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/8a2acd174940dbca361a6398a4f9df91-Paper-Conference.pdf#page=2"
+        },
+        {
+          "title": "GitHub - RManLuo/reasoning-on-graphs: Official Implementation of ICLR 2024 paper: \"Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning\" · GitHub",
+          "url": "https://ofs.ccwu.cc/RManLuo/reasoning-on-graphs"
+        },
+        {
+          "title": "Paths-over-Graph: Knowledge Graph Empowered Large Language Model Reasoning",
+          "url": "https://arxiv.org/abs/2410.14211"
+        },
+        {
+          "title": "Chapter 10 · Retrieval Augmented Generation, The Foundational Ideas",
+          "url": "https://www.manning.com/preview/retrieval-augmented-generation-the-foundational-ideas/chapter-10"
+        },
+        {
+          "title": "Semantic evaluation metric conforming to AMR theory (SEMCAT): a new similarity metric for abstract meaning representation",
+          "url": "https://link.springer.com/article/10.1007/s10579-026-09914-y"
+        },
+        {
+          "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+          "url": "https://www.alphaxiv.org/abs/2401.18059"
+        },
+        {
+          "title": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering · NeurIPS 2024",
+          "url": "https://deep-diver.github.io/neurips2024/posters/mpj3oxttzl/"
+        },
+        {
+          "title": "Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning",
+          "url": "https://pith.science/paper/2310.01061"
+        },
+        {
+          "title": "Section 32.2: RAG Indexing, Evaluation & Long-Context Tradeoff",
+          "url": "https://llmbook.icsgen-ai.org/part-7-retrieval-information-extraction-with-llms/module-32-rag/section-32.2.html"
+        },
+        {
+          "title": "Subgraph retrieval and GNN retrievers | Graph RAG from Scratch",
+          "url": "https://graphrag.xinbetween.com/chapters/19-subgraph-gnn.html"
+        },
+        {
+          "title": "Large language models poorly capture how word order shapes representations of sentence meaning in the human brain",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13694100/"
+        },
+        {
+          "title": "RAPTOR explained | DocSlurp Learn",
+          "url": "https://docslurp.io/docs/learn/raptor"
+        },
+        {
+          "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval - YouTube",
+          "url": "https://www.youtube.com/watch?v=T6kiLKIAkX8"
+        },
+        {
+          "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval - YouTube",
+          "url": "https://www.youtube.com/watch?v=_EYzMZpwQJM"
+        },
+        {
+          "title": "The Strange Origin of AI's 'Reasoning' Abilities",
+          "url": "https://www.theatlantic.com/technology/2026/04/4chan-ai-dungeon-thinking-reasoning/686794/?utm_source=apple_news"
+        },
+        {
+          "title": "This new technique could improve AI output accuracy by 80% - and tackle hallucinations once and for all",
+          "url": "https://www.itpro.com/business/data-and-insights/this-new-technique-could-improve-ai-output-accuracy-by-80-percent-and-tackle-hallucinations-once-and-for-all"
+        },
+        {
+          "title": "The GPT Era Is Already Ending",
+          "url": "https://www.theatlantic.com/technology/archive/2024/12/openai-o1-reasoning-models/680906/?utm_source=apple_news"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        }
+      ]
+    },
+    {
+      "round": "round2",
+      "stage": "0-90",
+      "queries": [
+        "EvLink source grounded evidence linking supported edges offsets graph RAG evidence extraction October November 2026 retrieve actual source supporting edges",
+        "F-GraphRAG Preserving Fine-Grained Facts EMNLP 2026 hyper-relational qualifier temporal context relation statement reification",
+        "Beyond Static Retrieval Opportunities and Pitfalls Iterative Retrieval in GraphRAG bridge recall static expansive EMNLP 2026",
+        "2026 November EMNLP claim retrieval negation entity substitutions reverse roles counterfactual evidence verification retriever evidence selection"
+      ],
+      "returned_sources": [
+        {
+          "title": "Beyond Static Retrieval: Opportunities and Pitfalls of Iterative Retrieval in GraphRAG",
+          "url": "https://aclanthology.org/2026.emnlp-main.1897/"
+        },
+        {
+          "title": "Beyond Static Retrieval: Opportunities and Pitfalls of Iterative Retrieval in GraphRAG",
+          "url": "https://arxiv.org/abs/2509.25530"
+        },
+        {
+          "title": "EvLink: Source-Grounded Evidence Linking for Graph RAG",
+          "url": "https://arxiv.org/abs/2609.29695"
+        },
+        {
+          "title": "Under review as a conference paper at ICLR 2026",
+          "url": "https://openreview.net/pdf/794939e5129c510187ca8d9daeaebb4b1081f669.pdf#page=1"
+        },
+        {
+          "title": "EvLink: Source-Grounded Evidence Linking for Graph RAG",
+          "url": "https://www.alphaxiv.org/abs/2609.29695"
+        },
+        {
+          "title": "EvLink: Source-Grounded Evidence Linking for Graph RAG",
+          "url": "https://borowiecki.dev/pdf/2609.29695#page=3"
+        },
+        {
+          "title": "mented as prompted LLM calls rather than separately trained models. Each module uses a task-specific prompt, and full prompting details are given in Appendix B.7.",
+          "url": "https://www.cs.umd.edu/~jbg/docs/2026_emnlpfindings_diver.pdf#page=4"
+        },
+        {
+          "title": "Computational Linguistics　　　　　　　　　　　　　　　　 Volume 52, Number 1",
+          "url": "https://aclanthology.org/2026.cl-1.1.pdf#page=16"
+        },
+        {
+          "title": "Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval",
+          "url": "https://borowiecki.dev/pdf/2610.37162#page=1"
+        },
+        {
+          "title": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2026.emnlp-main/"
+        },
+        {
+          "title": "Cited but Unused: Parametric Provenance in Retrieval-Augmented Generation",
+          "url": "https://borowiecki.dev/pdf/2611.17161#page=1"
+        },
+        {
+          "title": "GitHub - Xiao-AI-Lab/EvLink: EvLink: Source-grounded evidence linking for Graph RAG · GitHub",
+          "url": "https://github.com/Xiao-AI-Lab/EvLink/"
+        },
+        {
+          "title": "Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval — Valency Hub™",
+          "url": "https://hub.valency.io/works/W_hr6437mj"
+        },
+        {
+          "title": "Large Language Models for Multimodal Fact-Checking: Methodological Advances and Persistent Challenges",
+          "url": "https://www.mdpi.com/2227-7390/14/22/4243"
+        },
+        {
+          "title": "EvLink/ARTIFACTS.md at main · Xiao-AI-Lab/EvLink · GitHub",
+          "url": "https://github.com/Xiao-AI-Lab/EvLink/blob/main/ARTIFACTS.md"
+        },
+        {
+          "title": "[Paper Note] Beyond Retrieval: Structuring Evolving and Inconsistent External Knowledge with Proposition Relations for RAG",
+          "url": "https://en.papernotes.org/EMNLP2026/information_retrieval/beyond_retrieval_structuring_evolving_and_inconsistent_external_knowledge_with_p/"
+        },
+        {
+          "title": "Accepted Findings Papers - EMNLP 2026",
+          "url": "https://2026.emnlp.org/program/find_papers/"
+        },
+        {
+          "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
+          "url": "https://arcxiv.org/abs/2611.38190"
+        },
+        {
+          "title": "Retrieval Is Part of the Model: Exposure, Evidence, and Training-Time Coupling",
+          "url": "https://www.auturnal.com/guides/retrieval-training-exposure/v1/en/"
+        },
+        {
+          "title": "Accepted Main Conference Papers - EMNLP 2026",
+          "url": "https://2026.emnlp.org/program/main_papers/"
+        },
+        {
+          "title": "Advanced GraphRAG & Knowledge Agents — Part II | The Next Five Families - YouTube",
+          "url": "https://www.youtube.com/watch?v=M3YziZK0DqY"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        },
+        {
+          "title": "I Was Wrong About GraphRAG: Here's What Won in 2026 - YouTube",
+          "url": "https://www.youtube.com/watch?v=rEITYxTJggU"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        }
+      ]
+    },
+    {
+      "round": "round2",
+      "stage": "91-180",
+      "queries": [
+        "STEM Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation ACL 2026 graph matching subgraphs path distance June July",
+        "Dynamic Graph Navigation via Triplet Chains structure aware retrieval ACL 2026 path traversal relationship similarity anchor triple seed",
+        "Query-Aware Graph Attention for Precise Subgraph Retrieval ACL 2026 question relation structural signals triple neighborhood graph scoring retriever paper",
+        "2026 ACL July semantic similarity AMR graph matching retrieval event arguments role direction structural similarity natural language query clauses"
+      ],
+      "returned_sources": [
+        {
+          "title": "STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.acl-long.329/"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation",
+          "url": "https://arxiv.org/abs/2604.22282"
+        },
+        {
+          "title": "# STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.acl-long.329.pdf#page=1"
+        },
+        {
+          "title": "Query-Aware Graph Attention for Precise Subgraph Retrieval in",
+          "url": "https://openreview.net/pdf?id=3FXnyZlqQz#page=5"
+        },
+        {
+          "title": "Query-Aware Graph Attention for Precise Subgraph Retrieval in",
+          "url": "https://openreview.net/pdf?id=3FXnyZlqQz#page=1"
+        },
+        {
+          "title": "- *Entity-relation-entity edges* \\(e_1 \\xrightarrow{r} e_2\\) connect entities via typed relations (e.g., (Alex, works_at, XYZ)), storing source_turns for turn-level provenance.",
+          "url": "https://aclanthology.org/2026.findings-acl.1408.pdf#page=4"
+        },
+        {
+          "title": "The shared projection dimension is \\(d_h=d/H\\), each capturing a distinct semantic facet of the query. A shared linear projection \\(W_{\\mathrm{proj}}\\) maps each head slice to the same \\(d_h\\)-dimensional space and is applied symmetrically to entity and relation texts, yielding \\(\\mathbf e_k,\\mathbf r_k\\in\\mathbb R^{d_h}\\). This design aligns the query and the graph across multiple semantic dimensions, allowing each head to focus on a particular aspect such as entity grounding or relational chaining. Unlike MRAG (Besta et al., 2024), which primarily leverages multiple heads as parallel embedding channels for multi-aspect retrieval, our symmetric decomposition explicitly enforces alignment between query and graphs within each head. This design encourages each head to specialize in a coherent semantic role shared by both the query and the graph, facilitating more structured hop-wise reasoning.",
+          "url": "https://aclanthology.org/2026.acl-long.1226.pdf#page=4"
+        },
+        {
+          "title": "Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees",
+          "url": "https://arxiv.org/abs/2605.18775"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://ylwangy.github.io/pub/ACL_2026_AnchorMem.pdf#page=5"
+        },
+        {
+          "title": "Enriching subgraph retrieval with attribute values for complex question answering over knowledge graph",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0950705126011342"
+        },
+        {
+          "title": "Query-Aware Graph Attention for Precise Subgraph Retrieval in Knowledge-Augmented Reasoning",
+          "url": "https://papers.cool/venue/2026.findings-acl.398%40ACL"
+        },
+        {
+          "title": "Two-Stream Modeling for Document-Level Event Argument Extraction Using Contextual Clue and AMR Structures",
+          "url": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/sfw2/9533798"
+        },
+        {
+          "title": "Knowledge compensation for event argument extraction via AMR-guided dynamic probability gain",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0957417425024637"
+        },
+        {
+          "title": "GRASP: Query-Adaptive Graph Retrieval framework with Cross-Attention Scoring and Path Sufficiency Verification for Question Answering",
+          "url": "https://arxiv.org/abs/2611.19441"
+        },
+        {
+          "title": "Semantic evaluation metric conforming to AMR theory (SEMCAT): a new similarity metric for abstract meaning representation",
+          "url": "https://link.springer.com/article/10.1007/s10579-026-09914-y"
+        },
+        {
+          "title": "S2RAF: A Semantic and Structure aware ReAsoning Framework for question answering over textual graphs",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0306457326002773"
+        },
+        {
+          "title": "STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation",
+          "url": "https://gengo.sotaro.io/2026.acl-long.329"
+        },
+        {
+          "title": "Query-Aware Graph Neural Networks for Enhanced Retrieval-Augmented Generation",
+          "url": "https://arxiv.org/abs/2508.05647"
+        },
+        {
+          "title": "[Paper Review] Subgraph Retrieval Enhanced Model for Multi-hop Knowledge Base Question Answering - YouTube",
+          "url": "https://www.youtube.com/watch?v=l_JTSLuhsz4"
+        },
+        {
+          "title": "11: Graph RAG – Retrieval Augmented Generation (CS6101 WING.NUS) - YouTube",
+          "url": "https://www.youtube.com/watch?v=EVGq5Xzor4E"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        }
+      ]
+    },
+    {
+      "round": "round2",
+      "stage": "181-365",
+      "queries": [
+        "ICLR 2026 When to use Graphs in RAG Wan et al graph noisy alias long tail dataset structure coverage main findings paper",
+        "Structured Episodic Event Memory agent episode intervals hierarchy event boundaries retrieve January 2026 primary paper",
+        "Query-Aware Flow Diffusion graph based RAG retrieval guarantees conditions ICLR 2026 direction evidence multi-hop",
+        "2026 spring multi-hop retrieval faithfulness query relation graph dynamic path pruning baselines degree explosion graph RAG directed paths"
+      ],
+      "returned_sources": [
+        {
+          "title": "Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/584f32ccf76d73b85fa2053e795df697-Abstract-Conference.html"
+        },
+        {
+          "title": "Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees",
+          "url": "https://arxiv.org/abs/2605.18775"
+        },
+        {
+          "title": "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6c9e01d6cefbbf4cdd265032550e767f-Abstract-Conference.html"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2026",
+          "url": "https://openreview.net/pdf?id=n28wnc2QTc#page=1"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2026",
+          "url": "https://openreview.net/pdf?id=i9q9xDMjG7#page=1"
+        },
+        {
+          "title": "Structured Episodic Event Memory",
+          "url": "https://arxiv.org/abs/2601.06411"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2026",
+          "url": "https://openreview.net/pdf?id=mCtfkypdm6#page=3"
+        },
+        {
+          "title": "The Small-Model Graph-RAG Gap Is a Faithfulness Gap",
+          "url": "https://webhome.cs.uvic.ca/~thomo/papers/cikm2026-faithfulness.pdf#page=1"
+        },
+        {
+          "title": "AdaKG-RAG: Adaptive KG-guided retrieval-augmented generation with hypothesis-and-verification retrieval for multi-hop question answering",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-01028-3"
+        },
+        {
+          "title": "Query-Aware Spreading Activation for Multi-Hop Retrieval over Knowledge Graphs",
+          "url": "https://arxiv.org/abs/2606.30133"
+        },
+        {
+          "title": "Retrieval-Augmented Generation for Multi-Hop Question Answering Based on Structured Planning",
+          "url": "https://doi.org/10.1145/3789506"
+        },
+        {
+          "title": "Under review as a conference paper at ICLR 2026",
+          "url": "https://openreview.net/pdf/1559b7fcb2d68b3dd218dd110569a21ac229696a.pdf#page=6"
+        },
+        {
+          "title": "Direction-aware graph traversal for efficient multi-hop retrieval-augmented generation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0952197626016672"
+        },
+        {
+          "title": "Episodic events are flexibly encoded in both integrated and separated neural representations",
+          "url": "https://www.nature.com/articles/s41467-026-68473-6?trk=public_post_comment-text"
+        },
+        {
+          "title": "A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+          "url": "https://www.mdpi.com/2504-2289/9/12/320"
+        },
+        {
+          "title": "Liao et al. *Discover Artificial Intelligence* (2026) 6:1060",
+          "url": "https://link.springer.com/content/pdf/10.1007/s44163-026-02023-3.pdf#page=19"
+        },
+        {
+          "title": "QueryFlow: Multi-Hop Graph Retrieval with Adaptive Query Evolution",
+          "url": "https://arxiv.org/abs/2611.04625"
+        },
+        {
+          "title": "Graph Retrieval-Augmented Generation: A Survey",
+          "url": "https://doi.org/10.1145/3777378"
+        },
+        {
+          "title": "Evidence That Event Boundaries Are Access Points for Memory Retrieval",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10152118/"
+        },
+        {
+          "title": "Event segmentation and encoding rely on information accumulated over different temporal scales.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42758465/"
+        },
+        {
+          "title": "[论文解读] Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees",
+          "url": "https://m0rtzz.github.io/paper-notes/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/"
+        },
+        {
+          "title": "[논문세미나]Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees - YouTube",
+          "url": "https://www.youtube.com/watch?v=h8OQWob6gf0"
+        },
+        {
+          "title": "RAG Explained: From BM25 to Agentic RAG | Stanford CS329Z Lecture 3 with Diyi Yang - YouTube",
+          "url": "https://www.youtube.com/watch?v=psLc-46GqY0"
+        },
+        {
+          "title": "This new technique could improve AI output accuracy by 80% - and tackle hallucinations once and for all",
+          "url": "https://www.itpro.com/business/data-and-insights/this-new-technique-could-improve-ai-output-accuracy-by-80-percent-and-tackle-hallucinations-once-and-for-all"
+        },
+        {
+          "title": "Researchers poison their own data when stolen by an AI to ruin results",
+          "url": "https://www.techradar.com/pro/security/researchers-poison-their-own-data-when-stolen-by-an-ai-to-ruin-results"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        }
+      ]
+    },
+    {
+      "round": "round2",
+      "stage": "366-730",
+      "queries": [
+        "SimGRAG semantically similar subgraph retrieval graph semantic distance top k pattern graph align user question attributes ACL findings 2025 authors repository",
+        "KG2RAG knowledge graph guided retrieval augmented generation seed chunks graph based chunk expansion graph based context organization NAACL 2025",
+        "PathRAG pruning graph based retrieval augmented generation with relational paths flow based pruning evidence original 2025",
+        "procedure agent retrieval workflow memory retrieve learn workflows Agent Workflow Memory AWM tools episodes procedure memories goal preconditions ordered steps original"
+      ],
+      "returned_sources": [
+        {
+          "title": "SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs Driven Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2025.findings-acl.163/"
+        },
+        {
+          "title": "Knowledge Graph-Guided Retrieval Augmented Generation",
+          "url": "https://aclanthology.org/anthology-files/anthology-files/pdf/naacl/2025.naacl-long.449.pdf#page=1"
+        },
+        {
+          "title": "PathRAG: Pruning Graph-based Retrieval Augmented Generation with Relational Paths",
+          "url": "https://arxiv.org/abs/2502.14902"
+        },
+        {
+          "title": "SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs Driven Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2025.findings-acl.163.pdf#page=1"
+        },
+        {
+          "title": "Knowledge Graph-Guided Retrieval Augmented Generation",
+          "url": "https://arxiv.org/abs/2502.06864"
+        },
+        {
+          "title": "eration in LLMs, providing fact-level relationships among chunks and highlighting important facts that may be missed by semantic-based approaches.",
+          "url": "https://aclanthology.org/2025.naacl-long.449.pdf#page=2"
+        },
+        {
+          "title": "PathRAG: Pruning Graph-based Retrieval Augmented Generation with Relational Paths",
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40268/44229#page=1"
+        },
+        {
+          "title": "SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs Driven Retrieval-Augmented Generation",
+          "url": "https://arxiv.org/abs/2412.15272"
+        },
+        {
+          "title": "PathRAG: Pruning Graph-based Retrieval Augmented Generation with Relational Paths",
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40268/44229#page=4"
+        },
+        {
+          "title": "PathRAG: Pruning Graph-based Retrieval Augmented Generation with Relational Paths",
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40268/44229#page=3"
+        },
+        {
+          "title": "Smart KG-RAG: Smart Knowledge Graph Guided Retrieval Augmentation",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0925231226019727"
+        },
+        {
+          "title": "multi-agent-reference-architecture/docs/memory/Memory.md at main · microsoft/multi-agent-reference-architecture · GitHub",
+          "url": "https://github.com/microsoft/multi-agent-reference-architecture/blob/main/docs/memory/Memory.md"
+        },
+        {
+          "title": "Knowledge Graph-Guided Retrieval Augmented Generation | alphaXiv",
+          "url": "https://www.alphaxiv.org/tl/abs/2502.06864"
+        },
+        {
+          "title": "Graph Retrieval-Augmented Generation: A Survey",
+          "url": "https://doi.org/10.1145/3777378"
+        },
+        {
+          "title": "KeyKnowledgeRAG (K^2RAG): An Enhanced RAG method for improved LLM question-answering capabilities",
+          "url": "https://arxiv.org/abs/2507.07695"
+        },
+        {
+          "title": "A Query-Driven Graph Retrieval Framework with Adaptive Pruning for Multi-Hop Question Answering",
+          "url": "https://www.mdpi.com/2079-9292/15/6/1263"
+        },
+        {
+          "title": "PathRAG/pathrag_paper_text.txt at main · ai-in-pm/PathRAG · GitHub",
+          "url": "https://github.com/ai-in-pm/PathRAG/blob/main/pathrag_paper_text.txt"
+        },
+        {
+          "title": "Smart KG-RAG: Smart Knowledge Graph Guided Retrieval Augmentation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0925231226019727/pdf"
+        },
+        {
+          "title": "Knowledge Graph-Guided Retrieval Augmented Generation | Papers | HyperAI",
+          "url": "https://hyper.ai/en/papers/naacl__2025__2025.naacl-long.449"
+        },
+        {
+          "title": "PathRAG: Pruning Graph-based Retrieval Augmented Generation with Relational Paths | alphaXiv",
+          "url": "https://www.alphaxiv.org/tl/abs/2502.14902"
+        },
+        {
+          "title": "GitHub - vrherold/PathRAG: Enhanced PathRAG with practical improvements for token efficiency and entity extraction · GitHub",
+          "url": "https://github.com/vrherold/PathRAG"
+        },
+        {
+          "title": "PathRAG: Pruning Graph-based Retrieval Augmented Generation with Relational Paths - YouTube",
+          "url": "https://www.youtube.com/watch?v=3sOi1sqIO5Y"
+        },
+        {
+          "title": "Graph RAG Evolved: PathRAG (Relational Reasoning Paths) - YouTube",
+          "url": "https://www.youtube.com/watch?v=oetP9uksUwM"
+        },
+        {
+          "title": "Researchers poison their own data when stolen by an AI to ruin results",
+          "url": "https://www.techradar.com/pro/security/researchers-poison-their-own-data-when-stolen-by-an-ai-to-ruin-results"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        },
+        {
+          "title": "The hidden cost of AI agents is memory",
+          "url": "https://www.techradar.com/pro/the-hidden-cost-of-ai-agents-is-memory"
+        },
+        {
+          "title": "How SLMs and knowledge graphs supercharge AI",
+          "url": "https://www.techradar.com/pro/how-slms-and-knowledge-graphs-supercharge-ai"
+        }
+      ]
+    },
+    {
+      "round": "round2",
+      "stage": ">730",
+      "queries": [
+        "ColBERT efficient and effective passage search via contextualized late interaction MaxSim Khattab Zaharia SIGIR 2020 ColBERTv2 ACL",
+        "BGE M3 embedding dense sparse multi-vector lexical weights ColBERT self knowledge distillation retrieval ACL 2024 authors",
+        "S2Match AMR Smatch graded similarity argument role structural match Opitz 2020 TACL AMR similarity",
+        "FEVER dataset fact extraction verification supported refuted not enough evidence multi sentence groups Thorne ACL 2018"
+      ],
+      "returned_sources": [
+        {
+          "title": "Fact Extraction and VERification",
+          "url": "https://fever.ai/dataset/fever.html"
+        },
+        {
+          "title": "Fact Extraction and VERification",
+          "url": "https://fever.ai/2018/task.html"
+        },
+        {
+          "title": "FEVER: a Large-scale Dataset for Fact Extraction and VERification",
+          "url": "https://aclanthology.org/N18-1074/"
+        },
+        {
+          "title": "AMR Similarity Metrics from Principles",
+          "url": "https://aclanthology.org/2020.tacl-1.34/"
+        },
+        {
+          "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+          "url": "https://arxiv.org/abs/2004.12832"
+        },
+        {
+          "title": "BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+          "url": "https://arxiv.org/abs/2402.03216"
+        },
+        {
+          "title": "ColBERT/README.md at main · stanford-futuredata/ColBERT · GitHub",
+          "url": "https://github.com/stanford-futuredata/ColBERT/blob/main/README.md?plain=1"
+        },
+        {
+          "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+          "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/sigir_colbert.pdf#page=1"
+        },
+        {
+          "title": "AMR Similarity Metrics from Principles",
+          "url": "https://aclanthology.org/2020.tacl-1.34.pdf#page=8"
+        },
+        {
+          "title": "AMR Similarity Metrics from Principles",
+          "url": "https://aclanthology.org/anthology-files/pdf/tacl/2020.tacl-1.34.pdf#page=9"
+        },
+        {
+          "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+          "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/sigir_colbert.pdf#page=2"
+        },
+        {
+          "title": "FEVER: a large-scale dataset for Fact Extraction and VERification",
+          "url": "https://arxiv.org/abs/1803.05355"
+        },
+        {
+          "title": "AMR Similarity Metrics from Principles",
+          "url": "https://aclanthology.org/anthology-files/pdf/tacl/2020.tacl-1.34.pdf#page=2"
+        },
+        {
+          "title": "Proceedings of the First Workshop on Fact Extraction and VERification (FEVER)",
+          "url": "https://aclanthology.org/W18-55.pdf#page=111"
+        },
+        {
+          "title": "AMR Similarity Metrics from Principles",
+          "url": "https://arxiv.org/abs/2001.10929"
+        },
+        {
+          "title": "GitHub - Heidelberg-NLP/amr-argument-sim · GitHub",
+          "url": "https://github.com/Heidelberg-NLP/amr-argument-sim"
+        },
+        {
+          "title": "ColBERT — paper by Khattab and Zaharia (2020) · SIGIR 2020",
+          "url": "https://research.elamur.ai/free/en/papers/khattab-2020-colbert-efficient-effective-passage/"
+        },
+        {
+          "title": "The Fact Extraction and VERification (FEVER) Shared Task (2018)",
+          "url": "https://research.elamur.ai/free/en/papers/thorne-2018-fact-extraction-verification-fever-shared/"
+        },
+        {
+          "title": "README.md · BAAI/bge-m3-unsupervised at main",
+          "url": "https://huggingface.co/BAAI/bge-m3-unsupervised/blob/main/README.md?code=true"
+        },
+        {
+          "title": "ColBERT | Handbook | Everything Happens",
+          "url": "https://www.everythinghappens.org/handbuch/en/23-agents-und-retrieval/colbert/"
+        },
+        {
+          "title": "A review of FEVER: A large-scale dataset for fact extraction and VERification",
+          "url": "https://www.chriswirz.com/natural-language-processing/fever-a-large-scale-dataset-for-fact-extraction-and-verification/index.html"
+        },
+        {
+          "title": "Semantic evaluation metric conforming to AMR theory (SEMCAT): a new similarity metric for abstract meaning representation",
+          "url": "https://link.springer.com/article/10.1007/s10579-026-09914-y"
+        },
+        {
+          "title": "Ep. 8 — ColBERT + ColBERTv2: late interaction at a reasonable inference cost - YouTube",
+          "url": "https://www.youtube.com/watch?v=1hDK7gZbJqQ"
+        },
+        {
+          "title": "[Paper Review] M3-Embedding:Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings - YouTube",
+          "url": "https://www.youtube.com/watch?v=xpr6dpdxFS0"
+        },
+        {
+          "title": "Information retrieval",
+          "url": "https://en.wikipedia.org/wiki/Information_retrieval"
+        },
+        {
+          "title": "Learned sparse retrieval",
+          "url": "https://en.wikipedia.org/wiki/Learned_sparse_retrieval"
+        },
+        {
+          "title": "Top enhancements to try once you have a vanilla RAG set-up with a text vector database?",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1e84de2"
+        },
+        {
+          "title": "Retrieval-augmented generation",
+          "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+        }
+      ]
+    },
+    {
+      "round": "round3",
+      "stage": "0-90",
+      "queries": [
+        "small learned traversal policy edge scoring STOP node graph search retrieve evidence knowledge graph 2026 EMNLP November relation-aware neighbor selection",
+        "graph similarity structure-aware sentence semantic graph matching retrieve event roles September November 2026 semantic subgraph alignment KG retrieval AMR structure direction",
+        "2026 EMNLP lightweight graph retrieval stepwise path reasoning query directed learned frontier path scorer small model graph traversal actions November",
+        "2026 EMNLP memory agent procedural episodic retriever graph hierarchy retrieval decision policy named events roles correct direction evidence"
+      ],
+      "returned_sources": [
+        {
+          "title": "Enriching subgraph retrieval with attribute values for complex question answering over knowledge graph",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950705126011342"
+        },
+        {
+          "title": "MGRAG: A Graph-based Multimodal Retrieval-augmented Generation System with Large Language Models",
+          "url": "https://upenn.ferric.systems/dbscholar/vldb_papers/2026/p2480-wang.pdf#page=2"
+        },
+        {
+          "title": "MGRAG: Semantic Subgraph Matching and Graph-Aware Caching for Multimodal Retrieval-Augmented Generation",
+          "url": "https://backend.eurekamag.com/research/110/390/110390426.php"
+        },
+        {
+          "title": "A study on the GraphRAG semantic retrieval algorithm for multimodal data",
+          "url": "https://link.springer.com/article/10.1007/s44163-026-02023-3"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "Learning to remember: advances in memory mechanisms for large language models",
+          "url": "https://link.springer.com/article/10.1007/s44336-026-00044-1"
+        },
+        {
+          "title": "Agentic workflows in large language models: a comprehensive review of architectures, planning strategies, and real-world applications",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10743-4"
+        },
+        {
+          "title": "Learning to Remember: End-to-End Training of Memory Agents for Long-Context Reasoning",
+          "url": "https://aclanthology.org/2026.emnlp-main.1299/"
+        },
+        {
+          "title": "From Retrieval to Evidence: A Task-Adaptive Two-Layer Knowledge Architecture for LLM Agents",
+          "url": "https://www.mdpi.com/2504-4990/8/10/322"
+        },
+        {
+          "title": "Retrieval augmented generation for open-set entity alignment with large language models",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0957417426014028"
+        },
+        {
+          "title": "Agent Memory and State: Durable, Episodic, Semantic | TMLS.NYC",
+          "url": "https://www.tmls.nyc/research/agent-memory-state"
+        },
+        {
+          "title": "Other Workshops and Events (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/ws-2026/"
+        },
+        {
+          "title": "State of AI agent memory 2026: what 3,283 papers show",
+          "url": "https://openchamber.dev/blog/agent-memory-research/"
+        },
+        {
+          "title": "Published as a workshop paper in Lifelong Agent @ ICLR 2026",
+          "url": "https://openreview.net/pdf?id=LE664kai2e#page=6"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2026",
+          "url": "https://openreview.net/attachment?id=YPoHy6lgKP&name=pdf#page=21"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2026",
+          "url": "https://openreview.net/pdf/061241ca5a30c124478594f14b2e19955327b0c0.pdf#page=5"
+        },
+        {
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://aclanthology.org/2026.eacl-long.363.pdf#page=3"
+        },
+        {
+          "title": "CONSIST: Learning Minimal Sufficient Evidence Graphs for GraphRAG via Nash-Guided Optimization",
+          "url": "https://neurips.cc/media/neurips-2026/Slides/154710.pdf#page=1"
+        },
+        {
+          "title": "SAT-Graph RAG: Structure-Aware Temporal Retrieval - YouTube",
+          "url": "https://www.youtube.com/watch?v=9BWJmAigGsY"
+        },
+        {
+          "title": "The hidden cost of AI agents is memory",
+          "url": "https://www.techradar.com/pro/the-hidden-cost-of-ai-agents-is-memory"
+        },
+        {
+          "title": "Scaling smart: How LLM developers are solving multi-agent orchestration bottlenecks",
+          "url": "https://www.techradar.com/pro/scaling-smart-how-llm-developers-are-solving-multi-agent-orchestration-bottlenecks"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        },
+        {
+          "title": "How SLMs and knowledge graphs supercharge AI",
+          "url": "https://www.techradar.com/pro/how-slms-and-knowledge-graphs-supercharge-ai"
+        }
+      ]
+    },
+    {
+      "round": "round3",
+      "stage": "91-180",
+      "queries": [
+        "2026 ACL path graph traversal learned lightweight decision model knowledge graph neighbor STOP query conditioned policy edges beam training multi-hop retrieval evidence known relation June July",
+        "2026 ACL Dynamic Graph Navigation via Triplet Chains score candidate triples expansion filtering end of chain retrieval supervision official",
+        "2026 ACL AnchorMem source turns episodic triples agent memory paper provenance retrieval ACL 1408",
+        "2026 graph retrieval structure tracing STEM subgraph matching exact data graph vs query graph relation direction ACL 2026 code learned scorer"
+      ],
+      "returned_sources": [
+        {
+          "title": "STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.acl-long.329/"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://ylwangy.github.io/pub/ACL_2026_AnchorMem.pdf#page=5"
+        },
+        {
+          "title": "# STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.acl-long.329.pdf#page=1"
+        },
+        {
+          "title": "# AnchorMem: Anchored Facts with Associative Contexts for Building Memory in Large Language Models",
+          "url": "https://aclanthology.org/2026.findings-acl.1736.pdf#page=1"
+        },
+        {
+          "title": "Figure 2: Overview of the STEM Framework.",
+          "url": "https://aclanthology.org/2026.acl-long.329.pdf#page=4"
+        },
+        {
+          "title": "**Node text construction.** Each graph node is assigned a textual input before feature encoding. If a node corresponds to an identifier, literal, operator, attribute, or source token, we use its surface text. If a node is a structural node without an explicit surface token, we use its normalized type name. Formally,",
+          "url": "https://aclanthology.org/2026.findings-aacl.187.pdf#page=11"
+        },
+        {
+          "title": "slow for complex multi-hop queries.",
+          "url": "https://aclanthology.org/2026.aacl-long.87.pdf#page=3"
+        },
+        {
+          "title": "STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation",
+          "url": "https://arxiv.org/abs/2604.22282"
+        },
+        {
+          "title": "Disentangling decoder capacity and directionality in type constrained knowledge graph link prediction",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10545-8"
+        },
+        {
+          "title": "Direction-aware graph traversal for efficient multi-hop retrieval-augmented generation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0952197626016672"
+        },
+        {
+          "title": "GRAFT: Graph-Matched Retrieval and Fusion of Tables in Data Lakes",
+          "url": "https://www.alphaxiv.org/abs/2607.12717"
+        },
+        {
+          "title": "Super Paths, Better Reasoning: Multi-Hop Knowledge Graphs Reasoning with LLM via Super-Path Ranking and Constraint Verification",
+          "url": "https://aclanthology.org/2026.findings-emnlp.408/"
+        },
+        {
+          "title": "PaGLR: A path-aware GNN-LLM framework for evidence-grounded multi-hop knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-00763-x"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "From text to triples: end-to-end knowledge graph construction and completion with type- and text-aware relational graph neural networks",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-01523-7"
+        },
+        {
+          "title": "STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation | Papers | HyperAI",
+          "url": "https://hyper.ai/en/papers/acl__2026__2026.acl-long.329"
+        },
+        {
+          "title": "SeedER: Seed-Expand-Retrieve for Efficient Knowledge Graph Retrieval | acceptodds",
+          "url": "https://acceptodds.com/papers/iclr2027-15403"
+        },
+        {
+          "title": "A study on the GraphRAG semantic retrieval algorithm for multimodal data",
+          "url": "https://link.springer.com/article/10.1007/s44163-026-02023-3"
+        },
+        {
+          "title": "Fully Differentiable Networks for Retrieval of Graph-Structured Objects - YouTube",
+          "url": "https://www.youtube.com/watch?v=ULe9na-7hfg"
+        },
+        {
+          "title": "RAG Needs a Map: Using GraphRAG to Retrieve Connected Context — Nyah Macklin, Neo4j - YouTube",
+          "url": "https://www.youtube.com/watch?v=LJ2a9nX3vlo"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        }
+      ]
+    },
+    {
+      "round": "round3",
+      "stage": "181-365",
+      "queries": [
+        "2026 ICLR small graph RAG retriever learns when to stop selecting edges beam scoring multihop relation exploration graph locally trained small model evidence",
+        "spring 2026 knowledge graph learned path policy action neighbor stop supervised weak shortest path negatives trace path selection KGQA subgraph",
+        "2026 May arXiv learned nonparametric retrieval graph flow small GNN relation conditioned BFS subgraph candidate score exact subgraph retrieval budget",
+        "2026 graph RAG benchmarking retrieval faithfulness missing relation direction argument order path quality controlled graph RAG retrieval 2026 early"
+      ],
+      "returned_sources": [
+        {
+          "title": "GraphRAG Best Practices: A Modular Evaluation Framework and Regulatory Case Study, 2026",
+          "url": "https://journals.sagepub.com/doi/10.3233/SSW260013"
+        },
+        {
+          "title": "RAG vs. GraphRAG: A Systematic Evaluation and Key Insights",
+          "url": "https://borowiecki.dev/pdf/2502.11371#page=2"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1058v1.pdf#page=7"
+        },
+        {
+          "title": "RAG vs. GraphRAG: A Systematic Evaluation and Key Insights",
+          "url": "https://borowiecki.dev/pdf/2502.11371#page=11"
+        },
+        {
+          "title": "From knowledge retrieval to generation: a comprehensive study of RAG's architectures, evolution, and applications | Artificial Intelligence Review | Springer Nature Link",
+          "url": "https://link.springer.com/article/10.1007/s10462-026-11716-1"
+        },
+        {
+          "title": "Liao et al. *Discover Artificial Intelligence* (2026) 6:1060",
+          "url": "https://link.springer.com/content/pdf/10.1007/s44163-026-02023-3.pdf#page=19"
+        },
+        {
+          "title": "Hybrid Retrieval-Augmented Generation: Semantic and Structural Integration for Large Language Model Reasoning",
+          "url": "https://www.mdpi.com/2076-3417/16/5/2244"
+        },
+        {
+          "title": "When Do Multimodal and Graph-Augmented RAG Help? A Controlled Evaluation for Document Question Answering",
+          "url": "https://arxiv.org/abs/2607.16604"
+        },
+        {
+          "title": "The Small-Model Graph-RAG Gap Is a Faithfulness Gap",
+          "url": "https://webhome.cs.uvic.ca/~thomo/papers/cikm2026-faithfulness.pdf#page=1"
+        },
+        {
+          "title": "GitHub - michalwojdylak/rag-2026-benchmark: A benchmark of recent RAG ideas - agentic RAG, A-RAG (Feb 2026), Search-R1 (RL-trained search agent), Graph-R1 (ICML 2026), LightRAG, MetaRAG · GitHub",
+          "url": "https://github.com/michalwojdylak/rag-2026-benchmark"
+        },
+        {
+          "title": "A Triple-Robustness Analysis of Retrieval-Augmented Generation for Multi-Hop Requirements Traceability",
+          "url": "https://arxiv.org/abs/2608.00705"
+        },
+        {
+          "title": "Why Retrieval-Augmented Generation Fails: A Graph Perspective",
+          "url": "https://arxiv.org/abs/2605.14192"
+        },
+        {
+          "title": "Don't Worry About Quality: Robust Multi-Hop Retrieval despite Issues in Knowledge Graphs",
+          "url": "https://arxiv.cnoctave.top/pdf/2603.14828#page=1"
+        },
+        {
+          "title": "Beyond Relevance: On the Relationship Between Retrieval and RAG Information Coverage",
+          "url": "https://arxiv.org/abs/2603.08819"
+        },
+        {
+          "title": "GroundRAG: Evidence-Verified Multi-Hop Reasoning on Lightweight Graphs",
+          "url": "https://aclanthology.org/2026.findings-emnlp.336/"
+        },
+        {
+          "title": "A study on the GraphRAG semantic retrieval algorithm for multimodal data",
+          "url": "https://link.springer.com/article/10.1007/s44163-026-02023-3"
+        },
+        {
+          "title": "[2607.19301] PAGE-RAG: Evidence-Grounded Adaptive Graph Retrieval for Long-Document Question Answering - Academus scientific article reader",
+          "url": "https://www.academ.us/article/2607.19301/"
+        },
+        {
+          "title": "RAG Evaluation Metrics Tutorial - YouTube",
+          "url": "https://www.youtube.com/watch?v=f8zMrSysnjY"
+        },
+        {
+          "title": "Q-RAG: How Reinforcement Learning Trains the Retriever, Not the LLM - YouTube",
+          "url": "https://www.youtube.com/watch?v=dURUPpWNse8"
+        },
+        {
+          "title": "This new technique could improve AI output accuracy by 80% - and tackle hallucinations once and for all",
+          "url": "https://www.itpro.com/business/data-and-insights/this-new-technique-could-improve-ai-output-accuracy-by-80-percent-and-tackle-hallucinations-once-and-for-all"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        }
+      ]
+    },
+    {
+      "round": "round3",
+      "stage": "366-730",
+      "queries": [
+        "2025 SubgraphRAG triple scorer lightweight MLP direction distance encoding training weak shortest paths graph traversal compare path learned",
+        "2025 GNN-RAG graph neural retrieval for efficient large language model reasoning knowledge graphs candidate answers shortest paths ACL 2025",
+        "2025 efficient knowledge graph question answering adaptive depth path selection stop actions supervised small model KG question multi-hop graph",
+        "2025 matching text-derived AMR abstract meaning representation semantic search query graph subgraph retrieval relation alignment soft graph match roles NLP"
+      ],
+      "returned_sources": [
+        {
+          "title": "GNN-RAG: Graph Neural Retrieval for Efficient Large Language Model Reasoning on Knowledge Graphs",
+          "url": "https://aclanthology.org/2025.findings-acl.856/"
+        },
+        {
+          "title": "GNN-RAG: Graph Neural Retrieval for Efficient Large Language Model Reasoning on Knowledge Graphs",
+          "url": "https://aclanthology.org/2025.findings-acl.856.pdf#page=1"
+        },
+        {
+          "title": "GNN-RAG: Graph Neural Retrieval for Large Language Model Reasoning",
+          "url": "https://arxiv.org/abs/2405.20139"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "CALAMR: Component ALignment for Abstract Meaning Representation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11627045/"
+        },
+        {
+          "title": "KGEIR: Knowledge Graph-Enhanced Iterative Reasoning for Multi-Hop Question Answering",
+          "url": "https://aclanthology.org/2025.r2lm-1.14.pdf#page=1"
+        },
+        {
+          "title": "PARKA: Path-aware knowledge retrieval and structural-semantic knowledge adaptation for knowledge-based question answering",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0957417425040886"
+        },
+        {
+          "title": "BYOKG-RAG: Multi-Strategy Graph Retrieval for Knowledge Graph Question Answering",
+          "url": "https://aclanthology.org/2025.emnlp-main.1417/"
+        },
+        {
+          "title": "GRIL: Knowledge Graph Retrieval-Integrated Learning with Large Language Models",
+          "url": "https://aclanthology.org/2025.findings-emnlp.886.pdf#page=1"
+        },
+        {
+          "title": "Efficient Knowledge Graph Construction and Retrieval from Unstructured Text for Large-Scale RAG Systems",
+          "url": "https://arxiv.org/abs/2507.03226"
+        },
+        {
+          "title": "Paper page - Efficient Multi-Hop Question Answering over Knowledge Graphs via LLM Planning and Embedding-Guided Search",
+          "url": "https://huggingface.co/papers/2511.19648"
+        },
+        {
+          "title": "Efficient Multi-Hop Question Answering over Knowledge Graphs via LLM Planning and Embedding-Guided Search",
+          "url": "https://arxiv.org/abs/2511.19648"
+        },
+        {
+          "title": "# Graph Neural Network Enhanced Retrieval for Question Answering of Large Language Models",
+          "url": "https://aclanthology.org/2025.naacl-long.337.pdf#page=1"
+        },
+        {
+          "title": "SAFE: Schema-Driven Approximate Distance Join for Efficient Knowledge",
+          "url": "https://aclanthology.org/anthology-files/pdf/emnlp/2025.emnlp-main.883.pdf#page=5"
+        },
+        {
+          "title": "AdaKG-RAG: Adaptive KG-guided retrieval-augmented generation with hypothesis-and-verification retrieval for multi-hop question answering",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-01028-3"
+        },
+        {
+          "title": "# BYOKG-RAG: Multi-Strategy Graph Retrieval for Knowledge Graph Question Answering",
+          "url": "https://aclanthology.org/2025.emnlp-main.1417.pdf#page=1"
+        },
+        {
+          "title": "Learning Efficient and Generalizable Graph Retriever for Knowledge-Graph Question Answering",
+          "url": "https://arxiv.org/abs/2506.09645"
+        },
+        {
+          "title": "Graph Retrieval-Augmented Generation: A Survey",
+          "url": "https://doi.org/10.1145/3777378"
+        },
+        {
+          "title": "KERAG: Knowledge-Enhanced Retrieval-Augmented Generation for Advanced Question Answering",
+          "url": "https://aclanthology.org/2025.findings-emnlp.329/"
+        },
+        {
+          "title": "Knowledge graph-extended retrieval augmented generation for question answering",
+          "url": "https://link.springer.com/article/10.1007/s10489-025-06885-5"
+        },
+        {
+          "title": "[2024 Best AI Paper] GNN-RAG: Graph Neural Retrieval for Large Language Model Reasoning - YouTube",
+          "url": "https://www.youtube.com/watch?v=6hlgSFLOIBE"
+        },
+        {
+          "title": "NEW Knowledge-Graph Adaptive Reasoning: Plan-on-Graph LLM - YouTube",
+          "url": "https://www.youtube.com/watch?v=J0oC7cf1ZeE"
+        },
+        {
+          "title": "This new technique could improve AI output accuracy by 80% - and tackle hallucinations once and for all",
+          "url": "https://www.itpro.com/business/data-and-insights/this-new-technique-could-improve-ai-output-accuracy-by-80-percent-and-tackle-hallucinations-once-and-for-all"
+        },
+        {
+          "title": "Researchers poison their own data when stolen by an AI to ruin results",
+          "url": "https://www.techradar.com/pro/security/researchers-poison-their-own-data-when-stolen-by-an-ai-to-ruin-results"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        },
+        {
+          "title": "Patrick Lewis",
+          "url": "https://time.com/7012883/patrick-lewis/"
+        }
+      ]
+    },
+    {
+      "round": "round3",
+      "stage": ">730",
+      "queries": [
+        "PullNet Open Domain Question Answering with Iterative Retrieval on Knowledge Bases and Text learn which nodes to expand shortest paths ACL Sun 2019",
+        "MINERVA go for a walk and arrive at the answer reasoning over paths reinforcement learning stop no op relation embeddings head knowledge graph OpenReview 2018",
+        "Asai learning to retrieve reasoning paths over Wikipedia graph for question answering end of evidence stop beam recurrent retriever ICLR 2020",
+        "Smatch Cai Knight 2013 semantic feature structures variable mapping matching triples S2Match semantic similarity AMR roles relation reversals PropBank frames"
+      ],
+      "returned_sources": [
+        {
+          "title": "Published as a conference paper at ICLR 2020",
+          "url": "https://openreview.net/pdf/fa277741cbc95eb3633390b11e24289ded2cca2f.pdf#page=1"
+        },
+        {
+          "title": "Under review as a conference paper at ICLR 2020",
+          "url": "https://openreview.net/attachment?id=SJgVHkrYDH&name=original_pdf#page=3"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2018",
+          "url": "https://openreview.net/references/pdf?id=HyHNkGJKM#page=1"
+        },
+        {
+          "title": "Go for a Walk and Arrive at the Answer: Reasoning Over Paths in Knowledge Bases using Reinforcement Learning",
+          "url": "https://arxiv.org/abs/1711.05851"
+        },
+        {
+          "title": "PullNet: Open Domain Question Answering with Iterative Retrieval on Knowledge Bases and Text",
+          "url": "https://aclanthology.org/D19-1242/"
+        },
+        {
+          "title": "Learning to Retrieve Reasoning Paths over Wikipedia Graph for Question Answering",
+          "url": "https://arxiv.org/abs/1911.10470"
+        },
+        {
+          "title": "Smatch: an Evaluation Metric for Semantic Feature Structures",
+          "url": "https://aclanthology.org/P13-2131.pdf#page=2"
+        },
+        {
+          "title": "PullNet: Open Domain Question Answering with Iterative Retrieval on Knowledge Bases and Text",
+          "url": "https://arxiv.org/abs/1904.09537"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2020",
+          "url": "https://openreview.net/pdf/fa277741cbc95eb3633390b11e24289ded2cca2f.pdf#page=4"
+        },
+        {
+          "title": "PullNet: Open Domain Question Answering with Iterative Retrieval on Knowledge Bases and Text",
+          "url": "https://aclanthology.org/D19-1242.pdf#page=1"
+        },
+        {
+          "title": "Go for a Walk and Arrive at the Answer: Reasoning Over Paths in Knowledge Bases using Reinforcement Learning",
+          "url": "https://www.researchgate.net/publication/321124725_Go_for_a_Walk_and_Arrive_at_the_Answer_Reasoning_Over_Paths_in_Knowledge_Bases_using_Reinforcement_Learning"
+        },
+        {
+          "title": "Semantic evaluation metric conforming to AMR theory (SEMCAT): a new similarity metric for abstract meaning representation",
+          "url": "https://link.springer.com/article/10.1007/s10579-026-09914-y"
+        },
+        {
+          "title": "Go for a Walk and Arrive at the Answer: Reasoning Over Paths in Knowledge Bases using Reinforcement Learning | alphaXiv",
+          "url": "https://www.alphaxiv.org/uk/abs/1711.05851"
+        },
+        {
+          "title": "To hop or not, that is the question: Towards effective multi-hop reasoning over knowledge graphs",
+          "url": "https://link.springer.com/article/10.1007/s11280-021-00911-5"
+        },
+        {
+          "title": "Learning to Retrieve Reasoning Paths over Wikipedia Graph for",
+          "url": "https://research.elamur.ai/free/en/papers/asai-2019-learning-retrieve-reasoning-paths-over/"
+        },
+        {
+          "title": "Large language models poorly capture how word order shapes representations of sentence meaning in the human brain",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13694100/"
+        },
+        {
+          "title": "Go for a Walk and Arrive at the Answer: Reasoning Over Paths in Knowledge Bases using Reinforcement Learning — Lacuna",
+          "url": "https://lacuna.tiptreesystems.com/work/go-for-a-walk-and-arrive-at-the-answer-reasoning-over-paths-in-knowledge-bases/wrk_fe109d92a2a88ca67180e6c1749900f0"
+        },
+        {
+          "title": "L2F/INESC-ID at SemEval-2017 Tasks 1 and 2: Lexical and semantic features in word and textual similarity",
+          "url": "https://www.academia.edu/182211422/L2F_INESC_ID_at_SemEval_2017_Tasks_1_and_2_Lexical_and_semantic_features_in_word_and_textual_similarity"
+        },
+        {
+          "title": "Go for a Walk and Arrive at the Answer: Reasoning Over Paths in Knowledge Bases using Reinforcement Learning [Quick Review]",
+          "url": "https://liner.com/review/go-for-a-walk-and-arrive-at-the-answer-reasoning"
+        },
+        {
+          "title": "Learning to Retrieve Reasoning Paths over Wikipedia Graph for Question Answering (reading papers) - YouTube",
+          "url": "https://www.youtube.com/watch?v=flBlTcLVErc"
+        },
+        {
+          "title": "[Paper Review] Subgraph Retrieval Enhanced Model for Multi-hop Knowledge Base Question Answering - YouTube",
+          "url": "https://www.youtube.com/watch?v=l_JTSLuhsz4"
+        },
+        {
+          "title": "How far will artificial intelligence go?",
+          "url": "https://www.lemonde.fr/en/science/article/2025/02/09/how-far-will-artificial-intelligence-go_6737951_10.html"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        },
+        {
+          "title": "Podcast Transcript: Are reasoning models fundamentally flawed?",
+          "url": "https://www.itpro.com/technology/artificial-intelligence/podcast-transcript-are-reasoning-models-fundamentally-flawed"
+        }
+      ]
+    },
+    {
+      "round": "docs",
+      "stage": "capabilities",
+      "queries": [
+        "site:neo4j.com/docs/cypher-manual/current/indexes/semantic-indexes/vector-indexes relationship vector index relationship property node relationship SEARCH second supported vector property",
+        "site:neo4j.com/docs/cypher-manual/current/indexes/semantic-indexes/full-text-indexes queryRelationships relationship full text Neo4j"
+      ],
+      "returned_sources": [
+        {
+          "title": "Vector indexes - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/indexes/search-indexes/vector-indexes/"
+        },
+        {
+          "title": "Full-text indexes - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/indexes/search-indexes/full-text-indexes/"
+        },
+        {
+          "title": "Full-text indexes - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/25/indexes/semantic-indexes/full-text-indexes/"
+        },
+        {
+          "title": "Syntax - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/indexes/syntax/"
+        },
+        {
+          "title": "SEARCH - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/clauses/search/"
+        },
+        {
+          "title": "Search indexes - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/indexes/search-indexes/"
+        },
+        {
+          "title": "Built-in procedures - Operations Manual",
+          "url": "https://neo4j.com/docs/operations-manual/current/procedures/built-in-procedures/"
+        },
+        {
+          "title": "Indexes - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/indexes/"
+        },
+        {
+          "title": "Vector indexes - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/5/indexes/semantic-indexes/vector-indexes/"
+        },
+        {
+          "title": "Additions, deprecations, removals, and compatibility - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/deprecations-additions-removals-compatibility/"
+        },
+        {
+          "title": "Cypher Cheat Sheet - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/cheat-sheet/"
+        },
+        {
+          "title": "Vectors - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/5/values-and-types/vector/"
+        },
+        {
+          "title": "PROPERTY GRAPH",
+          "url": "https://neo4j.com/neoassets/support/Property%2BGraph%2B-%2BBehind%2Bthe%2BScenes.pdf#page=5"
+        },
+        {
+          "title": "CORE DATABASE ENHANCEMENTS",
+          "url": "https://go.neo4j.com/rs/710-RRC-335/images/GS%20Copenhagen%20Product_On-Demand%20Version.pdf?version=0#page=19"
+        },
+        {
+          "title": "## 4.1.1. Node syntax",
+          "url": "https://go.neo4j.com/rs/710-RRC-335/images/Get_Started_with_Cypher_ebook.pdf#page=4"
+        },
+        {
+          "title": "Full Stack GraphQL Applications",
+          "url": "https://go.neo4j.com/rs/710-RRC-335/images/Full_Stack_GraphQL_Applications_Neo4j.pdf#page=113"
+        },
+        {
+          "title": "Graph Databases",
+          "url": "https://go.neo4j.com/rs/710-RRC-335/images/Graph_Databases_2e_Neo4j.pdf#page=85"
+        },
+        {
+          "title": "# The Definitive Guide to Graph Databases for the RDBMS Developer",
+          "url": "https://neo4j.com/wp-content/themes/neo4jweb/assets/images/downloads/Definitive-Guide-Graph-Databases-for-RDBMS-Developer.pdf#page=21"
+        }
+      ]
+    },
+    {
+      "round": "docs",
+      "stage": "capabilities",
+      "queries": [
+        "site:qdrant.tech/documentation advanced search reranking hybrid search multivectors ColBERT MaxSim named dense sparse sparse vectors rescore disable HNSW",
+        "site:qdrant.tech/documentation hybrid queries reciprocal rank fusion prefetch multivectors ColBERT native maximal similarity rerank points"
+      ],
+      "returned_sources": [
+        {
+          "title": "Hybrid Search with Reranking - Qdrant",
+          "url": "https://qdrant.tech/documentation/tutorials-basics/reranking-hybrid-search/"
+        },
+        {
+          "title": "Multivectors and Late Interaction - Qdrant",
+          "url": "https://qdrant.tech/documentation/tutorials-search-engineering/using-multivector-representations/"
+        },
+        {
+          "title": "Hybrid Search with Reranking - Qdrant",
+          "url": "https://qdrant.tech/documentation/tutorials-basics/reranking-hybrid-search/?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Hybrid Queries - Qdrant",
+          "url": "https://qdrant.tech/documentation/search/hybrid-queries/"
+        },
+        {
+          "title": "Hybrid Search - Qdrant",
+          "url": "https://qdrant.tech/documentation/search/text-search/hybrid-search/"
+        },
+        {
+          "title": "Qdrant Fundamentals",
+          "url": "https://qdrant.tech/documentation/faq/"
+        },
+        {
+          "title": "Qdrant Fundamentals",
+          "url": "https://qdrant.tech/documentation/faq/qdrant-fundamentals/"
+        },
+        {
+          "title": "What to Check Before Tuning a Qdrant Collection",
+          "url": "https://qdrant.tech/documentation/search-tuning/before-tuning-a-qdrant-collection/"
+        },
+        {
+          "title": "How to Tune Hybrid Search in Qdrant",
+          "url": "https://qdrant.tech/documentation/search-tuning/how-to-tune-hybrid-search/"
+        },
+        {
+          "title": "Multi-Vector Embeddings in Qdrant",
+          "url": "https://qdrant.tech/course/multi-vector-search/module-1/multi-vector-in-qdrant/"
+        },
+        {
+          "title": "Vectors - Qdrant",
+          "url": "https://qdrant.tech/documentation/manage-data/vectors/"
+        },
+        {
+          "title": "Multi-Representation Search - Qdrant",
+          "url": "https://qdrant.tech/documentation/tutorials-search-engineering/multi-representation-search/"
+        },
+        {
+          "title": "# Choose the best retrieval algorithm",
+          "url": "https://try.qdrant.tech/hubfs/RAG-Evaluation-Ebook_july2025.pdf#page=15"
+        },
+        {
+          "title": "## Your retrieval procedure isn’t optim",
+          "url": "https://try.qdrant.tech/hubfs/RAG-Evaluation-Ebook_july2025.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "round": "docs",
+      "stage": "models",
+      "queries": [
+        "BAAI BGE-M3 paper ACL dense retrieval sparse lexical weight multi-vector model all three Hugging Face FlagEmbedding",
+        "site:huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2 model card document passage retrieval cross encoder small"
+      ],
+      "returned_sources": [
+        {
+          "title": "cross-encoder/ms-marco-MiniLM-L6-v2 · Hugging Face",
+          "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2"
+        },
+        {
+          "title": "README.md · BAAI/bge-m3 at main",
+          "url": "https://huggingface.co/BAAI/bge-m3/blob/main/README.md"
+        },
+        {
+          "title": "BAAI/bge-m3 · Hugging Face",
+          "url": "https://huggingface.co/BAAI/bge-m3"
+        },
+        {
+          "title": "cross-encoder/ms-marco-MiniLM-L6-v2 · Hugging Face",
+          "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2?library=transformers"
+        },
+        {
+          "title": "BAAI/bge-m3 · Hugging Face",
+          "url": "https://huggingface.co/BAAI/bge-m3?library=sentence-transformers"
+        },
+        {
+          "title": "BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+          "url": "https://raw.githubusercontent.com/upstash/FlagEmbedding/master/research/BGE_M3/BGE_M3.pdf#page=1"
+        },
+        {
+          "title": "BAAI/bge-m3 · Hugging Face",
+          "url": "https://huggingface.co/BAAI/bge-m3?inference_provider=hf-inference"
+        },
+        {
+          "title": "README.md · BAAI/bge-m3 at refs/pr/1",
+          "url": "https://huggingface.co/BAAI/bge-m3/blob/refs%2Fpr%2F1/README.md"
+        },
+        {
+          "title": "README.md · BAAI/bge-m3-unsupervised at main",
+          "url": "https://huggingface.co/BAAI/bge-m3-unsupervised/blob/main/README.md?code=true"
+        },
+        {
+          "title": "cross-encoder/ms-marco-MiniLM-L6-v2 · Hugging Face",
+          "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2?hardware=arc-b570"
+        },
+        {
+          "title": "README.md · BAAI/bge-m3 at f11a3f1",
+          "url": "https://huggingface.co/BAAI/bge-m3/blob/f11a3f18ef0f9740f5268d633d025d11b33e1e82/README.md?code=true"
+        },
+        {
+          "title": "BAAI/bge-m3 · Hugging Face",
+          "url": "https://cdn-avatars.qwak.ai/BAAI/bge-m3"
+        },
+        {
+          "title": "README.md · cross-encoder/ms-marco-MiniLM-L6-v2 at main",
+          "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/blob/main/README.md?code=true"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://aclanthology.org/2026.aacl-long.16.pdf#page=5"
+        },
+        {
+          "title": "Please do not remove this page",
+          "url": "https://s3.eu-central-1.amazonaws.com/eu-st01.ext.exlibrisgroup.com/44SUR_INST/upload/1764709233264/SIGIR_25___concept_comparison.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJN6NPMNGJALPPWAQ%2F20251202%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20251202T210033Z&X-Amz-Expires=119&X-Amz-Signature=7d48f04de88412ef98ad748160a94415926fddb9e6c7f7f32e003ed8ed302b5b&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B+filename%3D%22SIGIR_25___concept_comparison.pdf%22%3B+filename%2A%3DUTF-8%27%27SIGIR_25___concept_comparison.pdf&response-content-type=application%2Fpdf#page=3"
+        },
+        {
+          "title": "A Details of Datasets",
+          "url": "https://raw.githubusercontent.com/upstash/FlagEmbedding/master/research/BGE_M3/BGE_M3.pdf#page=13"
+        },
+        {
+          "title": "BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+          "url": "https://arxiv.org/abs/2402.03216"
+        },
+        {
+          "title": "Table 1: Neural retrieval models evaluated in this study, including dense, late-interaction (ColBERT), and learned-sparse (SPLADE) architectures. We report backbone parameter scale and embedding dimensionality.",
+          "url": "https://aclanthology.org/2026.findings-eacl.110.pdf#page=6"
+        },
+        {
+          "title": "稀疏检索使用高维、稀疏的向量表示文本，其中大部分特征值为零，其计算效率高，易于解释，适合处理短文本和关键词匹配。运行下方代码。",
+          "url": "https://ic.bjtu.edu.cn/docs/2024-12/2a63fc97ff6c426ba5352160c922850b.pdf#page=28"
+        },
+        {
+          "title": "Filip Makraduli – One GPU, Four Retrieval Modes: Multi-Model Search Serving #bbuzz - YouTube",
+          "url": "https://www.youtube.com/watch?v=f76pKDzPRFQ"
+        },
+        {
+          "title": "How to Select Embedding Model for RAG Pipeline in Production - YouTube",
+          "url": "https://www.youtube.com/watch?v=6j6tit1XOvU"
+        },
+        {
+          "title": "I built a lightweight async inference engine for BGE-M3 embeddings",
+          "url": "https://www.reddit.com/r/SideProject/comments/1sx0wb9/i_built_a_lightweight_async_inference_engine_for/"
+        },
+        {
+          "title": "Embeddings are weak on names and amounts, so every query on our notes also runs grep",
+          "url": "https://www.reddit.com/r/Rag/comments/1y3l8mu/embeddings_are_weak_on_names_and_amounts_so_every/"
+        },
+        {
+          "title": "BAAI/bge-reasoner-embed-qwen3-8b-0923 · Hugging Face",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1nnuksc"
+        },
+        {
+          "title": "RAG prompt for dense, multi-vector and sparse test platform.  Feel free to change, use or ignore.",
+          "url": "https://www.reddit.com/r/Rag/comments/1jb5ph5"
+        },
+        {
+          "title": "Can anyone recommend an open source multilingual sparse embedding model??",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1pkqsfr/can_anyone_recommend_an_open_source_multilingual/"
+        },
+        {
+          "title": "Confusion with embedding models",
+          "url": "https://www.reddit.com/r/Rag/comments/1n82cn8"
+        },
+        {
+          "title": "Hybrid Vector Search for PDF Metadata in RAG: Principles, Practice, and Experimental Comparison",
+          "url": "https://www.reddit.com/r/Rag/comments/1md3eus"
+        },
+        {
+          "title": "Need Practical Information About SOTA Effective RAG",
+          "url": "https://www.reddit.com/r/Rag/comments/1f31zr4"
+        }
+      ]
+    },
+    {
+      "round": "docs",
+      "stage": "AMR",
+      "queries": [
+        "Abstract Meaning Representation specification inverse roles ARG0 ARG1 polarity role labeled frame graph PropBank AMR guidelines AMR PENMAN inverse consist-of author guidelines",
+        "propbank thank.01 repair.01 PropBank frame in AMR thank-01 repair-01 roles files Github",
+        "Agent Workflow Memory agent workflow components trigger actions procedural memory workflow induce retrieve EMNLP 2024 official",
+        "Reciprocal rank fusion outperforms condorcet Cormack Clarke Buettcher original paper SIGIR 2009 rank fusion"
+      ],
+      "returned_sources": [
+        {
+          "title": "Reciprocal rank fusion outperforms condorcet and individual rank learning methods | Proceedings of the 32nd international ACM SIGIR conference on Research and development in information retrieval",
+          "url": "https://doi.org/10.1145/1571941.1572114"
+        },
+        {
+          "title": "sigir_main.dvi",
+          "url": "https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf#page=1"
+        },
+        {
+          "title": "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+          "url": "https://lintool.github.io/robust04-analysis-papers/p758-cormack.pdf#page=2"
+        },
+        {
+          "title": "Proceedings of the Shared Task on Cross-Framework Meaning Representation Parsing at the 2019 Conference on Natural Language Learning",
+          "url": "https://aclanthology.org/K19-2.pdf#page=16"
+        },
+        {
+          "title": "CALAMR: Component ALignment for Abstract Meaning Representation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11627045/"
+        },
+        {
+          "title": "G. V. Cormack, C. L. A. Clarke, and S. Buettcher. Reciprocal rank fusion outperforms Condorcet and Borda methods. In *SIGIR*, pages 758–759, 2009. DOI: 10.1145/1571941.1572114.",
+          "url": "https://openreview.net/pdf?id=TKmxf2oSSR#page=7"
+        },
+        {
+          "title": "graph with labeled nodes (concepts) and edges (relations) among them in a sentence. AMR concepts are either words (e.g., “girl”), PropBank framesets (“adjust-01”), or special keywords such as “date-entity”, “distance-quantity”, and “and”, among others. PropBank framesets are essentially verbs linked to lists of possible arguments and their semantic roles. In Figure 1, we show a PropBank frameset example. The frameset “edge.01”, which represents the “move slightly” sense, has six arguments (Arg 0 to 5).",
+          "url": "https://aclanthology.org/anthology-files/anthology-files/pdf/L/L18/L18-1157.pdf#page=2"
+        },
+        {
+          "title": "13.3. ABSTRACT MEANING REPRESENTATION 323",
+          "url": "https://cdn.jsdelivr.net/gh/it-ebooks-0/it-ebooks-2018-04to07/Natural%20Language%20Processing%20%28Jacob%20Eisenstein%29.pdf#page=325"
+        },
+        {
+          "title": "Agent Workflow Memory",
+          "url": "https://arxiv.org/abs/2409.07429"
+        },
+        {
+          "title": "Korean Abstract Meaning Representation (AMR) Guidelines for Graph-structured Representations of Sentence Meaning: 문장 의미의 그래프 구조 표상을 위한 한국어 Abstract Meaning Representation 가이드라인",
+          "url": "https://www.researchgate.net/publication/338117285_Korean_Abstract_Meaning_Representation_AMR_Guidelines_for_Graph-structured_Representations_of_Sentence_Meaning_munjang_uimiui_geulaepeu_gujo_pyosang-eul_wihan_hangug-eo_Abstract_Meaning_Representation"
+        },
+        {
+          "title": "Fusing rankings with incomparable scores — DeepView",
+          "url": "https://www.alister-ai.com/en/research/rrf/"
+        },
+        {
+          "title": "Reciprocal rank fusion · Algorithm",
+          "url": "https://algorithm.tamnd.com/reciprocal-rank-fusion/"
+        },
+        {
+          "title": "propbank-frames/AMR-UMR-91-rolesets.xml at main · propbank/propbank-frames · GitHub",
+          "url": "https://github.com/propbank/propbank-frames/blob/main/AMR-UMR-91-rolesets.xml"
+        },
+        {
+          "title": "UMR/papers/2025-data-release-notes-2-0.md at main · ufal/UMR · GitHub",
+          "url": "https://github.com/ufal/UMR/blob/main/papers/2025-data-release-notes-2-0.md"
+        },
+        {
+          "title": "Abstract meaning representation of Turkish",
+          "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/abstract-meaning-representation-of-turkish/35E839E5AF1F7B9F6BF16275A44BB71D"
+        },
+        {
+          "title": "Agent Memory and State: Durable, Episodic, Semantic | TMLS.NYC",
+          "url": "https://www.tmls.nyc/research/agent-memory-state"
+        },
+        {
+          "title": "Semantic Parsing and Meaning Representations",
+          "url": "https://mbrenndoerfer.com/writing/semantic-parsing-meaning-representations-nlp"
+        },
+        {
+          "title": "Build Hour: Agent Memory Patterns - YouTube",
+          "url": "https://www.youtube.com/watch?v=WsGVXiWzTpI"
+        },
+        {
+          "title": "Reciprocal Rank Fusion (RRF) Algorithm - YouTube",
+          "url": "https://www.youtube.com/watch?v=GkPq1YGGu1g"
+        },
+        {
+          "title": "The hidden cost of AI agents is memory",
+          "url": "https://www.techradar.com/pro/the-hidden-cost-of-ai-agents-is-memory"
+        },
+        {
+          "title": "Agentic AI in the enterprise: Why architecture matters more than marketing claims",
+          "url": "https://www.techradar.com/pro/agentic-ai-in-the-enterprise-why-architecture-matters-more-than-marketing-claims"
+        },
+        {
+          "title": "AI agents are ready to act, but do they understand your business?",
+          "url": "https://www.techradar.com/pro/ai-agents-are-ready-to-act-but-do-they-understand-your-business"
+        },
+        {
+          "title": "Why agentic AI demands a new approach to enterprise security",
+          "url": "https://www.techradar.com/pro/why-agentic-ai-demands-a-new-approach-to-enterprise-security"
+        },
+        {
+          "title": "AI agents in live operations require new standards and management",
+          "url": "https://www.techradar.com/pro/ai-agents-in-live-operations-require-new-standards-and-management"
+        }
+      ]
+    },
+    {
+      "round": "docs",
+      "stage": "corroboration",
+      "queries": [
+        "G-Retriever PCST virtual node edge prize retrieved nodes edges algorithm paper code github XiaoxinHe",
+        "SubgraphRAG code graph-com directional distance MLP retriever ICLR CWQ WebQSP triple labels shortest path official",
+        "ColBERT training passage relevance token MaxSim reverse subject object context sentence embeddings sensitivity roles swap PAWS ACL word swapping QQP"
+      ],
+      "returned_sources": [
+        {
+          "title": "G-Retriever: Retrieval-Augmented Generation for",
+          "url": "https://arxiv.org/pdf/2402.07630#page=7"
+        },
+        {
+          "title": "Retrieving Relevant Knowledge Subgraphs for Task-Oriented Dialogue",
+          "url": "https://home.nr.no/~plison/pdfs/cl/SIGDIAL_2025_G_Retriever.pdf#page=4"
+        },
+        {
+          "title": "Figure 3: Overview of the proposed *G-Retriever*: 1) Indexing: Graphs are indexed for efficient query processing; 2) Retrieval: The most semantically relevant nodes and edges are retrieved, conditioned on the query; 3) Subgraph Construction: A connected subgraph is extracted, covering as many relevant nodes and edges as possible while maintaining a manageable graph size; 4) Generation: An answer is generated using a ‘graph prompt’, a textualized graph, and the query.",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/efaf1c9726648c8ba363a5c927440529-Paper-Conference.pdf#page=6"
+        },
+        {
+          "title": "vectors are stored. At search time, the query \\(q\\) is encoded into a multi-vector representation, and its similarity to a passage \\(d\\) is computed as the summation of query-side “MaxSim” operations, namely, the largest cosine similarity between each query token embedding and all passage token embeddings:",
+          "url": "https://people.eecs.berkeley.edu/~matei/papers/2022/naacl_colbert_v2.pdf#page=4"
+        },
+        {
+          "title": "JOURNAL OF LATEX CLASS FILES, VOL. 18, NO. 9, SEPTEMBER 2020 5",
+          "url": "https://ewww.sentic.net/retrieval-augmented-generation.pdf#page=5"
+        },
+        {
+          "title": "# Beneath the [MASK]: An Analysis of Structural Query Tokens in ColBERT",
+          "url": "https://www.cs.rit.edu/~rlaz/files/ECIR2024-ColBERT-MASK.pdf#page=1"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "GitHub - Neal-wu/GraphRAG: A graphrag pipeline to enhance llm reasoning · GitHub",
+          "url": "https://github.com/Neal-wu/GraphRAG"
+        },
+        {
+          "title": "Multi-vector late interaction: preserve token-level alignment with ColBERT MaxSim | Neel Mishra",
+          "url": "https://neelmishra.github.io/blog/rag/retrieval/colbert-late-interaction/index.html"
+        },
+        {
+          "title": "PCST - AIAgents4Pharma",
+          "url": "https://virtualpatientengine.github.io/AIAgents4Pharma/talk2knowledgegraphs/utils/extractions/pcst/"
+        },
+        {
+          "title": "Section 31.2: Modern Embedding Architectures & Selection",
+          "url": "https://llmbook.icsgen-ai.org/part-7-retrieval-information-extraction-with-llms/module-31-embeddings-vector-db/section-31.2.html"
+        },
+        {
+          "title": "G-Retriever: Chatting with Textual Graphs | PDF | Cognitive Science | Computational Neuroscience",
+          "url": "https://www.scribd.com/document/836791022/2402-07630v3"
+        },
+        {
+          "title": "A white box analysis of ColBERT - NAVER LABS Europe",
+          "url": "https://europe.naverlabs.com/blog/a-white-box-analysis-of-colbert/"
+        },
+        {
+          "title": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering · NeurIPS 2024",
+          "url": "https://deep-diver.github.io/neurips2024/posters/mpj3oxttzl/"
+        },
+        {
+          "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT | Continuum Labs",
+          "url": "https://training.continuumlabs.ai/knowledge/vector-databases/colbert-efficient-and-effective-passage-search-via-contextualized-late-interaction-over-bert"
+        },
+        {
+          "title": "G-Retriever: Retrieval-Augmented Generation for Textual ...",
+          "url": "https://bytez.com/docs/neurips/95524/paper"
+        },
+        {
+          "title": "ColBERT: late-interaction retrieval explained · Özer Cem KELAHMET",
+          "url": "https://www.ozercemkelahmet.com/tools/colbert"
+        },
+        {
+          "title": "Korean Institute of Information Technology",
+          "url": "https://ki-it.com/_common/do.php?a=full&aidx=49801&b=12&bidx=4473"
+        },
+        {
+          "title": "Efficient Document Retrieval with G-Retriever",
+          "url": "https://arxiv.org/abs/2504.14955"
+        }
+      ]
+    },
+    {
+      "round": "focused",
+      "stage": "frame-docs",
+      "queries": [
+        "AMR guidelines AMR specification AMR roles inverse AMR guidelines amrisi amr-guidelines GitHub polarity PropBank frame-specific arguments",
+        "thank.01 propbank frame thank Arg0 Arg1 repair.01 ARG0 ARG1 propbank frames thank repair English"
+      ],
+      "returned_sources": [
+        {
+          "title": "amr-guidelines/amr.md at master · amrisi/amr-guidelines · GitHub",
+          "url": "https://github.com/amrisi/amr-guidelines/blob/master/amr.md"
+        },
+        {
+          "title": "PropBank: thank.01",
+          "url": "https://www.cs.rochester.edu/~gildea/PropBank/t/thank.01.html"
+        },
+        {
+          "title": "Towards a Dependency-based PropBank of General Finnish",
+          "url": "https://aclanthology.org/W13-5609.pdf#page=8"
+        },
+        {
+          "title": "PropBank frames and labels",
+          "url": "https://web.stanford.edu/class/cs224u/2012/slides/cs224u-slides-02-02.pdf#page=27"
+        },
+        {
+          "title": "PropBank Annotation Guidelines",
+          "url": "https://catalog.ldc.upenn.edu/docs/LDC2011T03/propbank/english-propbank.pdf#page=9"
+        },
+        {
+          "title": "Frameset - adjust",
+          "url": "https://verbs.colorado.edu/propbank/framesets-english/adjust-v.html"
+        },
+        {
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://www.utupub.fi/bitstream/handle/10024/98608/TUCSD179Dissertation.pdf?isAllowed=y&sequence=2#page=60"
+        },
+        {
+          "title": "A Python-based system for Verbalizing AMR Structures",
+          "url": "https://rali.iro.umontreal.ca/rali/sites/default/files/publis/GoPhiPy.pdf#page=5"
+        },
+        {
+          "title": "Microsoft Word - 436ACB95-412F-283E84.doc",
+          "url": "https://web.stanford.edu/group/cslipublications/cslipublications/LFG/10/pdfs/lfg05.pdf#page=93"
+        },
+        {
+          "title": "PropBank: repair.01",
+          "url": "https://www.cs.rochester.edu/~gildea/PropBank/r/repair.01.html"
+        },
+        {
+          "title": "\"摞\" Rolesets",
+          "url": "https://chinese-propbank.herokuapp.com/%E6%91%9E.html"
+        },
+        {
+          "title": "Predicate Argument Structure Frames for Modeling Information in Operative Notes",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4662251/"
+        },
+        {
+          "title": "Multisentence-AMR-guidelines/ms-amr.md at master · timjogorman/Multisentence-AMR-guidelines · GitHub",
+          "url": "https://github.com/timjogorman/Multisentence-AMR-guidelines/blob/master/ms-amr.md"
+        },
+        {
+          "title": "propbank-frames/AMR-UMR-91-rolesets.xml at main · propbank/propbank-frames · GitHub",
+          "url": "https://github.com/propbank/propbank-frames/blob/main/AMR-UMR-91-rolesets.xml"
+        },
+        {
+          "title": "Wikidata:WikiProject Events and Role Frames - Wikidata",
+          "url": "https://www.wikidata.org/wiki/Wikidata%3AWikiProject_Events_and_Role_Frames"
+        },
+        {
+          "title": "PropBank: match.01",
+          "url": "https://www.cs.rochester.edu/~gildea/PropBank/m/match.01.html"
+        },
+        {
+          "title": "The AMR-PT corpus and the semantic annotation of challenging sentences from journalistic and opinion texts",
+          "url": "https://www.scielo.br/scielo.php?pid=S0102-44502023000300416&script=sci_arttext"
+        },
+        {
+          "title": "PropBank: hide.01",
+          "url": "https://www.cs.rochester.edu/~gildea/PropBank/h/hide.01.html"
+        }
+      ]
+    },
+    {
+      "round": "focused",
+      "stage": "support",
+      "queries": [
+        "FEVEROUS evidence annotated statements incomplete evidence source extraction relation semantic F-GraphRAG qualifier original evidence publication",
+        "ACL Agent Workflow Memory procedural routines retrieval goal ordered steps Mind2Web EMNLP AWM Wang official agent workflow memory"
+      ],
+      "returned_sources": [
+        {
+          "title": "Agent Workflow Memory",
+          "url": "https://proceedings.mlr.press/v267/wang25bx.html"
+        },
+        {
+          "title": "fever/feverous · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/fever/feverous"
+        },
+        {
+          "title": "Fact Extraction and VERification",
+          "url": "https://fever.ai/2021/task.html"
+        },
+        {
+          "title": "Agent Workflow Memory",
+          "url": "https://arxiv.org/abs/2409.07429"
+        },
+        {
+          "title": "TFGIN: Tight-Fitting Graph Inference Network for Table-based Fact Verification",
+          "url": "https://doi.org/10.1145/3734520"
+        },
+        {
+          "title": "Team Papelo at FEVEROUS: Multi-hop Evidence Pursuit",
+          "url": "https://aclanthology.org/2021.fever-1.5.pdf#page=1"
+        },
+        {
+          "title": "Agent Workflow Memory",
+          "url": "https://openreview.net/pdf?id=NTAhi2JEEE#page=1"
+        },
+        {
+          "title": "The Fact Extraction and VERification Over Unstructured and Structured information (FEVEROUS) Shared Task",
+          "url": "https://aclanthology.org/2021.fever-1.1.pdf#page=3"
+        },
+        {
+          "title": "# UNIFEE: Unified Evidence Extraction for Fact Verification",
+          "url": "https://aclanthology.org/2023.eacl-main.82.pdf#page=1"
+        },
+        {
+          "title": "The Fact Extraction and VERification Over Unstructured and Structured information (FEVEROUS) Shared Task",
+          "url": "https://aclanthology.org/2021.fever-1.1.pdf#page=6"
+        },
+        {
+          "title": "# 3 Experiments",
+          "url": "https://aclanthology.org/2023.eacl-main.82.pdf#page=5"
+        },
+        {
+          "title": "Combining sentence and table evidence to predict veracity of factual claims using TaPaS and RoBERTa",
+          "url": "https://aclanthology.org/2021.fever-1.10/"
+        },
+        {
+          "title": "FEVEROUS: Fact Extraction and VERification Over Unstructured and Structured information",
+          "url": "https://arxiv.org/abs/2106.05707"
+        },
+        {
+          "title": "Enhancing Structured Evidence Extraction for Fact Verification",
+          "url": "https://aclanthology.org/2023.emnlp-main.409/"
+        },
+        {
+          "title": "Large Language Models for Multimodal Fact-Checking: Methodological Advances and Persistent Challenges",
+          "url": "https://www.mdpi.com/2227-7390/14/22/4243"
+        },
+        {
+          "title": "The Fact Extraction and VERification Over Unstructured and Structured information (FEVEROUS) Shared Task",
+          "url": "https://kclpure.kcl.ac.uk/portal/en/publications/the-fact-extraction-and-verification-over-unstructured-and-struct/"
+        },
+        {
+          "title": "Bridging Textual and Tabular Worlds for Fact Verification: A Lightweight, Attention-Based Model",
+          "url": "https://aclanthology.org/2024.lrec-main.226/"
+        },
+        {
+          "title": "Memory Mechanisms for Agentic Systems in Adaptive Automation: A Comparative Evaluation of Recent Advances (2021–2026)",
+          "url": "https://www.mdpi.com/2673-2688/7/11/476"
+        },
+        {
+          "title": "Proceedings of the Fourth Workshop on Fact Extraction and VERification (FEVER) - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2021.fever-1/"
+        },
+        {
+          "title": "FEVEROUS: Fact Extraction and VERification Over Unstructured and Structured information",
+          "url": "https://www.researchgate.net/publication/352308193_FEVEROUS_Fact_Extraction_and_VERification_Over_Unstructured_and_Structured_information"
+        },
+        {
+          "title": "FEVER: a large-scale dataset for Fact Extraction and VERification",
+          "url": "https://arxiv.org/abs/1803.05355"
+        },
+        {
+          "title": "Build Hour: Agent Memory Patterns - YouTube",
+          "url": "https://www.youtube.com/watch?v=WsGVXiWzTpI"
+        },
+        {
+          "title": "Graph Reasoning with Context-Aware Linearization for Interpretable Fact Extraction and Verification",
+          "url": "https://arxiv.org/abs/2109.12349"
+        },
+        {
+          "title": "[2024 Best AI Paper] Agent Workflow Memory - YouTube",
+          "url": "https://www.youtube.com/watch?v=pzeyXMZ9m5E"
+        },
+        {
+          "title": "The hidden cost of AI agents is memory",
+          "url": "https://www.techradar.com/pro/the-hidden-cost-of-ai-agents-is-memory"
+        },
+        {
+          "title": "Scaling smart: How LLM developers are solving multi-agent orchestration bottlenecks",
+          "url": "https://www.techradar.com/pro/scaling-smart-how-llm-developers-are-solving-multi-agent-orchestration-bottlenecks"
+        }
+      ]
+    },
+    {
+      "round": "focused",
+      "stage": "0-90",
+      "queries": [
+        "2026 November EMNLP evidence path retrieval graph exact triples role swapped relation sensitivity evidence support direction coverage benchmark graphRAG",
+        "ACL 2026 AACL IndexRAG Index-Time Reasoning for Multi-Hop Retrieval-Augmented Generation Zheng online October November case offline graph paths runtime comparison",
+        "Coverage Under Contradiction negation aware retrieval benchmark October 2026 exact original negation similarity retrieval",
+        "2026 EMNLP F-GraphRAG RAG vs GraphRAG retrieval fine-grained facts temporal qualifiers benchmarks November conflicting knowledge graph support"
+      ],
+      "returned_sources": [
+        {
+          "title": "Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval",
+          "url": "https://arxiv.org/abs/2610.37162"
+        },
+        {
+          "title": "F-GraphRAG: Preserving Fine-Grained Facts in Graph Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.findings-emnlp.2253/"
+        },
+        {
+          "title": "# IndexRAG: Index-Time Reasoning for Multi-Hop Retrieval-Augmented Generation",
+          "url": "https://aclanthology.org/2026.findings-aacl.175.pdf#page=1"
+        },
+        {
+          "title": "Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval",
+          "url": "https://borowiecki.dev/pdf/2610.37162#page=3"
+        },
+        {
+          "title": "Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval",
+          "url": "https://borowiecki.dev/pdf/2610.37162#page=1"
+        },
+        {
+          "title": "Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval",
+          "url": "https://borowiecki.dev/pdf/2610.37162#page=4"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://aclanthology.org/2026.findings-aacl.175.pdf#page=2"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1058v1.pdf#page=7"
+        },
+        {
+          "title": "IndexRAG: Bridging Facts for Cross-Document Reasoning at Index Time",
+          "url": "https://arxiv.org/abs/2603.16415"
+        },
+        {
+          "title": "Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval",
+          "url": "https://thelatestinai.com/papers/2610.37162"
+        },
+        {
+          "title": "[Literature Review] Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval",
+          "url": "https://www.themoonlight.io/en/review/coverage-under-contradiction-a-benchmark-for-negation-aware-retrieval"
+        },
+        {
+          "title": "Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval",
+          "url": "https://pith.science/paper/2610.37162"
+        },
+        {
+          "title": "Coverage Under Contradiction: A Benchmark for Negation-Aware Retrieval | AI Research Paper Details",
+          "url": "https://www.aimodels.fyi/papers/arxiv/coverage-under-contradiction-benchmark-negation-aware-retrieval"
+        },
+        {
+          "title": "A Practical Study of Accuracy-Latency-Robustness Trade-offs between Text-RAG and GraphRAG | IEEE Conference Publication | IEEE Xplore",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11579073"
+        },
+        {
+          "title": "Proceedings of the Knowledge Graphs and Large Language Models Workshop (KG-LLM) @ LREC26 - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2026.kallm-1/"
+        },
+        {
+          "title": "A study on the GraphRAG semantic retrieval algorithm for multimodal data",
+          "url": "https://link.springer.com/article/10.1007/s44163-026-02023-3"
+        },
+        {
+          "title": "Paper-Notes-en/docs/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations.md at main · zhaoyang97/Paper-Notes-en · GitHub",
+          "url": "https://github.com/zhaoyang97/Paper-Notes-en/blob/main/docs/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations.md"
+        },
+        {
+          "title": "[Paper Note] Retrieval-Augmented Generation with Retrieval-optimized TRA Structure",
+          "url": "https://en.papernotes.org/EMNLP2026/information_retrieval/retrieval_augmented_generation_with_retrieval_optimized_tra_structure/"
+        },
+        {
+          "title": "When Does Graph Retrieval Become Answer-Supporting Evidence? A Diagnostic Audit of GraphRAG | acceptodds",
+          "url": "https://acceptodds.com/papers/neurips2026-139414"
+        },
+        {
+          "title": "Temporal-spatial reasoning over hypergraph knowledge structures for multimodal retrieval-augmented generation",
+          "url": "https://www.nature.com/articles/s41598-026-63525-9"
+        },
+        {
+          "title": "RAG vs. GraphRAG: A Systematic Evaluation and Key Insights",
+          "url": "https://arxiv.org/abs/2502.11371"
+        },
+        {
+          "title": "Towards Robust Retrieval-Augmented Generation Based on Knowledge Graph: A Comparative Analysis",
+          "url": "https://arxiv.org/abs/2603.05698"
+        },
+        {
+          "title": "Advanced GraphRAG & Knowledge Agents — Part II | The Next Five Families - YouTube",
+          "url": "https://www.youtube.com/watch?v=M3YziZK0DqY"
+        },
+        {
+          "title": "Researchers poison their own data when stolen by an AI to ruin results",
+          "url": "https://www.techradar.com/pro/security/researchers-poison-their-own-data-when-stolen-by-an-ai-to-ruin-results"
+        },
+        {
+          "title": "I Was Wrong About GraphRAG: Here's What Won in 2026 - YouTube",
+          "url": "https://www.youtube.com/watch?v=rEITYxTJggU"
+        },
+        {
+          "title": "How to reliably connect LLMs to real-world data and systems",
+          "url": "https://www.techradar.com/pro/how-to-reliably-connect-llms-to-real-world-data-and-systems"
+        },
+        {
+          "title": "How SLMs and knowledge graphs supercharge AI",
+          "url": "https://www.techradar.com/pro/how-slms-and-knowledge-graphs-supercharge-ai"
+        }
+      ]
+    },
+    {
+      "round": "focused",
+      "stage": "91-180",
+      "queries": [
+        "ACL 2026 graph RAG retrieval atomic facts passages evidence reconstruction AnchorMem source date July ACL 2026",
+        "ACL 2026 Query-Aware Graph Attention for Precise Subgraph Retrieval Knowledge Augmented Reasoning benchmarks evaluated path edges source official ACL",
+        "ACL 2026 graph multi-hop retrieval hierarchy event-aware memory graph agent procedural semantic episodic memory event links ACL July 2026"
+      ],
+      "returned_sources": [
+        {
+          "title": "GAM: Hierarchical Graph-based Agentic Memory for LLM Agents",
+          "url": "https://aclanthology.org/2026.acl-long.1600/"
+        },
+        {
+          "title": "# AnchorMem: Anchored Facts with Associative Contexts for Building Memory in Large Language Models",
+          "url": "https://aclanthology.org/2026.findings-acl.1736.pdf#page=1"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://ylwangy.github.io/pub/ACL_2026_AnchorMem.pdf#page=5"
+        },
+        {
+          "title": "# Masking or Mitigating?",
+          "url": "https://aclanthology.org/2026.findings-acl.414.pdf#page=1"
+        },
+        {
+          "title": "Findings of the Association for Computational Linguistics: ACL 2026 - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2026.findings-acl/"
+        },
+        {
+          "title": "# Grounding Agent Memory in Contextual Intent",
+          "url": "https://aclanthology.org/2026.findings-acl.584.pdf#page=1"
+        },
+        {
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://aclanthology.org/2026.findings-acl.1123.pdf#page=2"
+        },
+        {
+          "title": "## 3 Preliminary",
+          "url": "https://aclanthology.org/2026.findings-acl.1123.pdf#page=3"
+        },
+        {
+          "title": "Other Workshops and Events (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/ws-2026/"
+        },
+        {
+          "title": "Workshop on Automated Knowledge Base Construction (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/akbc-2026/"
+        },
+        {
+          "title": "Accepted Findings Papers - ACL 2026",
+          "url": "https://2026.aclweb.org/program/findings/"
+        },
+        {
+          "title": "LLM memory is a messy pile of chats. Could a graph, a tree, or a hypergraph make it usable? ACL 2026 five structured-memory approaches to long-term dialogue",
+          "url": "https://www.graphastra.com/en/summaries/acl-20261213-1b_%E7%BB%93%E6%9E%84%E5%8C%96%E5%9B%BE%E6%A3%80%E7%B4%A2%E8%AE%B0%E5%BF%86"
+        },
+        {
+          "title": "Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/584f32ccf76d73b85fa2053e795df697-Abstract-Conference.html"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics - ACL Anthology",
+          "url": "https://aclanthology.org/events/aacl-2026/"
+        },
+        {
+          "title": "Thinking Ahead: Prospection-Guided Retrieval of Memory with Language Models",
+          "url": "https://aclanthology.org/2026.emnlp-main.2054/"
+        },
+        {
+          "title": "Paper-Notes-en/docs/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations.md at main · zhaoyang97/Paper-Notes-en · GitHub",
+          "url": "https://github.com/zhaoyang97/Paper-Notes-en/blob/main/docs/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations.md"
+        },
+        {
+          "title": "graph-based-deep-learning-literature/conference-publications/folders/years/2026/publications_acl26/README.md at master · naganandy/graph-based-deep-learning-literature · GitHub",
+          "url": "https://github.com/naganandy/graph-based-deep-learning-literature/blob/master/conference-publications/folders/years/2026/publications_acl26/README.md"
+        },
+        {
+          "title": "Event-Centric Memory with Query-Aware Graph Augmentation for Long-Term Conversational Agents",
+          "url": "https://arxiv.org/abs/2610.11920"
+        },
+        {
+          "title": "Memory Matters More: Event-Centric Memory as a Logic Map for Agent Searching and Reasoning",
+          "url": "https://arxiv.org/abs/2601.04726"
+        },
+        {
+          "title": "Dossier: Deep Research via Ledger-Driven Branching Search and Query Encoding Learning - YouTube",
+          "url": "https://www.youtube.com/watch?v=kR13WvUaR6s"
+        },
+        {
+          "title": "Learning with Semantic and Episodic Memory: A Reﬂective Approach to Agent Adaptation - YouTube",
+          "url": "https://www.youtube.com/watch?v=WjmmkkB8G5A"
+        },
+        {
+          "title": "The intent compression paradox: How LLM developers are solving semantic erosion to keep human intent alive",
+          "url": "https://www.techradar.com/pro/the-intent-compression-paradox-how-llm-developers-are-solving-semantic-erosion-to-keep-human-intent-alive"
+        },
+        {
+          "title": "Scaling smart: How LLM developers are solving multi-agent orchestration bottlenecks",
+          "url": "https://www.techradar.com/pro/scaling-smart-how-llm-developers-are-solving-multi-agent-orchestration-bottlenecks"
+        },
+        {
+          "title": "Context, not compute, will define the next generation of intelligence",
+          "url": "https://www.techradar.com/pro/context-not-compute-will-define-the-next-generation-of-intelligence"
+        },
+        {
+          "title": "How SLMs and knowledge graphs supercharge AI",
+          "url": "https://www.techradar.com/pro/how-slms-and-knowledge-graphs-supercharge-ai"
+        }
+      ]
+    },
+    {
+      "round": "factkg",
+      "stage": "statement evaluation",
+      "queries": [
+        "FactKG Fact Verification via Reasoning on Knowledge Graphs English declarative claims one-hop conjunction existence multi-hop negation official ACL dataset github labelled evidence paths DBpedia positive negative license",
+        "SimGRAG FactKG dataset fact verification KGQA traditional methods dataset FactKG fact verification two hop WebQSP retrieval graph benchmark WikiKG90Mv2"
+      ],
+      "returned_sources": [
+        {
+          "title": "FactKG: Fact Verification via Reasoning on Knowledge Graphs",
+          "url": "https://aclanthology.org/2023.acl-long.895/"
+        },
+        {
+          "title": "GitHub - jiho283/FactKG: Official repository of FactKG · GitHub",
+          "url": "https://gh.poscat.moe/jiho283/FactKG"
+        },
+        {
+          "title": "FACTKG: Fact Verification via Reasoning on Knowledge Graphs",
+          "url": "https://aclanthology.org/2023.acl-long.895.pdf#page=1"
+        },
+        {
+          "title": "FactKG: Fact Verification via Reasoning on Knowledge Graphs",
+          "url": "https://arxiv.org/abs/2305.06590"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://aclanthology.org/2023.acl-long.895.pdf#page=2"
+        },
+        {
+          "title": "Table 1: Distribution of reasoning types in the FACTKG test set (9,041 examples). Claims can have multiple type annotations, so percentages sum to more than 100%.",
+          "url": "https://aclanthology.org/2026.fever-1.3.pdf#page=4"
+        },
+        {
+          "title": "Fact Verification on Knowledge Graph via Programmatic Graph Reasoning",
+          "url": "https://aclanthology.org/2025.findings-emnlp.293/"
+        },
+        {
+          "title": "SimGRAG/README.md at main · YZ-Cai/SimGRAG · GitHub",
+          "url": "https://github.com/YZ-Cai/SimGRAG/blob/main/README.md"
+        },
+        {
+          "title": "SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs",
+          "url": "https://openreview.net/pdf/cd2b2893e2fabe5f8aa488465b2184c2f789f841.pdf#page=6"
+        },
+        {
+          "title": "5  Experiments",
+          "url": "https://aclanthology.org/2025.findings-acl.274.pdf#page=6"
+        },
+        {
+          "title": "Diagnosing and Addressing Pitfalls in KG-RAG Datasets: Toward More Reliable Benchmarking",
+          "url": "https://neurips.cc/media/neurips-2025/Slides/121610_lHcDEnJ.pdf#page=1"
+        },
+        {
+          "title": "FactKG: Fact Verification via Reasoning on Knowledge Graphs – Read with an AI tutor",
+          "url": "https://www.chapterpal.com/s/wp0aa1b1/factkg-fact-verification-via-reasoning-on-knowledge-graphs"
+        },
+        {
+          "title": "Diagnosing and Addressing Pitfalls in KG-RAG Datasets: Toward More Reliable Benchmarking",
+          "url": "https://proceedings.nips.cc/paper_files/paper/2025/hash/61a57ab030670598c4200b31100d254c-Abstract-Datasets_and_Benchmarks_Track.html"
+        },
+        {
+          "title": "KG-EGV: A Framework for Question Answering with Integrated Knowledge Graphs and Large Language Models",
+          "url": "https://www.mdpi.com/2079-9292/13/23/4835"
+        },
+        {
+          "title": "HoVer: A Dataset for Many-Hop Fact Extraction And Claim Verification",
+          "url": "https://aclanthology.org/2020.findings-emnlp.309/"
+        },
+        {
+          "title": "FactKG: Fact Verification via Reasoning on Knowledge Graphs — Lacuna",
+          "url": "https://lacuna.tiptreesystems.com/work/factkg-fact-verification-via-reasoning-on-knowledge-graphs"
+        },
+        {
+          "title": "ESAG-KGQA: An Entity Shuffling-Augmented Generation Framework for Knowledge Graph Question Answering with Fine-Tuned Large Language Models, 2026",
+          "url": "https://journals.sagepub.com/doi/10.3233/FAIA251171"
+        },
+        {
+          "title": "Fact-checking on FactKG benchmark leaderboard · SOTA2 Research",
+          "url": "https://www.sota2.com/research/sota/fact-checking-on-factkg"
+        },
+        {
+          "title": "Claim Verification on FactKG (test) benchmark leaderboard · SOTA2 Research",
+          "url": "https://www.sota2.com/research/sota/claim-verification-on-factkg-test"
+        },
+        {
+          "title": "Fact or Fiction? Improving Fact Verification with Knowledge Graphs through Simplified Subgraph Retrievals",
+          "url": "https://arxiv.org/abs/2408.07453"
+        },
+        {
+          "title": "Discriminative Predicate Path Mining for Fact Checking in Knowledge Graphs",
+          "url": "https://arxiv.org/abs/1510.05911"
+        }
+      ]
+    },
+    {
+      "round": "factkg",
+      "stage": "policy evidence",
+      "queries": [
+        "SubgraphRAG ICLR 2025 lightweight MLP topic node features shortest path triple retrieval official scripts train eval README models downloadable",
+        "PullNet Sun learn expand GCN weak supervision shortest path stop iterative retrieve graph nodes code comment paper learn given current graph"
+      ],
+      "returned_sources": [
+        {
+          "title": "Published as a conference paper at ICLR 2025",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/11e1900e680f5fe1893a8e27362dbe2c-Paper-Conference.pdf#page=1"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2025",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/11e1900e680f5fe1893a8e27362dbe2c-Paper-Conference.pdf#page=3"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2025",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/11e1900e680f5fe1893a8e27362dbe2c-Paper-Conference.pdf#page=2"
+        },
+        {
+          "title": "Published at ICLR 2025 Workshop on Foundation Models in the Wild.",
+          "url": "https://openreview.net/pdf/3d6316e9ddb0363c737bcb6661104589374b1b3a.pdf#page=1"
+        },
+        {
+          "title": "GitHub - Graph-COM/SubgraphRAG: [ICLR 2025] Simple is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation · GitHub",
+          "url": "https://github.com/Graph-COM/SubgraphRAG"
+        },
+        {
+          "title": "Under review as a conference paper at ICLR 2025",
+          "url": "https://openreview.net/notes/edits/attachment?id=TLe0iP0SMu&name=pdf#page=3"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2025",
+          "url": "https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/18/b7/18b79be6ddcc0e650532762fddf292d9f6f91f70fb1f85770d1bb3d17b2c3d86.pdf#page=7"
+        },
+        {
+          "title": "Simple Is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation",
+          "url": "https://mlanthology.org/iclr/2025/li2025iclr-simple/"
+        },
+        {
+          "title": "PullNet: Open Domain Question Answering with Iterative Retrieval on Knowledge Bases and Text",
+          "url": "https://arxiv.org/abs/1904.09537"
+        },
+        {
+          "title": "GitHub - Neal-wu/From-RAG-to-LLM: a review of state-of-the-art RAG to enhance LLM reasoning · GitHub",
+          "url": "https://github.com/Neal-wu/From-RAG-to-LLM"
+        },
+        {
+          "title": "Query-adaptive subgraph retrieval-augmented generation for knowledge graph question answering",
+          "url": "https://link.springer.com/article/10.1007/s10791-026-10887-3"
+        },
+        {
+          "title": "GNN-Based Retriever for Knowledge-Grounded LLMs — Joseph Yoo",
+          "url": "https://josyoo.com/work/gnn-retriever/"
+        },
+        {
+          "title": "GitHub - Neal-wu/GraphRAG: A graphrag pipeline to enhance llm reasoning · GitHub",
+          "url": "https://github.com/Neal-wu/GraphRAG"
+        },
+        {
+          "title": "Ground-Truth Subgraphs for KGQA Training | PDF | Graph Theory | Information Science",
+          "url": "https://www.scribd.com/document/959466135/Knowledge-Graph-Augmented-LLMs"
+        },
+        {
+          "title": "#subgraphrag #iclr2025 #retrievalaugmentedgeneration #knowledgegraphs #llms #graphrag | Mufei Li",
+          "url": "https://www.linkedin.com/posts/mufeili_subgraphrag-iclr2025-retrievalaugmentedgeneration-activity-7292599408615976960-B4rZ"
+        },
+        {
+          "title": "GraphRAG/README.md at master · JayLZhou/GraphRAG · GitHub",
+          "url": "https://github.com/JayLZhou/GraphRAG/blob/master/README.md"
+        },
+        {
+          "title": "Subgraph retrieval and GNN retrievers | Graph RAG from Scratch",
+          "url": "https://graphrag.xinbetween.com/chapters/19-subgraph-gnn.html"
+        },
+        {
+          "title": "GitHub - plexormedia/lightrag: [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation · GitHub",
+          "url": "https://github.com/plexormedia/lightrag"
+        },
+        {
+          "title": "memors/docs/knowledge-base-sota.md at master · kKEo/memors · GitHub",
+          "url": "https://github.com/kKEo/memors/blob/master/docs/knowledge-base-sota.md"
+        },
+        {
+          "title": "Investigating and Mitigating Degree-Related Biases in Graph Convolutional Networks",
+          "url": "https://arxiv.org/abs/2006.15643"
+        },
+        {
+          "title": "SPAGAN: Shortest Path Graph Attention Network",
+          "url": "https://arxiv.org/abs/2101.03464"
+        },
+        {
+          "title": "Stanford CS224W: Machine Learning with Graphs | 2021 | Lecture 17.4 - Scaling up by Simplifying GNNs - YouTube",
+          "url": "https://www.youtube.com/watch?v=iTRW9Gh7yKI"
+        },
+        {
+          "title": "Stanford CS224W: ML with Graphs | 2021 | Lecture 16.2 - Position-Aware Graph Neural Networks - YouTube",
+          "url": "https://www.youtube.com/watch?v=6ZFvToZUjGA"
+        }
+      ]
+    }
+  ]
+}

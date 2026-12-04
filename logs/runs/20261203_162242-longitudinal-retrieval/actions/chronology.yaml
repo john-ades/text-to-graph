@@ -1,0 +1,16 @@
+{
+  "cwd": "/Users/john/Developer/text-to-graph",
+  "command": "HF_HUB_OFFLINE=1 NEO4J_URI=bolt://127.0.0.1:18787 .venv/bin/python evaluation/retrieval/chronological_writers.py --work logs/runs/20261203_162242-longitudinal-retrieval/working --collection eval-longitudinal-calendar-162242 --output logs/runs/20261203_162242-longitudinal-retrieval/reports/chronology.json",
+  "expected_duration_seconds": 300,
+  "poll_interval_seconds": 30,
+  "log_path": "logs/runs/20261203_162242-longitudinal-retrieval/actions/chronology.log",
+  "success_signals": [
+    "four historical writer policies scored on the same 28 dated observations"
+  ],
+  "failure_signals": [
+    "traceback, incomplete publication or stalled service"
+  ],
+  "resume_step": "inspect parsed texts, generation, and saved query offset",
+  "status": "completed",
+  "result": "All four policies scored on the same 28 dated observations and 14 labelled returns"
+}

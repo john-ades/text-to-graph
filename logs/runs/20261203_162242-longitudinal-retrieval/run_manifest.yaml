@@ -1,0 +1,10 @@
+{
+  "id": "20261203_162242-longitudinal-retrieval",
+  "mode": "detailed",
+  "target": "local",
+  "confirmation": "User confirmed local detailed in the ongoing graph-memory task. This run evaluates the same pipeline.",
+  "status": "completed",
+  "deliverable": "reports/index.md",
+  "scope": "comparative evaluation and requested name-only protection",
+  "identity_release": "uncertified"
+}

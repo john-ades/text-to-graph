@@ -1,0 +1,11 @@
+{
+  "active": [],
+  "done": [
+    "Confirm detailed local scope",
+    "Check current writer and primary sources",
+    "Record local parser example and two difficult alternatives",
+    "Design small traversal model and benchmark",
+    "Verify figures, all report links and publication trail"
+  ],
+  "blocked": []
+}

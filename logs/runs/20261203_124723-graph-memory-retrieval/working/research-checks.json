@@ -1,0 +1,26 @@
+{
+  "intake_checkpoint_complete": "YES",
+  "intake_channel": "request_user_input",
+  "search_entry": "deep-research",
+  "frontier_first_scout": "YES",
+  "selected_depth": "default-auditable",
+  "depth_reason": "Bounded design decision about matching AMRBART patterns to nodes, facts and two-hop paths plus a small learned traversal policy. Additional targeted queries followed user clarification.",
+  "dr_degrade_reason": null,
+  "total_queries": 96,
+  "scout_queries": 8,
+  "bleeding_edge_queries": 16,
+  "frontier_queries": 15,
+  "recent_queries": 12,
+  "mid_term_queries": 12,
+  "classic_queries": 12,
+  "degrade_used": "NO",
+  "publication_counts_in_dated_scout_sample": {
+    "0-90": 13,
+    "91-180": 8,
+    "181-365": 5,
+    "366-730": 4,
+    ">730": 8
+  },
+  "freshness_meets_normal_floor": true,
+  "gate_pass": "YES"
+}

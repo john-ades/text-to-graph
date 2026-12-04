@@ -1,0 +1,230 @@
+[
+  {
+    "scene": "lear",
+    "layout": "original",
+    "questions": [
+      {
+        "trigger": "strike",
+        "speaker": "GONERIL",
+        "answers": [
+          "GONERIL"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "wrongs",
+        "speaker": "GONERIL",
+        "answers": [
+          "GONERIL"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "hear",
+        "speaker": "OSWALD",
+        "answers": [
+          "OSWALD"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "tell",
+        "speaker": "GONERIL",
+        "answers": [
+          "GONERIL"
+        ],
+        "correct": true
+      }
+    ]
+  },
+  {
+    "scene": "lear",
+    "layout": "repeat",
+    "questions": [
+      {
+        "trigger": "strike",
+        "speaker": "GONERIL",
+        "answers": [
+          "GONERIL"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "wrongs",
+        "speaker": "GONERIL",
+        "answers": [
+          "GONERIL"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "hear",
+        "speaker": "OSWALD",
+        "answers": [
+          "OSWALD"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "tell",
+        "speaker": "GONERIL",
+        "answers": [
+          "GONERIL"
+        ],
+        "correct": true
+      }
+    ]
+  },
+  {
+    "scene": "lear",
+    "layout": "rewrapped",
+    "questions": [
+      {
+        "trigger": "strike",
+        "speaker": "GONERIL",
+        "answers": [
+          "GONERIL"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "wrongs",
+        "speaker": "GONERIL",
+        "answers": [
+          "GONERIL"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "hear",
+        "speaker": "OSWALD",
+        "answers": [
+          "OSWALD"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "tell",
+        "speaker": "GONERIL",
+        "answers": [
+          "GONERIL"
+        ],
+        "correct": true
+      }
+    ]
+  },
+  {
+    "scene": "twelfth",
+    "layout": "original",
+    "questions": [
+      {
+        "trigger": "arrived",
+        "speaker": "VIOLA",
+        "answers": [
+          "VIOLA"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "returns",
+        "speaker": "MALVOLIO",
+        "answers": [
+          "MALVOLIO"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "adds",
+        "speaker": "MALVOLIO",
+        "answers": [
+          "MALVOLIO"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "left",
+        "speaker": "VIOLA",
+        "answers": [
+          "VIOLA"
+        ],
+        "correct": true
+      }
+    ]
+  },
+  {
+    "scene": "twelfth",
+    "layout": "repeat",
+    "questions": [
+      {
+        "trigger": "arrived",
+        "speaker": "VIOLA",
+        "answers": [
+          "VIOLA"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "returns",
+        "speaker": "MALVOLIO",
+        "answers": [
+          "MALVOLIO"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "adds",
+        "speaker": "MALVOLIO",
+        "answers": [
+          "MALVOLIO"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "left",
+        "speaker": "VIOLA",
+        "answers": [
+          "VIOLA"
+        ],
+        "correct": true
+      }
+    ]
+  },
+  {
+    "scene": "twelfth",
+    "layout": "rewrapped",
+    "questions": [
+      {
+        "trigger": "arrived",
+        "speaker": "VIOLA",
+        "answers": [
+          "VIOLA"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "returns",
+        "speaker": "MALVOLIO",
+        "answers": [
+          "MALVOLIO"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "adds",
+        "speaker": "MALVOLIO",
+        "answers": [
+          "MALVOLIO"
+        ],
+        "correct": true
+      },
+      {
+        "trigger": "left",
+        "speaker": "VIOLA",
+        "answers": [
+          "VIOLA"
+        ],
+        "correct": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,618 @@
+{
+  "gap": 1000,
+  "scores": {
+    "As annotated": {
+      "returns": 35,
+      "old": 27,
+      "hybrid": 29,
+      "combined": 30
+    },
+    "Two ambiguous returns set aside": {
+      "returns": 33,
+      "old": 27,
+      "hybrid": 27,
+      "combined": 28
+    }
+  },
+  "paired_outcomes": {
+    "both": 26,
+    "old": 1,
+    "neither": 5,
+    "hybrid": 3
+  },
+  "set_aside_sources": [
+    "GUM_news_warhol",
+    "GUM_vlog_mermaid"
+  ],
+  "cases": [
+    {
+      "source": "city-probe-0",
+      "surface": "Casey Bell",
+      "identity": "city-a",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "a3f7c64945c218c3550bdf33c2130fb5f3b45b61b7333d96a3a441fa55dd0826",
+        "218dafff435b6aa7b8de1274166d7e60ed4e7c6dcaf7835de1cf7ca6e370880f",
+        "c4669d052d457c56a8bf09d3754385e9c7358ad4a583f47259b814ca0d214eb6",
+        "ef594cb79b6d178559f6a14c4b1ba84446119d37a568c11329741ecf781c4bcb",
+        "7054c7a4e6ae8e77ddb088b9a100cfde277597f2c3313269f39dfd4cb7641522"
+      ]
+    },
+    {
+      "source": "city-probe-1",
+      "surface": "Casey Bell",
+      "identity": "city-b",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "218dafff435b6aa7b8de1274166d7e60ed4e7c6dcaf7835de1cf7ca6e370880f",
+        "a3f7c64945c218c3550bdf33c2130fb5f3b45b61b7333d96a3a441fa55dd0826",
+        "c4669d052d457c56a8bf09d3754385e9c7358ad4a583f47259b814ca0d214eb6",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "7054c7a4e6ae8e77ddb088b9a100cfde277597f2c3313269f39dfd4cb7641522"
+      ]
+    },
+    {
+      "source": "city-probe-3",
+      "surface": "Casey Bell",
+      "identity": "city-b",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "218dafff435b6aa7b8de1274166d7e60ed4e7c6dcaf7835de1cf7ca6e370880f",
+        "a3f7c64945c218c3550bdf33c2130fb5f3b45b61b7333d96a3a441fa55dd0826",
+        "c4669d052d457c56a8bf09d3754385e9c7358ad4a583f47259b814ca0d214eb6",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "7054c7a4e6ae8e77ddb088b9a100cfde277597f2c3313269f39dfd4cb7641522"
+      ]
+    },
+    {
+      "source": "medical-probe-0",
+      "surface": "Sam Lake",
+      "identity": "medical-b",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "ab0ec9ad090aacc0ba42af238293d2c3fafea5b69c2df4ed6d78c6d8e6a5d49f",
+        "1946cf5ffb099278b33d8d0952da164ef0cefe91551d467393cd95590ad0434f",
+        "06fe12582e13f9d4524b0559781315c58240f4dca4ed1d948e25c15d8be13dc1",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "401a0df6277c31eb3243c33f4531a71fd73d1b0f03a036c1ca0cb3952e859237"
+      ]
+    },
+    {
+      "source": "medical-probe-1",
+      "surface": "Sam Lake",
+      "identity": "medical-a",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "1946cf5ffb099278b33d8d0952da164ef0cefe91551d467393cd95590ad0434f",
+        "ab0ec9ad090aacc0ba42af238293d2c3fafea5b69c2df4ed6d78c6d8e6a5d49f",
+        "fbc92e2709b07901f020477f70d232251e8cf1de77a82d906f9a11c53c942875",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "48317dcd24b2c6236def224f4dc89d713e976229f1f449b7e2b3ec815983d17f"
+      ]
+    },
+    {
+      "source": "medical-probe-3",
+      "surface": "Sam Lake",
+      "identity": "medical-b",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "ab0ec9ad090aacc0ba42af238293d2c3fafea5b69c2df4ed6d78c6d8e6a5d49f",
+        "1946cf5ffb099278b33d8d0952da164ef0cefe91551d467393cd95590ad0434f",
+        "06fe12582e13f9d4524b0559781315c58240f4dca4ed1d948e25c15d8be13dc1",
+        "401a0df6277c31eb3243c33f4531a71fd73d1b0f03a036c1ca0cb3952e859237",
+        "4000cf54f3afce57d54e50761247e68f02947dab519335d55a65a64fa913dcc7"
+      ]
+    },
+    {
+      "source": "stage-probe-0",
+      "surface": "Avery Shaw",
+      "identity": "stage-a",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "439878418d8e34e2f5bc437dcd68fe36777d22f1ee54a3b8b9fbf46c10b677cf",
+        "87e302bc350e25f543830c646b24b2654dd48c18c59de30fe971d114decdc323",
+        "ae6dd9473355adf18ac8539e69bc258a9a7d4beb1f3420c05e75a8f2a6e67374",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "52cc899f516795c403781abd6abc9ea0844fc1b98a15854f079243856c14d396"
+      ]
+    },
+    {
+      "source": "stage-probe-1",
+      "surface": "Avery Shaw",
+      "identity": "stage-b",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "87e302bc350e25f543830c646b24b2654dd48c18c59de30fe971d114decdc323",
+        "439878418d8e34e2f5bc437dcd68fe36777d22f1ee54a3b8b9fbf46c10b677cf",
+        "52cc899f516795c403781abd6abc9ea0844fc1b98a15854f079243856c14d396",
+        "696286d268ec61caeba90468083a2c6979b07b639f4652780105a8c4adcbf16b",
+        "ae6dd9473355adf18ac8539e69bc258a9a7d4beb1f3420c05e75a8f2a6e67374"
+      ]
+    },
+    {
+      "source": "stage-probe-3",
+      "surface": "Avery Shaw",
+      "identity": "stage-b",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "87e302bc350e25f543830c646b24b2654dd48c18c59de30fe971d114decdc323",
+        "439878418d8e34e2f5bc437dcd68fe36777d22f1ee54a3b8b9fbf46c10b677cf",
+        "52cc899f516795c403781abd6abc9ea0844fc1b98a15854f079243856c14d396",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "ae6dd9473355adf18ac8539e69bc258a9a7d4beb1f3420c05e75a8f2a6e67374"
+      ]
+    },
+    {
+      "source": "field-probe-0",
+      "surface": "Quinn Rose",
+      "identity": "field-b",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "b59b34402dfd53e192d9b8d0b3c7122254749de4603fe2b51ff7dc1ca19ca85a",
+        "cd96e210f1c95e32a3ffdfe76c28bf3204c82d4d9149b673da9040ed473a3a70",
+        "88b6d0d53b8280a8825372d76af622deee0d5c516968190b9e68d78c36e2a83b",
+        "f4961db4b92979523e2e58e82d6f8cd90080ca0853bfd30e072a0b65fe6602ab",
+        "760f094fc9d203c70d90873db0ba03f5192903e781c6b3a71b99a2f62d0dc01b"
+      ]
+    },
+    {
+      "source": "field-probe-1",
+      "surface": "Quinn Rose",
+      "identity": "field-a",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "cd96e210f1c95e32a3ffdfe76c28bf3204c82d4d9149b673da9040ed473a3a70",
+        "b59b34402dfd53e192d9b8d0b3c7122254749de4603fe2b51ff7dc1ca19ca85a",
+        "88b6d0d53b8280a8825372d76af622deee0d5c516968190b9e68d78c36e2a83b",
+        "cf7106054a6b9e7eebbef9f5a8907d1a7012e3226ce3a8c954cd2feb036fe9a7",
+        "760f094fc9d203c70d90873db0ba03f5192903e781c6b3a71b99a2f62d0dc01b"
+      ]
+    },
+    {
+      "source": "field-probe-3",
+      "surface": "Quinn Rose",
+      "identity": "field-a",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "cd96e210f1c95e32a3ffdfe76c28bf3204c82d4d9149b673da9040ed473a3a70",
+        "b59b34402dfd53e192d9b8d0b3c7122254749de4603fe2b51ff7dc1ca19ca85a",
+        "88b6d0d53b8280a8825372d76af622deee0d5c516968190b9e68d78c36e2a83b",
+        "a3f7c64945c218c3550bdf33c2130fb5f3b45b61b7333d96a3a441fa55dd0826",
+        "696286d268ec61caeba90468083a2c6979b07b639f4652780105a8c4adcbf16b"
+      ]
+    },
+    {
+      "source": "extra-probe-0",
+      "surface": "John",
+      "identity": "john-sail",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "15c983165231d664460a482aa2953e338778bd9d8a8b4c7f95a08003c17fa65b",
+        "7054c7a4e6ae8e77ddb088b9a100cfde277597f2c3313269f39dfd4cb7641522",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "005eba07a6faf971cbe143515a08b33f4803fc0462d076631a06daf87340ab6c",
+        "2416f515c77f777b3a4fb5bb4f398f236f1df307ae84cb9ca98b1c0a7cea6b41"
+      ]
+    },
+    {
+      "source": "extra-probe-1",
+      "surface": "John",
+      "identity": "john-clock",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "7054c7a4e6ae8e77ddb088b9a100cfde277597f2c3313269f39dfd4cb7641522",
+        "15c983165231d664460a482aa2953e338778bd9d8a8b4c7f95a08003c17fa65b",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "03b7eb20d92af52598369c6b584987954ccbbac90edcee4febe046a95e701aff",
+        "218dafff435b6aa7b8de1274166d7e60ed4e7c6dcaf7835de1cf7ca6e370880f"
+      ]
+    },
+    {
+      "source": "extra-probe-4",
+      "surface": "The survey vessel",
+      "identity": "ship-marsh",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": false,
+      "combined": true,
+      "combined_top_five": [
+        "005eba07a6faf971cbe143515a08b33f4803fc0462d076631a06daf87340ab6c",
+        "590144cd96f20a40efac4fd55d1301706dd70a022b6ad430c36fe60ba37b2aa4",
+        "24d0b3ed677765551ab6c2dc59bc5fb35bca4c589b8608f2f8aac9094668441d",
+        "6211abbd9bd7856339d7ed76058a59f3f9d8b2a0ebc18776d185661cd558ad5a",
+        "ee385d6cef4c8ea5433a99833e56c13d8d0d38659073942124a0a1d30311a103"
+      ]
+    },
+    {
+      "source": "extra-probe-5",
+      "surface": "Oriole",
+      "identity": "ship-glacier",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "696286d268ec61caeba90468083a2c6979b07b639f4652780105a8c4adcbf16b",
+        "590144cd96f20a40efac4fd55d1301706dd70a022b6ad430c36fe60ba37b2aa4",
+        "cf4b8879a793b810955a1add14927417cb40595ecb93d3084d3aa6211c8c5564",
+        "6211abbd9bd7856339d7ed76058a59f3f9d8b2a0ebc18776d185661cd558ad5a",
+        "005eba07a6faf971cbe143515a08b33f4803fc0462d076631a06daf87340ab6c"
+      ]
+    },
+    {
+      "source": "extra-probe-6",
+      "surface": "Oriole",
+      "identity": "ship-marsh",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "590144cd96f20a40efac4fd55d1301706dd70a022b6ad430c36fe60ba37b2aa4",
+        "6211abbd9bd7856339d7ed76058a59f3f9d8b2a0ebc18776d185661cd558ad5a",
+        "696286d268ec61caeba90468083a2c6979b07b639f4652780105a8c4adcbf16b",
+        "cf4b8879a793b810955a1add14927417cb40595ecb93d3084d3aa6211c8c5564"
+      ]
+    },
+    {
+      "source": "GUM_textbook_spacetime",
+      "surface": "Einstein’s",
+      "identity": "Albert_Einstein",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "839d03e24249a47dca67015e2981709a4766490880dff9f6558e87d083fa63ed",
+        "2898ea7c0b424d01dea212be11c535e978a9fe16f8250ef0f70c6b84ae2adf19",
+        "dfeebed7f3919fff826767b965c27ea61b7b0af5706aefe57af6aedc5d5722f5",
+        "cf7106054a6b9e7eebbef9f5a8907d1a7012e3226ce3a8c954cd2feb036fe9a7",
+        "8167786270dca0a7b7641b7f827945a47a917c39add281f087fb01f1334bdae7"
+      ]
+    },
+    {
+      "source": "GUM_news_expo",
+      "surface": "Bruce Wayne's",
+      "identity": "Batman",
+      "earlier_id": false,
+      "writer_observed": true,
+      "old": false,
+      "hybrid": false,
+      "combined": false,
+      "combined_top_five": [
+        "fe83f8dec4b4a6a1cf61695249e2f7602d0326d0c71ba7c648d6bde8b2956044",
+        "ef594cb79b6d178559f6a14c4b1ba84446119d37a568c11329741ecf781c4bcb",
+        "97860420fd802d9d5dae1810c2fdf9b807e11281408d92dba6a932a92a9cba50",
+        "7859ef1468df49b90ac1413393e085c395ea4ec3b8a024aa5ddf199ef7606935",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1"
+      ]
+    },
+    {
+      "source": "GUM_interview_peres",
+      "surface": "David Shankbone",
+      "identity": "David_Shankbone",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "4fd8a01ea465a1d477c310be518ed8f510951e06e41e2137e502cda110341b21",
+        "7026fc3dee1332a10980c85e29d5fcc88f887c0bd6c43030a45f5f6072a77d82",
+        "7859ef1468df49b90ac1413393e085c395ea4ec3b8a024aa5ddf199ef7606935",
+        "f4961db4b92979523e2e58e82d6f8cd90080ca0853bfd30e072a0b65fe6602ab",
+        "751d3464d1416d81ec59b94fe8469268c605ea6e30d32973895b94cb1aa14f46"
+      ]
+    },
+    {
+      "source": "GUM_interview_hill",
+      "surface": "[George H. W.] Bush",
+      "identity": "George_H._W._Bush",
+      "earlier_id": true,
+      "writer_observed": false,
+      "old": false,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "8c4a9bf7403b7534851ee418fc7aefe44b0c4d47fd9aa286192482f6c3687319",
+        "82657ea6cd75a215531efc36c525508cbfcd5d6879c818542d2941091fdc4678",
+        "7bd85e2dd3271e7206a67444128ac08fcc22cc4dcdd829ad781a3fb2f715aedc",
+        "8684fc67863def143213d6b22f0812f6fb263a0e2a47b29090e11f4157660935"
+      ]
+    },
+    {
+      "source": "GUM_voyage_fortlee",
+      "surface": "G W",
+      "identity": "George_Washington",
+      "earlier_id": false,
+      "writer_observed": false,
+      "old": false,
+      "hybrid": false,
+      "combined": false,
+      "combined_top_five": [
+        "8684fc67863def143213d6b22f0812f6fb263a0e2a47b29090e11f4157660935",
+        "cf4b8879a793b810955a1add14927417cb40595ecb93d3084d3aa6211c8c5564",
+        "8c4a9bf7403b7534851ee418fc7aefe44b0c4d47fd9aa286192482f6c3687319",
+        "82657ea6cd75a215531efc36c525508cbfcd5d6879c818542d2941091fdc4678",
+        "cafb58980771d5492f02cf8f9526cdc76b76f915ce3e0be6921530700a23d43c"
+      ]
+    },
+    {
+      "source": "GUM_fiction_wedding",
+      "surface": "my Maker",
+      "identity": "God",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "f62dc0409f7192932c85102d8a0cd40b3bbdb48090b6907ee9eaa73719ea6151",
+        "7859ef1468df49b90ac1413393e085c395ea4ec3b8a024aa5ddf199ef7606935",
+        "751d3464d1416d81ec59b94fe8469268c605ea6e30d32973895b94cb1aa14f46",
+        "760a498b2010e27aa38f1a85f26331eb2e00cc4bf48903c5cfed2dff33c02932",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1"
+      ]
+    },
+    {
+      "source": "GUM_vlog_mermaid",
+      "surface": "Harry Potter",
+      "identity": "Harry_Potter_%28character%29",
+      "earlier_id": true,
+      "writer_observed": false,
+      "old": false,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "958fa763ec523ad5853ae72062f0fb010dd081781df915968ae75710768231ff",
+        "46e07baa38f56656d5df644e0f254342bd5f65611c2a35074b8d5901df01295e",
+        "8fe45c867e066380062bf2bcebed954f3408156e8686258a95bc88c65c094942"
+      ]
+    },
+    {
+      "source": "GUM_fiction_wedding",
+      "surface": "Christ’s",
+      "identity": "Jesus",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "7859ef1468df49b90ac1413393e085c395ea4ec3b8a024aa5ddf199ef7606935",
+        "760a498b2010e27aa38f1a85f26331eb2e00cc4bf48903c5cfed2dff33c02932",
+        "751d3464d1416d81ec59b94fe8469268c605ea6e30d32973895b94cb1aa14f46",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "e6f3cc9555bd7367650a5ffe518315dfa2e314050fec1177ec9f272a6b0ae7e4"
+      ]
+    },
+    {
+      "source": "GUM_news_warhol",
+      "surface": "Marilyn",
+      "identity": "Marilyn_Monroe",
+      "earlier_id": true,
+      "writer_observed": false,
+      "old": false,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "0ea60ef26ca7c6066b87a7bea0d8dba03fbfde19115fbe2da5915f66fa08e898",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "839d03e24249a47dca67015e2981709a4766490880dff9f6558e87d083fa63ed"
+      ]
+    },
+    {
+      "source": "GUM_interview_chomsky",
+      "surface": "Gorbachev",
+      "identity": "Mikhail_Gorbachev",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "b2f138a017d1b289107916c8206f8c654c3f8d8f30bab3f09b62ddcdf6d0f207",
+        "aa21f8063da253ca9793a6c44604213c52d27c9cf61f6a58f9bf9bdc44bbb73c",
+        "15c983165231d664460a482aa2953e338778bd9d8a8b4c7f95a08003c17fa65b",
+        "8c4a9bf7403b7534851ee418fc7aefe44b0c4d47fd9aa286192482f6c3687319",
+        "839d03e24249a47dca67015e2981709a4766490880dff9f6558e87d083fa63ed"
+      ]
+    },
+    {
+      "source": "GUM_fiction_claus",
+      "surface": "Mrs. Claus",
+      "identity": "Mrs._Claus",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "34fddc8c76963be9eca4891ecbb737235d5f4c06a6e029fe69dabb4d4b76a65a",
+        "e6f3cc9555bd7367650a5ffe518315dfa2e314050fec1177ec9f272a6b0ae7e4",
+        "82657ea6cd75a215531efc36c525508cbfcd5d6879c818542d2941091fdc4678",
+        "7859ef1468df49b90ac1413393e085c395ea4ec3b8a024aa5ddf199ef7606935",
+        "8c4a9bf7403b7534851ee418fc7aefe44b0c4d47fd9aa286192482f6c3687319"
+      ]
+    },
+    {
+      "source": "GUM_interview_chomsky",
+      "surface": "Political activist and philosopher Noam Chomsky",
+      "identity": "Noam_Chomsky",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "cf7106054a6b9e7eebbef9f5a8907d1a7012e3226ce3a8c954cd2feb036fe9a7",
+        "760f094fc9d203c70d90873db0ba03f5192903e781c6b3a71b99a2f62d0dc01b",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1",
+        "8c4a9bf7403b7534851ee418fc7aefe44b0c4d47fd9aa286192482f6c3687319",
+        "15c983165231d664460a482aa2953e338778bd9d8a8b4c7f95a08003c17fa65b"
+      ]
+    },
+    {
+      "source": "GUM_essay_dividends",
+      "surface": "Richard Nixon",
+      "identity": "Richard_Nixon",
+      "earlier_id": false,
+      "writer_observed": true,
+      "old": false,
+      "hybrid": false,
+      "combined": false,
+      "combined_top_five": [
+        "6d409ef3b58e46dd2bb01c2a6ab34edda0732f4b2a9d9e71a0f1460d3da57fcd",
+        "f4961db4b92979523e2e58e82d6f8cd90080ca0853bfd30e072a0b65fe6602ab",
+        "d5d2b92c90c533bfaa805964f05c721d00019bf8961455466c185c1123a9f741",
+        "7bd85e2dd3271e7206a67444128ac08fcc22cc4dcdd829ad781a3fb2f715aedc",
+        "0a3723ab485f5f706d7b9272ea4ae2de9b3fb497cb90e633b00761a799fa2d7d"
+      ]
+    },
+    {
+      "source": "GUM_fiction_claus",
+      "surface": "Mr. Claus",
+      "identity": "Santa_Claus",
+      "earlier_id": false,
+      "writer_observed": true,
+      "old": false,
+      "hybrid": false,
+      "combined": false,
+      "combined_top_five": [
+        "e6f3cc9555bd7367650a5ffe518315dfa2e314050fec1177ec9f272a6b0ae7e4",
+        "34fddc8c76963be9eca4891ecbb737235d5f4c06a6e029fe69dabb4d4b76a65a",
+        "b2f138a017d1b289107916c8206f8c654c3f8d8f30bab3f09b62ddcdf6d0f207",
+        "82657ea6cd75a215531efc36c525508cbfcd5d6879c818542d2941091fdc4678",
+        "cb1547fc1fe9ed5ab8315896aea89ebe0bcdb9e0514729f1e038eea205ef2941"
+      ]
+    },
+    {
+      "source": "apollo-15-home",
+      "surface": "Endeavour",
+      "identity": "CM-112",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "8d72ae3eca4f9f8e7d5a66433ac781a4dbee74c3e59177ba7dc115571f73079b",
+        "90c0b671aa5b0c2f98ca4228dfc979a0e72b2b5e767e04e51d21f158c2e49943",
+        "db33309dc8003adce04b3e31597b211218cb69b802dda8b2af3637e0ab31ce4c",
+        "b3756af9142352234ee43e8957f1a8b8950fe84a9baf884c8f8cc965a3c2388e",
+        "89e8c2b9a72ecb58fc181828d06bb99e7337ae22665bd4e34e4d24611710de3f"
+      ]
+    },
+    {
+      "source": "armstrong-endeavour-anniversary",
+      "surface": "Endeavour",
+      "identity": "OV-105",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "90c0b671aa5b0c2f98ca4228dfc979a0e72b2b5e767e04e51d21f158c2e49943",
+        "8d72ae3eca4f9f8e7d5a66433ac781a4dbee74c3e59177ba7dc115571f73079b",
+        "89e8c2b9a72ecb58fc181828d06bb99e7337ae22665bd4e34e4d24611710de3f",
+        "8167786270dca0a7b7641b7f827945a47a917c39add281f087fb01f1334bdae7",
+        "db33309dc8003adce04b3e31597b211218cb69b802dda8b2af3637e0ab31ce4c"
+      ]
+    },
+    {
+      "source": "apollo-17-home",
+      "surface": "Challenger",
+      "identity": "LM-12",
+      "earlier_id": true,
+      "writer_observed": true,
+      "old": true,
+      "hybrid": true,
+      "combined": true,
+      "combined_top_five": [
+        "cd26315231ca780f322a4897f273972c8b7dc67a713c7d002783241df843f792",
+        "db33309dc8003adce04b3e31597b211218cb69b802dda8b2af3637e0ab31ce4c",
+        "8167786270dca0a7b7641b7f827945a47a917c39add281f087fb01f1334bdae7",
+        "8d72ae3eca4f9f8e7d5a66433ac781a4dbee74c3e59177ba7dc115571f73079b",
+        "2898ea7c0b424d01dea212be11c535e978a9fe16f8250ef0f70c6b84ae2adf19"
+      ]
+    },
+    {
+      "source": "challenger-first-flight-history",
+      "surface": "Challenger",
+      "identity": "OV-099",
+      "earlier_id": false,
+      "writer_observed": true,
+      "old": false,
+      "hybrid": false,
+      "combined": false,
+      "combined_top_five": [
+        "cd26315231ca780f322a4897f273972c8b7dc67a713c7d002783241df843f792",
+        "8167786270dca0a7b7641b7f827945a47a917c39add281f087fb01f1334bdae7",
+        "e2c745620f7ce10482a292d1c37828ae6812a1d62803814e51a995959c1ce8ef",
+        "2898ea7c0b424d01dea212be11c535e978a9fe16f8250ef0f70c6b84ae2adf19",
+        "972e86f6c3c457898080125aeaaf98228b1fb329afed94a3b085e0010beeeaa1"
+      ]
+    }
+  ]
+}

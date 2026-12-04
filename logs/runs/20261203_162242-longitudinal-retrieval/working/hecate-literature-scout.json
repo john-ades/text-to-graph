@@ -1,0 +1,23 @@
+{
+  "research_type": "design-decision",
+  "scope": "Hecate linked facts across sessions",
+  "queries": [
+    "2025 2026 long lived agents memory benchmark interactive task success MemoryAgentBench LongMemEval LoCoMo multi-session temporal agents",
+    "2026 benchmark agent memory long horizon tool use persistent environment task success memory agent benchmark MemoryArena paper",
+    "2025 2026 agent memory retrieval graph benchmark strong baseline flat vector BM25 graph temporal memory latency simple baselines LongMemEval",
+    "2026 LifelongAgentBench MemoryAgentBench learning memorization skill transfer multi-session agent benchmark task fulfillment graph memory",
+    "LongMemEval paper session decomposition temporal retrieval oracle reading IC LR 2025 task-oriented dialogues persistent memory",
+    "HippoRAG 2 graph vs dense multi hop sensemaking associative memory PPR paper 2025 primary",
+    "graph memory temporal Zep 2025 LongMemEval latency LoCoMo DMR paper primary graph factual updates",
+    "LoCoMo pitfalls evaluation simple baselines retrieval LLM memory 2025 2026 long term agents benchmark leakage benchmark agent behavior action",
+    "HippoRAG 2 non-parametric continual learning ICML 2025"
+  ],
+  "sources": [
+    "https://proceedings.mlr.press/v306/he26am.html",
+    "https://proceedings.mlr.press/v306/zhao26bs.html",
+    "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d813d324dbf0598bbdc9c8e79740ed01-Abstract-Conference.html",
+    "https://proceedings.mlr.press/v267/gutierrez25a.html",
+    "https://arxiv.org/abs/2609.38353"
+  ],
+  "limits": "No Hecate integration or live evaluation. Primary papers support workload design, local receipts supply project measurements."
+}

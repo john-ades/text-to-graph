@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "cwd": "/Users/john/Developer/text-to-graph",
+  "command": "python evaluation/retrieval/evaluate.py --collection retrieval-build-acceptance --output reports/final.json; python -m unittest discover -s tests -v",
+  "poll_interval_seconds": 30,
+  "expected_duration_seconds": 900,
+  "log_path": "logs/runs/20261203_151820-memory-retrieval-build/actions/published-validation.log",
+  "success_signal": "Acceptance and regression reports",
+  "failure_signal": "test failure or missing evidence",
+  "resume_step": "Complete; inspect reports/index.md",
+  "Notes": "Initial acceptance completed, final scoring adds independent bridge and span verification. Reused the existing frozen corpus in final run.",
+  "regression_log": "logs/runs/20261203_151820-memory-retrieval-build/actions/regression.log",
+  "completed_at": "2026-12-03T20:42:39.477823+00:00",
+  "result": "89 tests passed with both database flags"
+}

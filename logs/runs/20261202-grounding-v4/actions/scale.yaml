@@ -1,0 +1,8 @@
+cwd: /Users/john/Developer/text-to-graph
+command: source build/grounding-v4/env.sh && .venv/bin/python evaluation/persistence/revision_scale.py --cache build/revisable/parses.json --version 4 --output build/grounding-v4/scale.json
+estimated_minutes: 6
+poll_seconds: 30
+log: build/grounding-v4/scale.log
+success: committed same-source distractors up to 10000 with five rollback probes at each checkpoint
+failure: missing target, changed state after rollback, exception or nonzero exit
+resume: inspect last checkpoint and restart on a new evaluation collection

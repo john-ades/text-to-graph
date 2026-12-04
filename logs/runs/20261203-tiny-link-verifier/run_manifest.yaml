@@ -1,0 +1,18 @@
+mode: detailed
+execution_target: local
+task: feasibility of a small, learned accept-or-defer step after Maverick
+primary_target: fit a compact verifier using frozen outputs and measure size, decision cost, supported links retained and false links accepted
+promotion_gates:
+  - keep the exact opening Dvořák link and reduce wrong accepts on fresh hard negatives without abandoning the genuine links
+  - measure retention on independent natural prose and names, including correct links previously made by the model
+  - require independent graph-level precision and yield evidence before deployment
+non_regression_guards: [historical Dvořák and matched namesakes excluded from training and calibration, no future text, no graph lookup, unchanged raw Maverick clusters, source-disjoint splits]
+backup_policy: keep the prior frozen experiments and model untouched
+stop_allowed_only_if: [independent evaluation and documented decision, unrecoverable local runtime blocker]
+head: L2-regularized logistic regression on absolute differences and elementwise products of mean contextual mention representations, direct pair logit, margin over the strongest other earlier span or no-link, and score availability
+arms: [accept Maverick directly, threshold Maverick direct score, tiny learned head]
+training: all aligned annotated person pairs from training windows, including auxiliary non-proposed pairs; balanced by data origin and class
+calibration: among true Maverick proposals only, choose lowest cutoff strictly above every wrong calibration proposal; if no negative proposals are available, report calibration unsupported
+secondary_operating_point: fixed 0.5 learned probability, reported separately
+primary_metric: score only pairs that Maverick put in the same cluster at both exact annotated character spans
+decision_scope: gate one within-source pair; the fallback receives deferred cases

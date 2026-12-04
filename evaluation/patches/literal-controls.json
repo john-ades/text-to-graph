@@ -1,0 +1,5 @@
+[
+  {"lang":"de","type":"literal","text":"Anna kauft ihm das Fahrrad nicht ab.","item":"Fahrrad","polarity":"negative"},
+  {"lang":"de","type":"literal","text":"Der Verlag kauft die Geschichte für 100 Euro ab.","item":"Geschichte","polarity":"positive"},
+  {"lang":"de","type":"ambiguous","text":"Lea kauft die Geschichte ab."}
+]

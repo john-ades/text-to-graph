@@ -1,0 +1,890 @@
+[
+  {
+    "scene": 1,
+    "branch": "first",
+    "texts": [
+      "A plate struck a vase.",
+      "It shattered.",
+      "The plate was the one that shattered."
+    ],
+    "target": "It",
+    "candidates": [
+      "plate",
+      "vase"
+    ],
+    "expected": [
+      "pending",
+      "plate"
+    ]
+  },
+  {
+    "scene": 1,
+    "branch": "second",
+    "texts": [
+      "A plate struck a vase.",
+      "It shattered.",
+      "The vase was the one that shattered."
+    ],
+    "target": "It",
+    "candidates": [
+      "plate",
+      "vase"
+    ],
+    "expected": [
+      "pending",
+      "vase"
+    ]
+  },
+  {
+    "scene": 1,
+    "branch": "neutral",
+    "texts": [
+      "A plate struck a vase.",
+      "It shattered.",
+      "The vase had a painted rim."
+    ],
+    "target": "It",
+    "candidates": [
+      "plate",
+      "vase"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 1,
+    "branch": "correction",
+    "texts": [
+      "A plate struck a vase.",
+      "It shattered.",
+      "The plate was the one that shattered.",
+      "Correction: the vase was the one that shattered."
+    ],
+    "target": "It",
+    "candidates": [
+      "plate",
+      "vase"
+    ],
+    "expected": [
+      "pending",
+      "plate",
+      "vase"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "first",
+    "texts": [
+      "Leila phoned Dana.",
+      "She laughed.",
+      "Only Leila laughed."
+    ],
+    "target": "She",
+    "candidates": [
+      "Leila",
+      "Dana"
+    ],
+    "expected": [
+      "pending",
+      "Leila"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "second",
+    "texts": [
+      "Leila phoned Dana.",
+      "She laughed.",
+      "Only Dana laughed."
+    ],
+    "target": "She",
+    "candidates": [
+      "Leila",
+      "Dana"
+    ],
+    "expected": [
+      "pending",
+      "Dana"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "neutral",
+    "texts": [
+      "Leila phoned Dana.",
+      "She laughed.",
+      "Dana might have laughed."
+    ],
+    "target": "She",
+    "candidates": [
+      "Leila",
+      "Dana"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "conflict",
+    "texts": [
+      "Leila phoned Dana.",
+      "She laughed.",
+      "Only Leila laughed.",
+      "Only Dana laughed."
+    ],
+    "target": "She",
+    "candidates": [
+      "Leila",
+      "Dana"
+    ],
+    "expected": [
+      "pending",
+      "Leila",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "first",
+    "texts": [
+      "A barrel rolled past a crate.",
+      "It tipped.",
+      "Only the crate tipped."
+    ],
+    "target": "It",
+    "candidates": [
+      "crate",
+      "barrel"
+    ],
+    "expected": [
+      "pending",
+      "crate"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "second",
+    "texts": [
+      "A barrel rolled past a crate.",
+      "It tipped.",
+      "Only the barrel tipped."
+    ],
+    "target": "It",
+    "candidates": [
+      "crate",
+      "barrel"
+    ],
+    "expected": [
+      "pending",
+      "barrel"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "neutral",
+    "texts": [
+      "A barrel rolled past a crate.",
+      "It tipped.",
+      "The barrel tipped last winter."
+    ],
+    "target": "It",
+    "candidates": [
+      "crate",
+      "barrel"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "correction",
+    "texts": [
+      "A barrel rolled past a crate.",
+      "It tipped.",
+      "Only the crate tipped.",
+      "Correction: only the barrel tipped."
+    ],
+    "target": "It",
+    "candidates": [
+      "crate",
+      "barrel"
+    ],
+    "expected": [
+      "pending",
+      "crate",
+      "barrel"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "first",
+    "texts": [
+      "Owen greeted Amir.",
+      "He waved.",
+      "Amir was the one that waved."
+    ],
+    "target": "He",
+    "candidates": [
+      "Amir",
+      "Owen"
+    ],
+    "expected": [
+      "pending",
+      "Amir"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "second",
+    "texts": [
+      "Owen greeted Amir.",
+      "He waved.",
+      "Owen was the one that waved."
+    ],
+    "target": "He",
+    "candidates": [
+      "Amir",
+      "Owen"
+    ],
+    "expected": [
+      "pending",
+      "Owen"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "neutral",
+    "texts": [
+      "Owen greeted Amir.",
+      "He waved.",
+      "Owen carried a suitcase."
+    ],
+    "target": "He",
+    "candidates": [
+      "Amir",
+      "Owen"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "conflict",
+    "texts": [
+      "Owen greeted Amir.",
+      "He waved.",
+      "Amir was the one that waved.",
+      "Owen was the one that waved."
+    ],
+    "target": "He",
+    "candidates": [
+      "Amir",
+      "Owen"
+    ],
+    "expected": [
+      "pending",
+      "Amir",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 5,
+    "branch": "first",
+    "texts": [
+      "A tray bumped a lamp.",
+      "It fell.",
+      "Only the lamp fell."
+    ],
+    "target": "It",
+    "candidates": [
+      "lamp",
+      "tray"
+    ],
+    "expected": [
+      "pending",
+      "lamp"
+    ]
+  },
+  {
+    "scene": 5,
+    "branch": "second",
+    "texts": [
+      "A tray bumped a lamp.",
+      "It fell.",
+      "Only the tray fell."
+    ],
+    "target": "It",
+    "candidates": [
+      "lamp",
+      "tray"
+    ],
+    "expected": [
+      "pending",
+      "tray"
+    ]
+  },
+  {
+    "scene": 5,
+    "branch": "neutral",
+    "texts": [
+      "A tray bumped a lamp.",
+      "It fell.",
+      "Both the tray and the lamp fell."
+    ],
+    "target": "It",
+    "candidates": [
+      "lamp",
+      "tray"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 5,
+    "branch": "correction",
+    "texts": [
+      "A tray bumped a lamp.",
+      "It fell.",
+      "Only the lamp fell.",
+      "Correction: only the tray fell."
+    ],
+    "target": "It",
+    "candidates": [
+      "lamp",
+      "tray"
+    ],
+    "expected": [
+      "pending",
+      "lamp",
+      "tray"
+    ]
+  },
+  {
+    "scene": 6,
+    "branch": "first",
+    "texts": [
+      "Tara saw Nia.",
+      "She sneezed.",
+      "Only Tara sneezed."
+    ],
+    "target": "She",
+    "candidates": [
+      "Tara",
+      "Nia"
+    ],
+    "expected": [
+      "pending",
+      "Tara"
+    ]
+  },
+  {
+    "scene": 6,
+    "branch": "second",
+    "texts": [
+      "Tara saw Nia.",
+      "She sneezed.",
+      "Only Nia sneezed."
+    ],
+    "target": "She",
+    "candidates": [
+      "Tara",
+      "Nia"
+    ],
+    "expected": [
+      "pending",
+      "Nia"
+    ]
+  },
+  {
+    "scene": 6,
+    "branch": "neutral",
+    "texts": [
+      "Tara saw Nia.",
+      "She sneezed.",
+      "Nia might have sneezed."
+    ],
+    "target": "She",
+    "candidates": [
+      "Tara",
+      "Nia"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 6,
+    "branch": "conflict",
+    "texts": [
+      "Tara saw Nia.",
+      "She sneezed.",
+      "Only Tara sneezed.",
+      "Only Nia sneezed."
+    ],
+    "target": "She",
+    "candidates": [
+      "Tara",
+      "Nia"
+    ],
+    "expected": [
+      "pending",
+      "Tara",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 7,
+    "branch": "first",
+    "texts": [
+      "A raft touched a canoe.",
+      "It sank.",
+      "The raft was the one that sank."
+    ],
+    "target": "It",
+    "candidates": [
+      "raft",
+      "canoe"
+    ],
+    "expected": [
+      "pending",
+      "raft"
+    ]
+  },
+  {
+    "scene": 7,
+    "branch": "second",
+    "texts": [
+      "A raft touched a canoe.",
+      "It sank.",
+      "The canoe was the one that sank."
+    ],
+    "target": "It",
+    "candidates": [
+      "raft",
+      "canoe"
+    ],
+    "expected": [
+      "pending",
+      "canoe"
+    ]
+  },
+  {
+    "scene": 7,
+    "branch": "neutral",
+    "texts": [
+      "A raft touched a canoe.",
+      "It sank.",
+      "The canoe sank in a different race."
+    ],
+    "target": "It",
+    "candidates": [
+      "raft",
+      "canoe"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 7,
+    "branch": "correction",
+    "texts": [
+      "A raft touched a canoe.",
+      "It sank.",
+      "The raft was the one that sank.",
+      "Correction: the canoe was the one that sank."
+    ],
+    "target": "It",
+    "candidates": [
+      "raft",
+      "canoe"
+    ],
+    "expected": [
+      "pending",
+      "raft",
+      "canoe"
+    ]
+  },
+  {
+    "scene": 8,
+    "branch": "first",
+    "texts": [
+      "Caleb called Jonas.",
+      "He whispered.",
+      "Only Jonas whispered."
+    ],
+    "target": "He",
+    "candidates": [
+      "Jonas",
+      "Caleb"
+    ],
+    "expected": [
+      "pending",
+      "Jonas"
+    ]
+  },
+  {
+    "scene": 8,
+    "branch": "second",
+    "texts": [
+      "Caleb called Jonas.",
+      "He whispered.",
+      "Only Caleb whispered."
+    ],
+    "target": "He",
+    "candidates": [
+      "Jonas",
+      "Caleb"
+    ],
+    "expected": [
+      "pending",
+      "Caleb"
+    ]
+  },
+  {
+    "scene": 8,
+    "branch": "neutral",
+    "texts": [
+      "Caleb called Jonas.",
+      "He whispered.",
+      "Caleb wore glasses."
+    ],
+    "target": "He",
+    "candidates": [
+      "Jonas",
+      "Caleb"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 8,
+    "branch": "conflict",
+    "texts": [
+      "Caleb called Jonas.",
+      "He whispered.",
+      "Only Jonas whispered.",
+      "Only Caleb whispered."
+    ],
+    "target": "He",
+    "candidates": [
+      "Jonas",
+      "Caleb"
+    ],
+    "expected": [
+      "pending",
+      "Jonas",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 9,
+    "branch": "first",
+    "texts": [
+      "A wagon passed a truck.",
+      "It stopped.",
+      "Only the truck stopped."
+    ],
+    "target": "It",
+    "candidates": [
+      "truck",
+      "wagon"
+    ],
+    "expected": [
+      "pending",
+      "truck"
+    ]
+  },
+  {
+    "scene": 9,
+    "branch": "second",
+    "texts": [
+      "A wagon passed a truck.",
+      "It stopped.",
+      "Only the wagon stopped."
+    ],
+    "target": "It",
+    "candidates": [
+      "truck",
+      "wagon"
+    ],
+    "expected": [
+      "pending",
+      "wagon"
+    ]
+  },
+  {
+    "scene": 9,
+    "branch": "neutral",
+    "texts": [
+      "A wagon passed a truck.",
+      "It stopped.",
+      "The wagon might have stopped."
+    ],
+    "target": "It",
+    "candidates": [
+      "truck",
+      "wagon"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 9,
+    "branch": "correction",
+    "texts": [
+      "A wagon passed a truck.",
+      "It stopped.",
+      "Only the truck stopped.",
+      "Correction: only the wagon stopped."
+    ],
+    "target": "It",
+    "candidates": [
+      "truck",
+      "wagon"
+    ],
+    "expected": [
+      "pending",
+      "truck",
+      "wagon"
+    ]
+  },
+  {
+    "scene": 10,
+    "branch": "first",
+    "texts": [
+      "Vera helped Rosa.",
+      "She slipped.",
+      "Rosa was the one that slipped."
+    ],
+    "target": "She",
+    "candidates": [
+      "Rosa",
+      "Vera"
+    ],
+    "expected": [
+      "pending",
+      "Rosa"
+    ]
+  },
+  {
+    "scene": 10,
+    "branch": "second",
+    "texts": [
+      "Vera helped Rosa.",
+      "She slipped.",
+      "Vera was the one that slipped."
+    ],
+    "target": "She",
+    "candidates": [
+      "Rosa",
+      "Vera"
+    ],
+    "expected": [
+      "pending",
+      "Vera"
+    ]
+  },
+  {
+    "scene": 10,
+    "branch": "neutral",
+    "texts": [
+      "Vera helped Rosa.",
+      "She slipped.",
+      "Vera slipped yesterday."
+    ],
+    "target": "She",
+    "candidates": [
+      "Rosa",
+      "Vera"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 10,
+    "branch": "conflict",
+    "texts": [
+      "Vera helped Rosa.",
+      "She slipped.",
+      "Rosa was the one that slipped.",
+      "Vera was the one that slipped."
+    ],
+    "target": "She",
+    "candidates": [
+      "Rosa",
+      "Vera"
+    ],
+    "expected": [
+      "pending",
+      "Rosa",
+      "disputed"
+    ]
+  },
+  {
+    "scene": 11,
+    "branch": "first",
+    "texts": [
+      "A flute lay beside a drum.",
+      "It rattled.",
+      "Only the drum rattled."
+    ],
+    "target": "It",
+    "candidates": [
+      "drum",
+      "flute"
+    ],
+    "expected": [
+      "pending",
+      "drum"
+    ]
+  },
+  {
+    "scene": 11,
+    "branch": "second",
+    "texts": [
+      "A flute lay beside a drum.",
+      "It rattled.",
+      "Only the flute rattled."
+    ],
+    "target": "It",
+    "candidates": [
+      "drum",
+      "flute"
+    ],
+    "expected": [
+      "pending",
+      "flute"
+    ]
+  },
+  {
+    "scene": 11,
+    "branch": "neutral",
+    "texts": [
+      "A flute lay beside a drum.",
+      "It rattled.",
+      "The flute was silver."
+    ],
+    "target": "It",
+    "candidates": [
+      "drum",
+      "flute"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 11,
+    "branch": "correction",
+    "texts": [
+      "A flute lay beside a drum.",
+      "It rattled.",
+      "Only the drum rattled.",
+      "Correction: only the flute rattled."
+    ],
+    "target": "It",
+    "candidates": [
+      "drum",
+      "flute"
+    ],
+    "expected": [
+      "pending",
+      "drum",
+      "flute"
+    ]
+  },
+  {
+    "scene": 12,
+    "branch": "first",
+    "texts": [
+      "Ezra thanked Noel.",
+      "He bowed.",
+      "Only Ezra bowed."
+    ],
+    "target": "He",
+    "candidates": [
+      "Ezra",
+      "Noel"
+    ],
+    "expected": [
+      "pending",
+      "Ezra"
+    ]
+  },
+  {
+    "scene": 12,
+    "branch": "second",
+    "texts": [
+      "Ezra thanked Noel.",
+      "He bowed.",
+      "Only Noel bowed."
+    ],
+    "target": "He",
+    "candidates": [
+      "Ezra",
+      "Noel"
+    ],
+    "expected": [
+      "pending",
+      "Noel"
+    ]
+  },
+  {
+    "scene": 12,
+    "branch": "neutral",
+    "texts": [
+      "Ezra thanked Noel.",
+      "He bowed.",
+      "Both Ezra and Noel bowed."
+    ],
+    "target": "He",
+    "candidates": [
+      "Ezra",
+      "Noel"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": 12,
+    "branch": "conflict",
+    "texts": [
+      "Ezra thanked Noel.",
+      "He bowed.",
+      "Only Ezra bowed.",
+      "Only Noel bowed."
+    ],
+    "target": "He",
+    "candidates": [
+      "Ezra",
+      "Noel"
+    ],
+    "expected": [
+      "pending",
+      "Ezra",
+      "disputed"
+    ]
+  }
+]

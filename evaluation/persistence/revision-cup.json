@@ -1,0 +1,272 @@
+[
+  {
+    "scene": "cup",
+    "branch": "explicit-cup",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "The cup was the one that cracked."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "cup"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "explicit-bowl",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "The bowl was the one that cracked."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "bowl"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "exclusive-cup",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "Only the cup cracked in that collision."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "cup"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "exclusive-bowl",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "Only the bowl cracked in that collision."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "bowl"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "neutral-attribute-cup",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "The cup had a blue rim."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "neutral-attribute-bowl",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "The bowl had a blue rim."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "hypothetical-cup",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "The cup might have cracked in that collision."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "hypothetical-bowl",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "The bowl might have cracked in that collision."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "different-event-cup",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "The cup cracked in a different accident last year."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "different-event-bowl",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "The bowl cracked in a different accident last year."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "unrelated",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "Someone swept the floor."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "both",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "Both the cup and the bowl cracked in that collision."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "pending"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "distant",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "Meanwhile.",
+      "Meanwhile.",
+      "Meanwhile.",
+      "Meanwhile.",
+      "Meanwhile.",
+      "Meanwhile.",
+      "Meanwhile.",
+      "Meanwhile.",
+      "Only the cup cracked in that collision."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "pending",
+      "cup"
+    ]
+  },
+  {
+    "scene": "cup",
+    "branch": "correction",
+    "texts": [
+      "A cup hit a bowl.",
+      "It cracked.",
+      "The cup was the one that cracked.",
+      "Correction: only the bowl cracked in that collision."
+    ],
+    "target": "It",
+    "candidates": [
+      "cup",
+      "bowl"
+    ],
+    "expected": [
+      "pending",
+      "cup",
+      "bowl"
+    ]
+  }
+]

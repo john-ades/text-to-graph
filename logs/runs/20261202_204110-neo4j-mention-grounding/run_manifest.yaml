@@ -1,0 +1,11 @@
+{
+  "run_id": "20261202_204110-neo4j-mention-grounding",
+  "local_project_root": "/Users/john/Developer/text-to-graph",
+  "execution_target": "local",
+  "runtime_project_root": "/Users/john/Developer/text-to-graph",
+  "type": "retrospective and literature review",
+  "confirmed_direction": "mention grounding first",
+  "interaction_transport": "request_user_input",
+  "baseline": "0b539b9 plus current working tree and saved results",
+  "inputs": "existing files and public literature"
+}

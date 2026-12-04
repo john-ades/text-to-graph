@@ -1,0 +1,3172 @@
+{
+  "Congressional lawmakers rejected the proposal in October , although industry experts say the deal had been killed by the Pentagon because of reports stating that the deal had favored Boeing .": {
+    "events": [
+      {
+        "spans": [
+          [
+            24,
+            32
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              13
+            ],
+            [
+              14,
+              23
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            37,
+            45
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            85,
+            88
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              68,
+              76
+            ],
+            [
+              77,
+              84
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            93,
+            97
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            107,
+            113
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              117,
+              120
+            ],
+            [
+              121,
+              129
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            149,
+            156
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              141,
+              148
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            166,
+            170
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            175,
+            182
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Emails exchanged among United States Air Force officials regarding a USD$ 23 billion dollar deal with aircraft manufacturer Boeing have been entered into the public record .": {
+    "events": [
+      {
+        "spans": [
+          [
+            141,
+            148
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            92,
+            96
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              23,
+              29
+            ],
+            [
+              30,
+              36
+            ],
+            [
+              37,
+              40
+            ],
+            [
+              41,
+              46
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Los legisladores del congreso rechazaron la propuesta en octubre , aunque expertos en la industria dicen que el Pentágono anuló el acuerdo por los informes que afirmaban que el acuerdo había sido en favor de Boeing .": {
+    "events": [
+      {
+        "spans": [
+          [
+            131,
+            138
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            160,
+            169
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              156,
+              159
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            177,
+            184
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            191,
+            195
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            44,
+            53
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            30,
+            40
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              16
+            ],
+            [
+              17,
+              20
+            ],
+            [
+              21,
+              29
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            196,
+            198
+          ],
+          [
+            199,
+            204
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            99,
+            104
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              74,
+              82
+            ],
+            [
+              83,
+              85
+            ],
+            [
+              86,
+              88
+            ],
+            [
+              89,
+              98
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            122,
+            127
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              109,
+              111
+            ],
+            [
+              112,
+              121
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Se han hecho públicos mensajes electrónicos intercambiados entre oficiales de las Fuerzas Aéreas de Estados Unidos concernientes a un contrato de 23.000 millones de US$ con el fabricante de aviones Boeing .": {
+    "events": [
+      {
+        "spans": [
+          [
+            7,
+            12
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            13,
+            21
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            134,
+            142
+          ]
+        ],
+        "polarity": "",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            44,
+            58
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": [
+      [
+        [
+          13,
+          21
+        ]
+      ]
+    ]
+  },
+  "I legislatori del Congresso hanno respinto la proposta nel mese di ottobre , sebbene gli esperti del settore sostengano che l' accordo sia saltato per opera del Pentagono , a causa di rapporti che affermano che Boeing sia stata favorita dal contratto .": {
+    "events": [
+      {
+        "spans": [
+          [
+            228,
+            236
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            241,
+            250
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            34,
+            42
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              13
+            ],
+            [
+              14,
+              17
+            ],
+            [
+              18,
+              27
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            46,
+            54
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            109,
+            119
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              85,
+              88
+            ],
+            [
+              89,
+              96
+            ],
+            [
+              97,
+              100
+            ],
+            [
+              101,
+              108
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            127,
+            134
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            139,
+            146
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              157,
+              160
+            ],
+            [
+              161,
+              170
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            197,
+            206
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              184,
+              192
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Le e-mail intercorse tra i funzionari dell' Aeronautica militare degli Stati Uniti e il produttore di aeromobili Boeing in merito a un contratto da 23 miliardi di dollari sono state iscritte nell' archivio pubblico .": {
+    "events": [
+      {
+        "spans": [
+          [
+            10,
+            20
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              25,
+              26
+            ],
+            [
+              27,
+              37
+            ],
+            [
+              38,
+              43
+            ],
+            [
+              44,
+              55
+            ],
+            [
+              56,
+              64
+            ],
+            [
+              65,
+              70
+            ],
+            [
+              71,
+              76
+            ],
+            [
+              77,
+              82
+            ],
+            [
+              83,
+              84
+            ],
+            [
+              85,
+              87
+            ],
+            [
+              88,
+              98
+            ],
+            [
+              99,
+              101
+            ],
+            [
+              102,
+              112
+            ],
+            [
+              113,
+              119
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            182,
+            190
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            135,
+            144
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              38,
+              43
+            ],
+            [
+              44,
+              55
+            ],
+            [
+              56,
+              64
+            ],
+            [
+              65,
+              70
+            ],
+            [
+              71,
+              76
+            ],
+            [
+              77,
+              82
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "This is following the ongoing events in the financial world , including the US Government 's $ 700 billion bail out of the financial sector .": {
+    "events": [
+      {
+        "spans": [
+          [
+            8,
+            17
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            107,
+            111
+          ],
+          [
+            112,
+            115
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              76,
+              78
+            ],
+            [
+              79,
+              89
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            0,
+            4
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            22,
+            29
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            30,
+            36
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Esto ha sido consecuencia de los acontecimientos que se han sucedido en el mundo financiero , incluyendo el rescate por parte del gobierno estadounidense del sector financiero con 700.000 millones de dólares .": {
+    "events": [
+      {
+        "spans": [
+          [
+            0,
+            4
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            13,
+            25
+          ]
+        ],
+        "polarity": "",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            33,
+            48
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            8,
+            12
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            108,
+            115
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              130,
+              138
+            ],
+            [
+              139,
+              153
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            60,
+            68
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Tale crollo fa capo agli eventi in atto nel mondo finanziario , tra cui il salvataggio del settore finanziario da parte del governo degli Stati Uniti , con 700 miliardi di dollari .": {
+    "events": [
+      {
+        "spans": [
+          [
+            0,
+            4
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            12,
+            14
+          ],
+          [
+            15,
+            19
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            25,
+            31
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            32,
+            34
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            75,
+            86
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              120,
+              123
+            ],
+            [
+              124,
+              131
+            ],
+            [
+              132,
+              137
+            ],
+            [
+              138,
+              143
+            ],
+            [
+              144,
+              149
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": [
+      [
+        [
+          12,
+          14
+        ],
+        [
+          15,
+          19
+        ]
+      ]
+    ]
+  },
+  "Apple CEO Steve Jobs unveiled the new products at the Cupertino , California event , saying the company has `` been inspired by the work [ it has ] done on the iPad , and [ it wants ] to bring it back to the Mac . ''": {
+    "events": [
+      {
+        "spans": [
+          [
+            21,
+            29
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              16,
+              20
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            77,
+            82
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            116,
+            124
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            132,
+            136
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            187,
+            192
+          ],
+          [
+            196,
+            200
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              173,
+              175
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            85,
+            91
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            148,
+            152
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              139,
+              141
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            176,
+            181
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              173,
+              175
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            193,
+            195
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "In a Wednesday media event , Apple Inc. released a new lineup of MacBook Air laptops and the 2011 version of the company 's iLife software suite .": {
+    "events": [
+      {
+        "spans": [
+          [
+            40,
+            48
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              29,
+              34
+            ],
+            [
+              35,
+              39
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            15,
+            20
+          ],
+          [
+            21,
+            26
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              29,
+              34
+            ],
+            [
+              35,
+              39
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Steve Jobs , CEO de Apple , presentó los nuevos productos en el evento de Cupertino ( California ) y expresó que la compañía \" se ha inspirado en el trabajo [ que ha ] realizado con el iPad , y [ desea ] volver a llevarlo al Mac \" .": {
+    "events": [
+      {
+        "spans": [
+          [
+            149,
+            156
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            168,
+            177
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            196,
+            201
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              113,
+              115
+            ],
+            [
+              116,
+              124
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            204,
+            210
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            213,
+            221
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            159,
+            162
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            213,
+            221
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            133,
+            142
+          ],
+          [
+            196,
+            201
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            28,
+            36
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              13,
+              16
+            ],
+            [
+              17,
+              19
+            ],
+            [
+              20,
+              25
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            64,
+            70
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            101,
+            108
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              13,
+              16
+            ],
+            [
+              17,
+              19
+            ],
+            [
+              20,
+              25
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            133,
+            142
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "En un evento mediático celebrado el miércoles , Apple Inc. presentó su nueva línea de portátiles MacBook Air y la versión 2011 del paquete de software iLife de la compañía .": {
+    "events": [
+      {
+        "spans": [
+          [
+            23,
+            32
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            6,
+            12
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              48,
+              53
+            ],
+            [
+              54,
+              58
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            59,
+            67
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              48,
+              53
+            ],
+            [
+              54,
+              58
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Il CEO di Apple Steve Jobs ha presentato i nuovi prodotti durante l' evento a Cupertino , in California , commentando che la società è \" stata ispirata dal lavoro [ che essa stessa ha ] svolto sull' iPad , pertanto è intenzionata a riportarlo sul Mac \" .": {
+    "events": [
+      {
+        "spans": [
+          [
+            30,
+            40
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              16,
+              21
+            ],
+            [
+              22,
+              26
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            69,
+            75
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            106,
+            117
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            143,
+            151
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            156,
+            162
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            165,
+            168
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            186,
+            192
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              169,
+              173
+            ],
+            [
+              174,
+              180
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            215,
+            216
+          ],
+          [
+            217,
+            229
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            232,
+            242
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            232,
+            242
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Nel corso di un evento mediatico tenutosi mercoledì , Apple Inc . ha presentato una nuova linea di computer portatili MacBook Air e la versione 2011 della suite software iLife della società .": {
+    "events": [
+      {
+        "spans": [
+          [
+            16,
+            22
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              54,
+              59
+            ],
+            [
+              60,
+              63
+            ],
+            [
+              64,
+              65
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            69,
+            79
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              54,
+              59
+            ],
+            [
+              60,
+              63
+            ],
+            [
+              64,
+              65
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            33,
+            41
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "General Motors Corporation ( GM ) , an American automaker which has filed for bankruptcy protection , announced on Friday that the Penske Automotive Group ( PAG ) was selected to purchase Saturn Corporation .": {
+    "events": [
+      {
+        "spans": [
+          [
+            78,
+            88
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            68,
+            73
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              58,
+              63
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            89,
+            99
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            102,
+            111
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              7
+            ],
+            [
+              8,
+              14
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              27,
+              28
+            ],
+            [
+              29,
+              31
+            ],
+            [
+              32,
+              33
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              36,
+              38
+            ],
+            [
+              39,
+              47
+            ],
+            [
+              48,
+              57
+            ],
+            [
+              58,
+              63
+            ],
+            [
+              64,
+              67
+            ],
+            [
+              68,
+              73
+            ],
+            [
+              74,
+              77
+            ],
+            [
+              78,
+              88
+            ],
+            [
+              89,
+              99
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            167,
+            175
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            179,
+            187
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": [
+          [
+            [
+              127,
+              130
+            ],
+            [
+              131,
+              137
+            ],
+            [
+              138,
+              148
+            ],
+            [
+              149,
+              154
+            ],
+            [
+              155,
+              156
+            ],
+            [
+              157,
+              160
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "General Motors Corporation ( GM ) , un fabricante americano de automóviles que ha solicitado la protección de quiebra , anunció el viernes que Penske Automotive Group ( PAG ) ha sido seleccionado para la compra de Saturn Corporation .": {
+    "events": [
+      {
+        "spans": [
+          [
+            82,
+            92
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              75,
+              78
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            96,
+            106
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            120,
+            127
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              7
+            ],
+            [
+              8,
+              14
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              27,
+              28
+            ],
+            [
+              29,
+              31
+            ],
+            [
+              32,
+              33
+            ],
+            [
+              34,
+              35
+            ],
+            [
+              36,
+              38
+            ],
+            [
+              39,
+              49
+            ],
+            [
+              50,
+              59
+            ],
+            [
+              60,
+              62
+            ],
+            [
+              63,
+              74
+            ],
+            [
+              75,
+              78
+            ],
+            [
+              79,
+              81
+            ],
+            [
+              82,
+              92
+            ],
+            [
+              93,
+              95
+            ],
+            [
+              96,
+              106
+            ],
+            [
+              107,
+              109
+            ],
+            [
+              110,
+              117
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            183,
+            195
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            204,
+            210
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": [
+          [
+            [
+              143,
+              149
+            ],
+            [
+              150,
+              160
+            ],
+            [
+              161,
+              166
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "General Motors Corporation ( GM ) , una casa automobilistica americana che ha presentato istanza di tutela per fallimento , ha annunciato venerdì che Penske Automotive Group ( PAG ) è stato selezionata per l' acquisto di Saturn Corporation .": {
+    "events": [
+      {
+        "spans": [
+          [
+            100,
+            106
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            78,
+            88
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            89,
+            96
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              71,
+              74
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            111,
+            121
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            127,
+            137
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            190,
+            201
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            209,
+            217
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Ford Motor Company CEO Alan Mulally has reported that Ford will rename the Ford Five Hundred to the Taurus for the 2008 model year , when a facelifted model is expected to be launched to improve the lackluster sales of the outgoing model .": {
+    "events": [
+      {
+        "spans": [
+          [
+            40,
+            48
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              4
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              11,
+              18
+            ],
+            [
+              19,
+              22
+            ],
+            [
+              23,
+              27
+            ],
+            [
+              28,
+              35
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            64,
+            70
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              54,
+              58
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            160,
+            168
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            175,
+            183
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            187,
+            194
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            210,
+            215
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "El director ejecutivo de Ford Motor Company Alan Mulally ha declarado que el Ford Five Hundred se llamará Taurus en el modelo del 2008 , cuando , según las previsiones , se lance el modelo actualizado para incrementar las deslucidas ventas del modelo saliente .": {
+    "events": [
+      {
+        "spans": [
+          [
+            60,
+            69
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              12,
+              21
+            ],
+            [
+              22,
+              24
+            ],
+            [
+              25,
+              29
+            ],
+            [
+              30,
+              35
+            ],
+            [
+              36,
+              43
+            ],
+            [
+              44,
+              48
+            ],
+            [
+              49,
+              56
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            98,
+            105
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            233,
+            239
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            156,
+            167
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            173,
+            178
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            206,
+            217
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Il CEO di Ford Motor Company Alan Mulally ha annunciato che Ford rinominerà la Ford Five Hundred in Taurus per la serie 2008 del modello , che richiede un rinnovamento radicale per migliorare le vendite poco brillanti del modello uscente .": {
+    "events": [
+      {
+        "spans": [
+          [
+            45,
+            55
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              15,
+              20
+            ],
+            [
+              21,
+              28
+            ],
+            [
+              29,
+              33
+            ],
+            [
+              34,
+              41
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            65,
+            75
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              60,
+              64
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            181,
+            191
+          ]
+        ],
+        "polarity": "UNDERSPECIFIED",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            195,
+            202
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            155,
+            167
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            143,
+            151
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Boeing 's Launch Systems , Launch Services and Delta Program business units are to be allowed to bid once more for U.S. space launch contracts , the USAF has announced .": {
+    "events": [
+      {
+        "spans": [
+          [
+            86,
+            93
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              27,
+              33
+            ],
+            [
+              34,
+              42
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            97,
+            100
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              47,
+              52
+            ],
+            [
+              53,
+              60
+            ],
+            [
+              61,
+              69
+            ],
+            [
+              70,
+              75
+            ]
+          ],
+          [
+            [
+              27,
+              33
+            ],
+            [
+              34,
+              42
+            ]
+          ],
+          [
+            [
+              0,
+              6
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              17,
+              24
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            158,
+            167
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              145,
+              148
+            ],
+            [
+              149,
+              153
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "The company was discovered to have been in possession of thousands of pages of documentation from Lockheed Martin , Boeing 's rival during the 1998 evolved expendable launch vehicle source selection process .": {
+    "events": [
+      {
+        "spans": [
+          [
+            16,
+            26
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            40,
+            42
+          ],
+          [
+            43,
+            53
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              11
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            199,
+            206
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Las unidades de negocio Launch Systems , Launch Services y Delta Program de Boeing pueden volver a presentar ofertas en los contratos de lanzamientos espaciales estadounidenses , según ha anunciado la USAF .": {
+    "events": [
+      {
+        "spans": [
+          [
+            83,
+            89
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            90,
+            96
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            99,
+            108
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              12
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              16,
+              23
+            ],
+            [
+              24,
+              30
+            ],
+            [
+              31,
+              38
+            ],
+            [
+              39,
+              40
+            ],
+            [
+              41,
+              47
+            ],
+            [
+              48,
+              56
+            ],
+            [
+              57,
+              58
+            ],
+            [
+              59,
+              64
+            ],
+            [
+              65,
+              72
+            ],
+            [
+              73,
+              75
+            ],
+            [
+              76,
+              82
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            109,
+            116
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            188,
+            197
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              198,
+              200
+            ],
+            [
+              201,
+              205
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Se descubrió que la empresa había estado en posesión de miles de páginas de documentación de Lockheed Martin , rival de Boeing durante el proceso de selección de 1998 de la fuente del vehículo de lanzamiento no reutilizable evolucionado .": {
+    "events": [
+      {
+        "spans": [
+          [
+            149,
+            158
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            3,
+            12
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            41,
+            43
+          ],
+          [
+            44,
+            52
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            138,
+            145
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            34,
+            40
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              17,
+              19
+            ],
+            [
+              20,
+              27
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Le divisioni aziendali di Boeing , Launch Systems , Launch Services e Delta Program , possono ancora una volta presentare un' offerta per aggiudicarsi contratti di lancio nello spazio degli Stati Uniti , lo annuncia l' USAF .": {
+    "events": [
+      {
+        "spans": [
+          [
+            204,
+            206
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            138,
+            150
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            86,
+            93
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              52,
+              58
+            ],
+            [
+              59,
+              67
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            126,
+            133
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              70,
+              75
+            ],
+            [
+              76,
+              83
+            ]
+          ],
+          [
+            [
+              52,
+              58
+            ],
+            [
+              59,
+              67
+            ]
+          ],
+          [
+            [
+              35,
+              41
+            ],
+            [
+              42,
+              49
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            111,
+            121
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            207,
+            215
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              216,
+              218
+            ],
+            [
+              219,
+              223
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Apple released the program in response to complaints that it had not taken necessary measures to prevent hearing loss in iPod users .": {
+    "events": [
+      {
+        "spans": [
+          [
+            6,
+            14
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            42,
+            52
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            69,
+            74
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": [
+          [
+            [
+              58,
+              60
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            97,
+            104
+          ]
+        ],
+        "polarity": "",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            113,
+            117
+          ]
+        ],
+        "polarity": "",
+        "agents": [
+          [
+            [
+              121,
+              125
+            ],
+            [
+              126,
+              131
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Apple ha lanzado el programa en respuesta a las quejas de que no había tomado las medidas necesarias para prevenir la pérdida de audición de los usuarios del iPod .": {
+    "events": [
+      {
+        "spans": [
+          [
+            118,
+            125
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              141,
+              144
+            ],
+            [
+              145,
+              153
+            ],
+            [
+              154,
+              157
+            ],
+            [
+              158,
+              162
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            9,
+            16
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            48,
+            54
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            82,
+            89
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            71,
+            77
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            106,
+            114
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "Apple ha lanciato il programma in risposta alle denunce che la accusavano di non aver adottato misure necessarie per prevenire la perdita dell' udito per gli utilizzatori di iPod .": {
+    "events": [
+      {
+        "spans": [
+          [
+            9,
+            17
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            48,
+            55
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            63,
+            73
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            86,
+            94
+          ]
+        ],
+        "polarity": "NEG",
+        "agents": [
+          [
+            [
+              60,
+              62
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            56,
+            59
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            117,
+            126
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            130,
+            137
+          ]
+        ],
+        "polarity": "",
+        "agents": [
+          [
+            [
+              154,
+              157
+            ],
+            [
+              158,
+              170
+            ],
+            [
+              171,
+              173
+            ],
+            [
+              174,
+              178
+            ]
+          ]
+        ]
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "The announcement came today at a special music event hosted by Apple , held in the Moscone West Convention Center in San Francisco .": {
+    "events": [
+      {
+        "spans": [
+          [
+            53,
+            59
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              63,
+              68
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            4,
+            16
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            17,
+            21
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            47,
+            52
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            71,
+            75
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "El anuncio se ha realizado en un evento musical especial organizado por Apple en el Moscone West Convention Center de San Francisco .": {
+    "events": [
+      {
+        "spans": [
+          [
+            17,
+            26
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            33,
+            39
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            57,
+            67
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              72,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            3,
+            10
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  },
+  "L' annuncio è arrivato oggi , a uno speciale evento musicale ospitato da Apple , tenutosi al Moscone West Convention Center di San Francisco .": {
+    "events": [
+      {
+        "spans": [
+          [
+            45,
+            51
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            61,
+            69
+          ]
+        ],
+        "polarity": "POS",
+        "agents": [
+          [
+            [
+              73,
+              78
+            ]
+          ]
+        ]
+      },
+      {
+        "spans": [
+          [
+            81,
+            89
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            3,
+            11
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      },
+      {
+        "spans": [
+          [
+            14,
+            22
+          ]
+        ],
+        "polarity": "POS",
+        "agents": []
+      }
+    ],
+    "excluded_nouns": []
+  }
+}

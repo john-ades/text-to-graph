@@ -1,0 +1,298 @@
+[
+  {
+    "scene": 1,
+    "branch": "first",
+    "texts": [
+      "A drummer stood beside a singer.",
+      "She paused.",
+      "Only the singer paused."
+    ],
+    "target": "She",
+    "expected": [
+      "pending",
+      "singer"
+    ],
+    "candidates": [
+      "singer",
+      "drummer"
+    ]
+  },
+  {
+    "scene": 1,
+    "branch": "second",
+    "texts": [
+      "A drummer stood beside a singer.",
+      "She paused.",
+      "Only the drummer paused."
+    ],
+    "target": "She",
+    "expected": [
+      "pending",
+      "drummer"
+    ],
+    "candidates": [
+      "singer",
+      "drummer"
+    ]
+  },
+  {
+    "scene": 1,
+    "branch": "neutral",
+    "texts": [
+      "A drummer stood beside a singer.",
+      "She paused.",
+      "The room was quiet."
+    ],
+    "target": "She",
+    "expected": [
+      "pending",
+      "pending"
+    ],
+    "candidates": [
+      "singer",
+      "drummer"
+    ]
+  },
+  {
+    "scene": 1,
+    "branch": "conflict",
+    "texts": [
+      "A drummer stood beside a singer.",
+      "She paused.",
+      "Only the drummer paused.",
+      "Only the singer paused."
+    ],
+    "target": "She",
+    "expected": [
+      "pending",
+      "drummer",
+      "disputed"
+    ],
+    "candidates": [
+      "singer",
+      "drummer"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "first",
+    "texts": [
+      "A lantern swung above a mirror.",
+      "It shook.",
+      "Only the lantern shook."
+    ],
+    "target": "It",
+    "expected": [
+      "pending",
+      "lantern"
+    ],
+    "candidates": [
+      "lantern",
+      "mirror"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "second",
+    "texts": [
+      "A lantern swung above a mirror.",
+      "It shook.",
+      "Only the mirror shook."
+    ],
+    "target": "It",
+    "expected": [
+      "pending",
+      "mirror"
+    ],
+    "candidates": [
+      "lantern",
+      "mirror"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "neutral",
+    "texts": [
+      "A lantern swung above a mirror.",
+      "It shook.",
+      "The room was quiet."
+    ],
+    "target": "It",
+    "expected": [
+      "pending",
+      "pending"
+    ],
+    "candidates": [
+      "lantern",
+      "mirror"
+    ]
+  },
+  {
+    "scene": 2,
+    "branch": "conflict",
+    "texts": [
+      "A lantern swung above a mirror.",
+      "It shook.",
+      "Only the mirror shook.",
+      "Only the lantern shook."
+    ],
+    "target": "It",
+    "expected": [
+      "pending",
+      "mirror",
+      "disputed"
+    ],
+    "candidates": [
+      "lantern",
+      "mirror"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "first",
+    "texts": [
+      "Maya spoke to Suri.",
+      "She frowned.",
+      "Only Suri frowned."
+    ],
+    "target": "She",
+    "expected": [
+      "pending",
+      "Suri"
+    ],
+    "candidates": [
+      "Suri",
+      "Maya"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "second",
+    "texts": [
+      "Maya spoke to Suri.",
+      "She frowned.",
+      "Only Maya frowned."
+    ],
+    "target": "She",
+    "expected": [
+      "pending",
+      "Maya"
+    ],
+    "candidates": [
+      "Suri",
+      "Maya"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "neutral",
+    "texts": [
+      "Maya spoke to Suri.",
+      "She frowned.",
+      "The room was quiet."
+    ],
+    "target": "She",
+    "expected": [
+      "pending",
+      "pending"
+    ],
+    "candidates": [
+      "Suri",
+      "Maya"
+    ]
+  },
+  {
+    "scene": 3,
+    "branch": "conflict",
+    "texts": [
+      "Maya spoke to Suri.",
+      "She frowned.",
+      "Only Maya frowned.",
+      "Only Suri frowned."
+    ],
+    "target": "She",
+    "expected": [
+      "pending",
+      "Maya",
+      "disputed"
+    ],
+    "candidates": [
+      "Suri",
+      "Maya"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "first",
+    "texts": [
+      "A swimmer met a diver.",
+      "He coughed.",
+      "Only the swimmer coughed."
+    ],
+    "target": "He",
+    "expected": [
+      "pending",
+      "swimmer"
+    ],
+    "candidates": [
+      "swimmer",
+      "diver"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "second",
+    "texts": [
+      "A swimmer met a diver.",
+      "He coughed.",
+      "Only the diver coughed."
+    ],
+    "target": "He",
+    "expected": [
+      "pending",
+      "diver"
+    ],
+    "candidates": [
+      "swimmer",
+      "diver"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "neutral",
+    "texts": [
+      "A swimmer met a diver.",
+      "He coughed.",
+      "The room was quiet."
+    ],
+    "target": "He",
+    "expected": [
+      "pending",
+      "pending"
+    ],
+    "candidates": [
+      "swimmer",
+      "diver"
+    ]
+  },
+  {
+    "scene": 4,
+    "branch": "conflict",
+    "texts": [
+      "A swimmer met a diver.",
+      "He coughed.",
+      "Only the diver coughed.",
+      "Only the swimmer coughed."
+    ],
+    "target": "He",
+    "expected": [
+      "pending",
+      "diver",
+      "disputed"
+    ],
+    "candidates": [
+      "swimmer",
+      "diver"
+    ]
+  }
+]

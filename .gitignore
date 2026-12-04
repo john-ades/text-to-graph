@@ -16,3 +16,10 @@ wheels/
 # Tool and operating system metadata
 .ruff_cache/
 .DS_Store
+
+# Local API credentials
+/.env
+
+/.project_local/
+
+.project_local/

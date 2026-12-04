@@ -1,0 +1,238 @@
+{
+  "naming_collisions_at_introduction": [],
+  "observed_days_GUM": [
+    45,
+    1394,
+    2419,
+    2679,
+    3407,
+    3407,
+    3791,
+    5224,
+    5865,
+    6094,
+    6723,
+    12404,
+    17855,
+    24178
+  ],
+  "isolated_john": {
+    "introduced": {
+      "alignment": "exact",
+      "action": "create",
+      "entity": "c1a7eb7909616e2c618a323be08e9b148b799059945ad2506519b024b7e3fcd8",
+      "candidates": [],
+      "node": "s1.z1",
+      "surface": "John",
+      "reason": "new scoped identifier"
+    },
+    "committed_return": {
+      "alignment": "exact",
+      "action": "defer",
+      "entity": null,
+      "candidates": [
+        "c1a7eb7909616e2c618a323be08e9b148b799059945ad2506519b024b7e3fcd8"
+      ],
+      "node": "s1.z0",
+      "surface": "John",
+      "reason": "a standalone name does not distinguish its referent"
+    },
+    "intro_delta": "2bba060f0b94ea6139dc2245d0a02a385b4485b8a0ca09ff8eb29c75bf2cc95d",
+    "probe_delta": "8596adb2e4334abfa508e4cb1809d9ad569dbc6585011fa8a9a921e7267200e1"
+  },
+  "gaps": {
+    "1000": {
+      "points": 5114,
+      "commit_order": 1030,
+      "groups": {
+        "GUM": {
+          "positive": 14,
+          "insufficient": 0,
+          "represented_gold": 10,
+          "entity_rank@1": 9,
+          "witness_rank@1": 8,
+          "raw_origin_rank@1": 8,
+          "writer_pool_rank@1": 6,
+          "entity_rank@5": 10,
+          "witness_rank@5": 9,
+          "raw_origin_rank@5": 9,
+          "writer_pool_rank@5": 7,
+          "entity_rank@20": 10,
+          "witness_rank@20": 10,
+          "raw_origin_rank@20": 10,
+          "writer_pool_rank@20": 7,
+          "branch_correct_links": 0,
+          "branch_wrong_links": 0,
+          "controls_with_ranked_entities": 0,
+          "branch_control_deferrals": 0,
+          "committed_correct_links": 0,
+          "committed_wrong_links": 0,
+          "committed_control_deferrals": 0,
+          "positive_actions": {
+            "defer": 4,
+            "create": 6,
+            "unobserved": 4
+          },
+          "control_actions": {}
+        },
+        "John and vessels": {
+          "positive": 5,
+          "insufficient": 3,
+          "represented_gold": 5,
+          "entity_rank@1": 3,
+          "witness_rank@1": 2,
+          "raw_origin_rank@1": 2,
+          "writer_pool_rank@1": 4,
+          "entity_rank@5": 4,
+          "witness_rank@5": 4,
+          "raw_origin_rank@5": 4,
+          "writer_pool_rank@5": 5,
+          "entity_rank@20": 4,
+          "witness_rank@20": 4,
+          "raw_origin_rank@20": 4,
+          "writer_pool_rank@20": 5,
+          "branch_correct_links": 4,
+          "branch_wrong_links": 0,
+          "controls_with_ranked_entities": 3,
+          "branch_control_deferrals": 3,
+          "committed_correct_links": 4,
+          "committed_wrong_links": 0,
+          "committed_control_deferrals": 3,
+          "positive_actions": {
+            "link": 4,
+            "defer": 1
+          },
+          "control_actions": {
+            "defer": 3
+          }
+        },
+        "documented object namesakes": {
+          "positive": 4,
+          "insufficient": 2,
+          "represented_gold": 3,
+          "entity_rank@1": 3,
+          "witness_rank@1": 2,
+          "raw_origin_rank@1": 2,
+          "writer_pool_rank@1": 3,
+          "entity_rank@5": 3,
+          "witness_rank@5": 3,
+          "raw_origin_rank@5": 3,
+          "writer_pool_rank@5": 3,
+          "entity_rank@20": 3,
+          "witness_rank@20": 3,
+          "raw_origin_rank@20": 3,
+          "writer_pool_rank@20": 3,
+          "branch_correct_links": 0,
+          "branch_wrong_links": 0,
+          "controls_with_ranked_entities": 2,
+          "branch_control_deferrals": 2,
+          "committed_correct_links": 0,
+          "committed_wrong_links": 1,
+          "committed_control_deferrals": 2,
+          "positive_actions": {
+            "defer": 1,
+            "create": 2,
+            "link": 1
+          },
+          "control_actions": {
+            "defer": 2
+          }
+        },
+        "historical namesakes": {
+          "positive": 12,
+          "insufficient": 4,
+          "represented_gold": 12,
+          "entity_rank@1": 12,
+          "witness_rank@1": 4,
+          "raw_origin_rank@1": 4,
+          "writer_pool_rank@1": 12,
+          "entity_rank@5": 12,
+          "witness_rank@5": 12,
+          "raw_origin_rank@5": 12,
+          "writer_pool_rank@5": 12,
+          "entity_rank@20": 12,
+          "witness_rank@20": 12,
+          "raw_origin_rank@20": 12,
+          "writer_pool_rank@20": 12,
+          "branch_correct_links": 6,
+          "branch_wrong_links": 0,
+          "controls_with_ranked_entities": 4,
+          "branch_control_deferrals": 4,
+          "committed_correct_links": 6,
+          "committed_wrong_links": 0,
+          "committed_control_deferrals": 4,
+          "positive_actions": {
+            "link": 6,
+            "defer": 6
+          },
+          "control_actions": {
+            "defer": 4
+          }
+        },
+        "all": {
+          "positive": 35,
+          "insufficient": 9,
+          "represented_gold": 30,
+          "entity_rank@1": 27,
+          "witness_rank@1": 16,
+          "raw_origin_rank@1": 16,
+          "writer_pool_rank@1": 25,
+          "entity_rank@5": 29,
+          "witness_rank@5": 28,
+          "raw_origin_rank@5": 28,
+          "writer_pool_rank@5": 27,
+          "entity_rank@20": 29,
+          "witness_rank@20": 29,
+          "raw_origin_rank@20": 29,
+          "writer_pool_rank@20": 27,
+          "branch_correct_links": 10,
+          "branch_wrong_links": 0,
+          "controls_with_ranked_entities": 9,
+          "branch_control_deferrals": 9,
+          "committed_correct_links": 10,
+          "committed_wrong_links": 1,
+          "committed_control_deferrals": 9,
+          "positive_actions": {
+            "link": 11,
+            "defer": 12,
+            "create": 8,
+            "unobserved": 4
+          },
+          "control_actions": {
+            "defer": 9
+          }
+        },
+        "GUM changed surface": {
+          "positive": 11,
+          "insufficient": 0,
+          "represented_gold": 7,
+          "entity_rank@1": 6,
+          "witness_rank@1": 5,
+          "raw_origin_rank@1": 5,
+          "writer_pool_rank@1": 4,
+          "entity_rank@5": 7,
+          "witness_rank@5": 6,
+          "raw_origin_rank@5": 6,
+          "writer_pool_rank@5": 5,
+          "entity_rank@20": 7,
+          "witness_rank@20": 7,
+          "raw_origin_rank@20": 7,
+          "writer_pool_rank@20": 5,
+          "branch_correct_links": 0,
+          "branch_wrong_links": 0,
+          "controls_with_ranked_entities": 0,
+          "branch_control_deferrals": 0,
+          "committed_correct_links": 0,
+          "committed_wrong_links": 0,
+          "committed_control_deferrals": 0,
+          "positive_actions": {
+            "create": 6,
+            "unobserved": 3,
+            "defer": 2
+          },
+          "control_actions": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+command: zsh logs/runs/20261202-identity-v5/actions/frozen.sh
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: 12-25 minutes
+poll_seconds: 45
+logs: build/identity-v5/frozen/*.log and build/identity-v5/shared/run.log
+success: paired 130, fresh 20, three full-document replay arms, database integration suite
+failure: exception or missing expected set of sources
+resume: inspect last log and output, reuse atomic parse caches and continue with the failed stage
+status: completed

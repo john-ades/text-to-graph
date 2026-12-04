@@ -1,0 +1,19 @@
+{
+  "single": {
+    "en": ["Mira rang the bell.", "Tom fed a cat at noon.", "Clara closed the gate before the storm reached the village."],
+    "es": ["Nora toca un tambor.", "Luis pintó la puerta.", "Pedro cierra las ventanas cuando empieza a llover.", "Isabel abre un libro en la plaza."],
+    "fr": ["Mila a rangé la carte.", "Luc lit un roman.", "Les voisins ont réparé la clôture après la tempête."],
+    "pt": ["Sara dobra um pano.", "Rita limpa a mesa.", "A professora abriu a janela enquanto os alunos escreviam."],
+    "da": ["Freja maler et hus.", "Maja siger, at uret går forkert.", "På stationen venter passagererne stadig på toget."],
+    "no": ["Ida sier at døren er åpen.", "Per kjøper en avis.", "Barna leker utenfor mens bestefar lager middag."],
+    "id": ["Sinta membeli tiket kereta api.", "Apakah jadwal kereta sudah berubah?", "Petugas mengumumkan bahwa loket akan ditutup besok."],
+    "ms": ["Aina membeli tiket bas.", "Adakah kaunter itu masih dibuka?", "Pemandu memberitahu bahawa jalan raya itu sesak."],
+    "id|ms": ["Ali minum air.", "Siti membaca buku."],
+    "da|no": ["Ida ser en film."]
+  },
+  "mixed": [
+    [["en", "The station closed early because heavy rain had flooded the platforms."], ["fr", "Les voyageurs ont attendu le prochain train dans le café du quartier."]],
+    [["es", "Los músicos ensayaron toda la mañana para el concierto del viernes."], ["pt", "A cantora explicou que os bilhetes para amanhã já estavam esgotados."]],
+    [["da", "Toget kører ikke længere, fordi der er faldet et stort træ på skinnerne."], ["no", "Passasjerene venter på bussen som skal kjøre dem videre til byen."]]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "stage": "completed",
+  "mode": "detailed",
+  "execution_target": "local",
+  "object_reference": "Source-backed graph retrieval for English sentences",
+  "active_actions": [],
+  "plan_checkpoint": "User requested a small traversal decision model driven by extracted AMRBART concepts and relations",
+  "procedure_lookup": "No matching project memory; previous persistent-graph study and current writer inspected",
+  "evidence": [
+    "Native writer and identity readback",
+    "working/example-parse.json",
+    "working/search-trail.json",
+    "working/research-checks.json",
+    "reports/figures/published-recall.png",
+    "reports/figures/query-alignment.png"
+  ],
+  "next": "Research delivered. Proposed retriever evaluation is future work.",
+  "last_action": "Collected native AMR example and primary literature",
+  "finished_at": "2026-12-03T18:05:34.315896+00:00",
+  "decisions": [
+    "Search entities and event/relationship records separately",
+    "Use partial AMR pattern matching and source-qualified joins",
+    "Compare deterministic search and a learned state/action scorer",
+    "Build two-hop paths on demand"
+  ],
+  "last_observation": "Five example sentences parsed locally. Published evidence supports testing direct fact entry and learned expansion. Performance on project retrieval remains unmeasured.",
+  "memory_skip_reason": "Reusable project memory queries returned no project-local procedures/episodes/insights. Prior persistent graph design and live owning source were read."
+}

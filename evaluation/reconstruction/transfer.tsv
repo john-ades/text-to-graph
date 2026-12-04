@@ -1,0 +1,17 @@
+id	target	text
+GUM_bio_jespersen-38	Working is presented as additive.
+GUM_fiction_teeth-7	Only the parents are the possessors of the key.
+GUM_court_insanity-2	Arrest is temporally related to trying to steal.
+GUM_essay_system-26	Both the return and the reopening precede the change.
+GUM_conversation_lambada-51	Knowing is reciprocal between the people.
+GUM_letter_mandela-18	Exclusivity qualifies the organisation description applied to the Congress.
+GUM_speech_austria-8	Paying tribute is presented with should.
+GUM_bio_jespersen-34	Remaining active is after retirement.
+additive-coordination	The two named people signed. Do not exclude one of them.	Not only Mira but also Lena signed the card.
+modal-expectation	The courier's presence is expected. Do not impose a duty.	The courier should be here by now.
+place-answer	The kiln is the proposed meeting place and the location referred to by there.	NIA: Where will we meet?\nSOL: By the kiln.\nTEO: I will bring the ledger there.
+rejected-place	The kiln is rejected as a meeting place. The meeting place is open.	NIA: Where will we meet?\nSOL: Not by the kiln.\nTEO: I am not sure.
+table	2 kPa is inlet pressure and 5 kPa is outlet pressure.	Port | Pressure (kPa)\nInlet | 2\nOutlet | 5
+list-condition	Both closing the valve and recording the time are instructions conditional on power failure.	If the power fails:\n- Close the valve.\n- Record the time.
+correction	The lab corrects the reading from 8 kPa to 6 kPa.	LAB: The reading was 8 kPa.\nLAB: Correction, the reading was 6 kPa.
+repeated-person	Exclusivity applies to Mira as reviewer, and her later filing has its own additive focus.	Only Mira reviewed the map. Mira also filed the report.

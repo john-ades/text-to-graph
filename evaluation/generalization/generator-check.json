@@ -1,0 +1,135 @@
+{
+  "graphiti_version": "0.32.1",
+  "nuextract": [
+    {
+      "passages": [
+        "Nora repaired the violin."
+      ],
+      "facts": [
+        {
+          "fact": "Nora repaired the violin.",
+          "relation": "PERFORMED_IN",
+          "source": "Nora",
+          "target": "violin",
+          "episodes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "passages": [
+        "Mira owns a violin.",
+        "Mira polished her violin."
+      ],
+      "facts": [
+        {
+          "fact": "Mira polished her violin.",
+          "relation": "PERFORMED_ON",
+          "source": "Mira",
+          "target": "violin",
+          "episodes": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "passages": [
+        "Ada says, “The bridge closed.”",
+        "Ben denies that the bridge closed."
+      ],
+      "facts": [
+        {
+          "fact": "Ada says that the bridge closed.",
+          "relation": "SAYS",
+          "source": "Ada",
+          "target": "the bridge",
+          "episodes": [
+            0
+          ]
+        },
+        {
+          "fact": "Ben denies that the bridge closed.",
+          "relation": "DENIES",
+          "source": "Ben",
+          "target": "the bridge",
+          "episodes": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "qwen": [
+    {
+      "passages": [
+        "Nora repaired the violin."
+      ],
+      "facts": [
+        {
+          "fact": "Nora repaired the violin.",
+          "relation": "PERFORMED_REPAIR_ON",
+          "source": "Nora",
+          "target": "violin",
+          "episodes": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "passages": [
+        "Mira owns a violin.",
+        "Mira polished her violin."
+      ],
+      "facts": [
+        {
+          "fact": "Mira owns a violin.",
+          "relation": "OWNS",
+          "source": "Mira",
+          "target": "violin",
+          "episodes": [
+            0
+          ]
+        },
+        {
+          "fact": "Mira performed action on violin.",
+          "relation": "PERFORMED_ACTION_ON",
+          "source": "Mira",
+          "target": "violin",
+          "episodes": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "passages": [
+        "Ada says, “The bridge closed.”",
+        "Ben denies that the bridge closed."
+      ],
+      "facts": [
+        {
+          "fact": "Ada said the bridge closed.",
+          "relation": "STATEMENT",
+          "source": "Ada",
+          "target": "the bridge",
+          "episodes": [
+            0
+          ]
+        },
+        {
+          "fact": "Ben denies that the bridge closed.",
+          "relation": "DENIES_CLOSED",
+          "source": "Ben",
+          "target": "the bridge",
+          "episodes": [
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

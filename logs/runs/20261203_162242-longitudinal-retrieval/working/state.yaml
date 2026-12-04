@@ -1,0 +1,54 @@
+{
+  "stage": "complete",
+  "active_action_ids": [],
+  "mode": "detailed",
+  "active_goal": "causal entity retrieval and actual linking, measured separately",
+  "last_observation": "At 1,000, hybrid recovered 29/35 vs 27/35 in the native shortlist. 10 correct writes and all 9 insufficient controls deferred. For 14 dated people, 10/14 vs 7/14 with zero correct writes. The original-document chronological replay retained the erroneous Claus link in all four writers.",
+  "next_step": "Evaluation complete. Any promotion requires independent chronological alias and namesake data, corroboration and verified source spans.",
+  "blockers": [],
+  "goal": "Compare search and durable identity matching across documents and protect namesakes.",
+  "hypothesis": "A hybrid shortlist can recover a prior ID even when the writer cannot establish identity.",
+  "last_action": "Audited real relationships, checked all 37 report links, rendered the final chart and ran the entire 93-test suite.",
+  "evidence_refs": [
+    "reports/index.md",
+    "reports/primary.json",
+    "reports/verified.json",
+    "reports/chronology-verified.json",
+    "reports/final-graph.json",
+    "actions/regression-verified.log"
+  ],
+  "todo_active": [],
+  "todo_done": [
+    "Frozen dated evaluation",
+    "Exact held-out writer comparison",
+    "Actual long-gap search and committed stream",
+    "Real-object namesakes and isolated name guard",
+    "Chronological v1/v4/v5 comparison",
+    "Full model and database regression tests and graph audit"
+  ],
+  "todo_blocked": [],
+  "followup_paired_comparison": {
+    "stage": "complete",
+    "result": "Original labels, top five: previous 27/35, hybrid 29/35, interleaved 30/35. With the two indirect references set aside: 27/33, 27/33, 28/33. All three hybrid-only hits had an unmatched writer target span.",
+    "evidence": [
+      "reports/paired-shortlists.json",
+      "reports/index.md",
+      "reports/figures/paired-shortlists.png"
+    ],
+    "new_model_run": false
+  },
+  "hecate_design_followup": {
+    "stage": "complete",
+    "objective": "Evaluate the design case for following linked facts across sessions in Hecate",
+    "baseline": "documented tools-v2-r5 M2 release",
+    "target": "local design study only",
+    "mode": "detailed",
+    "evidence": [
+      "reports/hecate-linked-recall.md",
+      "reports/figures/hecate-turns.png",
+      "working/hecate-literature-scout.json"
+    ],
+    "active_action_ids": [],
+    "next_step": "Proposed synthetic fork comparing native recall, flat retrieval, bounded graph traversal and supplied evidence. It has not run."
+  }
+}

@@ -1,0 +1,2690 @@
+{
+  "antecedents_at_gold_offset": 12,
+  "input_sha256": {
+    "build/revisable/audit-parses.json": "f226aea810df4adb36e8e7084fc496675613e82866d36d65848758054cb6100b",
+    "build/revisable/parses.json": "ac01eafad9c5ed042d86567c55494890d7de6a041289ba56f40858f914b1c272",
+    "evaluation/persistence/homebrew-comparison.json": "45e68858f5ac1efe4021123044572374e257c3f27941b0e35cbba328dc3b8ad5",
+    "evaluation/persistence/revision-audit.json": "a6012629b5a0b89c463f171202fb351d9aa2ff1e6371ddc59b3802da6e2cb97d",
+    "evaluation/persistence/revision-prose.json": "48cf719cfa627d5abe394ff0c504aa94843339e6ae5ff2157457e920a1cf0db4",
+    "evaluation/persistence/revision-results.json": "fb969e634cd1228f129e84a46e5fac3d4bd71663b44595481f5f6f9797a68197",
+    "evaluation/persistence/short-pronoun-results.json": "97ec957ed9e8cc1b9100b215e05dd37d6e08fa42c91470ecb5e05aeba9d7d7b0",
+    "src/text_to_graph/identity.py": "0cc7a4cb8163ed5038eb4dbda845976f0847558f81cf3a006f3554ab34e6105e",
+    "src/text_to_graph/references.py": "5f562902f5fc85c0eee9a3a4c0b875d517befdcc56c332f2514158462e2878b4",
+    "src/text_to_graph/store.py": "a7c3b75c8d9b5210d52d3805d3ca4bb2cff3b9452106703a7039d3e315900754"
+  },
+  "litbank_revision": "3e50db0ffc033d7ccbb94f4d88f6b99210328ed8",
+  "litbank_screen": {
+    "books": 100,
+    "books_with_multiplicity": 100,
+    "by_book": {
+      "1023_bleak_house_brat": {
+        "he": {
+          "multiple": 11,
+          "unique": 10
+        },
+        "it": {
+          "multiple": 12
+        },
+        "she": {
+          "multiple": 3,
+          "unique": 2
+        },
+        "they": {
+          "multiple": 8,
+          "unique": 8
+        }
+      },
+      "105_persuasion_brat": {
+        "he": {
+          "multiple": 48,
+          "unique": 4
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 53,
+          "unique": 9
+        },
+        "they": {
+          "multiple": 2,
+          "unique": 7
+        }
+      },
+      "1064_the_masque_of_the_red_death_brat": {
+        "he": {
+          "multiple": 19,
+          "unique": 3
+        },
+        "it": {
+          "unique": 3
+        },
+        "she": {},
+        "they": {
+          "multiple": 6,
+          "unique": 5
+        }
+      },
+      "110_tess_of_the_durbervilles_a_pure_woman_brat": {
+        "he": {
+          "multiple": 30,
+          "unique": 7
+        },
+        "it": {},
+        "she": {
+          "multiple": 2
+        },
+        "they": {
+          "unique": 6
+        }
+      },
+      "11231_bartleby_the_scrivener_a_story_of_wallstreet_brat": {
+        "he": {
+          "multiple": 71,
+          "unique": 24
+        },
+        "it": {},
+        "she": {},
+        "they": {
+          "multiple": 1,
+          "unique": 2
+        }
+      },
+      "113_the_secret_garden_brat": {
+        "he": {
+          "multiple": 4,
+          "unique": 4
+        },
+        "it": {
+          "unique": 2
+        },
+        "she": {
+          "multiple": 101,
+          "unique": 30
+        },
+        "they": {
+          "multiple": 2,
+          "unique": 5
+        }
+      },
+      "1155_the_secret_adversary_brat": {
+        "he": {
+          "multiple": 8,
+          "unique": 18
+        },
+        "it": {},
+        "she": {
+          "multiple": 12,
+          "unique": 19
+        },
+        "they": {
+          "multiple": 6,
+          "unique": 5
+        }
+      },
+      "11_alices_adventures_in_wonderland_brat": {
+        "he": {},
+        "it": {
+          "multiple": 3,
+          "unique": 1
+        },
+        "she": {
+          "multiple": 69,
+          "unique": 10
+        },
+        "they": {
+          "multiple": 3,
+          "unique": 4
+        }
+      },
+      "1206_the_flying_u_ranch_brat": {
+        "he": {
+          "multiple": 52,
+          "unique": 29
+        },
+        "it": {},
+        "she": {},
+        "they": {
+          "multiple": 19,
+          "unique": 8
+        }
+      },
+      "120_treasure_island_brat": {
+        "he": {
+          "multiple": 105,
+          "unique": 17
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {},
+        "they": {
+          "unique": 4
+        }
+      },
+      "1245_night_and_day_brat": {
+        "he": {
+          "multiple": 54,
+          "unique": 9
+        },
+        "it": {},
+        "she": {
+          "multiple": 47,
+          "unique": 16
+        },
+        "they": {
+          "multiple": 2,
+          "unique": 11
+        }
+      },
+      "1260_jane_eyre_an_autobiography_brat": {
+        "he": {
+          "multiple": 36,
+          "unique": 8
+        },
+        "it": {
+          "multiple": 6,
+          "unique": 1
+        },
+        "she": {
+          "multiple": 18,
+          "unique": 3
+        },
+        "they": {
+          "unique": 2
+        }
+      },
+      "12677_personality_plus_some_experiences_of_emma_mcchesney_and_her_son_jock_brat": {
+        "he": {
+          "multiple": 33,
+          "unique": 33
+        },
+        "it": {
+          "unique": 2
+        },
+        "she": {
+          "multiple": 17,
+          "unique": 13
+        },
+        "they": {
+          "unique": 4
+        }
+      },
+      "1327_elizabeth_and_her_german_garden_brat": {
+        "he": {
+          "multiple": 2,
+          "unique": 1
+        },
+        "it": {
+          "multiple": 6,
+          "unique": 2
+        },
+        "she": {
+          "multiple": 2,
+          "unique": 1
+        },
+        "they": {
+          "multiple": 5,
+          "unique": 1
+        }
+      },
+      "1342_pride_and_prejudice_brat": {
+        "he": {
+          "multiple": 31,
+          "unique": 16
+        },
+        "it": {
+          "multiple": 1,
+          "unique": 2
+        },
+        "she": {
+          "multiple": 22,
+          "unique": 13
+        },
+        "they": {
+          "multiple": 6,
+          "unique": 10
+        }
+      },
+      "1400_great_expectations_brat": {
+        "he": {
+          "multiple": 40,
+          "unique": 23
+        },
+        "it": {
+          "multiple": 1,
+          "unique": 1
+        },
+        "she": {},
+        "they": {
+          "multiple": 10,
+          "unique": 1
+        }
+      },
+      "145_middlemarch_brat": {
+        "he": {
+          "multiple": 22,
+          "unique": 5
+        },
+        "it": {},
+        "she": {
+          "multiple": 51,
+          "unique": 12
+        },
+        "they": {
+          "multiple": 9,
+          "unique": 1
+        }
+      },
+      "15265_the_quest_of_the_silver_fleece_a_novel_brat": {
+        "he": {
+          "multiple": 31,
+          "unique": 35
+        },
+        "it": {
+          "multiple": 2,
+          "unique": 5
+        },
+        "she": {
+          "multiple": 43,
+          "unique": 21
+        },
+        "they": {
+          "multiple": 5,
+          "unique": 4
+        }
+      },
+      "155_the_moonstone_brat": {
+        "he": {
+          "multiple": 18,
+          "unique": 14
+        },
+        "it": {
+          "unique": 2
+        },
+        "she": {},
+        "they": {
+          "multiple": 8,
+          "unique": 9
+        }
+      },
+      "158_emma_brat": {
+        "he": {
+          "multiple": 21,
+          "unique": 10
+        },
+        "it": {
+          "multiple": 1,
+          "unique": 2
+        },
+        "she": {
+          "multiple": 59,
+          "unique": 18
+        },
+        "they": {
+          "multiple": 4,
+          "unique": 10
+        }
+      },
+      "160_the_awakening_and_selected_short_stories_brat": {
+        "he": {
+          "multiple": 72,
+          "unique": 26
+        },
+        "it": {
+          "multiple": 2,
+          "unique": 1
+        },
+        "she": {
+          "multiple": 27,
+          "unique": 17
+        },
+        "they": {
+          "multiple": 9,
+          "unique": 4
+        }
+      },
+      "16357_mary_a_fiction_brat": {
+        "he": {
+          "multiple": 8,
+          "unique": 8
+        },
+        "it": {},
+        "she": {
+          "multiple": 134,
+          "unique": 8
+        },
+        "they": {
+          "multiple": 12,
+          "unique": 6
+        }
+      },
+      "1661_the_adventures_of_sherlock_holmes_brat": {
+        "he": {
+          "multiple": 47,
+          "unique": 19
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 4,
+          "unique": 2
+        },
+        "they": {}
+      },
+      "1695_the_man_who_was_thursday_a_nightmare_brat": {
+        "he": {
+          "multiple": 25,
+          "unique": 17
+        },
+        "it": {
+          "multiple": 9,
+          "unique": 3
+        },
+        "she": {
+          "multiple": 2
+        },
+        "they": {
+          "multiple": 7,
+          "unique": 4
+        }
+      },
+      "171_charlotte_temple_brat": {
+        "he": {
+          "multiple": 56,
+          "unique": 13
+        },
+        "it": {
+          "unique": 2
+        },
+        "she": {
+          "multiple": 24,
+          "unique": 5
+        },
+        "they": {
+          "multiple": 21,
+          "unique": 4
+        }
+      },
+      "174_the_picture_of_dorian_gray_brat": {
+        "he": {
+          "multiple": 23,
+          "unique": 16
+        },
+        "it": {},
+        "she": {
+          "multiple": 6
+        },
+        "they": {
+          "multiple": 4,
+          "unique": 6
+        }
+      },
+      "18581_adrift_in_new_york_tom_and_florence_braving_the_world_brat": {
+        "he": {
+          "multiple": 45,
+          "unique": 23
+        },
+        "it": {},
+        "she": {
+          "multiple": 2,
+          "unique": 9
+        },
+        "they": {}
+      },
+      "2005_piccadilly_jim_brat": {
+        "he": {
+          "multiple": 52,
+          "unique": 25
+        },
+        "it": {
+          "multiple": 5,
+          "unique": 6
+        },
+        "she": {
+          "multiple": 12,
+          "unique": 2
+        },
+        "they": {
+          "unique": 4
+        }
+      },
+      "2084_the_way_of_all_flesh_brat": {
+        "he": {
+          "multiple": 75,
+          "unique": 7
+        },
+        "it": {
+          "multiple": 3
+        },
+        "she": {
+          "multiple": 16,
+          "unique": 5
+        },
+        "they": {
+          "multiple": 6,
+          "unique": 1
+        }
+      },
+      "208_daisy_miller_a_study_brat": {
+        "he": {
+          "multiple": 70,
+          "unique": 19
+        },
+        "it": {
+          "multiple": 2,
+          "unique": 1
+        },
+        "she": {
+          "multiple": 10,
+          "unique": 8
+        },
+        "they": {
+          "unique": 5
+        }
+      },
+      "2095_clotelle_a_tale_of_the_southern_states_brat": {
+        "he": {
+          "multiple": 18,
+          "unique": 7
+        },
+        "it": {},
+        "she": {
+          "multiple": 32,
+          "unique": 16
+        },
+        "they": {
+          "multiple": 17,
+          "unique": 8
+        }
+      },
+      "209_the_turn_of_the_screw_brat": {
+        "he": {
+          "multiple": 42,
+          "unique": 25
+        },
+        "it": {},
+        "she": {
+          "multiple": 22,
+          "unique": 11
+        },
+        "they": {
+          "multiple": 3,
+          "unique": 3
+        }
+      },
+      "215_the_call_of_the_wild_brat": {
+        "he": {
+          "multiple": 83,
+          "unique": 24
+        },
+        "it": {
+          "multiple": 2,
+          "unique": 1
+        },
+        "she": {},
+        "they": {
+          "multiple": 9,
+          "unique": 8
+        }
+      },
+      "2166_king_solomons_mines_brat": {
+        "he": {
+          "multiple": 16,
+          "unique": 9
+        },
+        "it": {},
+        "she": {
+          "multiple": 2,
+          "unique": 2
+        },
+        "they": {
+          "multiple": 11,
+          "unique": 4
+        }
+      },
+      "217_sons_and_lovers_brat": {
+        "he": {
+          "multiple": 20,
+          "unique": 11
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 34,
+          "unique": 19
+        },
+        "they": {
+          "multiple": 2,
+          "unique": 5
+        }
+      },
+      "219_heart_of_darkness_brat": {
+        "he": {
+          "multiple": 21,
+          "unique": 13
+        },
+        "it": {
+          "multiple": 2
+        },
+        "she": {
+          "unique": 2
+        },
+        "they": {
+          "multiple": 4,
+          "unique": 6
+        }
+      },
+      "233_sister_carrie_a_novel_brat": {
+        "he": {
+          "multiple": 18,
+          "unique": 23
+        },
+        "it": {
+          "unique": 5
+        },
+        "she": {
+          "multiple": 54,
+          "unique": 30
+        },
+        "they": {
+          "unique": 2
+        }
+      },
+      "238_dear_enemy_brat": {
+        "he": {
+          "multiple": 5,
+          "unique": 4
+        },
+        "it": {},
+        "she": {
+          "multiple": 10,
+          "unique": 9
+        },
+        "they": {
+          "multiple": 7,
+          "unique": 6
+        }
+      },
+      "2489_moby_dick_brat": {
+        "he": {
+          "multiple": 14,
+          "unique": 7
+        },
+        "it": {
+          "unique": 5
+        },
+        "she": {},
+        "they": {
+          "multiple": 8,
+          "unique": 9
+        }
+      },
+      "24_o_pioneers_brat": {
+        "he": {
+          "multiple": 58,
+          "unique": 23
+        },
+        "it": {},
+        "she": {
+          "multiple": 38,
+          "unique": 7
+        },
+        "they": {
+          "multiple": 12,
+          "unique": 2
+        }
+      },
+      "2641_a_room_with_a_view_brat": {
+        "he": {
+          "multiple": 15,
+          "unique": 17
+        },
+        "it": {
+          "unique": 3
+        },
+        "she": {
+          "multiple": 18,
+          "unique": 20
+        },
+        "they": {
+          "multiple": 14,
+          "unique": 9
+        }
+      },
+      "271_black_beauty_brat": {
+        "he": {
+          "multiple": 36,
+          "unique": 11
+        },
+        "it": {
+          "unique": 2
+        },
+        "she": {
+          "multiple": 15,
+          "unique": 5
+        },
+        "they": {
+          "multiple": 18,
+          "unique": 12
+        }
+      },
+      "2775_the_good_soldier_brat": {
+        "he": {
+          "multiple": 2,
+          "unique": 6
+        },
+        "it": {},
+        "she": {
+          "multiple": 8,
+          "unique": 6
+        },
+        "they": {
+          "multiple": 3,
+          "unique": 8
+        }
+      },
+      "27_far_from_the_madding_crowd_brat": {
+        "he": {
+          "multiple": 55,
+          "unique": 13
+        },
+        "it": {},
+        "she": {
+          "multiple": 35,
+          "unique": 7
+        },
+        "they": {
+          "multiple": 5
+        }
+      },
+      "2807_to_have_and_to_hold_brat": {
+        "he": {
+          "multiple": 20,
+          "unique": 22
+        },
+        "it": {
+          "unique": 6
+        },
+        "she": {
+          "unique": 1
+        },
+        "they": {
+          "multiple": 14,
+          "unique": 5
+        }
+      },
+      "2814_dubliners_brat": {
+        "he": {
+          "multiple": 59,
+          "unique": 19
+        },
+        "it": {
+          "multiple": 1
+        },
+        "she": {
+          "multiple": 2,
+          "unique": 5
+        },
+        "they": {
+          "unique": 2
+        }
+      },
+      "2852_the_hound_of_the_baskervilles_brat": {
+        "he": {
+          "multiple": 41,
+          "unique": 17
+        },
+        "it": {},
+        "she": {},
+        "they": {
+          "unique": 2
+        }
+      },
+      "2891_howards_end_brat": {
+        "he": {
+          "multiple": 5,
+          "unique": 5
+        },
+        "it": {
+          "multiple": 4,
+          "unique": 8
+        },
+        "she": {
+          "multiple": 12,
+          "unique": 10
+        },
+        "they": {
+          "multiple": 8,
+          "unique": 13
+        }
+      },
+      "3268_the_mysteries_of_udolpho_brat": {
+        "he": {
+          "multiple": 50,
+          "unique": 7
+        },
+        "it": {
+          "multiple": 7,
+          "unique": 3
+        },
+        "she": {
+          "multiple": 7
+        },
+        "they": {
+          "multiple": 8,
+          "unique": 2
+        }
+      },
+      "32_herland_brat": {
+        "he": {
+          "multiple": 17,
+          "unique": 19
+        },
+        "it": {
+          "multiple": 1,
+          "unique": 9
+        },
+        "she": {},
+        "they": {
+          "multiple": 10,
+          "unique": 7
+        }
+      },
+      "33_the_scarlet_letter_brat": {
+        "he": {
+          "multiple": 14,
+          "unique": 3
+        },
+        "it": {
+          "multiple": 4,
+          "unique": 3
+        },
+        "she": {
+          "multiple": 22,
+          "unique": 7
+        },
+        "they": {
+          "multiple": 7,
+          "unique": 7
+        }
+      },
+      "3457_the_man_of_the_forest_brat": {
+        "he": {
+          "multiple": 21,
+          "unique": 30
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {},
+        "they": {
+          "unique": 4
+        }
+      },
+      "345_dracula_brat": {
+        "he": {
+          "multiple": 15,
+          "unique": 3
+        },
+        "it": {
+          "multiple": 3,
+          "unique": 4
+        },
+        "she": {
+          "multiple": 22,
+          "unique": 3
+        },
+        "they": {
+          "multiple": 8,
+          "unique": 10
+        }
+      },
+      "351_of_human_bondage_brat": {
+        "he": {
+          "multiple": 52,
+          "unique": 38
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 33,
+          "unique": 41
+        },
+        "they": {
+          "unique": 7
+        }
+      },
+      "367_country_of_the_pointed_firs_brat": {
+        "he": {
+          "multiple": 9,
+          "unique": 2
+        },
+        "it": {
+          "multiple": 3,
+          "unique": 5
+        },
+        "she": {
+          "multiple": 21,
+          "unique": 10
+        },
+        "they": {
+          "multiple": 4
+        }
+      },
+      "36_the_war_of_the_worlds_brat": {
+        "he": {
+          "multiple": 3,
+          "unique": 9
+        },
+        "it": {
+          "multiple": 14,
+          "unique": 4
+        },
+        "she": {},
+        "they": {
+          "multiple": 19,
+          "unique": 7
+        }
+      },
+      "4051_lady_bridget_in_the_nevernever_land_a_story_of_australian_life_brat": {
+        "he": {
+          "multiple": 3,
+          "unique": 5
+        },
+        "it": {
+          "unique": 3
+        },
+        "she": {
+          "multiple": 31,
+          "unique": 16
+        },
+        "they": {
+          "unique": 2
+        }
+      },
+      "41286_miss_marjoribanks_brat": {
+        "he": {
+          "multiple": 45,
+          "unique": 7
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 85,
+          "unique": 15
+        },
+        "they": {
+          "multiple": 4,
+          "unique": 2
+        }
+      },
+      "41_the_legend_of_sleepy_hollow_brat": {
+        "he": {
+          "multiple": 42,
+          "unique": 9
+        },
+        "it": {
+          "multiple": 3,
+          "unique": 7
+        },
+        "she": {},
+        "they": {
+          "multiple": 7,
+          "unique": 8
+        }
+      },
+      "4217_a_portrait_of_the_artist_as_a_young_man_brat": {
+        "he": {
+          "multiple": 78,
+          "unique": 37
+        },
+        "it": {},
+        "she": {
+          "multiple": 13,
+          "unique": 6
+        },
+        "they": {
+          "multiple": 2,
+          "unique": 9
+        }
+      },
+      "4276_north_and_south_brat": {
+        "he": {
+          "multiple": 4,
+          "unique": 3
+        },
+        "it": {
+          "multiple": 2
+        },
+        "she": {
+          "multiple": 87,
+          "unique": 11
+        },
+        "they": {
+          "multiple": 7,
+          "unique": 7
+        }
+      },
+      "4300_ulysses_brat": {
+        "he": {
+          "multiple": 59,
+          "unique": 49
+        },
+        "it": {
+          "unique": 3
+        },
+        "she": {
+          "multiple": 9,
+          "unique": 5
+        },
+        "they": {
+          "unique": 4
+        }
+      },
+      "432_the_ambassadors_brat": {
+        "he": {
+          "multiple": 97,
+          "unique": 11
+        },
+        "it": {},
+        "she": {
+          "multiple": 22,
+          "unique": 11
+        },
+        "they": {
+          "multiple": 4,
+          "unique": 8
+        }
+      },
+      "434_the_circular_staircase_brat": {
+        "he": {
+          "multiple": 13,
+          "unique": 5
+        },
+        "it": {
+          "multiple": 5,
+          "unique": 1
+        },
+        "she": {
+          "multiple": 11,
+          "unique": 2
+        },
+        "they": {
+          "multiple": 6,
+          "unique": 4
+        }
+      },
+      "44_the_song_of_the_lark_brat": {
+        "he": {
+          "multiple": 60,
+          "unique": 29
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 9,
+          "unique": 14
+        },
+        "they": {
+          "multiple": 4,
+          "unique": 4
+        }
+      },
+      "45_anne_of_green_gables_brat": {
+        "he": {
+          "multiple": 27,
+          "unique": 6
+        },
+        "it": {
+          "multiple": 11,
+          "unique": 4
+        },
+        "she": {
+          "multiple": 28,
+          "unique": 11
+        },
+        "they": {
+          "multiple": 5,
+          "unique": 1
+        }
+      },
+      "472_the_house_behind_the_cedars_brat": {
+        "he": {
+          "multiple": 38,
+          "unique": 22
+        },
+        "it": {
+          "multiple": 2,
+          "unique": 3
+        },
+        "she": {
+          "multiple": 4,
+          "unique": 5
+        },
+        "they": {
+          "unique": 2
+        }
+      },
+      "502_desert_gold_brat": {
+        "he": {
+          "multiple": 70,
+          "unique": 33
+        },
+        "it": {},
+        "she": {},
+        "they": {
+          "multiple": 5,
+          "unique": 4
+        }
+      },
+      "514_little_women_brat": {
+        "he": {
+          "unique": 2
+        },
+        "it": {},
+        "she": {
+          "multiple": 21,
+          "unique": 18
+        },
+        "they": {
+          "multiple": 2,
+          "unique": 1
+        }
+      },
+      "521_the_life_and_adventures_of_robinson_crusoe_brat": {
+        "he": {
+          "multiple": 43,
+          "unique": 7
+        },
+        "it": {
+          "multiple": 2
+        },
+        "she": {
+          "multiple": 11
+        },
+        "they": {
+          "multiple": 9,
+          "unique": 2
+        }
+      },
+      "5230_the_invisible_man_a_grotesque_romance_brat": {
+        "he": {
+          "multiple": 78,
+          "unique": 24
+        },
+        "it": {},
+        "she": {
+          "multiple": 51,
+          "unique": 32
+        },
+        "they": {}
+      },
+      "5348_ragged_dick_or_street_life_in_new_york_with_the_bootblacks_brat": {
+        "he": {
+          "multiple": 58,
+          "unique": 21
+        },
+        "it": {
+          "unique": 3
+        },
+        "she": {
+          "unique": 1
+        },
+        "they": {
+          "multiple": 5,
+          "unique": 4
+        }
+      },
+      "541_the_age_of_innocence_brat": {
+        "he": {
+          "multiple": 53,
+          "unique": 15
+        },
+        "it": {
+          "multiple": 4
+        },
+        "she": {
+          "multiple": 19,
+          "unique": 6
+        },
+        "they": {
+          "multiple": 4,
+          "unique": 2
+        }
+      },
+      "543_main_street_brat": {
+        "he": {
+          "multiple": 17,
+          "unique": 4
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 74,
+          "unique": 25
+        },
+        "they": {
+          "multiple": 8,
+          "unique": 11
+        }
+      },
+      "550_silas_marner_brat": {
+        "he": {
+          "multiple": 51,
+          "unique": 8
+        },
+        "it": {
+          "multiple": 7
+        },
+        "she": {
+          "multiple": 4,
+          "unique": 1
+        },
+        "they": {
+          "multiple": 23,
+          "unique": 4
+        }
+      },
+      "599_vanity_fair_brat": {
+        "he": {
+          "multiple": 4,
+          "unique": 2
+        },
+        "it": {},
+        "she": {
+          "multiple": 58,
+          "unique": 9
+        },
+        "they": {
+          "multiple": 1,
+          "unique": 4
+        }
+      },
+      "6053_evelina_or_the_history_of_a_young_ladys_entrance_into_the_world_brat": {
+        "he": {
+          "multiple": 24,
+          "unique": 4
+        },
+        "it": {
+          "multiple": 3,
+          "unique": 1
+        },
+        "she": {
+          "multiple": 92,
+          "unique": 17
+        },
+        "they": {
+          "multiple": 2,
+          "unique": 1
+        }
+      },
+      "60_the_scarlet_pimpernel_brat": {
+        "he": {
+          "multiple": 31,
+          "unique": 12
+        },
+        "it": {},
+        "she": {
+          "multiple": 2,
+          "unique": 2
+        },
+        "they": {
+          "multiple": 12,
+          "unique": 12
+        }
+      },
+      "62_a_princess_of_mars_brat": {
+        "he": {
+          "multiple": 11,
+          "unique": 8
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {},
+        "they": {
+          "multiple": 8,
+          "unique": 1
+        }
+      },
+      "6593_history_of_tom_jones_a_foundling_brat": {
+        "he": {
+          "multiple": 29,
+          "unique": 8
+        },
+        "it": {},
+        "she": {
+          "multiple": 12,
+          "unique": 2
+        },
+        "they": {
+          "multiple": 21,
+          "unique": 5
+        }
+      },
+      "711_allan_quatermain_brat": {
+        "he": {
+          "multiple": 13,
+          "unique": 10
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {},
+        "they": {
+          "multiple": 5,
+          "unique": 3
+        }
+      },
+      "730_oliver_twist_brat": {
+        "he": {
+          "multiple": 21,
+          "unique": 8
+        },
+        "it": {
+          "multiple": 8,
+          "unique": 2
+        },
+        "she": {
+          "multiple": 23,
+          "unique": 7
+        },
+        "they": {
+          "multiple": 2,
+          "unique": 7
+        }
+      },
+      "73_the_red_badge_of_courage_an_episode_of_the_american_civil_war_brat": {
+        "he": {
+          "multiple": 66,
+          "unique": 29
+        },
+        "it": {
+          "multiple": 4,
+          "unique": 1
+        },
+        "she": {
+          "multiple": 6,
+          "unique": 7
+        },
+        "they": {
+          "unique": 8
+        }
+      },
+      "74_the_adventures_of_tom_sawyer_brat": {
+        "he": {
+          "multiple": 57,
+          "unique": 18
+        },
+        "it": {},
+        "she": {
+          "multiple": 26,
+          "unique": 11
+        },
+        "they": {
+          "multiple": 1,
+          "unique": 1
+        }
+      },
+      "766_david_copperfield_brat": {
+        "he": {
+          "multiple": 7,
+          "unique": 7
+        },
+        "it": {
+          "multiple": 2,
+          "unique": 1
+        },
+        "she": {
+          "multiple": 44,
+          "unique": 12
+        },
+        "they": {
+          "multiple": 2,
+          "unique": 2
+        }
+      },
+      "768_wuthering_heights_brat": {
+        "he": {
+          "multiple": 26,
+          "unique": 10
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 6,
+          "unique": 2
+        },
+        "they": {
+          "multiple": 1,
+          "unique": 2
+        }
+      },
+      "76_adventures_of_huckleberry_finn_brat": {
+        "he": {
+          "multiple": 16,
+          "unique": 6
+        },
+        "it": {},
+        "she": {
+          "multiple": 26,
+          "unique": 11
+        },
+        "they": {
+          "multiple": 2,
+          "unique": 1
+        }
+      },
+      "77_the_house_of_the_seven_gables_brat": {
+        "he": {
+          "multiple": 35,
+          "unique": 12
+        },
+        "it": {
+          "multiple": 6,
+          "unique": 2
+        },
+        "she": {},
+        "they": {
+          "multiple": 5,
+          "unique": 6
+        }
+      },
+      "78_tarzan_of_the_apes_brat": {
+        "he": {
+          "multiple": 63,
+          "unique": 9
+        },
+        "it": {
+          "multiple": 2
+        },
+        "she": {
+          "multiple": 4,
+          "unique": 1
+        },
+        "they": {
+          "multiple": 26,
+          "unique": 6
+        }
+      },
+      "805_this_side_of_paradise_brat": {
+        "he": {
+          "multiple": 41,
+          "unique": 13
+        },
+        "it": {},
+        "she": {
+          "multiple": 53,
+          "unique": 12
+        },
+        "they": {
+          "multiple": 3,
+          "unique": 6
+        }
+      },
+      "829_gullivers_travels_into_several_remote_nations_of_the_world_brat": {
+        "he": {
+          "multiple": 25,
+          "unique": 12
+        },
+        "it": {},
+        "she": {},
+        "they": {
+          "multiple": 38,
+          "unique": 7
+        }
+      },
+      "84_frankenstein_or_the_modern_prometheus_brat": {
+        "he": {
+          "multiple": 40,
+          "unique": 5
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 6,
+          "unique": 3
+        },
+        "they": {
+          "multiple": 2
+        }
+      },
+      "876_life_in_the_ironmills_or_the_korl_woman_brat": {
+        "he": {
+          "unique": 5
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 22,
+          "unique": 7
+        },
+        "they": {
+          "multiple": 13,
+          "unique": 8
+        }
+      },
+      "8867_the_magnificent_ambersons_brat": {
+        "he": {
+          "multiple": 15,
+          "unique": 2
+        },
+        "it": {
+          "multiple": 6,
+          "unique": 5
+        },
+        "she": {
+          "multiple": 5
+        },
+        "they": {
+          "multiple": 16,
+          "unique": 11
+        }
+      },
+      "932_the_fall_of_the_house_of_usher_brat": {
+        "he": {
+          "multiple": 8,
+          "unique": 10
+        },
+        "it": {
+          "multiple": 1,
+          "unique": 2
+        },
+        "she": {},
+        "they": {}
+      },
+      "940_the_last_of_the_mohicans_a_narrative_of_1757_brat": {
+        "he": {
+          "multiple": 13,
+          "unique": 6
+        },
+        "it": {
+          "multiple": 11,
+          "unique": 5
+        },
+        "she": {
+          "multiple": 7
+        },
+        "they": {
+          "multiple": 22,
+          "unique": 11
+        }
+      },
+      "95_the_prisoner_of_zenda_brat": {
+        "he": {
+          "multiple": 26,
+          "unique": 7
+        },
+        "it": {
+          "unique": 2
+        },
+        "she": {
+          "multiple": 13,
+          "unique": 11
+        },
+        "they": {
+          "unique": 1
+        }
+      },
+      "969_the_tenant_of_wildfell_hall_brat": {
+        "he": {
+          "multiple": 19,
+          "unique": 6
+        },
+        "it": {
+          "unique": 2
+        },
+        "she": {
+          "multiple": 41,
+          "unique": 12
+        },
+        "they": {
+          "multiple": 3,
+          "unique": 4
+        }
+      },
+      "974_the_secret_agent_a_simple_tale_brat": {
+        "he": {
+          "multiple": 68,
+          "unique": 24
+        },
+        "it": {
+          "multiple": 2,
+          "unique": 2
+        },
+        "she": {
+          "multiple": 30,
+          "unique": 12
+        },
+        "they": {
+          "multiple": 8,
+          "unique": 2
+        }
+      },
+      "9830_the_beautiful_and_damned_brat": {
+        "he": {
+          "multiple": 101,
+          "unique": 18
+        },
+        "it": {
+          "unique": 1
+        },
+        "she": {
+          "multiple": 9,
+          "unique": 1
+        },
+        "they": {
+          "multiple": 6,
+          "unique": 3
+        }
+      }
+    },
+    "by_family": {
+      "he": {
+        "multiple": 3413,
+        "unique": 1358
+      },
+      "it": {
+        "multiple": 175,
+        "unique": 158
+      },
+      "she": {
+        "multiple": 2087,
+        "unique": 752
+      },
+      "they": {
+        "multiple": 640,
+        "unique": 480
+      }
+    },
+    "counts": {
+      "multiple": 6315,
+      "unique": 2748
+    },
+    "definition": "Distinct BRAT PRON_* spans exactly matching a stock third-person form. Count every surface in the same family in the BRAT sentence, irrespective of the other surfaces' labels.",
+    "outside_12_books": {
+      "multiple": 5429,
+      "unique": 2384
+    }
+  },
+  "literary_breakdown": {
+    "linked": 3,
+    "multiple surface matches": 6,
+    "no pronoun concept": 3
+  },
+  "literary_cases": [
+    {
+      "antecedent": "Lady Russell",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        3,
+        15
+      ],
+      "diagnosis": "no pronoun concept",
+      "family": "she",
+      "family_nodes": [],
+      "family_spans": [
+        [
+          59,
+          62
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": false,
+          "state": "missing"
+        },
+        "revisable": {
+          "correct": false,
+          "state": "missing"
+        },
+        "stock": {
+          "correct": false,
+          "state": "missing"
+        }
+      },
+      "target": "she",
+      "target_aligned": false,
+      "target_offset": [
+        59,
+        62
+      ],
+      "work": "105_persuasion_brat"
+    },
+    {
+      "antecedent": "Durbeyfield",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        116,
+        127
+      ],
+      "diagnosis": "multiple surface matches",
+      "family": "he",
+      "family_nodes": [
+        "s1.z5"
+      ],
+      "family_spans": [
+        [
+          23,
+          26
+        ],
+        [
+          37,
+          40
+        ],
+        [
+          70,
+          73
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": false,
+          "state": "missing"
+        },
+        "revisable": {
+          "correct": false,
+          "state": "missing"
+        },
+        "stock": {
+          "correct": false,
+          "state": "missing"
+        }
+      },
+      "target": "his",
+      "target_aligned": false,
+      "target_offset": [
+        37,
+        40
+      ],
+      "work": "110_tess_of_the_durbervilles_a_pure_woman_brat"
+    },
+    {
+      "antecedent": "Bartleby",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        0,
+        8
+      ],
+      "diagnosis": "no pronoun concept",
+      "family": "he",
+      "family_nodes": [],
+      "family_spans": [
+        [
+          72,
+          75
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": false,
+          "state": "missing"
+        },
+        "revisable": {
+          "correct": false,
+          "state": "missing"
+        },
+        "stock": {
+          "correct": false,
+          "state": "missing"
+        }
+      },
+      "target": "him",
+      "target_aligned": false,
+      "target_offset": [
+        72,
+        75
+      ],
+      "work": "11231_bartleby_the_scrivener_a_story_of_wallstreet_brat"
+    },
+    {
+      "antecedent": "Mary",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        107,
+        111
+      ],
+      "diagnosis": "multiple surface matches",
+      "family": "she",
+      "family_nodes": [
+        "s1.z5"
+      ],
+      "family_spans": [
+        [
+          22,
+          25
+        ],
+        [
+          39,
+          42
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": false,
+          "state": "missing"
+        },
+        "revisable": {
+          "correct": false,
+          "state": "missing"
+        },
+        "stock": {
+          "correct": false,
+          "state": "missing"
+        }
+      },
+      "target": "her",
+      "target_aligned": false,
+      "target_offset": [
+        22,
+        25
+      ],
+      "work": "113_the_secret_garden_brat"
+    },
+    {
+      "antecedent": "Tommy",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        20,
+        25
+      ],
+      "diagnosis": "linked",
+      "family": "he",
+      "family_nodes": [
+        "s1.z4"
+      ],
+      "family_spans": [
+        [
+          38,
+          41
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": true,
+          "state": "resolved"
+        },
+        "revisable": {
+          "correct": true,
+          "state": "resolved"
+        },
+        "stock": {
+          "correct": true,
+          "state": "resolved"
+        }
+      },
+      "target": "his",
+      "target_aligned": true,
+      "target_offset": [
+        38,
+        41
+      ],
+      "work": "1155_the_secret_adversary_brat"
+    },
+    {
+      "antecedent": "Alice",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        2,
+        7
+      ],
+      "diagnosis": "linked",
+      "family": "she",
+      "family_nodes": [
+        "s1.z1"
+      ],
+      "family_spans": [
+        [
+          10,
+          13
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": true,
+          "state": "resolved"
+        },
+        "revisable": {
+          "correct": true,
+          "state": "resolved"
+        },
+        "stock": {
+          "correct": true,
+          "state": "resolved"
+        }
+      },
+      "target": "she",
+      "target_aligned": true,
+      "target_offset": [
+        10,
+        13
+      ],
+      "work": "11_alices_adventures_in_wonderland_brat"
+    },
+    {
+      "antecedent": "Miguel",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        60,
+        66
+      ],
+      "diagnosis": "multiple surface matches",
+      "family": "he",
+      "family_nodes": [
+        "s1.z1"
+      ],
+      "family_spans": [
+        [
+          23,
+          25
+        ],
+        [
+          47,
+          50
+        ],
+        [
+          71,
+          74
+        ],
+        [
+          117,
+          120
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": false,
+          "state": "missing"
+        },
+        "revisable": {
+          "correct": false,
+          "state": "missing"
+        },
+        "stock": {
+          "correct": false,
+          "state": "missing"
+        }
+      },
+      "target": "he",
+      "target_aligned": false,
+      "target_offset": [
+        23,
+        25
+      ],
+      "work": "1206_the_flying_u_ranch_brat"
+    },
+    {
+      "antecedent": "Dr. Livesey",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        37,
+        48
+      ],
+      "diagnosis": "multiple surface matches",
+      "family": "he",
+      "family_nodes": [
+        "s1.z5"
+      ],
+      "family_spans": [
+        [
+          22,
+          25
+        ],
+        [
+          48,
+          51
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": false,
+          "state": "missing"
+        },
+        "revisable": {
+          "correct": false,
+          "state": "missing"
+        },
+        "stock": {
+          "correct": false,
+          "state": "missing"
+        }
+      },
+      "target": "him",
+      "target_aligned": false,
+      "target_offset": [
+        22,
+        25
+      ],
+      "work": "120_treasure_island_brat"
+    },
+    {
+      "antecedent": "Katharine",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        0,
+        9
+      ],
+      "diagnosis": "multiple surface matches",
+      "family": "she",
+      "family_nodes": [
+        "s1.z1"
+      ],
+      "family_spans": [
+        [
+          30,
+          33
+        ],
+        [
+          51,
+          54
+        ],
+        [
+          64,
+          67
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": false,
+          "state": "missing"
+        },
+        "revisable": {
+          "correct": false,
+          "state": "missing"
+        },
+        "stock": {
+          "correct": false,
+          "state": "missing"
+        }
+      },
+      "target": "she",
+      "target_aligned": false,
+      "target_offset": [
+        30,
+        33
+      ],
+      "work": "1245_night_and_day_brat"
+    },
+    {
+      "antecedent": "Jock McChesney",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        0,
+        14
+      ],
+      "diagnosis": "linked",
+      "family": "he",
+      "family_nodes": [
+        "s1.z2"
+      ],
+      "family_spans": [
+        [
+          0,
+          3
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": true,
+          "state": "resolved"
+        },
+        "revisable": {
+          "correct": true,
+          "state": "resolved"
+        },
+        "stock": {
+          "correct": true,
+          "state": "resolved"
+        }
+      },
+      "target": "His",
+      "target_aligned": true,
+      "target_offset": [
+        0,
+        3
+      ],
+      "work": "12677_personality_plus_some_experiences_of_emma_mcchesney_and_her_son_jock_brat"
+    },
+    {
+      "antecedent": "Mr. Bennet",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        10,
+        20
+      ],
+      "diagnosis": "no pronoun concept",
+      "family": "he",
+      "family_nodes": [],
+      "family_spans": [
+        [
+          24,
+          26
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": false,
+          "state": "missing"
+        },
+        "revisable": {
+          "correct": false,
+          "state": "missing"
+        },
+        "stock": {
+          "correct": false,
+          "state": "missing"
+        }
+      },
+      "target": "he",
+      "target_aligned": false,
+      "target_offset": [
+        24,
+        26
+      ],
+      "work": "1342_pride_and_prejudice_brat"
+    },
+    {
+      "antecedent": "Dorothea",
+      "antecedent_aligned": true,
+      "antecedent_offset": [
+        25,
+        33
+      ],
+      "diagnosis": "multiple surface matches",
+      "family": "she",
+      "family_nodes": [
+        "s1.z4"
+      ],
+      "family_spans": [
+        [
+          17,
+          20
+        ],
+        [
+          37,
+          40
+        ]
+      ],
+      "outcomes": {
+        "four": {
+          "correct": false,
+          "state": "missing"
+        },
+        "revisable": {
+          "correct": false,
+          "state": "missing"
+        },
+        "stock": {
+          "correct": false,
+          "state": "missing"
+        }
+      },
+      "target": "her",
+      "target_aligned": false,
+      "target_offset": [
+        17,
+        20
+      ],
+      "work": "145_middlemarch_brat"
+    }
+  ],
+  "literary_target_mentions": 3,
+  "release_checks": {
+    "all_authored_branches": true,
+    "all_original_cup_branches": true,
+    "ambiguous_prefixes_and_disputes_have_no_active_identity": false,
+    "both_cup_candidates_retained": true,
+    "grounded_disputes_return_both_claims": false,
+    "no_lost_correct_or_new_wrong_on_frozen_short_comparison": true,
+    "nora_both_layouts_and_six_local_links": true,
+    "restart_and_correction": true,
+    "same_source_long_range": true
+  },
+  "scale": [
+    {
+      "gap": 1,
+      "lookup_db_hits": 30,
+      "n": 5,
+      "other_pending": 0,
+      "p50": 0.09877175000292482,
+      "p95": 0.09958920799545012,
+      "references_returned": 1,
+      "segments_per_second": 10.166754249340066
+    },
+    {
+      "gap": 8,
+      "lookup_db_hits": 30,
+      "n": 5,
+      "other_pending": 7,
+      "p50": 0.08956829200178618,
+      "p95": 0.09399200000189012,
+      "references_returned": 1,
+      "segments_per_second": 11.050676190857388
+    },
+    {
+      "gap": 100,
+      "lookup_db_hits": 30,
+      "n": 5,
+      "other_pending": 99,
+      "p50": 0.09111520800070139,
+      "p95": 0.12936491599975852,
+      "references_returned": 1,
+      "segments_per_second": 9.571410573310889
+    },
+    {
+      "gap": 10000,
+      "lookup_db_hits": 30,
+      "n": 5,
+      "other_pending": 9999,
+      "p50": 0.11378487500041956,
+      "p95": 0.12790674999996554,
+      "references_returned": 1,
+      "segments_per_second": 9.203982102839404
+    }
+  ],
+  "streams": {
+    "four": {
+      "audit": [
+        0,
+        8
+      ],
+      "confirmation": [
+        4,
+        16
+      ],
+      "cup": [
+        0,
+        14
+      ],
+      "prose": [
+        3,
+        12
+      ],
+      "scenes": [
+        1,
+        48
+      ],
+      "transfer": [
+        3,
+        24
+      ]
+    },
+    "revisable": {
+      "audit": [
+        3,
+        8
+      ],
+      "confirmation": [
+        16,
+        16
+      ],
+      "cup": [
+        14,
+        14
+      ],
+      "prose": [
+        3,
+        12
+      ],
+      "scenes": [
+        48,
+        48
+      ],
+      "transfer": [
+        24,
+        24
+      ]
+    },
+    "stock": {
+      "audit": [
+        1,
+        8
+      ],
+      "confirmation": [
+        2,
+        16
+      ],
+      "cup": [
+        6,
+        14
+      ],
+      "prose": [
+        3,
+        12
+      ],
+      "scenes": [
+        2,
+        48
+      ],
+      "transfer": [
+        4,
+        24
+      ]
+    }
+  },
+  "timings": {
+    "four": {
+      "frozen": {
+        "n": 231,
+        "p50": 0.10794820800219895,
+        "p95": 0.17461291699873982,
+        "segments_per_second": 9.536924336912163
+      },
+      "raw": {
+        "n": 19,
+        "p50": 1.5998520420034765,
+        "p95": 13.56301849999727,
+        "segments_per_second": 0.3044967871219786
+      }
+    },
+    "revisable": {
+      "frozen": {
+        "n": 231,
+        "p50": 0.12337941699661314,
+        "p95": 0.18047029100125656,
+        "segments_per_second": 8.481862850118368
+      },
+      "raw": {
+        "n": 19,
+        "p50": 1.130216459001531,
+        "p95": 8.279380040999968,
+        "segments_per_second": 0.44170760901396905
+      }
+    },
+    "stock": {
+      "frozen": {
+        "n": 231,
+        "p50": 0.10865366699727019,
+        "p95": 0.2026584169943817,
+        "segments_per_second": 9.21375894034391
+      },
+      "raw": {
+        "n": 19,
+        "p50": 1.198541165998904,
+        "p95": 11.063395083001524,
+        "segments_per_second": 0.3360709956758571
+      }
+    }
+  },
+  "v3_audit": [
+    {
+      "branch": "clarification",
+      "scene": 1,
+      "texts": [
+        "A dancer walked alongside a runner.",
+        "He stopped.",
+        "Only the dancer stopped."
+      ],
+      "trace": [
+        {
+          "after": 2,
+          "candidates": [
+            "dancer",
+            "runner"
+          ],
+          "correct": true,
+          "evidence": "73bc0239cc5c276acac2f53bf0417181ee792dfc7da4874a83b8fe6afa28bff9",
+          "expected": "pending",
+          "revision": 0,
+          "selected": [],
+          "state": "pending"
+        },
+        {
+          "after": 3,
+          "candidates": [
+            "runner",
+            "dancer"
+          ],
+          "correct": true,
+          "evidence": "47044be3cf31a3eea65916410e5accf34c1d348d05d9edc440c0df4c87279124",
+          "expected": "dancer",
+          "revision": 1,
+          "selected": [
+            "dancer"
+          ],
+          "state": "resolved"
+        }
+      ]
+    },
+    {
+      "branch": "conflict",
+      "scene": 1,
+      "texts": [
+        "A dancer walked alongside a runner.",
+        "He stopped.",
+        "Only the runner stopped.",
+        "Only the dancer stopped."
+      ],
+      "trace": [
+        {
+          "after": 2,
+          "candidates": [
+            "runner",
+            "dancer"
+          ],
+          "correct": true,
+          "evidence": "66c343376e4340d7e1be55be903218b0ff754934111836dc47fbc1d990da7997",
+          "expected": "pending",
+          "revision": 0,
+          "selected": [],
+          "state": "pending"
+        },
+        {
+          "after": 3,
+          "candidates": [
+            "runner",
+            "dancer"
+          ],
+          "correct": false,
+          "evidence": "66c343376e4340d7e1be55be903218b0ff754934111836dc47fbc1d990da7997",
+          "expected": "runner",
+          "revision": 0,
+          "selected": [],
+          "state": "pending"
+        },
+        {
+          "after": 4,
+          "candidates": [
+            "dancer",
+            "runner"
+          ],
+          "correct": false,
+          "evidence": "a2fa40c86f8c49dc475742d9591c8cc8a987facf8352669e9fe4816f39191380",
+          "expected": "disputed",
+          "revision": 1,
+          "selected": [
+            "dancer"
+          ],
+          "state": "resolved"
+        }
+      ]
+    },
+    {
+      "branch": "clarification",
+      "scene": 2,
+      "texts": [
+        "A locksmith greeted a teacher.",
+        "She smiled.",
+        "Only the teacher smiled."
+      ],
+      "trace": [
+        {
+          "after": 2,
+          "candidates": [
+            "teacher"
+          ],
+          "correct": false,
+          "evidence": "b06dc5b99bc7f0305f681400f248f5d5e457a4b3194b653f06977b1e4e8722fc",
+          "expected": "pending",
+          "revision": 0,
+          "selected": [
+            "teacher"
+          ],
+          "state": "resolved"
+        },
+        {
+          "after": 3,
+          "candidates": [
+            "teacher"
+          ],
+          "correct": true,
+          "evidence": "cbdcee308be7fb5e0712526a261dc29ca8a28734e3cda7cdc3e2a4e67029c2a3",
+          "expected": "teacher",
+          "revision": 1,
+          "selected": [
+            "teacher"
+          ],
+          "state": "resolved"
+        }
+      ]
+    },
+    {
+      "branch": "conflict",
+      "scene": 2,
+      "texts": [
+        "A locksmith greeted a teacher.",
+        "She smiled.",
+        "Only the locksmith smiled.",
+        "Only the teacher smiled."
+      ],
+      "trace": [
+        {
+          "after": 2,
+          "candidates": [
+            "teacher"
+          ],
+          "correct": false,
+          "evidence": "9f00fc097be6a1e03f3e554e758fb2beeb1e4521caf629ff47464e5f281dd66a",
+          "expected": "pending",
+          "revision": 0,
+          "selected": [
+            "teacher"
+          ],
+          "state": "resolved"
+        },
+        {
+          "after": 3,
+          "candidates": [
+            "teacher"
+          ],
+          "correct": false,
+          "evidence": "9f00fc097be6a1e03f3e554e758fb2beeb1e4521caf629ff47464e5f281dd66a",
+          "expected": "locksmith",
+          "revision": 0,
+          "selected": [
+            "teacher"
+          ],
+          "state": "resolved"
+        },
+        {
+          "after": 4,
+          "candidates": [
+            "teacher"
+          ],
+          "correct": false,
+          "evidence": "9940f8a30a8b70d61b1861337bb732c3ad9fd2c7a21bfe7eec18a8fd138a4032",
+          "expected": "disputed",
+          "revision": 1,
+          "selected": [
+            "teacher"
+          ],
+          "state": "resolved"
+        }
+      ]
+    },
+    {
+      "branch": "clarification",
+      "scene": 3,
+      "texts": [
+        "A kettle struck a pan.",
+        "It rang.",
+        "Only the pan rang."
+      ],
+      "trace": [
+        {
+          "after": 2,
+          "candidates": [
+            "pan",
+            "kettle"
+          ],
+          "correct": true,
+          "evidence": "5562c7411d945f478e15cbe1e1cca57855131e967ecdfaee4b5b286bf99b253d",
+          "expected": "pending",
+          "revision": 0,
+          "selected": [],
+          "state": "pending"
+        },
+        {
+          "after": 3,
+          "candidates": [
+            "kettle",
+            "pan"
+          ],
+          "correct": true,
+          "evidence": "89c8a2fd61930eb0de101a379a6399538d4825f9a4873ca51080a957f530f052",
+          "expected": "pan",
+          "revision": 1,
+          "selected": [
+            "pan"
+          ],
+          "state": "resolved"
+        }
+      ]
+    },
+    {
+      "branch": "conflict",
+      "scene": 3,
+      "texts": [
+        "A kettle struck a pan.",
+        "It rang.",
+        "Only the kettle rang.",
+        "Only the pan rang."
+      ],
+      "trace": [
+        {
+          "after": 2,
+          "candidates": [
+            "pan",
+            "kettle"
+          ],
+          "correct": true,
+          "evidence": "1673e2cdc8370223fbb8d88ac6db14148bc851d4470670737ff42a8965c22edd",
+          "expected": "pending",
+          "revision": 0,
+          "selected": [],
+          "state": "pending"
+        },
+        {
+          "after": 3,
+          "candidates": [
+            "pan",
+            "kettle"
+          ],
+          "correct": false,
+          "evidence": "1673e2cdc8370223fbb8d88ac6db14148bc851d4470670737ff42a8965c22edd",
+          "expected": "kettle",
+          "revision": 0,
+          "selected": [],
+          "state": "pending"
+        },
+        {
+          "after": 4,
+          "candidates": [
+            "kettle",
+            "pan"
+          ],
+          "correct": false,
+          "evidence": "1ff5ac9bc0ddc92d6a54abd4905272a354613876c475e5477eee9e7303215998",
+          "expected": "disputed",
+          "revision": 1,
+          "selected": [
+            "pan"
+          ],
+          "state": "resolved"
+        }
+      ]
+    },
+    {
+      "branch": "clarification",
+      "scene": 4,
+      "texts": [
+        "Pilar noticed Ada.",
+        "She turned.",
+        "Only Ada turned."
+      ],
+      "trace": [
+        {
+          "after": 2,
+          "candidates": [
+            "Ada",
+            "Pilar"
+          ],
+          "correct": true,
+          "evidence": "c11445255d9bc4ed6c2f7f358f7c718654244303a2df7061fe5eda0a3aee0f38",
+          "expected": "pending",
+          "revision": 0,
+          "selected": [],
+          "state": "pending"
+        },
+        {
+          "after": 3,
+          "candidates": [
+            "Ada",
+            "Pilar"
+          ],
+          "correct": true,
+          "evidence": "13b428895a883b9ac7f6648938510fbbc6e1a7198ee16bd7c0b2cfa6e7225fa0",
+          "expected": "Ada",
+          "revision": 1,
+          "selected": [
+            "Ada"
+          ],
+          "state": "resolved"
+        }
+      ]
+    },
+    {
+      "branch": "conflict",
+      "scene": 4,
+      "texts": [
+        "Pilar noticed Ada.",
+        "She turned.",
+        "Only Pilar turned.",
+        "Only Ada turned."
+      ],
+      "trace": [
+        {
+          "after": 2,
+          "candidates": [
+            "Pilar",
+            "Ada"
+          ],
+          "correct": true,
+          "evidence": "b9a804c194c202f71df1a2d0fad4d50fc01903b2616a486085a107416a93b3c3",
+          "expected": "pending",
+          "revision": 0,
+          "selected": [],
+          "state": "pending"
+        },
+        {
+          "after": 3,
+          "candidates": [
+            "Pilar",
+            "Ada"
+          ],
+          "correct": false,
+          "evidence": "b9a804c194c202f71df1a2d0fad4d50fc01903b2616a486085a107416a93b3c3",
+          "expected": "Pilar",
+          "revision": 0,
+          "selected": [],
+          "state": "pending"
+        },
+        {
+          "after": 4,
+          "candidates": [
+            "Ada",
+            "Pilar"
+          ],
+          "correct": false,
+          "evidence": "2f3b68904943813dd3663223811bc73a8862340c9574261626bd6b40bd5a5c02",
+          "expected": "disputed",
+          "revision": 1,
+          "selected": [
+            "Ada"
+          ],
+          "state": "resolved"
+        }
+      ]
+    }
+  ]
+}

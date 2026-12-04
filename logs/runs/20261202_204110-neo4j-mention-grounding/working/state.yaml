@@ -1,0 +1,25 @@
+{
+  "goal": "Recover recurring entities and pronoun spans in general prose for a coherent incremental graph",
+  "stage": "complete",
+  "hypothesis": "a text-first span layer can recover absent mention records; AMR attachment and identity require separate tests",
+  "last_observation": "All twelve antecedents align. Three targets exist and link. Six are lost at repeated surface forms and three lack a pronoun concept. Of 9,063 annotated supported forms in LitBank, 6,315 share their family in the sentence. Four out of four fresh conflicts retained an active identity.",
+  "next_step": "Research delivered. The proposed detector, attachment and prefix-level identity comparisons are future experiments.",
+  "active_action_ids": [],
+  "blockers": [],
+  "scope": "local detailed, mention grounding first",
+  "last_action": "Cross-checked fixture hashes, per-arm parse digests, source-span counts, release checks, links and the rendered figures.",
+  "todo_active": [],
+  "todo_done": [
+    "read-only evidence audit and corpus count",
+    "primary-source review and search trail",
+    "execution-ready experiment design",
+    "report, figures and artifact verification"
+  ],
+  "todo_blocked": [],
+  "evidence_refs": [
+    "reports/deep-research-mention-grounding.md",
+    "reports/evidence.json",
+    "reports/search-trail.json"
+  ],
+  "updated_at": "2026-12-02T21:01:39-05:00"
+}

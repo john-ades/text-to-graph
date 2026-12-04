@@ -1,0 +1,25 @@
+{
+  "active_action_ids": [],
+  "evidence_refs": [
+    "build/identity-v5/release-gates.json",
+    "build/identity-v5/validation-stream/review/scorecard.json",
+    "build/identity-v5/final-tests.log",
+    "logs/runs/20261202-identity-v5/reports/implementation-and-evaluation.md"
+  ],
+  "last_observation": "Both blinded sessions agreed on all 71 new items. V4 32/32, profile-only 29/30, v5 23/23, name trial 19/19; v5 and trial lost 9 and 13 supported links. Final suite 49 passed.",
+  "observation": "refined smoke retained Durbeyfield and Theodorus",
+  "prior_candidate": "build/identity-v5/locked.json",
+  "refinement": "map unique contained model extents at both ends before comparing rival pair logits",
+  "resource_policy": "run AMRBART and identity encoders in separate sequential processes",
+  "stage": "implementation and evaluation complete",
+  "updated_at": "2026-12-03T04:37:03.284692+00:00",
+  "release": "withheld",
+  "last_action": "adjudication check and release gate assessment",
+  "next_step": "A new study of alternate grounded mention extents and independent certification data is required before release.",
+  "completion": {
+    "implementation": true,
+    "deployed": false,
+    "precision_certified": false
+  },
+  "memory_skip_reason": "No relevant prior project procedure or insight records were returned. Current run evidence supplied close-out."
+}

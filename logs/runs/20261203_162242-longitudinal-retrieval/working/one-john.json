@@ -1,0 +1,24 @@
+{
+  "introduced": {
+    "alignment": "exact",
+    "action": "create",
+    "entity": "2ac32ec21352f320b7e6c0f3feb91d13a7bc87d9a82cbb11da15b81e56b965c8",
+    "candidates": [],
+    "node": "s1.z1",
+    "surface": "John",
+    "reason": "new scoped identifier"
+  },
+  "committed_return": {
+    "alignment": "exact",
+    "action": "defer",
+    "entity": null,
+    "candidates": [
+      "2ac32ec21352f320b7e6c0f3feb91d13a7bc87d9a82cbb11da15b81e56b965c8"
+    ],
+    "node": "s1.z0",
+    "surface": "John",
+    "reason": "insufficient distinguishing evidence"
+  },
+  "intro_delta": "28d8cb005133b2fd2bfe012ea90538a001504197d4c161e8c3b0afd759c27f5f",
+  "probe_delta": "de9f983e3ebbea7c9ec6cc58104c52e285092e50daf60b4498291bc7079c39de"
+}

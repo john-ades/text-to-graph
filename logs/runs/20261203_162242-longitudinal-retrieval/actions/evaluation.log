@@ -1,0 +1,231 @@
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 36.81 examples/s]
+/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/pyarrow/compute.py:230: FutureWarning: Specifying null_placement in SortOptions is deprecated as of 25.0.0. Specify null_placement per sort_key instead.
+  return options_class(*args, **kwargs)
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 358.27 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 292.14 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 361.14 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 445.40 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 385.47 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 307.70 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 345.32 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 325.85 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 377.19 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 451.63 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 318.47 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 214.14 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 181.82 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 222.01 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 360.89 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 293.68 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 282.18 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 435.14 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 392.43 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 374.12 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 239.76 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 301.03 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 276.01 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 353.98 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 328.42 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 271.51 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 284.59 examples/s]
+anchors 26 represented 22
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 333.89 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 344.02 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 403.22 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 370.65 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 275.20 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 367.92 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 407.85 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 390.79 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 371.34 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 396.51 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 408.17 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 384.59 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 321.03 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 389.26 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 411.33 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 338.09 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 389.88 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 415.77 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 314.46 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 336.49 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 330.36 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 266.95 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 413.23 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 390.46 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 332.35 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 337.49 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 384.94 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 301.47 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 339.59 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 350.78 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 398.89 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 351.13 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 381.40 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 289.52 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 385.47 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 394.76 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 338.52 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00,  8.77 examples/s]
+probe 0 1 38 Casey Bell 1 link
+probe 0 2 38 Casey Bell 1 defer
+probe 0 3 38 Casey Bell None defer
+probe 0 4 38 Casey Bell 2 link
+probe 0 5 38 Sam Lake 1 defer
+probe 0 6 38 Sam Lake 1 link
+probe 0 7 38 Sam Lake None defer
+probe 0 8 38 Sam Lake 1 link
+probe 0 9 38 Avery Shaw 1 defer
+probe 0 10 38 Avery Shaw 1 defer
+probe 0 11 38 Avery Shaw None defer
+probe 0 12 38 Avery Shaw 1 link
+probe 0 13 38 Quinn Rose 1 defer
+probe 0 14 38 Quinn Rose 1 defer
+probe 0 15 38 Quinn Rose None defer
+probe 0 16 38 Quinn Rose 1 link
+probe 0 17 38 John 1 link
+probe 0 18 38 John 1 link
+probe 0 19 38 John None defer
+probe 0 20 38 John None defer
+probe 0 21 38 The survey vessel None defer
+probe 0 22 38 Oriole 1 link
+probe 0 23 38 Oriole 2 link
+probe 0 24 38 Oriole None defer
+probe 0 25 38 Einstein’s 1 defer
+probe 0 26 38 Bruce Wayne's None create
+probe 0 27 38 David Shankbone 1 defer
+probe 0 28 38 [George H. W.] Bush 1 unobserved
+probe 0 29 38 G W None unobserved
+probe 0 30 38 my Maker 2 defer
+probe 0 31 38 Harry Potter 1 unobserved
+probe 0 32 38 Christ’s 1 create
+probe 0 33 38 Marilyn 1 unobserved
+probe 0 34 38 Gorbachev 1 create
+probe 0 35 38 Mrs. Claus 1 create
+probe 0 36 38 Political activist and philosopher Noam Chomsky 1 defer
+probe 0 37 38 Richard Nixon None create
+probe 0 38 38 Mr. Claus None create
+registrations 32
+probe 100 1 38 Casey Bell 1 link
+probe 100 2 38 Casey Bell 1 defer
+probe 100 3 38 Casey Bell None defer
+probe 100 4 38 Casey Bell 2 link
+probe 100 5 38 Sam Lake 1 defer
+probe 100 6 38 Sam Lake 1 link
+probe 100 7 38 Sam Lake None defer
+probe 100 8 38 Sam Lake 1 link
+probe 100 9 38 Avery Shaw 1 defer
+probe 100 10 38 Avery Shaw 1 defer
+probe 100 11 38 Avery Shaw None defer
+probe 100 12 38 Avery Shaw 1 link
+probe 100 13 38 Quinn Rose 1 defer
+probe 100 14 38 Quinn Rose 1 defer
+probe 100 15 38 Quinn Rose None defer
+probe 100 16 38 Quinn Rose 1 link
+probe 100 17 38 John 1 link
+probe 100 18 38 John 1 link
+probe 100 19 38 John None defer
+probe 100 20 38 John None defer
+probe 100 21 38 The survey vessel None defer
+probe 100 22 38 Oriole 1 link
+probe 100 23 38 Oriole 2 link
+probe 100 24 38 Oriole None defer
+probe 100 25 38 Einstein’s 1 defer
+probe 100 26 38 Bruce Wayne's None create
+probe 100 27 38 David Shankbone 1 defer
+probe 100 28 38 [George H. W.] Bush 1 unobserved
+probe 100 29 38 G W None unobserved
+probe 100 30 38 my Maker 2 defer
+probe 100 31 38 Harry Potter 1 unobserved
+probe 100 32 38 Christ’s 1 create
+probe 100 33 38 Marilyn 1 unobserved
+probe 100 34 38 Gorbachev 1 create
+probe 100 35 38 Mrs. Claus 1 create
+probe 100 36 38 Political activist and philosopher Noam Chomsky 1 defer
+probe 100 37 38 Richard Nixon None create
+probe 100 38 38 Mr. Claus None create
+registrations 132
+registrations 260
+registrations 388
+registrations 516
+registrations 644
+registrations 772
+registrations 900
+registrations 1000
+probe 1000 1 38 Casey Bell 1 link
+probe 1000 2 38 Casey Bell 1 defer
+probe 1000 3 38 Casey Bell None defer
+probe 1000 4 38 Casey Bell 2 link
+probe 1000 5 38 Sam Lake 1 defer
+probe 1000 6 38 Sam Lake 1 link
+probe 1000 7 38 Sam Lake None defer
+probe 1000 8 38 Sam Lake 1 link
+probe 1000 9 38 Avery Shaw 1 defer
+probe 1000 10 38 Avery Shaw 1 defer
+probe 1000 11 38 Avery Shaw None defer
+probe 1000 12 38 Avery Shaw 1 link
+probe 1000 13 38 Quinn Rose 1 defer
+probe 1000 14 38 Quinn Rose 1 defer
+probe 1000 15 38 Quinn Rose None defer
+probe 1000 16 38 Quinn Rose 1 link
+probe 1000 17 38 John 1 link
+probe 1000 18 38 John 1 link
+probe 1000 19 38 John None defer
+probe 1000 20 38 John None defer
+probe 1000 21 38 The survey vessel None defer
+probe 1000 22 38 Oriole 1 link
+probe 1000 23 38 Oriole 2 link
+probe 1000 24 38 Oriole None defer
+probe 1000 25 38 Einstein’s 1 defer
+probe 1000 26 38 Bruce Wayne's None create
+probe 1000 27 38 David Shankbone 1 defer
+probe 1000 28 38 [George H. W.] Bush 1 unobserved
+probe 1000 29 38 G W None unobserved
+probe 1000 30 38 my Maker 2 defer
+probe 1000 31 38 Harry Potter 1 unobserved
+probe 1000 32 38 Christ’s 1 create
+probe 1000 33 38 Marilyn 1 unobserved
+probe 1000 34 38 Gorbachev 1 create
+probe 1000 35 38 Mrs. Claus 1 create
+probe 1000 36 38 Political activist and philosopher Noam Chomsky 1 defer
+probe 1000 37 38 Richard Nixon None create
+probe 1000 38 38 Mr. Claus None create
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 49.16 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 347.96 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 366.67 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 380.19 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 357.91 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 305.64 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 285.31 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 375.36 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 248.58 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 350.99 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 387.04 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 350.14 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 338.66 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 323.19 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 401.64 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 311.33 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 382.41 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 335.65 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 355.90 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 245.77 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 372.03 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 356.39 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 347.70 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 316.77 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 356.90 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 324.59 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 390.31 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 396.66 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 285.89 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 313.66 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 336.46 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 267.51 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 375.53 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 381.09 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 320.62 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 392.61 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 371.87 examples/s]
+Map:   0%|          | 0/1 [00:00<?, ? examples/s]Map: 100%|██████████| 1/1 [00:00<00:00, 406.15 examples/s]
+finished durable stream 38

@@ -1,0 +1,25 @@
+{
+  "sources": {
+    "rehearsal": ["Mira thanked Jo.", "Jo, an engineer, repaired pump P-17.", "Jo thanked Mira.", "Jo planned to repair pump P-18."],
+    "archive": ["Helen visited Oslo.", "Oslo hosted a festival.", "Bergen hosted an exhibition."],
+    "garden": ["Rosa planted tulips.", "Leo watered roses.", "Rosa planned to water lilies."],
+    "music": ["Nora hired Felix.", "Felix directed the orchestra.", "Felix hired Nora."],
+    "warehouse": ["Ada delivered a parcel.", "Omar counted six crates.", "Omar did not deliver a parcel."]
+  },
+  "cases": [
+    {"split":"development","query":"Mira thanked the engineer who repaired pump P-17.","facts":[["rehearsal",0,"thank-01"],["rehearsal",1,"repair-01"]],"bridge_roles":[":ARG1",":ARG0"]},
+    {"split":"held-out","query":"Helen visited the city that hosted a festival.","facts":[["archive",0,"visit-01"],["archive",1,"host-01"]],"bridge_roles":[":ARG1",":ARG0"]},
+    {"split":"held-out","query":"Nora hired the person who directed the orchestra.","facts":[["music",0,"hire-01"],["music",1,"direct-01"]],"bridge_roles":[":ARG1",":ARG0"]},
+    {"split":"held-out","query":"Rosa planted tulips.","facts":[["garden",0,"plant-01"]]},
+    {"split":"held-out","query":"Leo watered roses.","facts":[["garden",1,"water-01"]]},
+    {"split":"held-out","query":"Ada delivered a parcel.","facts":[["warehouse",0,"deliver-01"]]},
+    {"split":"held-out","query":"Omar counted six crates.","facts":[["warehouse",1,"count-01"]]},
+    {"split":"held-out","query":"Rosa watered lilies.","facts":[]},
+    {"split":"held-out","query":"Omar delivered a parcel.","facts":[]},
+    {"split":"held-out","query":"The orchestra directed Felix.","facts":[]},
+    {"split":"paraphrase","query":"The parcel was delivered by Ada.","facts":[["warehouse",0,"deliver-01"]]},
+    {"split":"paraphrase","query":"Who watered the roses?","facts":[["garden",1,"water-01"]]},
+    {"split":"paraphrase","query":"The orchestra was directed by the person Nora hired.","facts":[["music",0,"hire-01"],["music",1,"direct-01"]],"bridge_roles":[":ARG1",":ARG0"]},
+    {"split":"paraphrase","query":"Felix led the orchestra.","facts":[["music",1,"direct-01"]]}
+  ]
+}

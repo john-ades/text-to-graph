@@ -1,0 +1,2367 @@
+{
+  "as_of": "2026-12-02",
+  "scope": "English evidence-grounded text-to-graph; evaluation retrospective with mention grounding prioritized by user.",
+  "query_stages": {
+    "bleeding-edge": 40,
+    "frontier": 24,
+    "recent": 21,
+    "mid-term": 17,
+    "classic": 20
+  },
+  "total_search_queries": 122,
+  "scout_queries": 8,
+  "depth": "deep",
+  "intake_checkpoint_complete": true,
+  "frontier_first_scout": true,
+  "selected_primary_evidence_counts": {
+    "classic": 6,
+    "mid-term": 3,
+    "recent": 3,
+    "frontier": 8,
+    "bleeding-edge": 7
+  },
+  "primary_screen": [
+    {
+      "title": "LitBank",
+      "url": "https://aclanthology.org/2020.lrec-1.6/",
+      "published": "2020-05",
+      "days_old": [
+        2376,
+        2406
+      ],
+      "stage": "classic",
+      "relevance": "Literary mentions, chains, singletons, and scope of annotation."
+    },
+    {
+      "title": "LEAMR",
+      "url": "https://aclanthology.org/2021.acl-long.257/",
+      "published": "2021-08",
+      "days_old": [
+        1919,
+        1949
+      ],
+      "stage": "classic",
+      "relevance": "Alignment to subgraphs, relations and reentrancies. Table 3 distinguishes exact labeled reentrancy alignment."
+    },
+    {
+      "title": "Singleton detection",
+      "url": "https://aclanthology.org/2024.naacl-short.19/",
+      "published": "2024-06",
+      "days_old": [
+        885,
+        914
+      ],
+      "stage": "classic",
+      "relevance": "Separately supervises mention/singleton detection and linking."
+    },
+    {
+      "title": "OntoGUM",
+      "url": "https://aclanthology.org/2021.acl-short.59/",
+      "published": "2021-08",
+      "days_old": [
+        1919,
+        1949
+      ],
+      "stage": "classic",
+      "relevance": "Cross-genre comparison under a harmonized annotation scheme."
+    },
+    {
+      "title": "F-coref",
+      "url": "https://aclanthology.org/2022.aacl-demo.6/",
+      "published": "2022-11",
+      "days_old": [
+        1463,
+        1492
+      ],
+      "stage": "classic",
+      "relevance": "Fast character-span coreference baseline. Hardware timings are not local timings."
+    },
+    {
+      "title": "DocAMR",
+      "url": "https://aclanthology.org/2022.naacl-main.256/",
+      "published": "2022-07",
+      "days_old": [
+        1585,
+        1615
+      ],
+      "stage": "classic",
+      "relevance": "Document-level coreference and AMR evaluation."
+    },
+    {
+      "title": "BOOKCOREF",
+      "url": "https://aclanthology.org/2025.acl-long.1197/",
+      "published": "2025-07",
+      "days_old": [
+        489,
+        519
+      ],
+      "stage": "mid-term",
+      "relevance": "Gold and silver book-scale character testing, offline setting."
+    },
+    {
+      "title": "xCoRe",
+      "url": "https://aclanthology.org/2025.emnlp-main.1737/",
+      "published": "2025-11",
+      "days_old": [
+        367,
+        396
+      ],
+      "stage": "mid-term",
+      "relevance": "Window-based mention detection, clustering and cross-context merging."
+    },
+    {
+      "title": "Correct-Detect",
+      "url": "https://aclanthology.org/2025.emnlp-main.1527/",
+      "published": "2025-11",
+      "days_old": [
+        367,
+        396
+      ],
+      "stage": "mid-term",
+      "relevance": "Detecting ambiguity and answering clear cases jointly."
+    },
+    {
+      "title": "uCDCR",
+      "url": "https://lrec.elra.info/lrec2026-main-328",
+      "published": "2026-05",
+      "days_old": [
+        185,
+        215
+      ],
+      "stage": "recent",
+      "relevance": "Dataset harmonization, lexical diversity and differing entity/event annotation policies."
+    },
+    {
+      "title": "SETUP",
+      "url": "https://lrec.elra.info/lrec2026-main-762",
+      "published": "2026-05",
+      "days_old": [
+        185,
+        215
+      ],
+      "stage": "recent",
+      "relevance": "Sentence-level UMR parser benchmark only. A different formalism does not supply identity verification."
+    },
+    {
+      "title": "GUM release overview",
+      "url": "https://gucorpling.org/corpling/research/2026-05-02_gum_new.html",
+      "published": "2026-05-02",
+      "days_old": [
+        214,
+        214
+      ],
+      "stage": "recent",
+      "relevance": "Multi-genre document annotation and source diversity."
+    },
+    {
+      "title": "Interpretable coreference evaluation",
+      "url": "https://aclanthology.org/2026.acl-long.2126/",
+      "published": "2026-07",
+      "days_old": [
+        124,
+        154
+      ],
+      "stage": "frontier",
+      "relevance": "Typed mention and linking metrics on LitBank, PreCo and OntoNotes."
+    },
+    {
+      "title": "ImCoref-CeS",
+      "url": "https://aclanthology.org/2026.acl-long.1122/",
+      "published": "2026-07",
+      "days_old": [
+        124,
+        154
+      ],
+      "stage": "frontier",
+      "relevance": "Improved detector and optional cluster checking/splitting."
+    },
+    {
+      "title": "CorPipe 26",
+      "url": "https://aclanthology.org/2026.codi-1.27/",
+      "published": "2026-07",
+      "days_old": [
+        124,
+        154
+      ],
+      "stage": "frontier",
+      "relevance": "Specialized joint model evaluated against current multilingual baselines."
+    },
+    {
+      "title": "Two-stage CRAC adaptation",
+      "url": "https://aclanthology.org/2026.codi-1.23/",
+      "published": "2026-07",
+      "days_old": [
+        124,
+        154
+      ],
+      "stage": "frontier",
+      "relevance": "Headword output and dataset-specific adaptation; 27B is a poor first local comparison."
+    },
+    {
+      "title": "Generative multilingual coreference",
+      "url": "https://aclanthology.org/2026.codi-1.22/",
+      "published": "2026-07",
+      "days_old": [
+        124,
+        154
+      ],
+      "stage": "frontier",
+      "relevance": "Sliding windows/headwords on a multilingual benchmark."
+    },
+    {
+      "title": "CohTP",
+      "url": "https://aclanthology.org/2026.acl-long.1345/",
+      "published": "2026-07",
+      "days_old": [
+        124,
+        154
+      ],
+      "stage": "frontier",
+      "relevance": "Temporal compatibility when reconnecting events across documents."
+    },
+    {
+      "title": "Complex relation extraction",
+      "url": "https://aclanthology.org/2026.acl-short.17/",
+      "published": "2026-07",
+      "days_old": [
+        124,
+        154
+      ],
+      "stage": "frontier",
+      "relevance": "A small graph-based parser provides a meaningful comparator as relation density rises."
+    },
+    {
+      "title": "Does Memory Need Graphs?",
+      "url": "https://aclanthology.org/2026.acl-long.1232/",
+      "published": "2026-07",
+      "days_old": [
+        124,
+        154
+      ],
+      "stage": "frontier",
+      "relevance": "Dialogue memory benchmarking; QA evidence is complementary to graph construction accuracy."
+    },
+    {
+      "title": "LLMBridge",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1073/",
+      "published": "2026-10",
+      "days_old": [
+        32,
+        62
+      ],
+      "stage": "bleeding-edge",
+      "relevance": "Bridging has distinct gold and end-to-end tasks; a related item need not be the same entity."
+    },
+    {
+      "title": "Narrative entity tracking",
+      "url": "https://aclanthology.org/2026.emnlp-main.2231/",
+      "published": "2026-10",
+      "days_old": [
+        32,
+        62
+      ],
+      "stage": "bleeding-edge",
+      "relevance": "Entity tracking under narrative complexity motivates varying competitors as well as distance."
+    },
+    {
+      "title": "Plural reference",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1759/",
+      "published": "2026-10",
+      "days_old": [
+        32,
+        62
+      ],
+      "stage": "bleeding-edge",
+      "relevance": "Tests plural reference to entity groups; adding all alternatives to a single identity is inappropriate."
+    },
+    {
+      "title": "M3EC",
+      "url": "https://aclanthology.org/2026.emnlp-main.2502/",
+      "published": "2026-10",
+      "days_old": [
+        32,
+        62
+      ],
+      "stage": "bleeding-edge",
+      "relevance": "Multi-document event coreference setting, news and other media; transfer to prose is unresolved."
+    },
+    {
+      "title": "EviGraphRAG",
+      "url": "https://www.techscience.com/cmc/v90n1/70084/html",
+      "published": "2026-11-24",
+      "days_old": [
+        8,
+        8
+      ],
+      "stage": "bleeding-edge",
+      "relevance": "Issue edition. Exact evidence constraints and abstention, with weaker performance on parsed inputs."
+    },
+    {
+      "title": "From text to triples",
+      "url": "https://link.springer.com/article/10.1007/s44443-026-01523-7",
+      "published": "2026-11-23",
+      "days_old": [
+        9,
+        9
+      ],
+      "stage": "bleeding-edge",
+      "relevance": "Downstream harm from missed entities and an evaluation inflated by over-merging and leakage."
+    },
+    {
+      "title": "EMERGE v3",
+      "url": "https://arxiv.org/abs/2507.03617v3",
+      "published": "2026-11-07",
+      "days_old": [
+        25,
+        25
+      ],
+      "stage": "bleeding-edge",
+      "relevance": "Version-specific date. Real text paired with Wikipedia/Wikidata edits; separate scope from pronoun evidence."
+    }
+  ],
+  "screen_policy": "Dated primary papers and one author-maintained corpus update selected for the methods screen. Undated software manuals, standards and implementation READMEs are supplementary, outside the freshness denominator. Month-only release dates yield a range of days. EMERGE reflects the reviewed v3 revision.",
+  "search_groups": [
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "frontier-first scout",
+      "queries": [
+        "2026 October November December incremental knowledge graph construction streaming general text entity disambiguation revisable corrections benchmark graph memory",
+        "2026 November ambiguous pronouns multiple plausible antecedents calibration coreference benchmark abstention model plausible analysis",
+        "2026 September November document-level event coreference knowledge graphs source attribution factuality event linking narrative temporal scientific text benchmark",
+        "2026 October November evolving knowledge graph extraction correction contradiction explicit source provenance graph memory streaming false merge benchmark"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Event knowledge graph; retrieval-augmented question answering; claim-constraint verification; trustworthy artificial intelligence; provenance; false support",
+          "url": "https://www.techscience.com/cmc/online/detail/28352"
+        },
+        {
+          "title": "M3EC: A Multimodal Multidocument Benchmark for Event Extraction and Event Coreference Resolution",
+          "url": "https://aclanthology.org/2026.emnlp-main.2502/"
+        },
+        {
+          "title": "From text to triples: end-to-end knowledge graph construction and completion with type- and text-aware relational graph neural networks",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-01523-7"
+        },
+        {
+          "title": "Scientific Reports",
+          "url": "https://www.nature.com/articles/s41598-026-73358-1_reference.pdf"
+        },
+        {
+          "title": "Incremental Graph Construction Enables Robust Spectral Clustering of Texts",
+          "url": "https://link.springer.com/article/10.1007/s10994-026-07158-z"
+        }
+      ]
+    },
+    {
+      "stage_target": "frontier",
+      "batch": "frontier-first scout",
+      "queries": [
+        "2026 June July August dynamic knowledge graph construction streaming unstructured text temporal corrections entity resolution benchmark LiveGraph EMERGE",
+        "2026 June July August long document coreference ambiguity cross document entity linking streaming benchmark entity state changes knowledge graph",
+        "2026 June July August AMR document level graph event temporal relation claim attribution benchmark entity mention alignment narrative",
+        "2026 temporal graph memory evaluation counterevidence invalidation natural language evolving knowledge graph answer accuracy extraction Zep Graphiti LongMemEval verification"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://www.aai-labs.com/research/memory-under-noise-2026.pdf"
+        },
+        {
+          "title": "yet-another-agents-memory/docs/research/systems/2026-06-02-graphiti-zep.md at main · maksim-tsi/yet-another-agents-memory · GitHub",
+          "url": "https://github.com/maksim-tsi/yet-another-agents-memory/blob/main/docs/research/systems/2026-06-02-graphiti-zep.md"
+        },
+        {
+          "title": "Zep Temporal Memory and Stale Facts: A Reproducible 30-Case Fixture (2026) | RockB",
+          "url": "https://baeseokjae.github.io/posts/zep-temporal-memory-stale-fact-fixture-2026/"
+        },
+        {
+          "title": "Does Memory Need Graphs? A Unified Framework and Empirical Analysis",
+          "url": "https://aclanthology.org/2026.acl-long.1232.pdf"
+        },
+        {
+          "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+          "url": "https://arxiv.org/abs/2501.13956"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "grounding-front",
+      "queries": [
+        "EMNLP 2026 literary coreference resolution long documents pronoun mention detection span evaluation realistic end-to-end book novels",
+        "EMNLP 2026 literary character mention detection names nominals pronouns boundary narrative entity linking LitBank BookCoref",
+        "October November 2026 coreference end-to-end mention identification singletons generalization out of domain short spans CRAC",
+        "September November 2026 evidence first span anchored extraction alignments semantic parsing unaligned AMR mentions"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "BookCoref: Coreference Resolution at Book Scale",
+          "url": "https://aclanthology.org/2025.acl-long.1197.pdf"
+        },
+        {
+          "title": "BOOKCOREF: Coreference Resolution at Book Scale",
+          "url": "https://aclanthology.org/2025.acl-long.1197/"
+        },
+        {
+          "title": "BOOKCOREF: Coreference Resolution at Book Scale",
+          "url": "https://www.rivista.ai/wp-content/uploads/2025/07/ACL_2025_Martinellietal.pdf"
+        },
+        {
+          "title": "CRAC 2026 Shared Task | ÚFAL",
+          "url": "https://ufal.mff.cuni.cz/corefud/shared-task/2026"
+        },
+        {
+          "title": "Conference Reader",
+          "url": "https://jcls.io/media/journals/12/CCLS2026_Conference-Reader.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "grounding-front",
+      "queries": [
+        "EMNLP 2026 OntoNotes OntoGUM out of domain coreference mention detection singletons benchmark false negatives guidelines",
+        "October November 2026 fiction dialogue speaker identification coreference English novels book length benchmarks",
+        "October November 2026 coreference ambiguity multi-annotator pronoun disagreement alternative antecedents calibration",
+        "EMNLP 2026 modular entity mention detection mention retrieval cross document coreference ambiguous surface narratives evaluation"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Accepted Papers (2026) | Third Workshop on Uncertainty-Aware NLP @EMNLP 2026",
+          "url": "https://uncertainlp.github.io/2026/accepted-papers"
+        },
+        {
+          "title": "Natural Scientific Language Processing (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/nslp-2026/"
+        },
+        {
+          "title": "Deterministic Coreference Resolution Based",
+          "url": "https://web.stanford.edu/~jurafsky/pubs/coli_a_00152.pdf"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/emnlp/2025.emnlp-main.1737.pdf"
+        },
+        {
+          "title": "Incorporating Singletons and Mention-based Features in Coreference",
+          "url": "https://aclanthology.org/2023.ijcnlp-short.14.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "grounding-front",
+      "queries": [
+        "November 2026 graph construction end to end entities missed mention detection dominant source relation errors extracted graphs SciERC BioRED",
+        "October November 2026 benchmark evidence-grounded graph extraction from text span offsets entity normalization error decomposition",
+        "2026 EMNLP semantic parsing AMR alignment diverse surface references reentrancies node to span alignment English",
+        "2026 October November document understanding graph parsing implicit entities dropped pronominal reference alignment semantic role"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "From text to triples: end-to-end knowledge graph construction and completion with type- and text-aware relational graph neural networks",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-01523-7"
+        },
+        {
+          "title": "Understanding the Effect of Knowledge Graph Extraction Error on Downstream Graph Analyses: A Case Study on Affiliation Graphs",
+          "url": "https://link.springer.com/content/pdf/10.1007/s41109-025-00749-0.pdf"
+        },
+        {
+          "title": "Understanding the effect of knowledge graph extraction error on downstream graph analyses: a case study on affiliation graphs",
+          "url": "https://link.springer.com/article/10.1007/s41109-025-00749-0"
+        },
+        {
+          "title": "Structured evidence consolidation for reliable low-resource named entity recognition",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0957417426027429"
+        },
+        {
+          "title": "Proceedings of the 3rd Workshop on KNOwledge GRaphs & Agentic Systems Interplay (NORA 2026)",
+          "url": "https://aclanthology.org/2026.nora-1.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "grounding-front",
+      "queries": [
+        "EMNLP 2026 October constrained span extraction zero-shot entity mention pronoun named nominal extraction evaluation literary",
+        "EMNLP 2026 October coreference resolver mention detector all mentions gold spans ablation out of domain",
+        "2026 September October November incremental coreference English long narratives online bounded memory ambiguous entities paper",
+        "2026 October coreference repeated pronouns names mention extraction joint named entity recognition end to end entity linking literary text"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Document-level joint entity and relation extraction based on multi-task explicit interaction",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-00624-7"
+        },
+        {
+          "title": "Speech and Language Processing. Daniel Jurafsky & James H. Martin. Copyright © 2026. All rights reserved. Draft of August 19, 2026.",
+          "url": "https://web.stanford.edu/~jurafsky/slp3/24.pdf"
+        },
+        {
+          "title": "What Matters When Building Universal Multilingual Named Entity Recognition Models?",
+          "url": "https://aclanthology.org/2026.findings-emnlp.2403/"
+        },
+        {
+          "title": "Conference Reader",
+          "url": "https://jcls.io/media/journals/12/CCLS2026_Conference-Reader.pdf"
+        },
+        {
+          "title": "Findings of the Fourth Shared Task on Multilingual Coreference Resolution: Can LLMs Dethrone Traditional Approaches?",
+          "url": "https://aclanthology.org/anthology-files/pdf/crac/2025.crac-1.9.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "grounding-front",
+      "queries": [
+        "2026 October November mention and event coreference literary narrative books benchmark outcomes attribution stream fiction",
+        "2026 September October November independent benchmark entity grounding exact span relaxed head F1 nested mention errors coreference",
+        "2026 EMNLP factuality claim extraction speaker attribution negation role invariance event coreference temporal graph evaluation",
+        "October November 2026 noisy graph memory text information extraction missing evidence error retrieval source-grounded evaluation"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://www.aai-labs.com/research/memory-under-noise-2026.pdf"
+        },
+        {
+          "title": "FactRot: Auditing Typed Fact Survival Under Iterative LLM Rewriting",
+          "url": "https://aclanthology.org/2026.emnlp-main.2472v2.pdf"
+        },
+        {
+          "title": "Learning to remember: advances in memory mechanisms for large language models",
+          "url": "https://link.springer.com/article/10.1007/s44336-026-00044-1"
+        },
+        {
+          "title": "Noise thresholds and topology drift in planar memory graphs — Research",
+          "url": "https://davidamitchell.github.io/Research/research/2026-08-20-planar-memory-graph-topology-drift.html"
+        },
+        {
+          "title": "Computational Linguistics　　　　　　　　　　　　　　　　 Volume 52, Number 1",
+          "url": "https://aclanthology.org/2026.cl-1.1.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "grounding-front",
+      "queries": [
+        "2026 November model comparison long document literary coreference span pipeline Megabookcoref BookNLP Maverick pronouns",
+        "November 2026 ACL entity linking NIL new emerging entities incremental document stream entity disambiguation calibration",
+        "November 2026 source-grounded text graphs wrong entity merging abstention verification realistic benchmark coreference",
+        "2026 November implicit coreference omitted pronoun abstract meaning representation alignment literary discourse limitations"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://aclanthology.org/2026.acl-long.1122.pdf"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://iris.uniroma1.it/retrieve/5ac0d25e-35ac-4c5b-9cd2-077df692250f/Martinelli_BOOKCOREF_2025.pdf"
+        },
+        {
+          "title": "Bienále české lingvistiky 2026– Sborník abstraktů",
+          "url": "https://ucris.univie.ac.at/ws/portalfiles/portal/394557385/BCL2026_abstrakty_abstracts.pdf"
+        },
+        {
+          "title": "Computational Linguistics",
+          "url": "https://plato.stanford.edu/archives/spr2026/entries/computational-linguistics/"
+        },
+        {
+          "title": "Prompt-Based Abstention Fails Under Misleading Context: A Controlled Study of Small Frozen RAG Models",
+          "url": "https://borowiecki.dev/pdf/2608.22228"
+        }
+      ]
+    },
+    {
+      "stage_target": "frontier",
+      "batch": "midyear-methods",
+      "queries": [
+        "ACL 2026 July coreference resolution book-scale literary characters domain mismatch speaker quotation novels document split",
+        "ACL July 2026 coreference mention detection end to end gold mention oracle English cross-domain literary F1 pronouns",
+        "June August 2026 coreference benchmark ambiguous entities annotator disagreement multiple interpretations anaphora reference English text",
+        "ACL July 2026 mention detection nominal pronouns referentiality singleton shared task CorefUD English evaluation"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "BOOKCOREF: Coreference Resolution at Book Scale",
+          "url": "https://aclanthology.org/2025.acl-long.1197/"
+        },
+        {
+          "title": "Bienále české lingvistiky 2026– Sborník abstraktů",
+          "url": "https://ucris.univie.ac.at/ws/portalfiles/portal/394557385/BCL2026_abstrakty_abstracts.pdf"
+        },
+        {
+          "title": "CRAC 2026 Shared Task | ÚFAL",
+          "url": "https://ufal.mff.cuni.cz/corefud/shared-task/2026"
+        },
+        {
+          "title": "Structured Linguistic Data and Evaluation (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/slide-2026/"
+        },
+        {
+          "title": "CRAC 2024 Shared Task | ÚFAL",
+          "url": "https://ufal.mff.cuni.cz/cs/node/2674"
+        }
+      ]
+    },
+    {
+      "stage_target": "frontier",
+      "batch": "midyear-methods",
+      "queries": [
+        "ACL 2026 mention-level implicit participants semantic parsing AMR node span alignments July AMR graph parsing text aligner role extraction",
+        "July 2026 alignments baseline cross attention AMR spans surface forms reentrancy aligner neural graph English semantic parsing",
+        "June July 2026 evaluation mention detection offset span surface mention coreference representations discourse GUM models",
+        "June August 2026 entity span grounding narrative actor references LitBank BookNLP BookCoref pronoun evidence raw text"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "booknlp/README.md at main · booknlp/booknlp · GitHub",
+          "url": "https://github.com/booknlp/booknlp/blob/main/README.md"
+        },
+        {
+          "title": "What's new in GUM?",
+          "url": "https://gucorpling.org/corpling/research/2026-05-02_gum_new.html"
+        },
+        {
+          "title": "Table 8: Definitions of the canonical result columns used in the baseline tables. Aggregate columns are overall results, not modality-specific subsets unless explicitly marked otherwise.",
+          "url": "https://aclanthology.org/2026.aacl-long.185.pdf"
+        },
+        {
+          "title": "A Survey of Meaning Representations – From Theory to Practical Utility",
+          "url": "https://aclanthology.org/2024.naacl-long.159.pdf"
+        },
+        {
+          "title": "**Coreference.** Identifying the spans of text that correspond to entity classes is useful for aggregating together those mentions whose names are determinative of their identity—for example, just about every mention of *New York City* in a text will refer to the unique city known by that name. But there is often ambiguity in mapping mentions to entities—e.g., for the 72 mentions of “Miss Bennett” in *Pride and Prejudice*, which specific mentions refer to Elizabeth, Jane, Lydia, Mary, or Kitty? This issue is exacerbated when pronouns are also considered as potential entities (who does *she* refer to?). Coreference resolution is the challenge of clustering these ambiguous mentions so that all mentions that co-refer to the same distinct entity are placed in the same cluster.",
+          "url": "https://people.ischool.berkeley.edu/~dbamman/pubs/pdf/Bamman_DH_Debates_CompHum.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "frontier",
+      "batch": "midyear-methods",
+      "queries": [
+        "ACL 2026 July *coreference* long documents entity boundaries mention filtering proposals multilingual long-context specialization",
+        "June August 2026 streaming cross document entity resolution mention retrieval disambiguation pairwise encoder entity profile xCoRe open-world",
+        "June August 2026 pronoun coreference resolution narrative literary names boundary recall literary entities reading comprehension quotation data",
+        "ACL 2026 cross document event coreference temporal coherence evidence attribution event time source conflict test"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Incorporating Temporal Coherence to Cross-Document Event Coreference Resolution",
+          "url": "https://doi.org/10.18653/v1/2026.acl-long.1345"
+        },
+        {
+          "title": "Incorporating Temporal Coherence to Cross-Document Event Coreference Resolution",
+          "url": "https://aclanthology.org/2026.acl-long.1345.pdf"
+        },
+        {
+          "title": "<visual_element id=\"e1\">",
+          "url": "https://aclanthology.org/2026.acl-long.1345.pdf"
+        },
+        {
+          "title": "A Understanding Event Relations",
+          "url": "https://aclanthology.org/2024.acl-long.512.pdf"
+        },
+        {
+          "title": "Microsoft Word - LREC_2018_Crossdoc_crosslanguage_event_hopper_final.pdf",
+          "url": "https://aclanthology.org/L18-1558.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "frontier",
+      "batch": "midyear-methods",
+      "queries": [
+        "ACL 2026 July grounded entity relation extraction evaluation knowledge graph natural language segmentation document graph mention span false negative",
+        "ACL July 2026 unified graph memory analysis extraction retrieval evidence Does Memory Need Graphs evaluation corpus official repository",
+        "VLDB SIGMOD June July 2026 LiveGraph evolving knowledge graph construction streaming data semantic regression entity disambiguation official dataset",
+        "June August 2026 benchmark changed facts stream KG deduplication EMERGE entity resolution temporal corrections KG update metrics"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Failure Modes of Imperfect Relational Context in LLM Document Extraction",
+          "url": "https://aclanthology.org/2026.nora-1.3.pdf"
+        },
+        {
+          "title": "Does Memory Need Graphs? A Unified Framework and Empirical Analysis",
+          "url": "https://aclanthology.org/2026.acl-long.1232.pdf"
+        },
+        {
+          "title": "LLMs Underperform Graph-Based Parsers on Supervised Relation Extraction for Complex Graphs",
+          "url": "https://aclanthology.org/2026.acl-short.17/"
+        },
+        {
+          "title": "LLMs as Knowledge Graph Refiners:",
+          "url": "https://aclanthology.org/2026.acl-long.1353.pdf"
+        },
+        {
+          "title": "Proceedings of the 3rd Workshop on KNOwledge GRaphs & Agentic Systems Interplay (NORA 2026)",
+          "url": "https://aclanthology.org/2026.nora-1.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "frontier",
+      "batch": "midyear-methods",
+      "queries": [
+        "June August 2026 benchmark sentence-to-document AMR parsing alternative discourse meaning representation cross-sentence coreference UMR text surface mapping",
+        "June August 2026 literary corpus character mentions pronoun dropped possessive full versus head span BookCoref large-scale analysis",
+        "July August 2026 NLP refined coreference evaluation mention hallucination entity identification F1 raw text no gold span",
+        "June August 2026 plural split antecedent expletive pronoun literary entity coreference gold evaluation annotation schemes"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "SpringerNature_Schizophr_802 1..15",
+          "url": "https://www.nature.com/articles/s41537-026-00802-6_reference.pdf"
+        },
+        {
+          "title": "Evaluation of named entity coreference",
+          "url": "https://aclanthology.org/W19-2801.pdf"
+        },
+        {
+          "title": "SETUP: Sentence-level English-To-Uniform Meaning Representation Parser - LREC 2026 | LREC Proceedings",
+          "url": "https://lrec.elra.info/lrec2026-main-762"
+        },
+        {
+          "title": "CRAC 2026 Shared Task | ÚFAL",
+          "url": "https://ufal.mff.cuni.cz/corefud/shared-task/2026"
+        },
+        {
+          "title": "Interpretable Coreference Resolution Evaluation Using Explicit Semantics",
+          "url": "https://aclanthology.org/2026.acl-long.2126.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "recent",
+      "batch": "winter-spring",
+      "queries": [
+        "December 2025 May 2026 literary character extraction coreference mention detection book scale literary narratives BookCoref transfer book-level state of art test",
+        "December 2025 May 2026 long document coreference resolution end to end English novels LitBank BookCoref full data book splitter partial annotation",
+        "May 2026 LREC coreference entity mention detection all mentions CoNLL F1 anaphora singletons novel prose GUM LitBank",
+        "2026 LREC mention detection annotation gold vs predicted mentions entity and event coreference annotation within and cross document uCDCR"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "BOOKCOREF: Coreference Resolution at Book Scale",
+          "url": "https://aclanthology.org/2025.acl-long.1197/"
+        },
+        {
+          "title": "BookCoref: Coreference Resolution at Book Scale",
+          "url": "https://aclanthology.org/2025.acl-long.1197.pdf"
+        },
+        {
+          "title": "Piecing Together Cross-Document Coreference Resolution Datasets: Systematic Dataset Analysis and Unification - LREC 2026 | LREC Proceedings",
+          "url": "https://lrec.elra.info/lrec2026-main-328"
+        },
+        {
+          "title": "BOOKCOREF: Coreference Resolution at Book Scale",
+          "url": "https://arxiv.org/abs/2507.12075"
+        },
+        {
+          "title": "Schema Learning Corpus: Data and Annotation Focused on Complex Events",
+          "url": "https://www.ldc.upenn.edu/sites/default/files/lrec2024-schema-learning-corpus.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "recent",
+      "batch": "winter-spring",
+      "queries": [
+        "LREC 2026 May multilingual coreference system cross domain pronominal mentions speaker genre English benchmark CorefUD nested heads",
+        "January May 2026 character network extraction prose literary domain missing mentions explicit versus implicit entity grounding BookNLP false positives benchmark",
+        "March May 2026 open source mention detection English entities nominals coreference spacy token spans off the shelf general text coref models",
+        "2026 LREC CorefGEC evaluate pronoun chain mention extraction english GUM graph coreference corpus nested spans split antecedents"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "What's new in GUM?",
+          "url": "https://gucorpling.org/corpling/research/2026-05-02_gum_new.html"
+        },
+        {
+          "title": "UD_English-GUM/README.md at master · UniversalDependencies/UD_English-GUM · GitHub",
+          "url": "https://github.com/UniversalDependencies/UD_English-GUM/blob/master/README.md"
+        },
+        {
+          "title": "Piecing Together Cross-Document Coreference Resolution Datasets: Systematic Dataset Analysis and Unification - LREC 2026 | LREC Proceedings",
+          "url": "https://lrec.elra.info/lrec2026-main-328"
+        },
+        {
+          "title": "CorefUD 1.0: Coreference Meets Universal Dependencies",
+          "url": "https://aclanthology.org/2022.lrec-1.520.pdf"
+        },
+        {
+          "title": "coref — SLM coreference",
+          "url": "https://mova.elamur.ai/free/en/docs/coref/"
+        }
+      ]
+    },
+    {
+      "stage_target": "recent",
+      "batch": "winter-spring",
+      "queries": [
+        "LREC 2026 AMR English aligner reentrancy alignments document level natural language coreference mapping surface pronouns UMR",
+        "2026 May LREC Uniform Meaning Representation parser SETUP evaluation AMR alignments word tokens document-level links",
+        "2026 January May AMR reentrancy spans English gold alignments Google T5 cross attention semantic graphs multiple pronouns",
+        "2026 May grounding semantic parses entity mention extraction nonverbal reference character offsets AMR alignments evaluation false attachments"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "SETUP: Sentence-level English-To-Uniform Meaning Representation Parser - LREC 2026 | LREC Proceedings",
+          "url": "https://lrec.elra.info/lrec2026-main-762"
+        },
+        {
+          "title": "Proceedings of the 1st SLiDE Workshop @ LREC 2026",
+          "url": "https://www.slide-workshop.org/book.pdf"
+        },
+        {
+          "title": "Proceedings of The Seventh International Workshop on Designing Meaning Representations (DMR 2026) @ LREC 2026",
+          "url": "https://lrec-conf.org/proceedings/lrec2026/workshops/dmr/2026.dmr-1.0.pdf"
+        },
+        {
+          "title": "UMR Parsing | ÚFAL",
+          "url": "https://ufal.mff.cuni.cz/node/2928"
+        },
+        {
+          "title": "Proceedings of the 1st SLiDE Workshop @ LREC 2026",
+          "url": "https://www.slide-workshop.org/book.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "recent",
+      "batch": "winter-spring",
+      "queries": [
+        "2026 February April emerging entity discovery cross-context coreference retrieval NIL linking new entity streaming AMR graph xCoRe ATOM",
+        "2026 May Findings semantic document-level event coreference same event participants claim evidence contradictions online updates",
+        "May 2026 benchmark graph memory construction streaming KG update from scratch atomic validation provenance entity linking stage errors",
+        "May 2026 benchmark unseen documents distributed coreference mention linkage literary characters false merges same name holding out books"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Proceedings of the First Workshop on Language Technologies for Crisis Preparedness and Response",
+          "url": "https://aclanthology.org/2026.lt4cpr-1.pdf"
+        },
+        {
+          "title": "A Case Study: Evaluating Frontier LLMs on an Unseen Multi-Channel Literary Cryptography Benchmark - Research - Hugging Face Forums",
+          "url": "https://discuss.huggingface.co/t/a-case-study-evaluating-frontier-llms-on-an-unseen-multi-channel-literary-cryptography-benchmark/178401/1"
+        },
+        {
+          "title": "atlas/dawn/memory/STATE.md at main · The-OASIS-Project/atlas · GitHub",
+          "url": "https://github.com/The-OASIS-Project/atlas/blob/main/dawn/memory/STATE.md"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/2025.emnlp-main.1737.pdf"
+        },
+        {
+          "title": "Entity Linking with Wikidata: A Systematic Literature Review",
+          "url": "https://gipplab.uni-goettingen.de/wp-content/papercite-data/pdf/scharpf2026.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "recent",
+      "batch": "winter-spring",
+      "queries": [
+        "May 2026 data compound KG construction LiveGraph EMERGE incremental extraction correction official arxiv code evaluation benchmarks",
+        "LREC 2026 March entity resolution natural language textual source mentions W3C Web Annotation offset code points reentrancies plural referents",
+        "January May 2026 calibration entity linking wrong merge selective prediction precision coverage coreference abstain ambiguous pronoun data",
+        "May 2026 novel long narrative QA benchmark identity tracking state changes exact evidence graph question answering fiction pronoun speakers"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "LiteraryQA: Towards Effective Evaluation of Long-document Narrative QA",
+          "url": "https://aclanthology.org/2025.emnlp-main.1729.pdf"
+        },
+        {
+          "title": "NovelQA: A Benchmark for Long-Range Novel Question Answering",
+          "url": "https://openreview.net/pdf?id=O8v-eHEZiav"
+        },
+        {
+          "title": "Addressing Key Challenges in Narrative Understanding",
+          "url": "https://tesidottorato.depositolegale.it/handle/20.500.14242/368870"
+        },
+        {
+          "title": "Scaling Long-Form Story Generation via Narrative State Tracking",
+          "url": "https://www.researchgate.net/publication/415029552_Scaling_Long-Form_Story_Generation_via_Narrative_State_Tracking"
+        },
+        {
+          "title": "PERSISTQA: DIAGNOSING IDENTITY ASSOCIATION IN LONG-VIDEO QUESTION ANSWERING | acceptodds",
+          "url": "https://acceptodds.com/papers/iclr2027-51243"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 BookCoref coreference resolution book scale silver training gold evaluation  novel mentions LitBank major characters official repository Maverick authors"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "BOOKCOREF: Coreference Resolution at Book Scale",
+          "url": "https://aclanthology.org/2025.acl-long.1197/"
+        },
+        {
+          "title": "BookCoref: Coreference Resolution at Book Scale",
+          "url": "https://aclanthology.org/2025.acl-long.1197.pdf"
+        },
+        {
+          "title": "BookCoref: Coreference Resolution at Book Scale",
+          "url": "https://iris.uniroma1.it/retrieve/5ac0d25e-35ac-4c5b-9cd2-077df692250f/Martinelli_BOOKCOREF_2025.pdf"
+        },
+        {
+          "title": "BOOKCOREF: Coreference Resolution at Book Scale",
+          "url": "https://arxiv.org/abs/2507.12075"
+        },
+        {
+          "title": "bookcoref/README.md at main · SapienzaNLP/bookcoref · GitHub",
+          "url": "https://github.com/SapienzaNLP/bookcoref/blob/main/README.md"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 EMNLP xCoRe cross-context coreference resolution entity retrieval mention candidates benchmark paper official repository disambiguation"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/2025.emnlp-main.1737/"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/2025.emnlp-main.1737.pdf"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/emnlp/2025.emnlp-main.1737.pdf"
+        },
+        {
+          "title": "x{C}o{R}e: Cross-context Coreference Resolution",
+          "url": "https://iris.uniroma1.it/handle/11573/1762314"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/emnlp/2025.emnlp-main.1737.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 EMNLP pronoun ambiguity plausible antecedents gold disagreement ambiguous coreference anaphora deferred decisions text"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Correct-Detect: Balancing Performance and Ambiguity Through the Lens of Coreference Resolution in LLMs",
+          "url": "https://aclanthology.org/2025.emnlp-main.1527.pdf"
+        },
+        {
+          "title": "Correct-Detect: Balancing Performance and Ambiguity Through the Lens of Coreference Resolution in LLMs",
+          "url": "https://aclanthology.org/2025.emnlp-main.1527/"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://aclanthology.org/2025.emnlp-main.1527.pdf"
+        },
+        {
+          "title": "since both expressions refer to the same entity, they are co-referents.",
+          "url": "https://aclanthology.org/2025.emnlp-main.1527.pdf"
+        },
+        {
+          "title": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC 2025)",
+          "url": "https://aclanthology.org/2025.crac-1.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 character coreference tagger BookNLP English small big first class mentions PROP NOM PRON char offset coreference literary fiction training LitBank overlap contemporary literature"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "GitHub - booknlp/booknlp: BookNLP, a natural language processing pipeline for books · GitHub",
+          "url": "https://github.com/booknlp/booknlp"
+        },
+        {
+          "title": "BookCoref: Coreference Resolution at Book Scale",
+          "url": "https://aclanthology.org/2025.acl-long.1197.pdf"
+        },
+        {
+          "title": "booknlp/README.md at main · booknlp/booknlp · GitHub",
+          "url": "https://github.com/booknlp/booknlp/blob/main/README.md"
+        },
+        {
+          "title": "BOOKCOREF: Coreference Resolution at Book Scale",
+          "url": "https://aclanthology.org/2025.acl-long.1197/"
+        },
+        {
+          "title": "booknlp/README.md at main · booknlp/booknlp · GitHub",
+          "url": "https://github.com/booknlp/booknlp/blob/main/README.md?plain=1"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 EMNLP document semantic graph AMR alignment nodes edges reentrancy source token aligner aligner multilingual AMR neural span recovering omitted mentions",
+        "2025 AMR parsing reentrancy alignment coreference LEAMR contextual aligner multilingual English published"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "A Hybrid Neuro-Symbolic Pipeline for Coreference Resolution and AMR-Based Semantic Parsing",
+          "url": "https://www.mdpi.com/2078-2489/16/7/529"
+        },
+        {
+          "title": "Less is Enough: Less-Resourced Multilingual AMR Parsing",
+          "url": "https://aclanthology.org/2024.isa-1.11/"
+        },
+        {
+          "title": "3.4 Alignment Extraction",
+          "url": "https://www.diag.uniroma1.it/~navigli/pubs/ACL_2023_Martinezetal.pdf"
+        },
+        {
+          "title": "AMR Bibliography",
+          "url": "https://nert-nlp.github.io/AMR-Bibliography/"
+        },
+        {
+          "title": "GitHub - ablodge/leamr: A structurally comprehensive dataset of AMR-to-text alignments for coverage of a larger variety of linguistic phenomena, for research related to AMR parsing, generation, and evaluation. · GitHub",
+          "url": "https://github.com/ablodge/leamr"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 contemporary entity mention detection model independent boundary detection singletons pronouns coreference predicted versus gold mention spans English Maverick split tagging"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Wenzheng Zhang, Sam Wiseman, and Karl Stratos. 2023. [Seq2seq is all you need for coreference resolution](blue hyperlink). In *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing*, pages 11493–11504, Singapore. Association for Computational Linguistics.",
+          "url": "https://aclanthology.org/2025.emnlp-main.1737.pdf"
+        },
+        {
+          "title": "SPLICE: A Singleton-Enhanced PipeLIne for Coreference",
+          "url": "https://aclanthology.org/2024.lrec-main.1321.pdf"
+        },
+        {
+          "title": "Findings of the Fourth Shared Task on Multilingual Coreference Resolution: Can LLMs Dethrone Traditional Approaches?",
+          "url": "https://aclanthology.org/anthology-files/pdf/crac/2025.crac-1.9.pdf"
+        },
+        {
+          "title": "Findings of the Fourth Shared Task on Multilingual Coreference Resolution: Can LLMs Dethrone Traditional Approaches?",
+          "url": "https://aclanthology.org/2025.crac-1.9.pdf"
+        },
+        {
+          "title": "Separately Parameterizing Singleton Detection Improves End-to-end Neural Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/anthology-files/pdf/naacl/2024.naacl-short.19.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 small generalizable coreference model retrieval-based event and entity cross-context official coreference benchmark diverse entities xCoRe mention identification assumptions"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/2025.emnlp-main.1737/"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/2025.emnlp-main.1737.pdf"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/emnlp/2025.emnlp-main.1737.pdf"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/emnlp/2025.emnlp-main.1737.pdf"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/emnlp/2025.emnlp-main.1737.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 EMNLP incremental streaming evolving knowledge graph benchmark LiveGraph Compound AI dynamic update graph extraction errors alternatives EMERGE"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "[Paper Note] EMERGE: A Benchmark for Updating Knowledge Graphs with Emerging Textual Knowledge",
+          "url": "https://en.papernotes.org/NeurIPS2026/graph_learning/emerge_a_benchmark_for_updating_knowledge_graphs_with_emerging_textual_knowledge/"
+        },
+        {
+          "title": "EMERGE: A Benchmark for Updating Knowledge Graphs with Emerging Textual Knowledge",
+          "url": "https://borowiecki.dev/pdf/2507.03617"
+        },
+        {
+          "title": "EMERGE: A Benchmark for Updating Knowledge Graphs with Emerging Textual Knowledge",
+          "url": "https://borowiecki.dev/pdf/2507.03617"
+        },
+        {
+          "title": "GitHub - ScaDS/KGI-Bench: A framework for evaluating end-to-end pipelines that incrementally integrate heterogeneous data into an existing knowledge graph (KG). · GitHub",
+          "url": "https://github.com/ScaDS/KGI-Bench"
+        },
+        {
+          "title": "EMERGE: A Benchmark for Updating Knowledge Graphs with Emerging Textual Knowledge",
+          "url": "https://openreview.net/pdf/5594c7e1ae73af0990386101497050d6178faa0e.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 Graphiti Zep temporal knowledge graph episode evidence deduplicating nodes edges bitemporal time validity author repo limitations LongMemEval"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Using Knowledge Graphs to power LLM-Agent Memory",
+          "url": "https://blog.getzep.com/content/files/2025/01/ZEP__USING_KNOWLEDGE_GRAPHS_TO_POWER_LLM_AGENT_MEMORY_2025011700.pdf"
+        },
+        {
+          "title": "Using Knowledge Graphs to power LLM-Agent Memory",
+          "url": "https://blog.getzep.com/content/files/2025/01/ZEP__USING_KNOWLEDGE_GRAPHS_TO_POWER_LLM_AGENT_MEMORY_2025011700.pdf"
+        },
+        {
+          "title": "graphiti/graphiti_core/utils/maintenance/edge_operations.py at main · getzep/graphiti · GitHub",
+          "url": "https://github.com/getzep/graphiti/blob/main/graphiti_core/utils/maintenance/edge_operations.py"
+        },
+        {
+          "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+          "url": "https://research.elamur.ai/free/en/papers/rasmussen-2025-zep-temporal-knowledge-graph-architecture/"
+        },
+        {
+          "title": "Zep/Graphiti: agent memory as a bi-temporal knowledge graph - Database Learning Path",
+          "url": "https://aviavni.github.io/database-learning-path/topics/38-graphrag-agent-memory/reading-zep-graphiti.html"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 NAACL document-level coreference resolution long documents sparse memory entity ranking recent mentions streaming causal coreference gold candidate precision"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/2025.emnlp-main.1737/"
+        },
+        {
+          "title": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC 2025)",
+          "url": "https://aclanthology.org/2025.crac-1.pdf"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/2025.emnlp-main.1737.pdf"
+        },
+        {
+          "title": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC 2025)",
+          "url": "https://aclanthology.org/2025.crac-1.pdf"
+        },
+        {
+          "title": "xCoRe: Cross-context Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/emnlp/2025.emnlp-main.1737.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 ambiguity in natural language coreference resolution annotation ambiguity multiple valid interpretations pronouns anaphoric uncertainty CODI CRAC"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "EmbiText: Embracing Ambiguity by Annotation, Recognition and Generation of Pronominal Reference with Event-Entity Ambiguity",
+          "url": "https://aclanthology.org/2025.codi-1.14.pdf"
+        },
+        {
+          "title": "EmbiText: Embracing Ambiguity by Annotation, Recognition and Generation of Pronominal Reference with Event-Entity Ambiguity",
+          "url": "https://aclanthology.org/2025.codi-1.14/"
+        },
+        {
+          "title": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC 2025)",
+          "url": "https://aclanthology.org/2025.crac-1.pdf"
+        },
+        {
+          "title": "Proceedings of the 6th Workshop on Computational Approaches to Discourse, Context and Document-Level Inferences (CODI 2025)",
+          "url": "https://aclanthology.org/2025.codi-1.pdf"
+        },
+        {
+          "title": "It Depends: Resolving Referential Ambiguity in Minimal Contexts with Commonsense Knowledge",
+          "url": "https://aclanthology.org/2025.uncertainlp-main.20/"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 EMNLP extraction names nominals pronominal knowledge graph slot filling grounded annotations fine-grained entity types domain generalization GUM benchmark"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "SciNLP: A Domain-Specific Benchmark for Full-Text Scientific Entity and Relation Extraction in NLP",
+          "url": "https://aclanthology.org/2025.emnlp-main.732/"
+        },
+        {
+          "title": "<table id=\"e1\">",
+          "url": "https://aclanthology.org/2025.emnlp-main.1708.pdf"
+        },
+        {
+          "title": "Figure 2: A subset of the NLP fine-grained KG",
+          "url": "https://aclanthology.org/2025.emnlp-main.732.pdf"
+        },
+        {
+          "title": "MAKAR: a Multi-Agent framework based Knowledge-Augmented Reasoning for Grounded Multimodal Named Entity Recognition",
+          "url": "https://aclanthology.org/2025.emnlp-main.311.pdf"
+        },
+        {
+          "title": "DynamicNER: A Dynamic, Multilingual, and Fine-Grained Dataset for LLM-based Named Entity Recognition",
+          "url": "https://aclanthology.org/2025.emnlp-main.835/"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 BookCoref github sapienzaNLP bookcoref licenses gold test train BookNLP LitBank overlap trained BookNLP gold mentions entity linking"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "GitHub - SapienzaNLP/bookcoref: Repository of the ACL 2025 main conference paper \"BOOKCOREF: Coreference Resolution at Book Scale\" · GitHub",
+          "url": "https://github.com/sapienzanlp/bookcoref"
+        },
+        {
+          "title": "bookcoref/README.md at main · SapienzaNLP/bookcoref · GitHub",
+          "url": "https://github.com/SapienzaNLP/bookcoref/blob/main/README.md"
+        },
+        {
+          "title": "sapienzanlp/bookcoref · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/sapienzanlp/bookcoref"
+        },
+        {
+          "title": "BookCoref: Coreference Resolution at Book Scale",
+          "url": "https://iris.uniroma1.it/retrieve/5ac0d25e-35ac-4c5b-9cd2-077df692250f/Martinelli_BOOKCOREF_2025.pdf"
+        },
+        {
+          "title": "sapienzanlp/bookcoref · Datasets at Hugging Face",
+          "url": "https://chutes.b-cdn.net/datasets/sapienzanlp/bookcoref"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 graph memory raw text extraction truth corroboration evidence provenance QA benchmark LongMemEval knowledge updates abstention"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Published as a conference paper at ICLR 2025",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d813d324dbf0598bbdc9c8e79740ed01-Paper-Conference.pdf"
+        },
+        {
+          "title": "Grove on LongMemEval",
+          "url": "https://x-arc.ai/releases/grove/benchmark/grove-longmemeval-xarc.pdf?v=20261022"
+        },
+        {
+          "title": "activegraph-longmemeval/ACTIVEGRAPH_MEMORY_V4_REPORT.md at main · yoheinakajima/activegraph-longmemeval · GitHub",
+          "url": "https://github.com/yoheinakajima/activegraph-longmemeval/blob/main/ACTIVEGRAPH_MEMORY_V4_REPORT.md"
+        },
+        {
+          "title": "GitHub - Toramo747/honest-agent-memory: Honesty as a competitive edge: abstention & invalidation for agent memory on LongMemEval (ICLR 2025) · GitHub",
+          "url": "https://github.com/Toramo747/honest-agent-memory"
+        },
+        {
+          "title": "Published as a conference paper at ICLR 2025",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d813d324dbf0598bbdc9c8e79740ed01-Paper-Conference.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 LitBank character identification benchmark speaker attribution novel pronoun linking false positive graph querying quotation entities"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "CHAPTER 8. QUOTATION ATTRIBUTION IN LITERARY TEXTS",
+          "url": "https://ftp.cs.toronto.edu/pub/gh/Vishnubhotla-PhD-thesis-2024.pdf"
+        },
+        {
+          "title": "Evaluating LLMs for Quotation Attribution in Literary Texts: A Case",
+          "url": "https://aclanthology.org/anthology-files/anthology-files/pdf/naacl/2025.naacl-short.62.pdf"
+        },
+        {
+          "title": "GitHub - dbamman/litbank: Annotated dataset of 100 works of fiction to support tasks in natural language processing and the computational humanities. · GitHub",
+          "url": "https://github.com/dbamman/litbank"
+        },
+        {
+          "title": "litbank-1/README.md at master · kumar-shridhar/litbank-1 · GitHub",
+          "url": "https://github.com/kumar-shridhar/litbank-1/blob/master/README.md?plain=1"
+        },
+        {
+          "title": "Measuring Information Propagation in Literary Social Networks",
+          "url": "https://aclanthology.org/anthology-files/pdf/emnlp/2020.emnlp-main.47.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "mid-term",
+      "batch": "named-benchmarks",
+      "queries": [
+        "2025 evaluation direct coreference semantics head exact span boundary mismatch mention F1 errors hallucinated clusters coreference link precision"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference (CRAC 2025)",
+          "url": "https://aclanthology.org/2025.crac-1.pdf"
+        },
+        {
+          "title": "Evaluation of named entity coreference",
+          "url": "https://aclanthology.org/W19-2801.pdf"
+        },
+        {
+          "title": "Findings of the Fourth Shared Task on Multilingual Coreference Resolution: Can LLMs Dethrone Traditional Approaches?",
+          "url": "https://aclanthology.org/anthology-files/pdf/crac/2025.crac-1.9.pdf"
+        },
+        {
+          "title": "not sufficiently overlap with any CNER span are left unlabeled.",
+          "url": "https://aclanthology.org/2026.acl-long.2126.pdf"
+        },
+        {
+          "title": "Interpretable Coreference Resolution Evaluation Using Explicit Semantics",
+          "url": "https://aclanthology.org/2026.acl-long.2126.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "LitBank An Annotated Dataset of Coreference in English Literature Bamman Lewke Mansoor 100 works singleton nested head mention annotation BookNLP test"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "An Annotated Dataset of Coreference in English Literature",
+          "url": "https://aclanthology.org/2020.lrec-1.6/"
+        },
+        {
+          "title": "An Annotated Dataset of Coreference in English Literature",
+          "url": "https://aclanthology.org/2020.lrec-1.6.pdf"
+        },
+        {
+          "title": "GitHub - dbamman/litbank: Annotated dataset of 100 works of fiction to support tasks in natural language processing and the computational humanities. · GitHub",
+          "url": "https://github.com/dbamman/litbank"
+        },
+        {
+          "title": "An Annotated Dataset of Coreference in English Literature",
+          "url": "https://aclanthology.org/2020.lrec-1.6.pdf"
+        },
+        {
+          "title": "Available Datasets - Propp",
+          "url": "https://lattice-8094.github.io/propp/available_datasets/"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "English Abstract Meaning Representation AMR guidelines pronoun reentrancy coreference pronoun no separate node official example coreference she",
+        "Probabilistic Structure-Aware Algorithms Improved Variety Accuracy AMR-to-Text Alignment LEAMR reentrancy alignment test gold and automatic graph published ACL Blodgett Schneider"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Probabilistic, Structure-Aware Algorithms for Improved Variety, Accuracy, and Coverage of AMR Alignments",
+          "url": "https://aclanthology.org/2021.acl-long.257/"
+        },
+        {
+          "title": "Probabilistic, Structure-Aware Algorithms for Improved Variety,",
+          "url": "https://aclanthology.org/anthology-files/pdf/acl/2021.acl-long.257.pdf"
+        },
+        {
+          "title": "Probabilistic, Structure-Aware Algorithms for Improved Variety, Accuracy, and Coverage of AMR Alignments",
+          "url": "https://aclanthology.org/2021.acl-long.257.pdf"
+        },
+        {
+          "title": "Probabilistic, Structure-Aware Algorithms for Improved Variety, Accuracy, and Coverage of AMR Alignments",
+          "url": "https://arxiv.org/abs/2106.06002"
+        },
+        {
+          "title": "Probabilistic, Structure-Aware Algorithms for Improved Variety, Accuracy, and Coverage of AMR Alignments",
+          "url": "https://aclanthology.org/2021.acl-long.257.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "Word-Level Coreference Resolution Dobrovolskii 2021 head word to span exact coreference github predicted mentions English limitations"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Word-Level Coreference Resolution",
+          "url": "https://aclanthology.org/2021.emnlp-main.605/"
+        },
+        {
+          "title": "Word-Level Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/emnlp/2021.emnlp-main.605.pdf"
+        },
+        {
+          "title": "Word-Level Coreference Resolution",
+          "url": "https://aclanthology.org/2021.emnlp-main.605.pdf"
+        },
+        {
+          "title": "Word-Level Coreference Resolution",
+          "url": "https://arxiv.org/abs/2109.04127"
+        },
+        {
+          "title": "GitHub - vdobrovolskii/wl-coref: This repository contains the code for EMNLP-2021 paper \"Word-Level Coreference Resolution\" · GitHub",
+          "url": "https://github.com/vdobrovolskii/wl-coref"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "Maverick Efficient and Accurate Coreference Resolution Defragmented DeBERTa mention extraction candidate pruning Maverick MES official weights Sapienza ACL"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Efficient and Accurate Coreference Resol",
+          "url": "https://iris.uniroma1.it/retrieve/e4a5da24-da76-4044-9d35-89f7cec78ef0/Martinelli_Efficient_2024.pdf"
+        },
+        {
+          "title": "Efficient and Accurate Coreference Resol",
+          "url": "https://iris.uniroma1.it/retrieve/e4a5da24-da76-4044-9d35-89f7cec78ef0/Martinelli_Efficient_2024.pdf"
+        },
+        {
+          "title": "Efficient and Accurate Coreference Resol",
+          "url": "https://iris.uniroma1.it/retrieve/e4a5da24-da76-4044-9d35-89f7cec78ef0/Martinelli_Efficient_2024.pdf"
+        },
+        {
+          "title": "Maverick: Efficient and Accurate Coreference Resolution Defying Recent Trends",
+          "url": "https://aclanthology.org/2024.acl-long.722/"
+        },
+        {
+          "title": "GitHub - SapienzaNLP/maverick-coref · GitHub",
+          "url": "https://github.com/SapienzaNLP/maverick-coref"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "Separately Parameterizing Singleton Detection Improves End-to-end Neural Coreference Resolution predicted mentions LitBank generalization OntoGUM source repository"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Separately Parameterizing Singleton Detection Improves End-to-end Neural Coreference Resolution",
+          "url": "https://aclanthology.org/2024.naacl-short.19/"
+        },
+        {
+          "title": "Separately Parameterizing Singleton Detection Improves End-to-end Neural Coreference Resolution | Ian Porada",
+          "url": "https://ianporada.github.io/publications/zou-separately-2024/"
+        },
+        {
+          "title": "Separately Parameterizing Singleton Detection Improves End-to-end Neural Coreference Resolution",
+          "url": "https://www.cs.jhu.edu/~kevinduh/t/naacl24/final_pdf/paper293.pdf"
+        },
+        {
+          "title": "Separately Parameterizing Singleton Detection Improves End-to-end Neural Coreference Resolution",
+          "url": "https://aiconfpaper.com/paper/naacl-2024-2024.naacl-short.19"
+        },
+        {
+          "title": "Separately Parameterizing Singleton Detection Improves End-to-end Neural Coreference Resolution",
+          "url": "https://www.mendeley.com/catalogue/a8e50b6a-6169-3ece-a88d-7c3b61587af1/"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "Out of Domain Name Errors named entity and coreference OntoGUM How Well Do Standard Coreference Resolvers Generalize multiple genres ACL 2021"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "OntoGUM: Evaluating Contextualized SOTA Coreference Resolution on 12 More Genres",
+          "url": "https://aclanthology.org/2021.acl-short.59/"
+        },
+        {
+          "title": "OntoGUM: Evaluating Contextualized SOTA Coreference Resolution on 12 More Genres",
+          "url": "https://aclanthology.org/2021.acl-short.59.pdf"
+        },
+        {
+          "title": "Anatomy of OntoGUM—Adapting GUM to the OntoNotes Scheme to Evaluate Robustness of SOTA Coreference Algorithms",
+          "url": "https://aclanthology.org/2021.crac-1.15.pdf"
+        },
+        {
+          "title": "Evaluation of Named Entity Coreference",
+          "url": "https://www.aclweb.org/anthology/W19-2801.pdf"
+        },
+        {
+          "title": "Anatomy of OntoGUM—Adapting GUM to the OntoNotes Scheme to Evaluate Robustness of SOTA Coreference Algorithms",
+          "url": "https://aclanthology.org/2021.crac-1.15/"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "DocAMR Multi-Sentence AMR Representation and Evaluation entity nodes preserve sentence-level relations names pronouns reentrancy coreference guidelines official"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "DOCAMR: Multi-Sentence AMR Representation and Evaluation",
+          "url": "https://aclanthology.org/2022.naacl-main.256.pdf"
+        },
+        {
+          "title": "DocAMR: Multi-Sentence AMR Representation and Evaluation",
+          "url": "https://s3.amazonaws.com/pf-user-files-01/u-59356/uploads/2022-06-11/z343nhd/docAMR-poster.pdf"
+        },
+        {
+          "title": "DOCAMR: Multi-Sentence AMR Representation and Evaluation",
+          "url": "https://people.cs.georgetown.edu/nschneid/p/docamr.pdf"
+        },
+        {
+          "title": "DOCAMR: Multi-Sentence AMR Representation and Evaluation",
+          "url": "https://people.cs.georgetown.edu/nschneid/p/docamr.pdf"
+        },
+        {
+          "title": "DOCAMR: Multi-Sentence AMR Representation and Evaluation",
+          "url": "https://aclanthology.org/2022.naacl-main.256.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "W3C Web Annotation Data Model TextPositionSelector Unicode code point TextQuoteSelector original source anchoring"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Web Annotation Data Model",
+          "url": "https://www.w3.org/TR/annotation-model/"
+        },
+        {
+          "title": "Web Annotation Data Model",
+          "url": "https://w3c.github.io/web-annotation/model/wd2/"
+        },
+        {
+          "title": "",
+          "url": "https://www.w3.org/TR/annotation-model/diff.html"
+        },
+        {
+          "title": "Web Annotation Data Model",
+          "url": "https://w3c.github.io/web-annotation/model/wd/"
+        },
+        {
+          "title": "Web Annotation Data Model",
+          "url": "https://www.w3.org/TR/2016/CR-annotation-model-20160705/"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "BookNLP training data Litbank coreference performance small big .entities character offsets byte_onset .tokens original text code Github David Bamman"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "GitHub - booknlp/booknlp: BookNLP, a natural language processing pipeline for books · GitHub",
+          "url": "https://github.com/booknlp/booknlp"
+        },
+        {
+          "title": "booknlp/README.md at main · booknlp/booknlp · GitHub",
+          "url": "https://github.com/booknlp/booknlp/blob/main/README.md"
+        },
+        {
+          "title": "GitHub - dbamman/book-nlp: Natural language processing pipeline for book-length documents (archival Java version; for current Python version, see: https://github.com/booknlp/booknlp) · GitHub",
+          "url": "https://github.com/dbamman/book-nlp"
+        },
+        {
+          "title": "HTRC BookNLP Dataset for English-Language Fiction - Documentation - HathiTrust Research Center",
+          "url": "https://htrc.atlassian.net/wiki/spaces/COM/pages/43300179"
+        },
+        {
+          "title": "GitHub - michaelmilleryoder/book-nlp: Modified version of BookNLP from David Bamman https://github.com/dbamman/book-nlp · GitHub",
+          "url": "https://github.com/michaelmilleryoder/book-nlp"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "fastcoref GitHub F-coref clusters as_strings False char offsets top spans pruning mentions LingMess lack of singletons input anaphora paper"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "fastcoref/README.md at main · shon-otmazgin/fastcoref · GitHub",
+          "url": "https://github.com/shon-otmazgin/fastcoref/blob/main/README.md"
+        },
+        {
+          "title": "F-coref: Fast, Accurate and Easy to Use Coreference Resolution",
+          "url": "https://arxiv.org/abs/2209.04280"
+        },
+        {
+          "title": "F-coref: Fast, Accurate and Easy to Use Coreference Resolution",
+          "url": "https://aclanthology.org/2022.aacl-demo.6.pdf"
+        },
+        {
+          "title": "F-coref: Fast, Accurate and Easy to Use Coreference Resolution",
+          "url": "https://aclanthology.org/2022.aacl-demo.6.pdf"
+        },
+        {
+          "title": "Predicting on trained model: errors · Issue #32 · shon-otmazgin/fastcoref · GitHub",
+          "url": "https://github.com/shon-otmazgin/fastcoref/issues/32"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "LEAMR Aligning English Text to AMR Graphs and Back cross attention 2023 Aligning and Projecting Abstract Meaning Representation Graphs Alignments ISI author repo reentrant coreference"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "3.4 Alignment Extraction",
+          "url": "https://www.diag.uniroma1.it/~navigli/pubs/ACL_2023_Martinezetal.pdf"
+        },
+        {
+          "title": "Cross-lingual AMR Aligner: Paying Attention to Cross-Attention",
+          "url": "https://aclanthology.org/2023.findings-acl.109/"
+        },
+        {
+          "title": "GitHub - ablodge/leamr: A structurally comprehensive dataset of AMR-to-text alignments for coverage of a larger variety of linguistic phenomena, for research related to AMR parsing, generation, and evaluation. · GitHub",
+          "url": "https://github.com/ablodge/leamr"
+        },
+        {
+          "title": "AMR Alignment: Paying Attention to Cross-Attention",
+          "url": "https://openreview.net/pdf/6076fe556257270cc15cd4c4ccacc247994a2705.pdf"
+        },
+        {
+          "title": "Findings of the Association for Computational Linguistics (2023) - ACL Anthology",
+          "url": "https://aclanthology.org/events/findings-2023/"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "GAP A Gender-Balanced Corpus of Ambiguous Pronoun Resolution gendered pronouns neither referent English Wikipedia; ARRAU coreference annotation nonreferring markables ambiguity"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Mind the GAP: A Balanced Corpus of Gendered Ambiguous Pronouns",
+          "url": "https://research.google/pubs/mind-the-gap-a-balanced-corpus-of-gendered-ambiguous-pronouns/"
+        },
+        {
+          "title": "Mind the GAP: A Balanced Corpus of Gendered Ambiguous Pronouns",
+          "url": "https://aclanthology.org/Q18-1042/"
+        },
+        {
+          "title": "Mind the GAP:",
+          "url": "https://aclanthology.org/Q18-1042.pdf"
+        },
+        {
+          "title": "Mind the GAP:",
+          "url": "https://aclanthology.org/anthology-files/pdf/Q/Q18/Q18-1042.pdf"
+        },
+        {
+          "title": "GitHub - google-research-datasets/gap-coreference: GAP is a gender-balanced dataset containing 8,908 coreference-labeled pairs of (ambiguous pronoun, antecedent name), sampled from Wikipedia for the evaluation of coreference resolution in practical applications. · GitHub",
+          "url": "https://github.com/google-research-datasets/gap-coreference"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "Realistic Evaluation Principles for Cross-document Coreference Resolution end-to-end gold mention spans blocking clustering ECB plus evaluation cautions"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Realistic Evaluation Principles for Cross-document Coreference Resolution",
+          "url": "https://aclanthology.org/2021.starsem-1.13/"
+        },
+        {
+          "title": "Realistic Evaluation Principles for Cross-document Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/starsem/2021.starsem-1.13.pdf"
+        },
+        {
+          "title": "Realistic Evaluation Principles for Cross-document Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/starsem/2021.starsem-1.13.pdf"
+        },
+        {
+          "title": "Realistic Evaluation Principles for Cross-document Coreference Resolution",
+          "url": "https://aclanthology.org/anthology-files/pdf/starsem/2021.starsem-1.13.pdf"
+        },
+        {
+          "title": "Realistic Evaluation Principles for Cross-document Coreference Resolution",
+          "url": "https://arxiv.org/abs/2106.04192"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "Coreference Resolution in the Wild at Character-Level PreCo OntoGUM GAP repeated pronouns gold mention extraction evaluation and transfer doc-level heldout"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "A Controlled Reevaluation of Coreference Resolution Models",
+          "url": "https://aclanthology.org/2024.lrec-main.23.pdf"
+        },
+        {
+          "title": "Interpretable Coreference Resolution Evaluation Using Explicit Semantics",
+          "url": "https://aclanthology.org/2026.acl-long.2126.pdf"
+        },
+        {
+          "title": "A Controlled Reevaluation of Coreference Resolution Models",
+          "url": "https://aclanthology.org/2024.lrec-main.23.pdf"
+        },
+        {
+          "title": "An Annotated Dataset of Coreference in English Literature",
+          "url": "https://aclanthology.org/2020.lrec-1.6.pdf"
+        },
+        {
+          "title": "OntoGUM: Evaluating Contextualized SOTA Coreference Resolution on 12 More Genres",
+          "url": "https://aclanthology.org/2021.acl-short.59.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "alignment-foundations",
+      "queries": [
+        "W3C PROV-O statements attribution evidence Neo4j Cypher optional match uniqueness constraints Python driver managed transaction replay idempotent official"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "API Documentation — Neo4j Python Driver 6.4",
+          "url": "https://neo4j.com/docs/api/python-driver/current/api.html"
+        },
+        {
+          "title": "PROV-O: The PROV Ontology",
+          "url": "https://www.w3.org/TR/prov-o/"
+        },
+        {
+          "title": "Constraints of the PROV Data Model",
+          "url": "https://www.w3.org/TR/prov-constraints/"
+        },
+        {
+          "title": "Run your own transactions - Neo4j Python Driver Manual",
+          "url": "https://neo4j.com/docs/python-manual/current/transactions/"
+        },
+        {
+          "title": "Syntax - Cypher Manual",
+          "url": "https://neo4j.com/docs/cypher-manual/current/schema/syntax/"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "site:aclanthology.org/2026.emnlp coreference resolution mention detection coreference resolution English generalization text entities mentions raw text November 2026"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "CorefInst: Leveraging LLMs for Multilingual Coreference Resolution",
+          "url": "https://aclanthology.org/2026.tacl-1.4/"
+        },
+        {
+          "title": "Natural Scientific Language Processing (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/nslp-2026/"
+        },
+        {
+          "title": "LLMBridge: An LLM Pipeline for End-to-end Referential Bridging Resolution in English",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1073/"
+        },
+        {
+          "title": "Workshop on Computational Models of Reference, Anaphora and Coreference (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/crac-2026/"
+        },
+        {
+          "title": "Workshop on Computational Approaches to Discourse (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/codi-2026/"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "site:aclanthology.org/2026.emnlp OR site:aclanthology.org/2026.findings-emnlp \"coreference resolution\" long document language model pronoun reference repeated narratives coreference in the wild October 2026"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "A Circuit for Plural Reference: How LLMs Represent and Retrieve Singular and Plural Entities",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1759/"
+        },
+        {
+          "title": "Findings of the Association for Computational Linguistics (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/findings-2026/"
+        },
+        {
+          "title": "M3EC: A Multimodal Multidocument Benchmark for Event Extraction and Event Coreference Resolution",
+          "url": "https://aclanthology.org/2026.emnlp-main.2502/"
+        },
+        {
+          "title": "CorefInst: Leveraging LLMs for Multilingual Coreference Resolution",
+          "url": "https://aclanthology.org/2026.tacl-1.4/"
+        },
+        {
+          "title": "ImCoref-CeS: An Improved Lightweight Pipeline for Coreference Resolution with LLM-based Checker-Splitter Refinement",
+          "url": "https://aclanthology.org/2026.acl-long.1122/"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "site:aclanthology.org/2026 \"mention detection\" \"coreference\" October November 2026 anaphora English entity mention detection emotion coreference"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Workshop on Computational Models of Reference, Anaphora and Coreference (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/crac-2026/"
+        },
+        {
+          "title": "Natural Scientific Language Processing (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/nslp-2026/"
+        },
+        {
+          "title": "Proceedings of Natural Scientific Language Processing (NSLP) @ LREC 2026 - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2026.nslp-1/"
+        },
+        {
+          "title": "Workshop on Computational Approaches to Discourse (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/codi-2026/"
+        },
+        {
+          "title": "Proceedings of the 2nd Joint Workshop on Computational Approaches to Discourse, Context and Document-Level Inferences and Computational Models of Reference, Anaphora and Coreference (CODI-CRAC 2026) - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2026.codi-1/"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "site:aclanthology.org/2026.emnlp OR site:aclanthology.org/2026.findings-emnlp pronouns ambiguity reference coreference linguistic coreference chains referentiality literary fiction October"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+          "url": "https://aclanthology.org/2026.findings-emnlp.0/"
+        },
+        {
+          "title": "Findings of the Association for Computational Linguistics: EMNLP 2026 - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2026.findings-emnlp/"
+        },
+        {
+          "title": "A Circuit for Plural Reference: How LLMs Represent and Retrieve Singular and Plural Entities",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1759/"
+        },
+        {
+          "title": "How Much Do LLMs Know About Chinese Zero Pronouns?",
+          "url": "https://aclanthology.org/2026.findings-emnlp.654/"
+        },
+        {
+          "title": "ContraGAND: Auditing and Repairing Gender Ambiguity Failures in LLMs with Neurosymbolic Contrastive Data Augmentation",
+          "url": "https://aclanthology.org/2026.emnlp-main.485/"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "site:aclanthology.org/2026.emnlp OR site:aclanthology.org/2026.findings-emnlp character identification literary narrative fiction quotation attribution coreference entity tracking evaluation"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Entity tracking emerges in sub-billion parameter language models and exceeds human performance in naturalistic narratives",
+          "url": "https://aclanthology.org/2026.emnlp-main.2231/"
+        },
+        {
+          "title": "Findings of the Association for Computational Linguistics: EMNLP 2026 - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2026.findings-emnlp/"
+        },
+        {
+          "title": "Think Before you Write: QA-Guided Reasoning for Character Descriptions in Books",
+          "url": "https://aclanthology.org/2026.findings-acl.1259/"
+        },
+        {
+          "title": "LaTeCH-CLfL 2024",
+          "url": "https://aclanthology.org/anthology-files/pdf/latech-clfl/2024.latechclfl-1.pdf"
+        },
+        {
+          "title": "Characterizing Narrative Content in Web-scale LLM Pretraining Data",
+          "url": "https://aclanthology.org/2026.findings-emnlp.2259/"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "site:aclanthology.org/2026.crac Fifth Shared Task multilingual coreference resolution November 2026 head match mention boundaries evidence singletons open scoring"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Workshop on Computational Models of Reference, Anaphora and Coreference (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/crac-2026/"
+        },
+        {
+          "title": "Closing the Gap at CRAC 2026: Two-Stage Adaptation for LLM-Based Multilingual Coreference Resolution",
+          "url": "https://aclanthology.org/2026.codi-1.23/"
+        },
+        {
+          "title": "Proceedings of the 2nd Joint Workshop on Computational Approaches to Discourse, Context and Document-Level Inferences and Computational Models of Reference, Anaphora and Coreference (CODI-CRAC 2026) - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2026.codi-1/"
+        },
+        {
+          "title": "Workshop on Computational Approaches to Discourse (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/codi-2026/"
+        },
+        {
+          "title": "CorPipe at CRAC 2026: Empty Nodes and Cross-Lingual Transfer in Multilingual Coreference Resolution",
+          "url": "https://aclanthology.org/2026.codi-1.27/"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "November October 2026 EMERGE benchmark updating knowledge graphs emerging textual knowledge official NeurIPS 2026 entity matching relation extraction arxiv Lin"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "KAB: A knowledge-aligned benchmark for reproducible evaluation of distantly supervised relation extraction",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0893608026005411"
+        },
+        {
+          "title": "EMERGE: A Benchmark for Updating Knowledge Graphs with Emerging Textual Knowledge",
+          "url": "https://arxiv.org/abs/2507.03617"
+        },
+        {
+          "title": "klimzaporojets/emerge-benchmark · Datasets at Hugging Face",
+          "url": "https://huggingface.co/datasets/klimzaporojets/emerge-benchmark"
+        },
+        {
+          "title": "EMERGE: A Benchmark for Updating Knowledge Graphs with Emerging Textual Knowledge",
+          "url": "https://www.alphaxiv.org/abs/2507.03617"
+        },
+        {
+          "title": "[Paper Note] EMERGE: A Benchmark for Updating Knowledge Graphs with Emerging Textual Knowledge",
+          "url": "https://en.papernotes.org/NeurIPS2026/graph_learning/emerge_a_benchmark_for_updating_knowledge_graphs_with_emerging_textual_knowledge/"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "October November 2026 conference evidence-backed benchmark extraction coreference textual spans entity and relations ambiguity offset structure graph predicted spans"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "From text to triples: end-to-end knowledge graph construction and completion with type- and text-aware relational graph neural networks",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-01523-7"
+        },
+        {
+          "title": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2026.emnlp-main/"
+        },
+        {
+          "title": "Document-level joint entity and relation extraction based on multi-task explicit interaction",
+          "url": "https://link.springer.com/article/10.1007/s44443-026-00624-7"
+        },
+        {
+          "title": "GRET: Graph-Refined Joint Triple Extraction for Overlapping Triples",
+          "url": "https://link.springer.com/chapter/10.1007/978-981-92-3520-9_22"
+        },
+        {
+          "title": "Workshop on Computational Models of Reference, Anaphora and Coreference (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/crac-2026/"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "September November 2026 paper pronoun anaphora coreference long book entities pronoun ambiguity incomplete information discourse CRAC LREC COLING EMNLP 2026"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "NLP group",
+          "url": "https://nlp.kiv.zcu.cz/paper/show?paperId=284"
+        },
+        {
+          "title": "Proceedings of the 2nd Joint Workshop on Computational Approaches to Discourse, Context and Document-Level Inferences and Computational Models of Reference, Anaphora and Coreference (CODI-CRAC 2026) - ACL Anthology",
+          "url": "https://aclanthology.org/volumes/2026.codi-1/"
+        },
+        {
+          "title": "Workshop on Computational Models of Reference, Anaphora and Coreference (2026) - ACL Anthology",
+          "url": "https://aclanthology.org/events/crac-2026/"
+        },
+        {
+          "title": "A Circuit for Plural Reference: How LLMs Represent and Retrieve Singular and Plural Entities",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1759/"
+        },
+        {
+          "title": "Discourse and anaphora | Rick Nouwen",
+          "url": "https://ricknouwen.org/projects/psycho/"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "October November 2026 multilingual coreference resolution where do LLMs fail mention boundaries zero pronouns token vs span CRAC 2026 multilingual coreference English"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "CorefInst: Leveraging LLMs for Multilingual Coreference Resolution",
+          "url": "https://aclanthology.org/2026.tacl-1.4/"
+        },
+        {
+          "title": "Generative Multilingual Coreference Resolution at CRAC 2026",
+          "url": "https://aclanthology.org/2026.codi-1.22/"
+        },
+        {
+          "title": "Evaluating Coreference Consistency in Chinese-to-English Dialogue Translation",
+          "url": "https://aclanthology.org/2026.emnlp-main.2056/"
+        },
+        {
+          "title": "Closing the Gap at CRAC 2026: Two-Stage Adaptation for LLM-Based Multilingual Coreference Resolution",
+          "url": "https://aclanthology.org/2026.codi-1.23/"
+        },
+        {
+          "title": "CRAC 2026 Shared Task | ÚFAL",
+          "url": "https://ufal.mff.cuni.cz/node/2933"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "November 2026 natural language to graph event roles grounded to source text false support semantic verification EviGraphRAG constraints primary evaluation"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Event knowledge graph; retrieval-augmented question answering; claim-constraint verification; trustworthy artificial intelligence; provenance; false support",
+          "url": "https://www.techscience.com/cmc/online/detail/28352"
+        },
+        {
+          "title": "EviGraphRAG: Constraint-Verified Retrieval-Augmented Question Answering over Event Knowledge Graphs",
+          "url": "https://www.techscience.com/cmc/v90n1/70084/html"
+        },
+        {
+          "title": "EviGraphRAG: Constraint-Verified Retrieval-Augmented Question Answering over Event Knowledge Graphs",
+          "url": "https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_89159/TSP_CMC_89159.pdf"
+        },
+        {
+          "title": "EviGraphRAG: Constraint-Verified Retrieval-Augmented Question Answering over Event Knowledge Graphs",
+          "url": "https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_89159/TSP_CMC_89159.pdf"
+        },
+        {
+          "title": "EviGraphRAG: Constraint-Verified Retrieval-Augmented Question Answering over Event Knowledge Graphs",
+          "url": "https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_89159/TSP_CMC_89159.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "bleeding-edge",
+      "batch": "late-year-verification",
+      "queries": [
+        "EMNLP 2026 literary authors narrative character coreference ambiguity named pronouns text attribution benchmark quotations dialogues and narrative English paper"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Improving Quotation Attribution with Fictional Character Embeddings",
+          "url": "https://aclanthology.org/2024.findings-emnlp.744.pdf"
+        },
+        {
+          "title": "CHAPTER 8. QUOTATION ATTRIBUTION IN LITERARY TEXTS",
+          "url": "https://ftp.cs.toronto.edu/pub/gh/Vishnubhotla-PhD-thesis-2024.pdf"
+        },
+        {
+          "title": "Improving Automatic Quotation Attribution in Literary Novels",
+          "url": "https://aclanthology.org/2023.acl-short.64/"
+        },
+        {
+          "title": "LaTeCH-CLfL 2024",
+          "url": "https://aclanthology.org/anthology-files/pdf/latech-clfl/2024.latechclfl-1.pdf"
+        },
+        {
+          "title": "CHAPTER 8. QUOTATION ATTRIBUTION IN LITERARY TEXTS 125",
+          "url": "https://www.cs.toronto.edu/pub/gh/Vishnubhotla-PhD-thesis-2024.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "reproducibility",
+      "queries": [
+        "2013 AMR specification coreference pronouns pronoun node repeated name AMR guidelines he wants boy drive coreference re-entrancy official amr.isi.edu"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "amr-guidelines/amr.md at master · amrisi/amr-guidelines · GitHub",
+          "url": "https://github.com/amrisi/amr-guidelines/blob/master/amr.md"
+        },
+        {
+          "title": "CHAPTER 4. ENHANCED TRANSITION-BASED AMR PARSING",
+          "url": "https://www.cs.brandeis.edu/~cwang24/files/thesis-wang.pdf"
+        },
+        {
+          "title": "Proceedings of the 7th Linguistic Annotation Workshop & Interoperability with Discourse",
+          "url": "https://aclanthology.org/W13-23.pdf"
+        },
+        {
+          "title": "Integrating Generative Lexicon",
+          "url": "https://lrec2016.lrec-conf.org/media/filer_public/2016/05/10/tutorialmaterial_pustejovsky.pdf"
+        },
+        {
+          "title": "Our set of concepts and relations is designed to allow us represent all sentences, taking all words into account, in a reasonably consistent manner. In the rest of this section, we give examples of how AMR represents various kinds of words, phrases, and sentences. For full documentation, the reader is referred to the AMR guidelines.",
+          "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/19140725/Banarescu_Bonial_ET_AL_2013_Abstract_Meaning_Representation_for_Sembanking.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "reproducibility",
+      "queries": [
+        "BookNLP literary fiction entities .entities token spans inclusive byte_onset offsets model training LitBank coverage pronouns nested noun phrase documentation"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "booknlp/README.md at main · booknlp/booknlp · GitHub",
+          "url": "https://github.com/booknlp/booknlp/blob/main/README.md?plain=1"
+        },
+        {
+          "title": "GitHub - booknlp/booknlp: BookNLP, a natural language processing pipeline for books · GitHub",
+          "url": "https://github.com/booknlp/booknlp"
+        },
+        {
+          "title": "booknlp/README.md at main · booknlp/booknlp · GitHub",
+          "url": "https://github.com/booknlp/booknlp/blob/main/README.md"
+        },
+        {
+          "title": "HTRC BookNLP Dataset for English-Language Fiction - Documentation - HathiTrust Research Center",
+          "url": "https://htrc.atlassian.net/wiki/spaces/COM/pages/43300179"
+        },
+        {
+          "title": "HathiTrust Research Center",
+          "url": "https://htrc.atlassian.net/wiki/spaces/COM/pages/43300179/"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "reproducibility",
+      "queries": [
+        "AMR alignments code pretrained LEAMR license data redistributions LDC license Little Prince model CC BY NC SA AMR aligner"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "GitHub - Babelscape/AMR-alignment: This is the repo for Cross-lingual AMR Aligner, a novel aligner for Abstract Meaning Representation (AMR) graphs that can scale cross-lingually, presented at ACL 2023. · GitHub",
+          "url": "https://github.com/Babelscape/AMR-alignment"
+        },
+        {
+          "title": "GitHub - ablodge/leamr: A structurally comprehensive dataset of AMR-to-text alignments for coverage of a larger variety of linguistic phenomena, for research related to AMR parsing, generation, and evaluation. · GitHub",
+          "url": "https://github.com/ablodge/leamr"
+        },
+        {
+          "title": "Training - AMRLib",
+          "url": "https://amrlib.readthedocs.io/en/latest/training/"
+        },
+        {
+          "title": "GitHub - sinantie/NeuralAmr: Sequence-to-sequence models for AMR parsing and generation · GitHub",
+          "url": "https://github.com/sinantie/NeuralAmr"
+        },
+        {
+          "title": "Cross-lingual AMR Aligner: Paying Attention to Cross-Attention",
+          "url": "https://aclanthology.org/2023.findings-acl.109.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "classic",
+      "batch": "reproducibility",
+      "queries": [
+        "OntoGUM official data license academic Reddit reconstructed GUM source GitHub coreference annotations genres samples"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "GUM - The Georgetown University Multilayer Corpus",
+          "url": "https://gucorpling.org/gum/download.html"
+        },
+        {
+          "title": "OntoGUM: Evaluating Contextualized SOTA Coreference Resolution on 12 More Genres",
+          "url": "https://aclanthology.org/2021.acl-short.59/"
+        },
+        {
+          "title": "OntoGUM: Evaluating Contextualized SOTA Coreference Resolution on 12 More Genres",
+          "url": "https://aclanthology.org/2021.acl-short.59.pdf"
+        },
+        {
+          "title": "GUM - The Georgetown University Multilayer Corpus",
+          "url": "https://gucorpling.org/gum/build.html"
+        },
+        {
+          "title": "OntoGUM: Evaluating Contextualized SOTA Coreference Resolution on 12 More Genres",
+          "url": "https://aclanthology.org/2021.acl-short.59.pdf"
+        }
+      ]
+    },
+    {
+      "stage_target": "recent",
+      "batch": "domain-transfer",
+      "queries": [
+        "2026 named entity grounding in general unstructured texts event entity noun pronoun multiway mentions evidence BookNLP source-grounded graph false merges Eval mentions spans gold cluster head Bench English"
+      ],
+      "status": "fulfilled",
+      "representative_results": [
+        {
+          "title": "Beyond Known Event Types: Open-Domain Event Detection via Ontology-Guided Grounding–Discovery Resolution",
+          "url": "https://aclanthology.org/2026.findings-emnlp.2001/"
+        },
+        {
+          "title": "19th Conference of the European Chapter of the Association for Computational Linguistics - ACL Anthology",
+          "url": "https://aclanthology.org/events/eacl-2026/"
+        },
+        {
+          "title": "A history and theory of textual event",
+          "url": "https://pure.coventry.ac.uk/ws/portalfiles/portal/51638312/Published.pdf"
+        },
+        {
+          "title": "GitHub - booknlp/booknlp: BookNLP, a natural language processing pipeline for books · GitHub",
+          "url": "https://github.com/booknlp/booknlp"
+        },
+        {
+          "title": "Gold standard, multi-genre dataset for named entity recognition and linking",
+          "url": "https://www.nature.com/articles/s41597-025-05274-4"
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    "Moved from resolver ranking to mention recall after reading the scored exact-offset traces.",
+    "Checked whether missing pronoun nodes can encode role re-use, then verified actual edges and LEAMR reentrancy results.",
+    "Tested the one-match assumption against local annotated text across 100 excerpts.",
+    "Included recent narrative and extraction studies only within their task boundaries; generative QA, text clustering, multimodal results, and biological relation corpora do not establish literary grounding accuracy."
+  ]
+}

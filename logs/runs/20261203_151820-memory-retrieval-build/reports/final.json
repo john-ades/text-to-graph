@@ -1,0 +1,1247 @@
+{
+  "collection": "retrieval-build-acceptance",
+  "revision": "fe88d9e85b204dc1a76c8b2f90c4c341",
+  "records": 177,
+  "publication_count": 0,
+  "indexing_seconds": 0.03595008399861399,
+  "qdrant_physical_collection": "ttg_memory_acceptance_v1",
+  "qdrant_points": 354,
+  "parser_device": "cpu",
+  "retrieval_device": "cpu",
+  "summary": {
+    "fact": {
+      "hit_at_5": 4,
+      "total": 4
+    },
+    "path": {
+      "hit_at_5": 2,
+      "total": 2
+    },
+    "negative_controls": {
+      "false_support": 0,
+      "total": 3
+    },
+    "incorrect_supported_paths": 0,
+    "paraphrase": {
+      "hit_at_5": 3,
+      "total": 4
+    }
+  },
+  "query_seconds": {
+    "p50": 4.158495083000162,
+    "p95": 14.320837207997101
+  },
+  "trials": [
+    {
+      "split": "development",
+      "query": "Mira thanked the engineer who repaired pump P-17.",
+      "facts": [
+        [
+          "rehearsal",
+          0,
+          "thank-01"
+        ],
+        [
+          "rehearsal",
+          1,
+          "repair-01"
+        ]
+      ],
+      "bridge_roles": [
+        ":ARG1",
+        ":ARG0"
+      ],
+      "seconds": 55.38828295801068,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "ccffc56762e1a9e551e9dcf8e32ba0b689a5e1ec435e7cce3ca4371f82e62338",
+        "f9e1417343cfe73656e38dae012546119ef2e45a2a0ff25de6a394543ad9c04d"
+      ],
+      "query_patterns": [
+        "thank-01 | :ARG0 Mira | :ARG1 person",
+        "repair-01 | :ARG0 person | :ARG1 P-17"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 2,
+      "seed_fact_hits_by_channel": {
+        "sparse": 2,
+        "dense": 2,
+        "colbert": 2
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 10,
+      "supported_path_count": 1,
+      "supported_results": [
+        {
+          "id": "cb6fcf14d789145c693e64d8694ef147a74d8a0704c9d65fb24c2932cdf12119",
+          "kind": "path",
+          "path_type": "facts",
+          "observed": [
+            [
+              "223ddc96e00e76ba035198b018d744716e181859dd1512baa91c274b3f81e865",
+              "thank-01"
+            ],
+            [
+              "e849fb58173d2d2cff53098fd0b564b347d46da23af486a699084da19adcb6bc",
+              "repair-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": true,
+          "evidence": [
+            {
+              "delta_id": "223ddc96e00e76ba035198b018d744716e181859dd1512baa91c274b3f81e865",
+              "end": 16,
+              "parser_status": "ok",
+              "source_id": "rehearsal",
+              "start": 0,
+              "text": "Mira thanked Jo."
+            },
+            {
+              "delta_id": "e849fb58173d2d2cff53098fd0b564b347d46da23af486a699084da19adcb6bc",
+              "end": 53,
+              "parser_status": "ok",
+              "source_id": "rehearsal",
+              "start": 17,
+              "text": "Jo, an engineer, repaired pump P-17."
+            }
+          ],
+          "correct": true
+        }
+      ],
+      "hit_at_5": true,
+      "false_support": false,
+      "top_five": [
+        [
+          "path",
+          "supported",
+          "cb6fcf14d789145c693e64d8694ef147a74d8a0704c9d65fb24c2932cdf12119"
+        ],
+        [
+          "fact",
+          "partial",
+          "ccffc56762e1a9e551e9dcf8e32ba0b689a5e1ec435e7cce3ca4371f82e62338"
+        ],
+        [
+          "path",
+          "partial",
+          "fdc19da29d3c4a4acfef4b58dca92abe6d11eece9318cbec4b2c6c3106dc7294"
+        ],
+        [
+          "path",
+          "partial",
+          "2e61f8cc6955e71834e968b9355dacbb7f570589e7f479440677998df350d7b4"
+        ],
+        [
+          "path",
+          "partial",
+          "43b258825b4ae0fcb1b9267deb38e4e4c99df8052ed75f51ff0505786968cbc2"
+        ]
+      ]
+    },
+    {
+      "split": "held-out",
+      "query": "Helen visited the city that hosted a festival.",
+      "facts": [
+        [
+          "archive",
+          0,
+          "visit-01"
+        ],
+        [
+          "archive",
+          1,
+          "host-01"
+        ]
+      ],
+      "bridge_roles": [
+        ":ARG1",
+        ":ARG0"
+      ],
+      "seconds": 6.551757624998572,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "b5fcd8886b65b889d51c10162841434e5119270cd6c38780351b605e35096d4d",
+        "b84f94c2ec708960bf4d2a2bc24e65e2dd45cbb3663d2731ec26324fbab85c19"
+      ],
+      "query_patterns": [
+        "visit-01 | :ARG0 Helen | :ARG1 city",
+        "host-01 | :ARG0 city | :ARG1 festival"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 2,
+      "seed_fact_hits_by_channel": {
+        "sparse": 2,
+        "dense": 2,
+        "colbert": 2
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 5,
+      "supported_path_count": 1,
+      "supported_results": [
+        {
+          "id": "de7fcf354d598bc328e2fbfe90c8a51a455f06f10111dfb1737e73e0842b64c6",
+          "kind": "path",
+          "path_type": "facts",
+          "observed": [
+            [
+              "318e8c6931c201f5631733725ea1f0530450e44ab62910c01666d7d55c8f13f2",
+              "host-01"
+            ],
+            [
+              "8dc4502ba4e6df12a86ab0ed36962d3432964486b083e676c6d43b29d0a1d68f",
+              "visit-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": true,
+          "evidence": [
+            {
+              "delta_id": "8dc4502ba4e6df12a86ab0ed36962d3432964486b083e676c6d43b29d0a1d68f",
+              "end": 19,
+              "parser_status": "ok",
+              "source_id": "archive",
+              "start": 0,
+              "text": "Helen visited Oslo."
+            },
+            {
+              "delta_id": "318e8c6931c201f5631733725ea1f0530450e44ab62910c01666d7d55c8f13f2",
+              "end": 43,
+              "parser_status": "ok",
+              "source_id": "archive",
+              "start": 20,
+              "text": "Oslo hosted a festival."
+            }
+          ],
+          "correct": true
+        }
+      ],
+      "hit_at_5": true,
+      "false_support": false,
+      "top_five": [
+        [
+          "path",
+          "supported",
+          "de7fcf354d598bc328e2fbfe90c8a51a455f06f10111dfb1737e73e0842b64c6"
+        ],
+        [
+          "fact",
+          "partial",
+          "b5fcd8886b65b889d51c10162841434e5119270cd6c38780351b605e35096d4d"
+        ],
+        [
+          "path",
+          "partial",
+          "2c366211530addcc82a7f037f5d3ac1c7d6a5f282d5ed126127dbb68eab158e7"
+        ],
+        [
+          "path",
+          "partial",
+          "326e6f0f9185eb37bb82506d4f5b871a70106f52265197002174129330bc6c60"
+        ],
+        [
+          "path",
+          "partial",
+          "b5bde7542d102894e42ad0df33b888ef460530ee55d9b968d3402f40ab6eebf8"
+        ]
+      ]
+    },
+    {
+      "split": "held-out",
+      "query": "Nora hired the person who directed the orchestra.",
+      "facts": [
+        [
+          "music",
+          0,
+          "hire-01"
+        ],
+        [
+          "music",
+          1,
+          "direct-01"
+        ]
+      ],
+      "bridge_roles": [
+        ":ARG1",
+        ":ARG0"
+      ],
+      "seconds": 5.124395165999886,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "a9c270c1795908b3f440d0ca0673cb918a7848fe2e1bb2022a191cbf688ee77a",
+        "c062d389381f36875a446b9fb031bd651d3ae2b68cb8e860f1dac72e72a91eaf"
+      ],
+      "query_patterns": [
+        "hire-01 | :ARG0 Nora | :ARG1 person",
+        "direct-01 | :ARG0 person | :ARG1 orchestra"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 2,
+      "seed_fact_hits_by_channel": {
+        "sparse": 2,
+        "dense": 2,
+        "colbert": 2
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 6,
+      "supported_path_count": 1,
+      "supported_results": [
+        {
+          "id": "e8efca75bde50b90629ffb82ff50dd5d880392ad4a049addfe852c0c8038da55",
+          "kind": "path",
+          "path_type": "facts",
+          "observed": [
+            [
+              "4b8f4453122908a198f978e263d70e1c942bb7efceac3fdefe90fa8f157bea36",
+              "direct-01"
+            ],
+            [
+              "d4190d281cf135da658c445ebc6acb2a58294b182a1c3951f83ea48e52b3a576",
+              "hire-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": true,
+          "evidence": [
+            {
+              "delta_id": "d4190d281cf135da658c445ebc6acb2a58294b182a1c3951f83ea48e52b3a576",
+              "end": 17,
+              "parser_status": "ok",
+              "source_id": "music",
+              "start": 0,
+              "text": "Nora hired Felix."
+            },
+            {
+              "delta_id": "4b8f4453122908a198f978e263d70e1c942bb7efceac3fdefe90fa8f157bea36",
+              "end": 47,
+              "parser_status": "ok",
+              "source_id": "music",
+              "start": 18,
+              "text": "Felix directed the orchestra."
+            }
+          ],
+          "correct": true
+        }
+      ],
+      "hit_at_5": true,
+      "false_support": false,
+      "top_five": [
+        [
+          "path",
+          "supported",
+          "e8efca75bde50b90629ffb82ff50dd5d880392ad4a049addfe852c0c8038da55"
+        ],
+        [
+          "fact",
+          "partial",
+          "a9c270c1795908b3f440d0ca0673cb918a7848fe2e1bb2022a191cbf688ee77a"
+        ],
+        [
+          "fact",
+          "partial",
+          "b768046c3c4bdca799aa64f8b531e1ea8ae2a6a12b9cbed4532872eb7bfeb8d8"
+        ],
+        [
+          "path",
+          "partial",
+          "afcc4e6b2c8d9533d8b735fbc37c7a8282bc896dedde1e4044425f1b76c3e195"
+        ],
+        [
+          "concept",
+          "partial",
+          "0efe41405965b1536552ed2024bd90f2bbbd191d868093eb009331b11c36d741"
+        ]
+      ]
+    },
+    {
+      "split": "held-out",
+      "query": "Rosa planted tulips.",
+      "facts": [
+        [
+          "garden",
+          0,
+          "plant-01"
+        ]
+      ],
+      "seconds": 5.640553709003143,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "98ec814af2788909d45a61611881a657489a24687b457d5c98dd9de4cf691052"
+      ],
+      "query_patterns": [
+        "plant-01 | :ARG0 Rosa | :ARG1 tulip"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 1,
+      "seed_fact_hits_by_channel": {
+        "sparse": 1,
+        "dense": 1,
+        "colbert": 1
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 2,
+      "supported_path_count": 0,
+      "supported_results": [
+        {
+          "id": "98ec814af2788909d45a61611881a657489a24687b457d5c98dd9de4cf691052",
+          "kind": "fact",
+          "path_type": null,
+          "observed": [
+            [
+              "8375a4e16f11ead05a2b1343754f4ddc655b8fca0cc1d400b9d456ff6b5ecb74",
+              "plant-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": null,
+          "evidence": [
+            {
+              "delta_id": "8375a4e16f11ead05a2b1343754f4ddc655b8fca0cc1d400b9d456ff6b5ecb74",
+              "end": 20,
+              "parser_status": "ok",
+              "source_id": "garden",
+              "start": 0,
+              "text": "Rosa planted tulips."
+            }
+          ],
+          "correct": true
+        }
+      ],
+      "hit_at_5": true,
+      "false_support": false,
+      "top_five": [
+        [
+          "fact",
+          "supported",
+          "98ec814af2788909d45a61611881a657489a24687b457d5c98dd9de4cf691052"
+        ],
+        [
+          "path",
+          "partial",
+          "428ebdf8a398251c3b671f0e598e257d0172f216f7e2f2314291f339867ac500"
+        ],
+        [
+          "path",
+          "partial",
+          "b60f0c5904012f7afea1b1c5e0e9b93682a9dd70293fea68dbd9a0d6c4c80133"
+        ],
+        [
+          "concept",
+          "partial",
+          "c08eda160b426bde55ea50896323118050a91bbeacef074c95082c884092e9ab"
+        ],
+        [
+          "episode",
+          "related",
+          "8375a4e16f11ead05a2b1343754f4ddc655b8fca0cc1d400b9d456ff6b5ecb74"
+        ]
+      ]
+    },
+    {
+      "split": "held-out",
+      "query": "Leo watered roses.",
+      "facts": [
+        [
+          "garden",
+          1,
+          "water-01"
+        ]
+      ],
+      "seconds": 14.320837207997101,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "d3ce48d4a82ab547494d1fe9b82b04a6c478260ecf68229818697ffa38a3abc2"
+      ],
+      "query_patterns": [
+        "water-01 | :ARG0 Leo | :ARG1 rose"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 1,
+      "seed_fact_hits_by_channel": {
+        "sparse": 1,
+        "dense": 1,
+        "colbert": 1
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 2,
+      "supported_path_count": 0,
+      "supported_results": [
+        {
+          "id": "d3ce48d4a82ab547494d1fe9b82b04a6c478260ecf68229818697ffa38a3abc2",
+          "kind": "fact",
+          "path_type": null,
+          "observed": [
+            [
+              "1672a3fd33e9924b4d00ff327f2da3cfdb16e2240c2a860b1f0e8cb195c8dadd",
+              "water-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": null,
+          "evidence": [
+            {
+              "delta_id": "1672a3fd33e9924b4d00ff327f2da3cfdb16e2240c2a860b1f0e8cb195c8dadd",
+              "end": 39,
+              "parser_status": "ok",
+              "source_id": "garden",
+              "start": 21,
+              "text": "Leo watered roses."
+            }
+          ],
+          "correct": true
+        }
+      ],
+      "hit_at_5": true,
+      "false_support": false,
+      "top_five": [
+        [
+          "fact",
+          "supported",
+          "d3ce48d4a82ab547494d1fe9b82b04a6c478260ecf68229818697ffa38a3abc2"
+        ],
+        [
+          "path",
+          "partial",
+          "ae10295b0901e7360da30bcab5a17bfddf957723b595e1ccadd6fb9a8cd9033f"
+        ],
+        [
+          "path",
+          "partial",
+          "2ae983a8ace7c56e87366f67930a1176b4ce7f6e7383c6a6a51583a393bca21c"
+        ],
+        [
+          "concept",
+          "partial",
+          "77d95a33ab4d407d37abd646af81d3f6330a588ae2d9aebe2400442a4565f27b"
+        ],
+        [
+          "episode",
+          "related",
+          "1672a3fd33e9924b4d00ff327f2da3cfdb16e2240c2a860b1f0e8cb195c8dadd"
+        ]
+      ]
+    },
+    {
+      "split": "held-out",
+      "query": "Ada delivered a parcel.",
+      "facts": [
+        [
+          "warehouse",
+          0,
+          "deliver-01"
+        ]
+      ],
+      "seconds": 4.158495083000162,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "ed0aff4f4c0a8982425927e274ca4dd030dac1a310d74f7d1c854d463bd61062"
+      ],
+      "query_patterns": [
+        "deliver-01 | :ARG0 Ada | :ARG1 parcel"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 1,
+      "seed_fact_hits_by_channel": {
+        "sparse": 1,
+        "dense": 1,
+        "colbert": 1
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 2,
+      "supported_path_count": 0,
+      "supported_results": [
+        {
+          "id": "ed0aff4f4c0a8982425927e274ca4dd030dac1a310d74f7d1c854d463bd61062",
+          "kind": "fact",
+          "path_type": null,
+          "observed": [
+            [
+              "142a0f1ed5431f04afb3f807d9e8ef35442ffa67440bfccfa9a44a043bb3060a",
+              "deliver-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": null,
+          "evidence": [
+            {
+              "delta_id": "142a0f1ed5431f04afb3f807d9e8ef35442ffa67440bfccfa9a44a043bb3060a",
+              "end": 23,
+              "parser_status": "ok",
+              "source_id": "warehouse",
+              "start": 0,
+              "text": "Ada delivered a parcel."
+            }
+          ],
+          "correct": true
+        }
+      ],
+      "hit_at_5": true,
+      "false_support": false,
+      "top_five": [
+        [
+          "fact",
+          "supported",
+          "ed0aff4f4c0a8982425927e274ca4dd030dac1a310d74f7d1c854d463bd61062"
+        ],
+        [
+          "path",
+          "partial",
+          "983df00706180506fad0f0ca17fdf1bbb6728adf4695f803ab0a93222b4333b7"
+        ],
+        [
+          "path",
+          "partial",
+          "14f611105db95e583124e501fedd66c3b80c1ca81097b9c1415aa39d8f58a30f"
+        ],
+        [
+          "episode",
+          "related",
+          "142a0f1ed5431f04afb3f807d9e8ef35442ffa67440bfccfa9a44a043bb3060a"
+        ],
+        [
+          "concept",
+          "partial",
+          "22f9b1127a62948320052b2c9751d472aa87ad623c71dfd33add7613ea458c98"
+        ]
+      ]
+    },
+    {
+      "split": "held-out",
+      "query": "Omar counted six crates.",
+      "facts": [
+        [
+          "warehouse",
+          1,
+          "count-01"
+        ]
+      ],
+      "seconds": 3.973351583990734,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "e80040da45611668e6912f10e85da30a6d8652161c4f80a71e240eefea13ae8d"
+      ],
+      "query_patterns": [
+        "count-01 | :ARG0 Omar | :ARG1 volume-quantity 6"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 1,
+      "seed_fact_hits_by_channel": {
+        "sparse": 1,
+        "dense": 1,
+        "colbert": 1
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 3,
+      "supported_path_count": 0,
+      "supported_results": [
+        {
+          "id": "e80040da45611668e6912f10e85da30a6d8652161c4f80a71e240eefea13ae8d",
+          "kind": "fact",
+          "path_type": null,
+          "observed": [
+            [
+              "45a53c628734cb45ced95f2894d0a1ccb00bdba3324380a9b2bef41c19ca82b1",
+              "count-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": null,
+          "evidence": [
+            {
+              "delta_id": "45a53c628734cb45ced95f2894d0a1ccb00bdba3324380a9b2bef41c19ca82b1",
+              "end": 48,
+              "parser_status": "ok",
+              "source_id": "warehouse",
+              "start": 24,
+              "text": "Omar counted six crates."
+            }
+          ],
+          "correct": true
+        }
+      ],
+      "hit_at_5": true,
+      "false_support": false,
+      "top_five": [
+        [
+          "fact",
+          "supported",
+          "e80040da45611668e6912f10e85da30a6d8652161c4f80a71e240eefea13ae8d"
+        ],
+        [
+          "path",
+          "partial",
+          "ac769e552d1b9565fa91c03a90728553b8dc61873a0ad91475b8dbf3a3397dfd"
+        ],
+        [
+          "path",
+          "partial",
+          "cbb192e356ac96f2e0778a82e6f9b7b1d663e413118086abeb1655358cc2b783"
+        ],
+        [
+          "path",
+          "partial",
+          "53adcde2a383ff6cead9d847ff341c843fa0d8739e2428a03489e4e43ca82f8a"
+        ],
+        [
+          "episode",
+          "related",
+          "45a53c628734cb45ced95f2894d0a1ccb00bdba3324380a9b2bef41c19ca82b1"
+        ]
+      ]
+    },
+    {
+      "split": "held-out",
+      "query": "Rosa watered lilies.",
+      "facts": [],
+      "seconds": 3.283069709010306,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [],
+      "query_patterns": [
+        "water-01 | :ARG0 Rosa | :ARG1 lily"
+      ],
+      "gold_result_in_top_five_any_status": false,
+      "direct_seed_fact_count": 0,
+      "seed_fact_hits_by_channel": {
+        "sparse": 0,
+        "dense": 0,
+        "colbert": 0
+      },
+      "gold_in_candidates": false,
+      "gold_in_finalists": false,
+      "path_candidates": 0,
+      "supported_path_count": 0,
+      "supported_results": [],
+      "hit_at_5": false,
+      "false_support": false,
+      "top_five": [
+        [
+          "fact",
+          "partial",
+          "c0e376a757229f0c5908642b9ea24fcb3abdfb2ec8c160ab7eb487190902d135"
+        ],
+        [
+          "group",
+          "related",
+          "5e75b4ae800d84374ee61d4000fd42a01584163972ed12caf2692322f45c00e7"
+        ],
+        [
+          "concept",
+          "partial",
+          "3456a666ca2ea3ede6f878bc7d63ad6c4b988358375f730d2fd10f4e4200ec8c"
+        ],
+        [
+          "episode",
+          "related",
+          "a9b32e52e9b87fa134969cc35db59189fd2f6bf87ba5154e335b4744dafa8ff5"
+        ],
+        [
+          "triple",
+          "related",
+          "3342e793d037dc9e10fd57e67e51c7f47bfd18c93424535aaddc7220710a4e11"
+        ]
+      ]
+    },
+    {
+      "split": "held-out",
+      "query": "Omar delivered a parcel.",
+      "facts": [],
+      "seconds": 2.7620322909933748,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [],
+      "query_patterns": [
+        "deliver-01 | :ARG0 Omar | :ARG1 parcel"
+      ],
+      "gold_result_in_top_five_any_status": false,
+      "direct_seed_fact_count": 0,
+      "seed_fact_hits_by_channel": {
+        "sparse": 0,
+        "dense": 0,
+        "colbert": 0
+      },
+      "gold_in_candidates": false,
+      "gold_in_finalists": false,
+      "path_candidates": 0,
+      "supported_path_count": 0,
+      "supported_results": [],
+      "hit_at_5": false,
+      "false_support": false,
+      "top_five": [
+        [
+          "fact",
+          "partial",
+          "0bc0eb22f69f6229ea6f56be32ae29ed9d71f9d87053a42541a17fe2420d20e5"
+        ],
+        [
+          "fact",
+          "partial",
+          "ed0aff4f4c0a8982425927e274ca4dd030dac1a310d74f7d1c854d463bd61062"
+        ],
+        [
+          "concept",
+          "partial",
+          "0f0c275c9f83342a328f860f6efbc1d28f6ccc410c2a622cb7c33f5b8faf5339"
+        ],
+        [
+          "triple",
+          "related",
+          "b49bf123c436848727b9b93b85190fe0c1d1cf0ba1d005710d350f8672c371e1"
+        ],
+        [
+          "triple",
+          "related",
+          "40c32a94029866cd1a22f6642d64bbb0eee6bee74775cfdb2fbf6cfe6d1fb374"
+        ]
+      ]
+    },
+    {
+      "split": "held-out",
+      "query": "The orchestra directed Felix.",
+      "facts": [],
+      "seconds": 3.1244237080099992,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [],
+      "query_patterns": [
+        "direct-01 | :ARG0 orchestra | :ARG1 Felix"
+      ],
+      "gold_result_in_top_five_any_status": false,
+      "direct_seed_fact_count": 0,
+      "seed_fact_hits_by_channel": {
+        "sparse": 0,
+        "dense": 0,
+        "colbert": 0
+      },
+      "gold_in_candidates": false,
+      "gold_in_finalists": false,
+      "path_candidates": 0,
+      "supported_path_count": 0,
+      "supported_results": [],
+      "hit_at_5": false,
+      "false_support": false,
+      "top_five": [
+        [
+          "fact",
+          "partial",
+          "c062d389381f36875a446b9fb031bd651d3ae2b68cb8e860f1dac72e72a91eaf"
+        ],
+        [
+          "concept",
+          "partial",
+          "c3b2c8fe35b3d548ef3d1e33c0fbfc4fc8e6e01fbecb5efe2e64dfc3c1aae49d"
+        ],
+        [
+          "concept",
+          "partial",
+          "0919528465a23864e75823bb94b21f651a389b3c0ab1b2596ffb8e26dd6c01db"
+        ],
+        [
+          "episode",
+          "related",
+          "4b8f4453122908a198f978e263d70e1c942bb7efceac3fdefe90fa8f157bea36"
+        ],
+        [
+          "triple",
+          "related",
+          "cb0c46e04600e2d23bdcf3bb91d16213ae4e096fe5de31989b430a9b5c4ac4f2"
+        ]
+      ]
+    },
+    {
+      "split": "paraphrase",
+      "query": "The parcel was delivered by Ada.",
+      "facts": [
+        [
+          "warehouse",
+          0,
+          "deliver-01"
+        ]
+      ],
+      "seconds": 3.008935999998357,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "ed0aff4f4c0a8982425927e274ca4dd030dac1a310d74f7d1c854d463bd61062"
+      ],
+      "query_patterns": [
+        "deliver-01 | :ARG0 Ada | :ARG1 parcel"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 1,
+      "seed_fact_hits_by_channel": {
+        "sparse": 1,
+        "dense": 1,
+        "colbert": 1
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 2,
+      "supported_path_count": 0,
+      "supported_results": [
+        {
+          "id": "ed0aff4f4c0a8982425927e274ca4dd030dac1a310d74f7d1c854d463bd61062",
+          "kind": "fact",
+          "path_type": null,
+          "observed": [
+            [
+              "142a0f1ed5431f04afb3f807d9e8ef35442ffa67440bfccfa9a44a043bb3060a",
+              "deliver-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": null,
+          "evidence": [
+            {
+              "delta_id": "142a0f1ed5431f04afb3f807d9e8ef35442ffa67440bfccfa9a44a043bb3060a",
+              "end": 23,
+              "parser_status": "ok",
+              "source_id": "warehouse",
+              "start": 0,
+              "text": "Ada delivered a parcel."
+            }
+          ],
+          "correct": true
+        }
+      ],
+      "hit_at_5": true,
+      "false_support": false,
+      "top_five": [
+        [
+          "fact",
+          "supported",
+          "ed0aff4f4c0a8982425927e274ca4dd030dac1a310d74f7d1c854d463bd61062"
+        ],
+        [
+          "path",
+          "partial",
+          "983df00706180506fad0f0ca17fdf1bbb6728adf4695f803ab0a93222b4333b7"
+        ],
+        [
+          "path",
+          "partial",
+          "14f611105db95e583124e501fedd66c3b80c1ca81097b9c1415aa39d8f58a30f"
+        ],
+        [
+          "episode",
+          "related",
+          "142a0f1ed5431f04afb3f807d9e8ef35442ffa67440bfccfa9a44a043bb3060a"
+        ],
+        [
+          "concept",
+          "partial",
+          "22f9b1127a62948320052b2c9751d472aa87ad623c71dfd33add7613ea458c98"
+        ]
+      ]
+    },
+    {
+      "split": "paraphrase",
+      "query": "Who watered the roses?",
+      "facts": [
+        [
+          "garden",
+          1,
+          "water-01"
+        ]
+      ],
+      "seconds": 2.2912527500011493,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "d3ce48d4a82ab547494d1fe9b82b04a6c478260ecf68229818697ffa38a3abc2"
+      ],
+      "query_patterns": [
+        "water-01 | :ARG0 amr-unknown | :ARG1 rose"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 1,
+      "seed_fact_hits_by_channel": {
+        "sparse": 1,
+        "dense": 1,
+        "colbert": 1
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 1,
+      "supported_path_count": 1,
+      "supported_results": [
+        {
+          "id": "d3ce48d4a82ab547494d1fe9b82b04a6c478260ecf68229818697ffa38a3abc2",
+          "kind": "fact",
+          "path_type": null,
+          "observed": [
+            [
+              "1672a3fd33e9924b4d00ff327f2da3cfdb16e2240c2a860b1f0e8cb195c8dadd",
+              "water-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": null,
+          "evidence": [
+            {
+              "delta_id": "1672a3fd33e9924b4d00ff327f2da3cfdb16e2240c2a860b1f0e8cb195c8dadd",
+              "end": 39,
+              "parser_status": "ok",
+              "source_id": "garden",
+              "start": 21,
+              "text": "Leo watered roses."
+            }
+          ],
+          "correct": true
+        },
+        {
+          "id": "2ae983a8ace7c56e87366f67930a1176b4ce7f6e7383c6a6a51583a393bca21c",
+          "kind": "path",
+          "path_type": "native",
+          "observed": [
+            [
+              "1672a3fd33e9924b4d00ff327f2da3cfdb16e2240c2a860b1f0e8cb195c8dadd",
+              "water-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": null,
+          "evidence": [
+            {
+              "delta_id": "1672a3fd33e9924b4d00ff327f2da3cfdb16e2240c2a860b1f0e8cb195c8dadd",
+              "end": 39,
+              "parser_status": "ok",
+              "source_id": "garden",
+              "start": 21,
+              "text": "Leo watered roses."
+            }
+          ],
+          "correct": true
+        }
+      ],
+      "hit_at_5": true,
+      "false_support": false,
+      "top_five": [
+        [
+          "fact",
+          "supported",
+          "d3ce48d4a82ab547494d1fe9b82b04a6c478260ecf68229818697ffa38a3abc2"
+        ],
+        [
+          "path",
+          "supported",
+          "2ae983a8ace7c56e87366f67930a1176b4ce7f6e7383c6a6a51583a393bca21c"
+        ],
+        [
+          "concept",
+          "partial",
+          "8ba054a2835171f7501a1ca46fc05571cf44436310a59d49955f60b87d031ff3"
+        ],
+        [
+          "episode",
+          "related",
+          "1672a3fd33e9924b4d00ff327f2da3cfdb16e2240c2a860b1f0e8cb195c8dadd"
+        ],
+        [
+          "triple",
+          "partial",
+          "fc3db706d8d5a479434a1d53c285813bc0ea8dad4625088584e339208427b2d2"
+        ]
+      ]
+    },
+    {
+      "split": "paraphrase",
+      "query": "The orchestra was directed by the person Nora hired.",
+      "facts": [
+        [
+          "music",
+          0,
+          "hire-01"
+        ],
+        [
+          "music",
+          1,
+          "direct-01"
+        ]
+      ],
+      "bridge_roles": [
+        ":ARG1",
+        ":ARG0"
+      ],
+      "seconds": 4.563136750002741,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "a9c270c1795908b3f440d0ca0673cb918a7848fe2e1bb2022a191cbf688ee77a",
+        "c062d389381f36875a446b9fb031bd651d3ae2b68cb8e860f1dac72e72a91eaf"
+      ],
+      "query_patterns": [
+        "direct-01 | :ARG0 person | :ARG1 orchestra",
+        "hire-01 | :ARG1 person | :ARG0 Nora"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 2,
+      "seed_fact_hits_by_channel": {
+        "sparse": 2,
+        "dense": 2,
+        "colbert": 2
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 6,
+      "supported_path_count": 1,
+      "supported_results": [
+        {
+          "id": "8475b8d6e6ffba53ecf9820419c195b56ea59dddc2b99fa34cd0467121f9886f",
+          "kind": "path",
+          "path_type": "facts",
+          "observed": [
+            [
+              "4b8f4453122908a198f978e263d70e1c942bb7efceac3fdefe90fa8f157bea36",
+              "direct-01"
+            ],
+            [
+              "d4190d281cf135da658c445ebc6acb2a58294b182a1c3951f83ea48e52b3a576",
+              "hire-01"
+            ]
+          ],
+          "evidence_spans_valid": true,
+          "expected_bridge_verified": true,
+          "evidence": [
+            {
+              "delta_id": "4b8f4453122908a198f978e263d70e1c942bb7efceac3fdefe90fa8f157bea36",
+              "end": 47,
+              "parser_status": "ok",
+              "source_id": "music",
+              "start": 18,
+              "text": "Felix directed the orchestra."
+            },
+            {
+              "delta_id": "d4190d281cf135da658c445ebc6acb2a58294b182a1c3951f83ea48e52b3a576",
+              "end": 17,
+              "parser_status": "ok",
+              "source_id": "music",
+              "start": 0,
+              "text": "Nora hired Felix."
+            }
+          ],
+          "correct": true
+        }
+      ],
+      "hit_at_5": true,
+      "false_support": false,
+      "top_five": [
+        [
+          "path",
+          "supported",
+          "8475b8d6e6ffba53ecf9820419c195b56ea59dddc2b99fa34cd0467121f9886f"
+        ],
+        [
+          "path",
+          "partial",
+          "9b867ba6dcd68f625a150215b2d4c4b84de2553b0ee61419121bfee13a6e1c4d"
+        ],
+        [
+          "fact",
+          "partial",
+          "a9c270c1795908b3f440d0ca0673cb918a7848fe2e1bb2022a191cbf688ee77a"
+        ],
+        [
+          "fact",
+          "partial",
+          "b768046c3c4bdca799aa64f8b531e1ea8ae2a6a12b9cbed4532872eb7bfeb8d8"
+        ],
+        [
+          "concept",
+          "partial",
+          "f5befcd548c11bdc5ada01ee93a74e5097c07d284e7d6d44c64ee66c60f543e9"
+        ]
+      ]
+    },
+    {
+      "split": "paraphrase",
+      "query": "Felix led the orchestra.",
+      "facts": [
+        [
+          "music",
+          1,
+          "direct-01"
+        ]
+      ],
+      "seconds": 2.725928500003647,
+      "published": "fe88d9e85b204dc1a76c8b2f90c4c341",
+      "represented": true,
+      "gold_fact_ids": [
+        "c062d389381f36875a446b9fb031bd651d3ae2b68cb8e860f1dac72e72a91eaf"
+      ],
+      "query_patterns": [
+        "lead-02 | :ARG0 Felix | :ARG1 orchestra"
+      ],
+      "gold_result_in_top_five_any_status": true,
+      "direct_seed_fact_count": 1,
+      "seed_fact_hits_by_channel": {
+        "sparse": 1,
+        "dense": 1,
+        "colbert": 1
+      },
+      "gold_in_candidates": true,
+      "gold_in_finalists": true,
+      "path_candidates": 0,
+      "supported_path_count": 0,
+      "supported_results": [],
+      "hit_at_5": false,
+      "false_support": false,
+      "top_five": [
+        [
+          "concept",
+          "partial",
+          "c3b2c8fe35b3d548ef3d1e33c0fbfc4fc8e6e01fbecb5efe2e64dfc3c1aae49d"
+        ],
+        [
+          "episode",
+          "related",
+          "4b8f4453122908a198f978e263d70e1c942bb7efceac3fdefe90fa8f157bea36"
+        ],
+        [
+          "triple",
+          "related",
+          "daab384cc001ea8c09e47a9ff73b223ff86cfe41e0bed28e279a3d8946b3e77b"
+        ],
+        [
+          "fact",
+          "related",
+          "c062d389381f36875a446b9fb031bd651d3ae2b68cb8e860f1dac72e72a91eaf"
+        ],
+        [
+          "triple",
+          "related",
+          "cb0c46e04600e2d23bdcf3bb91d16213ae4e096fe5de31989b430a9b5c4ac4f2"
+        ]
+      ]
+    }
+  ],
+  "append_probe": {
+    "receipt": {
+      "collection": "eval-update-621b3370ec8f447abb3d285cd1545b45",
+      "source_id": "weather",
+      "sequence": 1,
+      "delta_ids": [
+        "782402ff9b3806b1e9890199ee39591e98c2cafe9f820a6cdd314ac0898f1547"
+      ]
+    },
+    "previous": "a7dcbf843a844041aedfccbd641b1895",
+    "revision": "1c3a9b4350fa47d4884c9fd79185d32c",
+    "poll_interval_seconds": 1,
+    "receipt_to_publication_seconds": 0.5713480840058764,
+    "receipt_to_verified_query_seconds": 2.5196128340030555
+  }
+}

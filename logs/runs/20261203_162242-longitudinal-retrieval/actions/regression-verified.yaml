@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "command": "TTG_TEST_NEO4J=1 TTG_LIVE_QDRANT_TESTS=1 NEO4J_URI=bolt://127.0.0.1:18787 HF_HUB_OFFLINE=1 .venv/bin/python -m unittest discover -s tests -v",
+  "cwd": "/Users/john/Developer/text-to-graph",
+  "expected_duration_seconds": 360,
+  "poll_interval_seconds": 30,
+  "log_path": "logs/runs/20261203_162242-longitudinal-retrieval/actions/regression-verified.log",
+  "success_signals": [
+    "suite completed with all live flags"
+  ],
+  "failure_signals": [
+    "unittest traceback or failed integration"
+  ],
+  "resume_step": "inspect failing test, run focused reproducer and re-run complete suite",
+  "result": "93 tests passed in 313.412s with Neo4j and Qdrant enabled."
+}

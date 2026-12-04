@@ -1,0 +1,38 @@
+{
+  "mode": "detailed",
+  "confirmed_mode": true,
+  "confirmed_target": true,
+  "execution_intent": "single-pass",
+  "primary_target": "trace each literary miss and each fresh dispute using saved records; verify candidate methods and deliver a ground-first evaluation plan",
+  "promotion_gates": [
+    "recompute three-arm evidence by split and exact offset",
+    "verify ground-first options and primary sources",
+    "check report, plan and figures against recorded metrics"
+  ],
+  "non_regression_guards": [
+    "no production pipeline or graph mutation",
+    "do not label development regressions as untouched or timing as quality",
+    "preserve provenance, ambiguity and negative controls in proposed gates"
+  ],
+  "backup_policy": "source evaluations are read-only",
+  "stop_allowed_only_if": [
+    "evidence audit, external research, staged recommendation and report verified",
+    "hard blocker"
+  ],
+  "memory_policy": "experience-first",
+  "search": {
+    "entry": "deep-research",
+    "type": "debug-investigation",
+    "scout": 8,
+    "depth": "deep",
+    "reason": "real-prose span recovery, AMR alignment and downstream revision require different baselines; public benchmarks differ from this task",
+    "light_disqualifiers_hit": [
+      "multiple research questions",
+      "uncertainty",
+      "comparison and validation"
+    ],
+    "open_ended_exploration": true,
+    "paper_centric": true,
+    "depth_sanity_pass": true
+  }
+}

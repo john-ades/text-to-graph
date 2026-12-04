@@ -1,0 +1,25 @@
+{
+  "stage": "completed implementation and release evaluation",
+  "mode": "detailed",
+  "target": "local",
+  "active_action_ids": [],
+  "decision": "retain default resolver 1; v4 available opt-in",
+  "gates": {
+    "literary_offsets": true,
+    "retain_literary_links": true,
+    "controls": true,
+    "retain_short_links": true,
+    "conflicts": true,
+    "dev": true,
+    "locked": false,
+    "source_precision": false
+  },
+  "observation": "Across 100 held-out two-sentence windows v4 recovered 680/940 mentions and 22/34 accepted links passed exact evidence checks.",
+  "unresolved": "Identity precision below 99%; independent certification is gated off.",
+  "outputs": [
+    "reports/implementation-and-evaluation.md",
+    "reports/evaluation.png",
+    "build/grounding-v4/scorecard.json"
+  ],
+  "updated_at": "2026-12-02T22:16:00-05:00"
+}

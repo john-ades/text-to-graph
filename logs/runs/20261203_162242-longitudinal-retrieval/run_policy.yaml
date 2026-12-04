@@ -1,0 +1,23 @@
+{
+  "primary_target": "Compare real entity candidate retrieval and committed links on earlier shared namesake cases, a controlled increasing gap, and chronological annotated prose",
+  "completion_policy": "measured comparison, no promotion of identity writes",
+  "promotion_gates": [
+    "verify explicit identity origins and no self/future evidence",
+    "run all earlier held-out namesake controls",
+    "evaluate chronological naturally recurring identities on disjoint GUM memory and query documents",
+    "score precision, coverage, abstention and gaps separately"
+  ],
+  "non_regression_guards": [
+    "isolated graphs, gold withheld from models",
+    "report original writer as measured",
+    "user-requested name-only write guard; test with competing names and forced ranking",
+    "separate retrieval, actual links and corpus sources"
+  ],
+  "backup_policy": "append-only evaluation outputs",
+  "stop_allowed_only_if": [
+    "report tested scope and evidence",
+    "genuine resource or review dependency"
+  ],
+  "user_priority": "A person or object reappears across documents; a first name alone cannot establish identity.",
+  "natural_endpoint": "Chronologically split Wikified proper-noun person/object/animal mentions from three GUM corpus inputs. Prior reviewed six-document figures used as historical comparison."
+}

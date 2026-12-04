@@ -1,30 +1,59 @@
-"""Single-process local HTTP API."""
+"""Serve the English AMRBART extractor on the loopback interface."""
 
 import argparse
+import logging
 import os
+from contextlib import asynccontextmanager
+from threading import Event, Thread
+from typing import Annotated, Literal
 
-from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel, Field, SkipValidation, ValidationError
+from fastapi import FastAPI, HTTPException, Query
+from fastapi.responses import PlainTextResponse
+from pydantic import BaseModel, ConfigDict, Field, SkipValidation, ValidationError
 
-from . import backend, models
-from .catalog import LANGUAGES
-from .graph import DocumentGraph
-from .models import language_cache, preload_languages
-from .pipeline import extract_graph, extract_many
+from .graph import DocumentGraph, Segment
+from .pipeline import ModelUnavailable, device_name, extract_graph, warmup
+from .retrieval import MemoryKind
+from .setup import FILES, MODEL, REVISION, model_dir
+
+logger = logging.getLogger(__name__)
+
+
+@asynccontextmanager
+async def lifespan(app):
+    worker = None
+    stop = Event()
+    if os.environ.get("TTG_INDEXER_ENABLED") == "1":
+        from .retrieval_worker import watch
+
+        worker = Thread(
+            target=watch, args=(stop,), name="ttg-memory-indexer", daemon=True
+        )
+        worker.start()
+    try:
+        yield
+    finally:
+        stop.set()
+        if worker:
+            worker.join(timeout=5)
+
+
+app = FastAPI(title="English text to AMR", version="2", lifespan=lifespan)
 
 
 class Document(BaseModel):
+    model_config = ConfigDict(extra="forbid")
     text: str
-    language: str | None = None
+    language: Literal["en"] = "en"
+    format: Literal["prose"] = "prose"
 
 
-class DocumentBatch(BaseModel):
-    # Keep the Document schema in OpenAPI and validate individual items in the handler.
+class Batch(BaseModel):
     documents: list[SkipValidation[Document]] = Field(min_length=1, max_length=32)
 
 
 class DocumentError(BaseModel):
-    code: str
+    code: Literal["invalid_document", "extraction_failed", "model_unavailable"]
     message: str
 
 
@@ -38,76 +67,208 @@ class ErrorResult(BaseModel):
     error: DocumentError
 
 
+@app.get("/health")
+def health():
+    return {
+        "service": "text-to-graph",
+        "api_version": 2,
+        "language": "en",
+        "model": MODEL,
+        "model_revision": REVISION,
+        "device": device_name(),
+        "checkpoint_installed": all((model_dir() / name).is_file() for name in FILES),
+    }
+
+
+@app.post(
+    "/v2/graph",
+    response_model=DocumentGraph,
+    responses={200: {"content": {"text/plain": {"schema": {"type": "string"}}}}},
+)
+def graph(document: Document, output: Literal["json", "penman"] = "json"):
+    try:
+        result = extract_graph(document.text, document.language)
+    except UnicodeEncodeError as exc:
+        raise HTTPException(422, "Document must be valid UTF-8 text") from exc
+    except ModelUnavailable as exc:
+        raise HTTPException(503, str(exc)) from exc
+    return PlainTextResponse(result.to_penman()) if output == "penman" else result
+
+
+class IngestRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    text: str
+    source_id: str = Field(min_length=1)
+    collection: str = Field(default="default", min_length=1)
+    sequence: int = Field(default=0, ge=0)
+
+
+class SearchRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    text: str = Field(min_length=1)
+    collection: str = Field(default="default", min_length=1)
+    k: int = Field(default=10, ge=1, le=100, strict=True)
+    kinds: list[MemoryKind] | None = Field(default=None, min_length=1)
+
+
+class SearchResponse(BaseModel):
+    collection: str
+    indexed_revision: str | None
+    query: dict
+    results: list[dict]
+    diagnostics: dict
+
+
+def retrieval_request(operation, **parameters):
+    from neo4j.exceptions import ServiceUnavailable, SessionExpired
+    from qdrant_client.http.exceptions import ApiException
+
+    from .store import StoreUnavailable
+
+    try:
+        return operation(**parameters)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc)) from exc
+    except (
+        ModelUnavailable,
+        StoreUnavailable,
+        ServiceUnavailable,
+        SessionExpired,
+        ApiException,
+        OSError,
+    ) as exc:
+        raise HTTPException(503, str(exc)) from exc
+
+
+@app.post("/v2/search", response_model=SearchResponse)
+def search(request: SearchRequest):
+    from .retrieval import search_memory
+
+    return retrieval_request(search_memory, **request.model_dump(exclude_none=True))
+
+
+@app.get("/v2/index/progress")
+def index_progress(collection: str = Query(default="default", min_length=1)):
+    from .retrieval import indexing_progress
+
+    return retrieval_request(indexing_progress, collection=collection)
+
+
+class IngestReceipt(BaseModel):
+    collection: str
+    source_id: str
+    sequence: int
+    delta_ids: list[str]
+
+
+class MentionEvidence(BaseModel):
+    id: str
+    surface: str
+    start: int
+    end: int
+    source_start: int
+    source_end: int
+    node: str | None
+    alignments: list[dict] | None = None
+    proposals: list[str] | None = None
+    head: tuple[int, int] | None = None
+    primary_id: str | None = None
+    quotation: tuple[int, int] | None = None
+    nonreferential: bool | None = None
+    namespace: str | None = None
+    identifier: str | None = None
+    decisions: list[dict]
+    resolution: dict | None = None
+
+
+class DeltaResponse(BaseModel):
+    delta_id: str
+    collection: str
+    source_id: str
+    sequence: int
+    text: str
+    model: str
+    model_revision: str
+    collection_order: int | None
+    resolver_policy: str | None = None
+    resolver_version: int | None
+    coref_revision: str | None
+    embedding_revision: str | None
+    segment: Segment
+    mentions: list[MentionEvidence]
+    claims: list[dict] | None = None
+
+
+@app.post("/v2/ingest", response_model=IngestReceipt)
+def ingest_document(request: IngestRequest):
+    from neo4j.exceptions import ServiceUnavailable, SessionExpired
+
+    from .ingestion import ingest
+    from .store import SequenceConflict, StoreUnavailable
+
+    try:
+        return ingest(**request.model_dump())
+    except SequenceConflict as exc:
+        raise HTTPException(
+            409, {"expected_sequence": exc.expected, "message": str(exc)}
+        ) from exc
+    except ValueError as exc:
+        raise HTTPException(422, str(exc)) from exc
+    except (
+        ModelUnavailable,
+        StoreUnavailable,
+        ServiceUnavailable,
+        SessionExpired,
+    ) as exc:
+        raise HTTPException(503, str(exc)) from exc
+
+
+@app.get("/v2/deltas/{delta_id}", response_model=DeltaResponse)
+def read_delta(delta_id: str, as_of: Annotated[int | None, Query(ge=0)] = None):
+    from neo4j.exceptions import ServiceUnavailable, SessionExpired
+
+    from .ingestion import get_delta
+    from .store import StoreUnavailable
+
+    try:
+        result = get_delta(delta_id) if as_of is None else get_delta(delta_id, as_of)
+    except (StoreUnavailable, ServiceUnavailable, SessionExpired) as exc:
+        raise HTTPException(503, str(exc)) from exc
+    if result is None:
+        raise HTTPException(404, "Unknown delta")
+    return result
+
+
 class BatchResponse(BaseModel):
     results: list[GraphResult | ErrorResult]
 
 
-class PreloadRequest(BaseModel):
-    languages: list[str]
-
-
-app = FastAPI(title="Text to graph", version="1")
-
-
-@app.get("/health")
-def health():
-    cache = language_cache()
-    return {
-        "service": "text-to-graph",
-        "api_version": 1,
-        "inference": backend.devices(),
-        "max_loaded_languages": cache.limit,
-        "loaded_languages": cache.resident(),
-    }
-
-
-@app.post("/v1/graph")
-def graph(document: Document):
-    if document.language is not None and document.language not in LANGUAGES:
-        raise HTTPException(422, "Unknown detector language code")
-    return extract_graph(document.text, language_code=document.language).to_dict()
-
-
-@app.post("/v1/graph/batch", response_model=BatchResponse)
-def graph_batch(batch: DocumentBatch):
-    results = [{"index": i} for i in range(len(batch.documents))]
-    valid = []
-    indices = []
+@app.post("/v2/graph/batch", response_model=BatchResponse)
+def graph_batch(batch: Batch):
+    results = []
     for index, item in enumerate(batch.documents):
         try:
             document = Document.model_validate(item)
-            if document.language is not None and document.language not in LANGUAGES:
-                raise ValueError("Unknown detector language code")
-        except (ValidationError, ValueError) as exc:
-            if isinstance(exc, ValidationError):
-                detail = exc.errors(include_input=False, include_url=False)[0]
-                field = ".".join(map(str, detail["loc"]))
-                reason = f"{field}: {detail['msg']}" if field else detail["msg"]
-            else:
-                reason = str(exc)
-            results[index]["error"] = {"code": "invalid_document", "message": reason}
-            continue
-        valid.append((document.text, document.language))
-        indices.append(index)
-    for index, result in zip(indices, extract_many(valid), strict=True):
-        if isinstance(result, Exception):
-            results[index]["error"] = {
-                "code": "extraction_failed",
-                "message": str(result),
-            }
+            result = extract_graph(document.text, document.language)
+        except ValidationError as exc:
+            error = DocumentError(
+                code="invalid_document",
+                message=str(exc.errors(include_input=False)[0]["msg"]),
+            )
+        except UnicodeEncodeError:
+            error = DocumentError(
+                code="invalid_document", message="Document must be valid UTF-8 text"
+            )
+        except ModelUnavailable as exc:
+            error = DocumentError(code="model_unavailable", message=str(exc))
+        except Exception as exc:
+            logger.exception("Could not extract document %d", index)
+            error = DocumentError(code="extraction_failed", message=str(exc))
         else:
-            results[index]["graph"] = result
-    return {"results": results}
-
-
-@app.post("/v1/languages/preload")
-def preload(request: PreloadRequest):
-    try:
-        return {"loaded_languages": preload_languages(request.languages)}
-    except ValueError as exc:
-        raise HTTPException(422, str(exc)) from exc
-    except RuntimeError as exc:
-        raise HTTPException(503, str(exc)) from exc
+            results.append(GraphResult(index=index, graph=result))
+            continue
+        results.append(ErrorResult(index=index, error=error))
+    return BatchResponse(results=results)
 
 
 def main():
@@ -116,47 +277,25 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--port", type=int, default=8000)
     cli.add_argument(
-        "--preload",
-        nargs="+",
-        metavar="CODE",
-        help="load these languages before serving",
+        "--with-indexer",
+        action="store_true",
+        help="run the memory index worker alongside the API",
     )
     cli.add_argument(
-        "--max-loaded-languages",
-        type=int,
-        default=os.environ.get("TEXT_TO_GRAPH_MAX_LOADED_LANGUAGES", "4"),
+        "--device", choices=("cpu", "mps"), help="override TEXT_TO_GRAPH_DEVICE"
     )
     cli.add_argument(
-        "--backend",
-        choices=backend.BACKENDS,
-        default=os.environ.get("TEXT_TO_GRAPH_BACKEND", "auto"),
-    )
-    cli.add_argument(
-        "--warmup", action="store_true", help="run inference before accepting requests"
+        "--preload", action="store_true", help="open model weights before serving"
     )
     args = cli.parse_args()
-    os.environ["TEXT_TO_GRAPH_BACKEND"] = args.backend
+    if args.with_indexer:
+        os.environ["TTG_INDEXER_ENABLED"] = "1"
+    if args.device:
+        os.environ["TEXT_TO_GRAPH_DEVICE"] = args.device
     try:
-        backend.selected()
-    except (ValueError, RuntimeError) as exc:
-        cli.error(str(exc))
-    if args.max_loaded_languages < 1:
-        cli.error("--max-loaded-languages must be positive")
-    os.environ["TEXT_TO_GRAPH_MAX_LOADED_LANGUAGES"] = str(args.max_loaded_languages)
-    if args.preload:
-        try:
-            print(f"Preloading languages: {', '.join(args.preload)}", flush=True)
-            preload_languages(args.preload)
-        except (ValueError, RuntimeError) as exc:
-            cli.exit(1, f"{exc}\n")
-    if args.warmup:
-        try:
-            models.predict_many([("Jo lent a book to Kim.", ("borrowed", "lent"))])
-            if "en" in (args.preload or []):
-                with language_cache().acquire("en", models.parser) as bundle:
-                    models.coreference_model(bundle).predict(
-                        texts=["Jo wrote a book. She sold it."]
-                    )
-        except Exception as exc:  # noqa: BLE001 - report failure before starting the server
-            cli.exit(1, f"Inference warmup failed: {exc}\n")
+        device_name()
+        if args.preload:
+            warmup()
+    except ModelUnavailable as exc:
+        cli.exit(1, f"{exc}\n")
     uvicorn.run(app, host="127.0.0.1", port=args.port, workers=1)

@@ -1,0 +1,50 @@
+lang	case	text	predicates	content_links	loans
+en	wh	Who lent the camera to Inez?	lent		lent
+en	nested	Marta asks whether Inez repaired the radio.	asks|repaired	asks>repaired	
+en	deep	Marta said that Inez asked whether Bruno postponed the vote.	said|asked|postponed	said>asked|asked>postponed	
+en	coord	Inez asked whether Bruno repaired the lamp and replaced the switch.	asked|repaired|replaced	asked>repaired|asked>replaced	
+en	idiom	Does the signature lend credibility to the account?	lend		
+en	literal	Did the word “lend” appear in the note?	appear		
+en	nominal	Did Inez confirm the cancellation of the concert?	confirm|cancellation		
+fr	wh	Qui a prêté la caméra à Inès ?	prêté		prêté
+fr	nested	Marta demande si Inès a réparé la radio.	demande|réparé	demande>réparé	
+fr	deep	Marta dit qu’Inès demande si Bruno a reporté le vote.	dit|demande|reporté	dit>demande|demande>reporté	
+fr	coord	Inès demande si Bruno a réparé la lampe et remplacé l’interrupteur.	demande|réparé|remplacé	demande>réparé|demande>remplacé	
+fr	idiom	Inès a-t-elle prêté attention au signal ?	prêté		
+fr	literal	Le mot « prêter » figure-t-il dans la note ?	figure		
+fr	nominal	Inès a-t-elle confirmé l’annulation du concert ?	confirmé|annulation		
+es	wh	¿Quién le prestó la cámara a Inés?	prestó		prestó
+es	nested	Marta pregunta si Inés reparó la radio.	pregunta|reparó	pregunta>reparó	
+es	deep	Marta dice que Inés pregunta si Bruno aplazó la votación.	dice|pregunta|aplazó	dice>pregunta|pregunta>aplazó	
+es	coord	Inés pregunta si Bruno reparó la lámpara y cambió el interruptor.	pregunta|reparó|cambió	pregunta>reparó|pregunta>cambió	
+es	idiom	¿Prestó Inés atención a la señal?	Prestó		
+es	literal	¿Aparece la palabra «prestar» en la nota?	Aparece		
+es	nominal	¿Confirmó Inés la cancelación del concierto?	Confirmó|cancelación		
+de	wh	Wer hat die Kamera an Ines verliehen?	verliehen		verliehen
+de	nested	Marta fragt, ob Ines das Radio repariert hat.	fragt|repariert	fragt>repariert	
+de	deep	Marta sagt, dass Ines fragt, ob Bruno die Abstimmung verschoben hat.	sagt|fragt|verschoben	sagt>fragt|fragt>verschoben	
+de	coord	Ines fragt, ob Bruno die Lampe repariert und den Schalter ersetzt hat.	fragt|repariert|ersetzt	fragt>repariert|fragt>ersetzt	
+de	idiom	Verleiht diese Farbe dem Bild Tiefe?	Verleiht		
+de	literal	Steht das Wort „verleihen“ in der Notiz?	Steht		
+de	nominal	Hat Ines die Absage des Konzerts bestätigt?	bestätigt|Absage		
+id	wh	Siapa yang meminjamkan kamera kepada Sari?	meminjamkan		meminjamkan
+id	nested	Maya bertanya apakah Sari memperbaiki radio itu.	bertanya|memperbaiki	bertanya>memperbaiki	
+id	deep	Maya mengatakan bahwa Sari bertanya apakah Bima menunda pemungutan suara.	mengatakan|bertanya|menunda	mengatakan>bertanya|bertanya>menunda	
+id	coord	Sari bertanya apakah Bima memperbaiki lampu dan mengganti sakelar.	bertanya|memperbaiki|mengganti	bertanya>memperbaiki|bertanya>mengganti	
+id	literal	Apakah kata “meminjamkan” muncul dalam catatan itu?	muncul		
+id	nominal	Apakah Sari mengonfirmasi pembatalan konser itu?	mengonfirmasi|pembatalan		
+ru	wh	Кто одолжил камеру Лене?	одолжил		одолжил
+ru	nested	Марта спрашивает, починила ли Лена радио.	спрашивает|починила	спрашивает>починила	
+ru	deep	Марта сказала, что Лена спросила, отложил ли Иван голосование.	сказала|спросила|отложил	сказала>спросила|спросила>отложил	
+ru	coord	Лена спросила, починил ли Иван лампу и заменил ли выключатель.	спросила|починил|заменил	спросила>починил|спросила>заменил	
+ru	literal	Есть ли слово «одолжить» в записке?	Есть		
+ru	nominal	Подтвердила ли Лена отмену концерта?	Подтвердила|отмену		
+en	independent	Marta asked whether Inez repaired the lamp, and Paulo replaced the switch.	asked|repaired|replaced	asked>repaired	
+fr	independent	Marta demande si Inès a réparé la lampe, et Paul remplace l’interrupteur.	demande|réparé|remplace	demande>réparé	
+es	independent	Marta pregunta si Inés reparó la lámpara, y Pablo cambia el interruptor.	pregunta|reparó|cambia	pregunta>reparó	
+de	independent	Marta fragt, ob Ines die Lampe repariert hat, und Paul ersetzt den Schalter.	fragt|repariert|ersetzt	fragt>repariert	
+id	independent	Maya bertanya apakah Sari memperbaiki lampu, sedangkan Bima mengganti sakelar.	bertanya|memperbaiki|mengganti	bertanya>memperbaiki	
+ru	independent	Марта спросила, починила ли Лена лампу, а Павел заменил выключатель.	спросила|починила|заменил	спросила>починила	
+en	adjunct	Marta asked about the cost after Inez repaired the lamp.	asked|repaired		
+en	quotation	“Did Inez repair the radio?” Marta asked.	repair|asked	asked>repair	
+en	unfamiliar_governor	Marta wonders whether Inez repaired the radio.	wonders|repaired	wonders>repaired	

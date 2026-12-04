@@ -1,0 +1,14 @@
+{
+  "collection": "ttg_memory_acceptance_v1",
+  "measure": "allocated KiB from du -sk inside Qdrant container, physical collection directory including overhead",
+  "first_publication": {
+    "points": 177,
+    "allocated_kib": 2968,
+    "receipt": "acceptance.json"
+  },
+  "after_materialization_upgrade": {
+    "points": 354,
+    "allocated_kib": 4904,
+    "measured_utc": "2026-12-03T20:37:02.044075+00:00"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "collection": "eval-abit-trace-dd8d32c824e943f5833b4ca5e505b2d7",
+  "physical_index": "eval_abit_trace_dd8d32c824e943f5833b4ca5e505b2d7",
+  "format": "amr-memory-2-bge-small-en-v1.5-abit-1.1.0",
+  "source": "maintenance-and-marsh-log",
+  "passages": [
+    "The mechanic stopped the pump. She removed its cover. The new seal fit the shaft. The pump passed its pressure test.",
+    " A heron landed beside the marsh. The bird hunted near the reeds. Two egrets circled the water. At dusk the birds left the marsh."
+  ],
+  "verified_old_replay": true,
+  "physical_closure_order_matches_ingest": true,
+  "native_leaf_offsets_match_source": true,
+  "query": "MATCH (:TTGRetrievalGeneration {id:$revision,collection:$collection})-[:TTG_USES_BLOCK]->()-[:TTG_RECORD]->(p:TTGEpisodeGroup {record_id:$group})-[e:TTG_EPISODE_CHILD]->(c:TTGRetrievalRecord)\nOPTIONAL MATCH (c)-[:TTG_EPISODE_DELTA]->(d:TTGDelta)\nRETURN c.record_id AS child,e.ordinal AS ordinal,d.id AS native_delta ORDER BY ordinal",
+  "snapshots": [
+    {
+      "revision": "73b18deb3a384b0494643e07f36c4146",
+      "root": "6bb1be3c572692859f2edcb7345db7df80bd3142c62a72937f769dd587f006ef",
+      "groups": 1,
+      "ordered_children": {
+        "6bb1be3c572692859f2edcb7345db7df80bd3142c62a72937f769dd587f006ef": [
+          "fc9636c0b931a1a00cccb533d9e9dad3691cb68eb794a225b4b017fc34ab2a63",
+          "fc99431fbcd2b417147cf3026423594f91426d5bd39c7396fdfdcf1c68671f91",
+          "b2a86f8d85a4d20d0347e35e0a230879b9aa471a7cba239edec282c38f8ce7f4",
+          "07a8bc321fba82fb9d08696d6cd161d39040a8745162a34243c2ae3a82d39773"
+        ]
+      },
+      "leaf_coverage": [
+        "fc9636c0b931a1a00cccb533d9e9dad3691cb68eb794a225b4b017fc34ab2a63",
+        "fc99431fbcd2b417147cf3026423594f91426d5bd39c7396fdfdcf1c68671f91",
+        "b2a86f8d85a4d20d0347e35e0a230879b9aa471a7cba239edec282c38f8ce7f4",
+        "07a8bc321fba82fb9d08696d6cd161d39040a8745162a34243c2ae3a82d39773"
+      ],
+      "ordered_leaf_spans": [
+        {
+          "delta_id": "fc9636c0b931a1a00cccb533d9e9dad3691cb68eb794a225b4b017fc34ab2a63",
+          "start": 0,
+          "end": 30,
+          "text": "The mechanic stopped the pump."
+        },
+        {
+          "delta_id": "fc99431fbcd2b417147cf3026423594f91426d5bd39c7396fdfdcf1c68671f91",
+          "start": 31,
+          "end": 53,
+          "text": "She removed its cover."
+        },
+        {
+          "delta_id": "b2a86f8d85a4d20d0347e35e0a230879b9aa471a7cba239edec282c38f8ce7f4",
+          "start": 54,
+          "end": 81,
+          "text": "The new seal fit the shaft."
+        },
+        {
+          "delta_id": "07a8bc321fba82fb9d08696d6cd161d39040a8745162a34243c2ae3a82d39773",
+          "start": 82,
+          "end": 116,
+          "text": "The pump passed its pressure test."
+        }
+      ]
+    },
+    {
+      "revision": "5cbf20b79bc142e2832baf8b5a4b507c",
+      "root": "b5350eb229fa26d891c2ffefab8c72e4949d3db2463426eca9a982769ea2c2d3",
+      "groups": 3,
+      "ordered_children": {
+        "b5350eb229fa26d891c2ffefab8c72e4949d3db2463426eca9a982769ea2c2d3": [
+          "6bb1be3c572692859f2edcb7345db7df80bd3142c62a72937f769dd587f006ef",
+          "1df60b017233e99f60ea0b0903995369dc071044348e92d56d13a402d4ad773a"
+        ],
+        "1df60b017233e99f60ea0b0903995369dc071044348e92d56d13a402d4ad773a": [
+          "669a3f9d9df446b6e61b6ae84eb8166a6c743494bf36fd628481a242d0342bf4",
+          "ea429f481f26b06bcc13235930a35ea365f62405e0e11ac5144aa598283cfa7f",
+          "254467428862f839f5ae8309fad851496dff5c31567a99071e5f2cf0f055cbc0",
+          "fd182338388b218e6fa2cb6c9a90b671013243eb66ce4c9066efc95512e85c8e"
+        ],
+        "6bb1be3c572692859f2edcb7345db7df80bd3142c62a72937f769dd587f006ef": [
+          "fc9636c0b931a1a00cccb533d9e9dad3691cb68eb794a225b4b017fc34ab2a63",
+          "fc99431fbcd2b417147cf3026423594f91426d5bd39c7396fdfdcf1c68671f91",
+          "b2a86f8d85a4d20d0347e35e0a230879b9aa471a7cba239edec282c38f8ce7f4",
+          "07a8bc321fba82fb9d08696d6cd161d39040a8745162a34243c2ae3a82d39773"
+        ]
+      },
+      "leaf_coverage": [
+        "fc9636c0b931a1a00cccb533d9e9dad3691cb68eb794a225b4b017fc34ab2a63",
+        "fc99431fbcd2b417147cf3026423594f91426d5bd39c7396fdfdcf1c68671f91",
+        "b2a86f8d85a4d20d0347e35e0a230879b9aa471a7cba239edec282c38f8ce7f4",
+        "07a8bc321fba82fb9d08696d6cd161d39040a8745162a34243c2ae3a82d39773",
+        "669a3f9d9df446b6e61b6ae84eb8166a6c743494bf36fd628481a242d0342bf4",
+        "ea429f481f26b06bcc13235930a35ea365f62405e0e11ac5144aa598283cfa7f",
+        "254467428862f839f5ae8309fad851496dff5c31567a99071e5f2cf0f055cbc0",
+        "fd182338388b218e6fa2cb6c9a90b671013243eb66ce4c9066efc95512e85c8e"
+      ],
+      "ordered_leaf_spans": [
+        {
+          "delta_id": "fc9636c0b931a1a00cccb533d9e9dad3691cb68eb794a225b4b017fc34ab2a63",
+          "start": 0,
+          "end": 30,
+          "text": "The mechanic stopped the pump."
+        },
+        {
+          "delta_id": "fc99431fbcd2b417147cf3026423594f91426d5bd39c7396fdfdcf1c68671f91",
+          "start": 31,
+          "end": 53,
+          "text": "She removed its cover."
+        },
+        {
+          "delta_id": "b2a86f8d85a4d20d0347e35e0a230879b9aa471a7cba239edec282c38f8ce7f4",
+          "start": 54,
+          "end": 81,
+          "text": "The new seal fit the shaft."
+        },
+        {
+          "delta_id": "07a8bc321fba82fb9d08696d6cd161d39040a8745162a34243c2ae3a82d39773",
+          "start": 82,
+          "end": 116,
+          "text": "The pump passed its pressure test."
+        },
+        {
+          "delta_id": "669a3f9d9df446b6e61b6ae84eb8166a6c743494bf36fd628481a242d0342bf4",
+          "start": 117,
+          "end": 149,
+          "text": "A heron landed beside the marsh."
+        },
+        {
+          "delta_id": "ea429f481f26b06bcc13235930a35ea365f62405e0e11ac5144aa598283cfa7f",
+          "start": 150,
+          "end": 181,
+          "text": "The bird hunted near the reeds."
+        },
+        {
+          "delta_id": "254467428862f839f5ae8309fad851496dff5c31567a99071e5f2cf0f055cbc0",
+          "start": 182,
+          "end": 211,
+          "text": "Two egrets circled the water."
+        },
+        {
+          "delta_id": "fd182338388b218e6fa2cb6c9a90b671013243eb66ce4c9066efc95512e85c8e",
+          "start": 212,
+          "end": 245,
+          "text": "At dusk the birds left the marsh."
+        }
+      ]
+    }
+  ]
+}

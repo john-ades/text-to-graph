@@ -1,0 +1,10 @@
+command: zsh logs/runs/20261203-v5-alternatives/actions/parse.sh
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: 15-40 minutes
+poll_seconds: 60
+logs: build/v5-alternatives/parse.log
+success: parsable cached AMRs for all 204 input sentences
+failure: traceback or process failure
+resume: reuse atomic cache and continue parsing missing inputs
+status: completed
+observed: all 204 source sentences have an ok parser segment; one identical sentence shared its cached parse

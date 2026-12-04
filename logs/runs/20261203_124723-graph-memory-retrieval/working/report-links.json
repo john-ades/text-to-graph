@@ -1,0 +1,147 @@
+[
+  {
+    "url": "https://aclanthology.org/2020.tacl-1.34/",
+    "http": 200,
+    "resolves_to": "https://aclanthology.org/2020.tacl-1.34/"
+  },
+  {
+    "url": "https://aclanthology.org/2023.acl-long.895/",
+    "http": 200,
+    "resolves_to": "https://aclanthology.org/2023.acl-long.895/"
+  },
+  {
+    "url": "https://aclanthology.org/2025.findings-acl.163/",
+    "http": 200,
+    "resolves_to": "https://aclanthology.org/2025.findings-acl.163/"
+  },
+  {
+    "url": "https://aclanthology.org/2026.acl-long.329/",
+    "http": 200,
+    "resolves_to": "https://aclanthology.org/2026.acl-long.329/"
+  },
+  {
+    "url": "https://aclanthology.org/2026.emnlp-main.1897/",
+    "http": 200,
+    "resolves_to": "https://aclanthology.org/2026.emnlp-main.1897/"
+  },
+  {
+    "url": "https://aclanthology.org/2026.findings-aacl.175/",
+    "http": 200,
+    "resolves_to": "https://aclanthology.org/2026.findings-aacl.175/"
+  },
+  {
+    "url": "https://aclanthology.org/2026.findings-acl.1736/",
+    "http": 200,
+    "resolves_to": "https://aclanthology.org/2026.findings-acl.1736/"
+  },
+  {
+    "url": "https://aclanthology.org/2026.findings-emnlp.2253/",
+    "http": 200,
+    "resolves_to": "https://aclanthology.org/2026.findings-emnlp.2253/"
+  },
+  {
+    "url": "https://aclanthology.org/D19-1242/",
+    "http": 200,
+    "resolves_to": "https://aclanthology.org/D19-1242/"
+  },
+  {
+    "url": "https://arxiv.org/abs/2004.12832",
+    "http": 200,
+    "resolves_to": "https://arxiv.org/abs/2004.12832"
+  },
+  {
+    "url": "https://arxiv.org/abs/2401.18059",
+    "http": 200,
+    "resolves_to": "https://arxiv.org/abs/2401.18059"
+  },
+  {
+    "url": "https://arxiv.org/abs/2410.20724",
+    "http": 200,
+    "resolves_to": "https://arxiv.org/abs/2410.20724"
+  },
+  {
+    "url": "https://arxiv.org/abs/2501.13956",
+    "http": 200,
+    "resolves_to": "https://arxiv.org/abs/2501.13956"
+  },
+  {
+    "url": "https://arxiv.org/html/2502.14802v2",
+    "http": 200,
+    "resolves_to": "https://arxiv.org/html/2502.14802v2"
+  },
+  {
+    "url": "https://arxiv.org/html/2611.19441v1",
+    "http": 200,
+    "resolves_to": "https://arxiv.org/html/2611.19441v1"
+  },
+  {
+    "url": "https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf",
+    "http": 200,
+    "resolves_to": "https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf"
+  },
+  {
+    "url": "https://github.com/Graph-COM/SubgraphRAG",
+    "http": 200,
+    "resolves_to": "https://github.com/Graph-COM/SubgraphRAG"
+  },
+  {
+    "url": "https://github.com/YZ-Cai/SimGRAG",
+    "http": 200,
+    "resolves_to": "https://github.com/YZ-Cai/SimGRAG"
+  },
+  {
+    "url": "https://github.com/amrisi/amr-guidelines/blob/master/amr.md",
+    "http": 200,
+    "resolves_to": "https://github.com/amrisi/amr-guidelines/blob/master/amr.md"
+  },
+  {
+    "url": "https://github.com/stanford-futuredata/ColBERT",
+    "http": 200,
+    "resolves_to": "https://github.com/stanford-futuredata/ColBERT"
+  },
+  {
+    "url": "https://huggingface.co/BAAI/bge-m3",
+    "http": 200,
+    "resolves_to": "https://huggingface.co/BAAI/bge-m3"
+  },
+  {
+    "url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
+    "http": 200,
+    "resolves_to": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2"
+  },
+  {
+    "url": "https://neo4j.com/docs/cypher-manual/current/indexes/search-indexes/full-text-indexes/",
+    "http": 200,
+    "resolves_to": "https://neo4j.com/docs/cypher-manual/current/indexes/search-indexes/full-text-indexes/"
+  },
+  {
+    "url": "https://neo4j.com/docs/cypher-manual/current/indexes/search-indexes/vector-indexes/",
+    "http": 200,
+    "resolves_to": "https://neo4j.com/docs/cypher-manual/current/indexes/search-indexes/vector-indexes/"
+  },
+  {
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/584f32ccf76d73b85fa2053e795df697-Abstract-Conference.html",
+    "http": 200,
+    "resolves_to": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/584f32ccf76d73b85fa2053e795df697-Abstract-Conference.html"
+  },
+  {
+    "url": "https://proceedings.mlr.press/v267/wang25bx.html",
+    "http": 200,
+    "resolves_to": "https://proceedings.mlr.press/v267/wang25bx.html"
+  },
+  {
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/efaf1c9726648c8ba363a5c927440529-Abstract.html",
+    "http": 200,
+    "resolves_to": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/efaf1c9726648c8ba363a5c927440529-Abstract.html"
+  },
+  {
+    "url": "https://qdrant.tech/documentation/tutorials-search-engineering/using-multivector-representations/",
+    "http": 200,
+    "resolves_to": "https://qdrant.tech/documentation/tutorials-search-engineering/using-multivector-representations/"
+  },
+  {
+    "url": "https://www.cs.rochester.edu/~gildea/PropBank/t/thank.01.html",
+    "http": 200,
+    "resolves_to": "https://www.cs.rochester.edu/~gildea/PropBank/t/thank.01.html"
+  }
+]

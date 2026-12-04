@@ -1,0 +1,1777 @@
+{
+  "swap_start": "total = 4096.00M  used = 3208.06M  free = 887.94M  (encrypted)",
+  "dev_thresholds": [
+    0.8,
+    0.3
+  ],
+  "scores": {
+    "rules": {
+      "mentions": 16,
+      "accepted": 0,
+      "wrong_links": 0,
+      "precision": null,
+      "coverage": 0.0,
+      "recall_at_20": 1.0,
+      "duplicates": 0,
+      "deferrals": 16
+    },
+    "coref": {
+      "mentions": 16,
+      "accepted": 0,
+      "wrong_links": 0,
+      "precision": null,
+      "coverage": 0.0,
+      "recall_at_20": 1.0,
+      "duplicates": 0,
+      "deferrals": 16
+    },
+    "dense": {
+      "mentions": 16,
+      "accepted": 6,
+      "wrong_links": 0,
+      "precision": 1.0,
+      "coverage": 0.5,
+      "recall_at_20": 1.0,
+      "duplicates": 0,
+      "deferrals": 10
+    },
+    "rerank": {
+      "mentions": 16,
+      "accepted": 9,
+      "wrong_links": 1,
+      "precision": 0.8888888888888888,
+      "coverage": 0.6666666666666666,
+      "recall_at_20": 1.0,
+      "duplicates": 0,
+      "deferrals": 7
+    }
+  },
+  "paired": {
+    "mentions": 16,
+    "accepted": 10,
+    "wrong_links": 2,
+    "precision": 0.8,
+    "coverage": 0.6666666666666666,
+    "recall_at_20": 1.0,
+    "duplicates": 0,
+    "deferrals": 6
+  },
+  "per_stream": {
+    "city": {
+      "rules": {
+        "mentions": 4,
+        "accepted": 0,
+        "wrong_links": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 4
+      },
+      "coref": {
+        "mentions": 4,
+        "accepted": 0,
+        "wrong_links": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 4
+      },
+      "dense": {
+        "mentions": 4,
+        "accepted": 2,
+        "wrong_links": 0,
+        "precision": 1.0,
+        "coverage": 0.6666666666666666,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 2
+      },
+      "rerank": {
+        "mentions": 4,
+        "accepted": 2,
+        "wrong_links": 0,
+        "precision": 1.0,
+        "coverage": 0.6666666666666666,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 2
+      }
+    },
+    "medical": {
+      "rules": {
+        "mentions": 4,
+        "accepted": 0,
+        "wrong_links": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 4
+      },
+      "coref": {
+        "mentions": 4,
+        "accepted": 0,
+        "wrong_links": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 4
+      },
+      "dense": {
+        "mentions": 4,
+        "accepted": 2,
+        "wrong_links": 0,
+        "precision": 1.0,
+        "coverage": 0.6666666666666666,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 2
+      },
+      "rerank": {
+        "mentions": 4,
+        "accepted": 2,
+        "wrong_links": 0,
+        "precision": 1.0,
+        "coverage": 0.6666666666666666,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 2
+      }
+    },
+    "stage": {
+      "rules": {
+        "mentions": 4,
+        "accepted": 0,
+        "wrong_links": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 4
+      },
+      "coref": {
+        "mentions": 4,
+        "accepted": 0,
+        "wrong_links": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 4
+      },
+      "dense": {
+        "mentions": 4,
+        "accepted": 1,
+        "wrong_links": 0,
+        "precision": 1.0,
+        "coverage": 0.3333333333333333,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 3
+      },
+      "rerank": {
+        "mentions": 4,
+        "accepted": 2,
+        "wrong_links": 0,
+        "precision": 1.0,
+        "coverage": 0.6666666666666666,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 2
+      }
+    },
+    "field": {
+      "rules": {
+        "mentions": 4,
+        "accepted": 0,
+        "wrong_links": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 4
+      },
+      "coref": {
+        "mentions": 4,
+        "accepted": 0,
+        "wrong_links": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 4
+      },
+      "dense": {
+        "mentions": 4,
+        "accepted": 1,
+        "wrong_links": 0,
+        "precision": 1.0,
+        "coverage": 0.3333333333333333,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 3
+      },
+      "rerank": {
+        "mentions": 4,
+        "accepted": 3,
+        "wrong_links": 1,
+        "precision": 0.6666666666666666,
+        "coverage": 0.6666666666666666,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 1
+      }
+    }
+  },
+  "coverage_gain_interval": [
+    0.0,
+    0.3333333333333333
+  ],
+  "rows": {
+    "rules": [
+      {
+        "stream": "city",
+        "text": "The art museum credited Casey Bell with saving the damaged canvas.",
+        "expected": "fc9cd510decece22a11c9bd5fc90525fbbfef4b5b372a87ebb552ddea0cf4183",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.01807491699946695
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell replaced a worn escapement in an old timepiece.",
+        "expected": "b2ac83c9028e70453865f2b2bb0409581b3c61b9d3ececbc016b8466cc86bfbd",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.018284375000803266
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell signed for a package.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [],
+        "seconds": 0.016358207998564467
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell adjusted the antique clocks in the watch shop.",
+        "expected": "b2ac83c9028e70453865f2b2bb0409581b3c61b9d3ececbc016b8466cc86bfbd",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.01826012500168872
+      },
+      {
+        "stream": "medical",
+        "text": "The surgeon Sam Lake operated on another heart patient.",
+        "expected": "2c1058d3591f76032429934a8b1c40db4273ebc0a37b7bccce4a7b9eff5718ee",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.01743266700214008
+      },
+      {
+        "stream": "medical",
+        "text": "Sam Lake taught a puppy to lead a blind pedestrian.",
+        "expected": "c5e3eecc03c213d5a1e32ccbede0d529193e5b249ff5bc053adffcf31e0fdf9c",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.016972000001260312
+      },
+      {
+        "stream": "medical",
+        "text": "Sam Lake took the morning off.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [],
+        "seconds": 0.015591290997690521
+      },
+      {
+        "stream": "medical",
+        "text": "The hospital scheduled cardiac surgery with Sam Lake.",
+        "expected": "2c1058d3591f76032429934a8b1c40db4273ebc0a37b7bccce4a7b9eff5718ee",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.015597207999235252
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw fitted the soprano for her evening performance.",
+        "expected": "165986974c45f86f066eec30075a0cb6ffa70646fdad2c428718c2f424c75970",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.016333666997525143
+      },
+      {
+        "stream": "stage",
+        "text": "The ornithologist Avery Shaw tagged a tern on the shore.",
+        "expected": "f3f6a3042fffc18f645e67d3f39981c1aaf932cd1c7bf9e9e939632c90541154",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.014725749999342952
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw requested a receipt.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [],
+        "seconds": 0.016621624999970663
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw studied migratory birds on the coast again.",
+        "expected": "f3f6a3042fffc18f645e67d3f39981c1aaf932cd1c7bf9e9e939632c90541154",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.015532875000644708
+      },
+      {
+        "stream": "field",
+        "text": "Quinn Rose fed the starter before mixing tomorrow’s dough.",
+        "expected": "766db7a49d6928f50b4e47f31f251991aad8c7aa494b24f2da4cc724680d933c",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.015312749997974606
+      },
+      {
+        "stream": "field",
+        "text": "The caver Quinn Rose descended into an unmapped cavern.",
+        "expected": "a114f71179ac648e2a29caebc8d3898ffb007060195a27a4cf6110721f3f40f2",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.015751082999486243
+      },
+      {
+        "stream": "field",
+        "text": "Quinn Rose arrived at noon.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [],
+        "seconds": 0.017487790999439312
+      },
+      {
+        "stream": "field",
+        "text": "The geological survey asked Quinn Rose to map two underground caves.",
+        "expected": "a114f71179ac648e2a29caebc8d3898ffb007060195a27a4cf6110721f3f40f2",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.0175450409988116
+      }
+    ],
+    "coref": [
+      {
+        "stream": "city",
+        "text": "The art museum credited Casey Bell with saving the damaged canvas.",
+        "expected": "f99f47cab15bbc7751e454c8264fb4fa66e497e800ca012833bf0fe7a8878831",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.055342459003441036
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell replaced a worn escapement in an old timepiece.",
+        "expected": "5f441e58e808a01c171efc95fb2d121257fb131166f06bc8abdd94b32430e1dc",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.05435029200089048
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell signed for a package.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [],
+        "seconds": 0.05767754200132913
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell adjusted the antique clocks in the watch shop.",
+        "expected": "5f441e58e808a01c171efc95fb2d121257fb131166f06bc8abdd94b32430e1dc",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.06917116700060433
+      },
+      {
+        "stream": "medical",
+        "text": "The surgeon Sam Lake operated on another heart patient.",
+        "expected": "9293166a5bc5d7ca5e9b62ddb0beb31a737fefe61b8d51913501758df2a8227e",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.062065541998890694
+      },
+      {
+        "stream": "medical",
+        "text": "Sam Lake taught a puppy to lead a blind pedestrian.",
+        "expected": "5304b25dafb2ae22c73660e49ec8c7a3f64f5638602c21e50c1cd59f25dbc1db",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.08870450000176788
+      },
+      {
+        "stream": "medical",
+        "text": "Sam Lake took the morning off.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [],
+        "seconds": 0.0778873340022983
+      },
+      {
+        "stream": "medical",
+        "text": "The hospital scheduled cardiac surgery with Sam Lake.",
+        "expected": "9293166a5bc5d7ca5e9b62ddb0beb31a737fefe61b8d51913501758df2a8227e",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.05997441599902231
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw fitted the soprano for her evening performance.",
+        "expected": "0e114953425f3bd5d55d3df0f28d283009dabac58e8fc445180e314ff36c9e38",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.058098334000533214
+      },
+      {
+        "stream": "stage",
+        "text": "The ornithologist Avery Shaw tagged a tern on the shore.",
+        "expected": "94c0d462b4bd27c0505f57cdc3a624fae99e3b59ce962280d4311ccf922c04a8",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.0774335410023923
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw requested a receipt.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [],
+        "seconds": 0.06034916700082249
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw studied migratory birds on the coast again.",
+        "expected": "94c0d462b4bd27c0505f57cdc3a624fae99e3b59ce962280d4311ccf922c04a8",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.058735874998092186
+      },
+      {
+        "stream": "field",
+        "text": "Quinn Rose fed the starter before mixing tomorrow’s dough.",
+        "expected": "6526f511dbe8971c30ef4ea6c583021386b23b7c8d9150627fb6ad19f357e26b",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.06606041700069909
+      },
+      {
+        "stream": "field",
+        "text": "The caver Quinn Rose descended into an unmapped cavern.",
+        "expected": "d356afb1ae751979d6f1c9361efa6b68baa7a9e068560a5e076af0e9fdf483b8",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.05984316699687042
+      },
+      {
+        "stream": "field",
+        "text": "Quinn Rose arrived at noon.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [],
+        "seconds": 0.06321758299964131
+      },
+      {
+        "stream": "field",
+        "text": "The geological survey asked Quinn Rose to map two underground caves.",
+        "expected": "d356afb1ae751979d6f1c9361efa6b68baa7a9e068560a5e076af0e9fdf483b8",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.05665941600091173
+      }
+    ],
+    "dense": [
+      {
+        "stream": "city",
+        "text": "The art museum credited Casey Bell with saving the damaged canvas.",
+        "expected": "6277f52f66da5d9ab3fc2c354b11bd8dee67bd9da7b9b01f17fd7759dcc04c32",
+        "actual": "6277f52f66da5d9ab3fc2c354b11bd8dee67bd9da7b9b01f17fd7759dcc04c32",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.08791320900127175
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell replaced a worn escapement in an old timepiece.",
+        "expected": "b7a6115841491821d1d19d29f84897415f30f9e97e65f7442126a36a1ebfcbf0",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [
+          [
+            0.6504273414611816,
+            "6277f52f66da5d9ab3fc2c354b11bd8dee67bd9da7b9b01f17fd7759dcc04c32"
+          ],
+          [
+            0.5930665731430054,
+            "b7a6115841491821d1d19d29f84897415f30f9e97e65f7442126a36a1ebfcbf0"
+          ]
+        ],
+        "seconds": 0.11496370800159639
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell signed for a package.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [
+          [
+            0.6230428814888,
+            "b7a6115841491821d1d19d29f84897415f30f9e97e65f7442126a36a1ebfcbf0"
+          ],
+          [
+            0.5214803814888,
+            "6277f52f66da5d9ab3fc2c354b11bd8dee67bd9da7b9b01f17fd7759dcc04c32"
+          ]
+        ],
+        "seconds": 0.10654616700048791
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell adjusted the antique clocks in the watch shop.",
+        "expected": "b7a6115841491821d1d19d29f84897415f30f9e97e65f7442126a36a1ebfcbf0",
+        "actual": "b7a6115841491821d1d19d29f84897415f30f9e97e65f7442126a36a1ebfcbf0",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.09042520900038653
+      },
+      {
+        "stream": "medical",
+        "text": "The surgeon Sam Lake operated on another heart patient.",
+        "expected": "ca3861ed230e3688ce81680b956f369373e717acf58edc11a2caa9e99df392e1",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [
+          [
+            0.6448405385017395,
+            "35fab739556ea8861296740b540cbcd6cdc98aa4a9ca1f7c213dd25cf6f894ea"
+          ],
+          [
+            0.4935411810874939,
+            "ca3861ed230e3688ce81680b956f369373e717acf58edc11a2caa9e99df392e1"
+          ]
+        ],
+        "seconds": 0.08980466699722456
+      },
+      {
+        "stream": "medical",
+        "text": "Sam Lake taught a puppy to lead a blind pedestrian.",
+        "expected": "35fab739556ea8861296740b540cbcd6cdc98aa4a9ca1f7c213dd25cf6f894ea",
+        "actual": "35fab739556ea8861296740b540cbcd6cdc98aa4a9ca1f7c213dd25cf6f894ea",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.10197812499973224
+      },
+      {
+        "stream": "medical",
+        "text": "Sam Lake took the morning off.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [
+          [
+            0.7911486029624939,
+            "35fab739556ea8861296740b540cbcd6cdc98aa4a9ca1f7c213dd25cf6f894ea"
+          ],
+          [
+            0.32853907346725464,
+            "ca3861ed230e3688ce81680b956f369373e717acf58edc11a2caa9e99df392e1"
+          ]
+        ],
+        "seconds": 0.12791508299778798
+      },
+      {
+        "stream": "medical",
+        "text": "The hospital scheduled cardiac surgery with Sam Lake.",
+        "expected": "ca3861ed230e3688ce81680b956f369373e717acf58edc11a2caa9e99df392e1",
+        "actual": "ca3861ed230e3688ce81680b956f369373e717acf58edc11a2caa9e99df392e1",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.0925539160016342
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw fitted the soprano for her evening performance.",
+        "expected": "05410752c796ef4f0874e7c26fd265c8e037ffcbc2dfbcf4645118e10a9364b9",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [
+          [
+            0.8434133529663086,
+            "05410752c796ef4f0874e7c26fd265c8e037ffcbc2dfbcf4645118e10a9364b9"
+          ],
+          [
+            0.24847634136676788,
+            "343cf3d4f11da448ad0bb059c5cf7a405ac8ec0ee4a1d2d89ee442e008a3bd17"
+          ]
+        ],
+        "seconds": 0.09972041600121884
+      },
+      {
+        "stream": "stage",
+        "text": "The ornithologist Avery Shaw tagged a tern on the shore.",
+        "expected": "343cf3d4f11da448ad0bb059c5cf7a405ac8ec0ee4a1d2d89ee442e008a3bd17",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [
+          [
+            0.7631968259811401,
+            "05410752c796ef4f0874e7c26fd265c8e037ffcbc2dfbcf4645118e10a9364b9"
+          ],
+          [
+            0.6431986093521118,
+            "343cf3d4f11da448ad0bb059c5cf7a405ac8ec0ee4a1d2d89ee442e008a3bd17"
+          ]
+        ],
+        "seconds": 0.11179045799872256
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw requested a receipt.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [
+          [
+            0.847238302230835,
+            "05410752c796ef4f0874e7c26fd265c8e037ffcbc2dfbcf4645118e10a9364b9"
+          ],
+          [
+            0.21735519170761108,
+            "343cf3d4f11da448ad0bb059c5cf7a405ac8ec0ee4a1d2d89ee442e008a3bd17"
+          ]
+        ],
+        "seconds": 0.09861912500127801
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw studied migratory birds on the coast again.",
+        "expected": "343cf3d4f11da448ad0bb059c5cf7a405ac8ec0ee4a1d2d89ee442e008a3bd17",
+        "actual": "343cf3d4f11da448ad0bb059c5cf7a405ac8ec0ee4a1d2d89ee442e008a3bd17",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.09119270800147206
+      },
+      {
+        "stream": "field",
+        "text": "Quinn Rose fed the starter before mixing tomorrow’s dough.",
+        "expected": "effdfe471a21b187af4ff3cd4136d965e0ef5bccc2f68367a9ad32e3252733ef",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [
+          [
+            0.847655713558197,
+            "effdfe471a21b187af4ff3cd4136d965e0ef5bccc2f68367a9ad32e3252733ef"
+          ],
+          [
+            0.40602612495422363,
+            "74699ca09aae4810a6664d39c0643153b09314fd92004b9ea13c821088971d34"
+          ]
+        ],
+        "seconds": 0.11663308400238748
+      },
+      {
+        "stream": "field",
+        "text": "The caver Quinn Rose descended into an unmapped cavern.",
+        "expected": "74699ca09aae4810a6664d39c0643153b09314fd92004b9ea13c821088971d34",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [
+          [
+            0.9063035845756531,
+            "effdfe471a21b187af4ff3cd4136d965e0ef5bccc2f68367a9ad32e3252733ef"
+          ],
+          [
+            0.20328499376773834,
+            "74699ca09aae4810a6664d39c0643153b09314fd92004b9ea13c821088971d34"
+          ]
+        ],
+        "seconds": 0.09850758299944573
+      },
+      {
+        "stream": "field",
+        "text": "Quinn Rose arrived at noon.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [
+          [
+            0.7417177557945251,
+            "effdfe471a21b187af4ff3cd4136d965e0ef5bccc2f68367a9ad32e3252733ef"
+          ],
+          [
+            0.5732920169830322,
+            "74699ca09aae4810a6664d39c0643153b09314fd92004b9ea13c821088971d34"
+          ]
+        ],
+        "seconds": 0.09631541699855006
+      },
+      {
+        "stream": "field",
+        "text": "The geological survey asked Quinn Rose to map two underground caves.",
+        "expected": "74699ca09aae4810a6664d39c0643153b09314fd92004b9ea13c821088971d34",
+        "actual": "74699ca09aae4810a6664d39c0643153b09314fd92004b9ea13c821088971d34",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.09255483399829245
+      }
+    ],
+    "rerank": [
+      {
+        "stream": "city",
+        "text": "The art museum credited Casey Bell with saving the damaged canvas.",
+        "expected": "29304e7342b2e051e9af33959de9956c8963c95df8e008960fda1b4c93f59bc0",
+        "actual": "29304e7342b2e051e9af33959de9956c8963c95df8e008960fda1b4c93f59bc0",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.0974944579975272
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell replaced a worn escapement in an old timepiece.",
+        "expected": "a1c80779d5eb5d14964a8030cda85409956de4553b6506ff0757bc9c816acbbe",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [
+          [
+            0.6504273414611816,
+            "29304e7342b2e051e9af33959de9956c8963c95df8e008960fda1b4c93f59bc0"
+          ],
+          [
+            0.5930665731430054,
+            "a1c80779d5eb5d14964a8030cda85409956de4553b6506ff0757bc9c816acbbe"
+          ]
+        ],
+        "seconds": 0.07283366699994076
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell signed for a package.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [
+          [
+            0.6230428814888,
+            "a1c80779d5eb5d14964a8030cda85409956de4553b6506ff0757bc9c816acbbe"
+          ],
+          [
+            0.5214803814888,
+            "29304e7342b2e051e9af33959de9956c8963c95df8e008960fda1b4c93f59bc0"
+          ]
+        ],
+        "seconds": 0.07889883399911923
+      },
+      {
+        "stream": "city",
+        "text": "Casey Bell adjusted the antique clocks in the watch shop.",
+        "expected": "a1c80779d5eb5d14964a8030cda85409956de4553b6506ff0757bc9c816acbbe",
+        "actual": "a1c80779d5eb5d14964a8030cda85409956de4553b6506ff0757bc9c816acbbe",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.11262058300053468
+      },
+      {
+        "stream": "medical",
+        "text": "The surgeon Sam Lake operated on another heart patient.",
+        "expected": "dfb139b9d6f1314710787c7ae1aaa060bdf2694c67b8ac71a973723eecd34543",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [
+          [
+            0.6448405385017395,
+            "ec849c47bdcd8d2e36c9c1b1c782376a7f16d4ad5e1312ff41ec6c016cc4a5ac"
+          ],
+          [
+            0.4935411810874939,
+            "dfb139b9d6f1314710787c7ae1aaa060bdf2694c67b8ac71a973723eecd34543"
+          ]
+        ],
+        "seconds": 0.08703491699998267
+      },
+      {
+        "stream": "medical",
+        "text": "Sam Lake taught a puppy to lead a blind pedestrian.",
+        "expected": "ec849c47bdcd8d2e36c9c1b1c782376a7f16d4ad5e1312ff41ec6c016cc4a5ac",
+        "actual": "ec849c47bdcd8d2e36c9c1b1c782376a7f16d4ad5e1312ff41ec6c016cc4a5ac",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.0932684170002176
+      },
+      {
+        "stream": "medical",
+        "text": "Sam Lake took the morning off.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [
+          [
+            0.7911486029624939,
+            "ec849c47bdcd8d2e36c9c1b1c782376a7f16d4ad5e1312ff41ec6c016cc4a5ac"
+          ],
+          [
+            0.32853907346725464,
+            "dfb139b9d6f1314710787c7ae1aaa060bdf2694c67b8ac71a973723eecd34543"
+          ]
+        ],
+        "seconds": 0.08902587499687797
+      },
+      {
+        "stream": "medical",
+        "text": "The hospital scheduled cardiac surgery with Sam Lake.",
+        "expected": "dfb139b9d6f1314710787c7ae1aaa060bdf2694c67b8ac71a973723eecd34543",
+        "actual": "dfb139b9d6f1314710787c7ae1aaa060bdf2694c67b8ac71a973723eecd34543",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.08653050000066287
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw fitted the soprano for her evening performance.",
+        "expected": "3fd4f24d64bf4e317c5740fd024b6e097d20c2c8dc9e80dd7d9e9744d38beaae",
+        "actual": "3fd4f24d64bf4e317c5740fd024b6e097d20c2c8dc9e80dd7d9e9744d38beaae",
+        "action": "link",
+        "in_pool": true,
+        "scores": [
+          [
+            0.8434133529663086,
+            "3fd4f24d64bf4e317c5740fd024b6e097d20c2c8dc9e80dd7d9e9744d38beaae"
+          ],
+          [
+            0.24847634136676788,
+            "74027b2381d717d4f746f8873baa764443946ed1bc3f51b19fcf86ee32c9f6d2"
+          ]
+        ],
+        "seconds": 0.09772220800005016
+      },
+      {
+        "stream": "stage",
+        "text": "The ornithologist Avery Shaw tagged a tern on the shore.",
+        "expected": "74027b2381d717d4f746f8873baa764443946ed1bc3f51b19fcf86ee32c9f6d2",
+        "actual": null,
+        "action": "defer",
+        "in_pool": true,
+        "scores": [
+          [
+            0.6756312847137451,
+            "74027b2381d717d4f746f8873baa764443946ed1bc3f51b19fcf86ee32c9f6d2"
+          ],
+          [
+            0.541610062122345,
+            "3fd4f24d64bf4e317c5740fd024b6e097d20c2c8dc9e80dd7d9e9744d38beaae"
+          ]
+        ],
+        "seconds": 0.11605312499887077
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw requested a receipt.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [
+          [
+            0.7593995332717896,
+            "3fd4f24d64bf4e317c5740fd024b6e097d20c2c8dc9e80dd7d9e9744d38beaae"
+          ],
+          [
+            0.2079840451478958,
+            "74027b2381d717d4f746f8873baa764443946ed1bc3f51b19fcf86ee32c9f6d2"
+          ]
+        ],
+        "seconds": 0.09960320800018962
+      },
+      {
+        "stream": "stage",
+        "text": "Avery Shaw studied migratory birds on the coast again.",
+        "expected": "74027b2381d717d4f746f8873baa764443946ed1bc3f51b19fcf86ee32c9f6d2",
+        "actual": "74027b2381d717d4f746f8873baa764443946ed1bc3f51b19fcf86ee32c9f6d2",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.08399049999934505
+      },
+      {
+        "stream": "field",
+        "text": "Quinn Rose fed the starter before mixing tomorrow’s dough.",
+        "expected": "388586712469753bf2d7d0d068cd6963a43e066bbcf86815a9cafcc03b80e73f",
+        "actual": "388586712469753bf2d7d0d068cd6963a43e066bbcf86815a9cafcc03b80e73f",
+        "action": "link",
+        "in_pool": true,
+        "scores": [
+          [
+            0.847655713558197,
+            "388586712469753bf2d7d0d068cd6963a43e066bbcf86815a9cafcc03b80e73f"
+          ],
+          [
+            0.40602612495422363,
+            "09a7d09d1a54c3a0544e06cf80144cdd238e5b6e1fb0b907550bce14b22ac1e9"
+          ]
+        ],
+        "seconds": 0.0882949999977427
+      },
+      {
+        "stream": "field",
+        "text": "The caver Quinn Rose descended into an unmapped cavern.",
+        "expected": "09a7d09d1a54c3a0544e06cf80144cdd238e5b6e1fb0b907550bce14b22ac1e9",
+        "actual": "388586712469753bf2d7d0d068cd6963a43e066bbcf86815a9cafcc03b80e73f",
+        "action": "link",
+        "in_pool": true,
+        "scores": [
+          [
+            0.8188339471817017,
+            "388586712469753bf2d7d0d068cd6963a43e066bbcf86815a9cafcc03b80e73f"
+          ],
+          [
+            0.226602703332901,
+            "09a7d09d1a54c3a0544e06cf80144cdd238e5b6e1fb0b907550bce14b22ac1e9"
+          ]
+        ],
+        "seconds": 0.17637145799744758
+      },
+      {
+        "stream": "field",
+        "text": "Quinn Rose arrived at noon.",
+        "expected": null,
+        "actual": null,
+        "action": "defer",
+        "in_pool": false,
+        "scores": [
+          [
+            0.6253453493118286,
+            "388586712469753bf2d7d0d068cd6963a43e066bbcf86815a9cafcc03b80e73f"
+          ],
+          [
+            0.4300188422203064,
+            "09a7d09d1a54c3a0544e06cf80144cdd238e5b6e1fb0b907550bce14b22ac1e9"
+          ]
+        ],
+        "seconds": 0.11251608300153748
+      },
+      {
+        "stream": "field",
+        "text": "The geological survey asked Quinn Rose to map two underground caves.",
+        "expected": "09a7d09d1a54c3a0544e06cf80144cdd238e5b6e1fb0b907550bce14b22ac1e9",
+        "actual": "09a7d09d1a54c3a0544e06cf80144cdd238e5b6e1fb0b907550bce14b22ac1e9",
+        "action": "link",
+        "in_pool": true,
+        "scores": [],
+        "seconds": 0.08957275000284426
+      }
+    ]
+  },
+  "reranker_uncached_seconds": [
+    7.018390207998891,
+    0.045296500000404194,
+    0.03871641600198927,
+    0.03133495799920638,
+    0.022244874999159947,
+    0.04021712499888963,
+    0.025493666998954723,
+    0.0202528749978228,
+    0.04157845800000359,
+    0.02107770799921127,
+    0.027282749997539213,
+    0.021821250000357395,
+    0.02606645899868454,
+    0.01925029199992423,
+    0.01946670799952699,
+    0.03680799999710871,
+    0.02507133399922168,
+    0.026199167001323076,
+    0.02833916700183181
+  ],
+  "fresh_gold": {
+    "spans": 12,
+    "aligned": 12,
+    "correct_role": 12,
+    "references": 6,
+    "correct_links": 5,
+    "unidentified": 3,
+    "spurious_links": 0
+  },
+  "fresh": [
+    {
+      "seconds": 6.889614708001318,
+      "text": "Mira filed a report.",
+      "mentions": [
+        {
+          "id": "5a9c64637238a44513fbe1aa970ba1b57b1c1ea300284cdb13251316aca6313c",
+          "surface": "Mira",
+          "start": 0,
+          "end": 4,
+          "node": "s1.z1",
+          "decisions": [
+            {
+              "reason": "new grounded name",
+              "candidates": [],
+              "evidence": "bf853652bbf7802044e3fd1cfe68de11c902193a9f1e1b0d0b6ff2529192b9a3",
+              "action": "create",
+              "profile_evidence": [],
+              "entity": "277ff411330cd13e19026fcc1a9a6e5a5040ee3c7de7877cb081898a698642d8",
+              "antecedents": [],
+              "revision": 0
+            }
+          ],
+          "source_start": 0,
+          "source_end": 4
+        },
+        {
+          "id": "f249d8722bb897cdac6017e8985432f5075736bf75720cd8c96d93a3ae71e3b6",
+          "surface": "report",
+          "start": 13,
+          "end": 19,
+          "node": "s1.z3",
+          "decisions": [
+            {
+              "reason": "grounded introduction",
+              "candidates": [
+                "277ff411330cd13e19026fcc1a9a6e5a5040ee3c7de7877cb081898a698642d8"
+              ],
+              "evidence": "bf853652bbf7802044e3fd1cfe68de11c902193a9f1e1b0d0b6ff2529192b9a3",
+              "action": "create",
+              "profile_evidence": [],
+              "entity": "d01581872b6252b690ae4966d4efd9f177d525f285c0acd57110d72156910238",
+              "antecedents": [],
+              "revision": 0
+            }
+          ],
+          "source_start": 13,
+          "source_end": 19
+        }
+      ]
+    },
+    {
+      "seconds": 0.9609253749986237,
+      "text": "She amended it.",
+      "mentions": [
+        {
+          "id": "a52bc3b0e7399f6c53a16d25b421192c60f601cbb7a264b0080ca6a30d0cc4b2",
+          "surface": "She",
+          "start": 0,
+          "end": 3,
+          "node": "s1.z1",
+          "decisions": [
+            {
+              "reason": "local coreference",
+              "candidates": [
+                "277ff411330cd13e19026fcc1a9a6e5a5040ee3c7de7877cb081898a698642d8"
+              ],
+              "evidence": "26133e6d656166136a001024d4aa74e53b80c5c34b464f41c02f918eead11433",
+              "action": "link",
+              "profile_evidence": [
+                "bf853652bbf7802044e3fd1cfe68de11c902193a9f1e1b0d0b6ff2529192b9a3"
+              ],
+              "entity": "277ff411330cd13e19026fcc1a9a6e5a5040ee3c7de7877cb081898a698642d8",
+              "antecedents": [
+                "5a9c64637238a44513fbe1aa970ba1b57b1c1ea300284cdb13251316aca6313c"
+              ],
+              "revision": 0
+            }
+          ],
+          "source_start": 20,
+          "source_end": 23
+        },
+        {
+          "id": "17f1603b952160393df3fe9ad2d14d7e853b2d58357e1aa6a862f7eb05e37d44",
+          "surface": "it",
+          "start": 12,
+          "end": 14,
+          "node": "s1.z2",
+          "decisions": [
+            {
+              "candidates": [
+                "d01581872b6252b690ae4966d4efd9f177d525f285c0acd57110d72156910238"
+              ],
+              "reason": "unique preceding artifact in the same argument role",
+              "evidence": "26133e6d656166136a001024d4aa74e53b80c5c34b464f41c02f918eead11433",
+              "action": "link",
+              "profile_evidence": [
+                "bf853652bbf7802044e3fd1cfe68de11c902193a9f1e1b0d0b6ff2529192b9a3"
+              ],
+              "entity": "d01581872b6252b690ae4966d4efd9f177d525f285c0acd57110d72156910238",
+              "antecedents": [
+                "f249d8722bb897cdac6017e8985432f5075736bf75720cd8c96d93a3ae71e3b6"
+              ],
+              "revision": 0
+            }
+          ],
+          "source_start": 32,
+          "source_end": 34
+        }
+      ]
+    },
+    {
+      "seconds": 1.3087573330012674,
+      "text": "An engineer inspected a pump.",
+      "mentions": [
+        {
+          "id": "467e918b62dd3b3b12c6040576f0771360a7a4994b108c5480adc0d9271a90b2",
+          "surface": "engineer",
+          "start": 3,
+          "end": 11,
+          "node": "s1.z1",
+          "decisions": [
+            {
+              "reason": "grounded introduction",
+              "candidates": [
+                "277ff411330cd13e19026fcc1a9a6e5a5040ee3c7de7877cb081898a698642d8",
+                "d01581872b6252b690ae4966d4efd9f177d525f285c0acd57110d72156910238"
+              ],
+              "evidence": "6910a894299097f4422b361ca8971559c97ead0ae2b58f359beb5802caf463ea",
+              "action": "create",
+              "profile_evidence": [],
+              "entity": "5057c17cd787e7c238a74981b2d91550176d5b2bfaeb0ee56cfe4d5b99bb7f6e",
+              "antecedents": [],
+              "revision": 0
+            }
+          ],
+          "source_start": 3,
+          "source_end": 11
+        },
+        {
+          "id": "6013ee9668f800519d7d1808758b0d908591e811ee772ca5a0e6ad1b7ad597cf",
+          "surface": "pump",
+          "start": 24,
+          "end": 28,
+          "node": "s1.z3",
+          "decisions": [
+            {
+              "reason": "grounded introduction",
+              "candidates": [
+                "5057c17cd787e7c238a74981b2d91550176d5b2bfaeb0ee56cfe4d5b99bb7f6e",
+                "d01581872b6252b690ae4966d4efd9f177d525f285c0acd57110d72156910238",
+                "277ff411330cd13e19026fcc1a9a6e5a5040ee3c7de7877cb081898a698642d8"
+              ],
+              "evidence": "6910a894299097f4422b361ca8971559c97ead0ae2b58f359beb5802caf463ea",
+              "action": "create",
+              "profile_evidence": [],
+              "entity": "3f99fd22afe44e0bd3ccdbcc8debd30bf04bff0da489836e62f6d2d8098e44b0",
+              "antecedents": [],
+              "revision": 0
+            }
+          ],
+          "source_start": 24,
+          "source_end": 28
+        }
+      ]
+    },
+    {
+      "seconds": 1.683496916997683,
+      "text": "The engineer inspected the pump again.",
+      "mentions": [
+        {
+          "id": "58e4852de473c0952f3af397d114dbf9f799074dd27759a535e97171677acbb8",
+          "surface": "engineer",
+          "start": 4,
+          "end": 12,
+          "node": "s1.z1",
+          "decisions": [
+            {
+              "reason": "distinctive contextual description",
+              "candidates": [
+                "5057c17cd787e7c238a74981b2d91550176d5b2bfaeb0ee56cfe4d5b99bb7f6e",
+                "3f99fd22afe44e0bd3ccdbcc8debd30bf04bff0da489836e62f6d2d8098e44b0",
+                "277ff411330cd13e19026fcc1a9a6e5a5040ee3c7de7877cb081898a698642d8",
+                "d01581872b6252b690ae4966d4efd9f177d525f285c0acd57110d72156910238"
+              ],
+              "evidence": "1fb374372c329e48af33ca8b8950b12033185736dd28a0c950b5d53a80bcede2",
+              "action": "link",
+              "profile_evidence": [
+                "6910a894299097f4422b361ca8971559c97ead0ae2b58f359beb5802caf463ea"
+              ],
+              "entity": "5057c17cd787e7c238a74981b2d91550176d5b2bfaeb0ee56cfe4d5b99bb7f6e",
+              "antecedents": [],
+              "revision": 0
+            }
+          ],
+          "source_start": 33,
+          "source_end": 41
+        },
+        {
+          "id": "d98e2d61b0580458f104e086bcdf17417be3583415b461a062a1be73ad9f496a",
+          "surface": "pump",
+          "start": 27,
+          "end": 31,
+          "node": "s1.z3",
+          "decisions": [
+            {
+              "reason": "local coreference",
+              "candidates": [
+                "3f99fd22afe44e0bd3ccdbcc8debd30bf04bff0da489836e62f6d2d8098e44b0",
+                "5057c17cd787e7c238a74981b2d91550176d5b2bfaeb0ee56cfe4d5b99bb7f6e",
+                "d01581872b6252b690ae4966d4efd9f177d525f285c0acd57110d72156910238",
+                "277ff411330cd13e19026fcc1a9a6e5a5040ee3c7de7877cb081898a698642d8"
+              ],
+              "evidence": "1fb374372c329e48af33ca8b8950b12033185736dd28a0c950b5d53a80bcede2",
+              "action": "link",
+              "profile_evidence": [
+                "6910a894299097f4422b361ca8971559c97ead0ae2b58f359beb5802caf463ea"
+              ],
+              "entity": "3f99fd22afe44e0bd3ccdbcc8debd30bf04bff0da489836e62f6d2d8098e44b0",
+              "antecedents": [
+                "6013ee9668f800519d7d1808758b0d908591e811ee772ca5a0e6ad1b7ad597cf"
+              ],
+              "revision": 0
+            }
+          ],
+          "source_start": 56,
+          "source_end": 60
+        }
+      ]
+    },
+    {
+      "seconds": 1.5969303749989194,
+      "text": "Nora borrowed a book.",
+      "mentions": [
+        {
+          "id": "af01a41a0b5fe63b5c9b89ab9453cf5dc98ac28468ff256c335546b77b88961a",
+          "surface": "Nora",
+          "start": 0,
+          "end": 4,
+          "node": "s1.z1",
+          "decisions": [
+            {
+              "reason": "new grounded name",
+              "candidates": [
+                "277ff411330cd13e19026fcc1a9a6e5a5040ee3c7de7877cb081898a698642d8",
+                "d01581872b6252b690ae4966d4efd9f177d525f285c0acd57110d72156910238",
+                "5057c17cd787e7c238a74981b2d91550176d5b2bfaeb0ee56cfe4d5b99bb7f6e",
+                "3f99fd22afe44e0bd3ccdbcc8debd30bf04bff0da489836e62f6d2d8098e44b0"
+              ],
+              "evidence": "84930ab0250adead7e3fb0cde296e81c9854fc6ae8677692a7123939f8be0dc9",
+              "action": "create",
+              "profile_evidence": [],
+              "entity": "55108e388dc806d25e466d1201f7386937860d54c3dc93858645c8e8365b8b88",
+              "antecedents": [],
+              "revision": 0
+            }
+          ],
+          "source_start": 0,
+          "source_end": 4
+        },
+        {
+          "id": "385dd0121d33272e1ba6b362ab7fce88c38c8284cd4c56991b9fb470504c4778",
+          "surface": "book",
+          "start": 16,
+          "end": 20,
+          "node": "s1.z3",
+          "decisions": [
+            {
+              "reason": "grounded introduction",
+              "candidates": [
+                "55108e388dc806d25e466d1201f7386937860d54c3dc93858645c8e8365b8b88",
+                "277ff411330cd13e19026fcc1a9a6e5a5040ee3c7de7877cb081898a698642d8",
+                "d01581872b6252b690ae4966d4efd9f177d525f285c0acd57110d72156910238",
+                "3f99fd22afe44e0bd3ccdbcc8debd30bf04bff0da489836e62f6d2d8098e44b0",
+                "5057c17cd787e7c238a74981b2d91550176d5b2bfaeb0ee56cfe4d5b99bb7f6e"
+              ],
+              "evidence": "84930ab0250adead7e3fb0cde296e81c9854fc6ae8677692a7123939f8be0dc9",
+              "action": "create",
+              "profile_evidence": [],
+              "entity": "f687b5f6d5813580f285603ecb4353662a00323ca432c85bbe14c6e12cab66d7",
+              "antecedents": [],
+              "revision": 0
+            }
+          ],
+          "source_start": 16,
+          "source_end": 20
+        }
+      ]
+    },
+    {
+      "seconds": 0.9896463750010298,
+      "text": "She returned it.",
+      "mentions": [
+        {
+          "id": "f4e7733cb56f57fe5607895cc726453095009a10db878656ba44b292f010f5d7",
+          "surface": "She",
+          "start": 0,
+          "end": 3,
+          "node": "s1.z1",
+          "decisions": [
+            {
+              "reason": "unanchored pronoun",
+              "candidates": [],
+              "evidence": "39d6c5ad5943bf085d0e004a532c0b59d4e4c36e9e45ebb11d43c4e4f9550006",
+              "action": "defer",
+              "profile_evidence": [],
+              "antecedents": [],
+              "revision": 0
+            }
+          ],
+          "source_start": 21,
+          "source_end": 24
+        },
+        {
+          "id": "283457dd80646e1a428e89d9fb94938a276d87c0b2554f1d1aa90d0708f1b1ce",
+          "surface": "it",
+          "start": 13,
+          "end": 15,
+          "node": "s1.z2",
+          "decisions": [
+            {
+              "candidates": [
+                "f687b5f6d5813580f285603ecb4353662a00323ca432c85bbe14c6e12cab66d7"
+              ],
+              "reason": "unique preceding artifact in the same argument role",
+              "evidence": "39d6c5ad5943bf085d0e004a532c0b59d4e4c36e9e45ebb11d43c4e4f9550006",
+              "action": "link",
+              "profile_evidence": [
+                "84930ab0250adead7e3fb0cde296e81c9854fc6ae8677692a7123939f8be0dc9"
+              ],
+              "entity": "f687b5f6d5813580f285603ecb4353662a00323ca432c85bbe14c6e12cab66d7",
+              "antecedents": [
+                "385dd0121d33272e1ba6b362ab7fce88c38c8284cd4c56991b9fb470504c4778"
+              ],
+              "revision": 0
+            }
+          ],
+          "source_start": 34,
+          "source_end": 36
+        }
+      ]
+    },
+    {
+      "seconds": 0.8825192920012341,
+      "text": "It rained yesterday.",
+      "mentions": []
+    },
+    {
+      "seconds": 0.9815205419981794,
+      "text": "I found it.",
+      "mentions": [
+        {
+          "id": "8a5ee3728c0ebfdd5987122e3f879ea4f2e7d36966595184991795aadd282682",
+          "surface": "I",
+          "start": 0,
+          "end": 1,
+          "node": "s1.z1",
+          "decisions": [
+            {
+              "reason": "unanchored pronoun",
+              "candidates": [],
+              "evidence": "7ab2b66c40dc89e00b623c66e94abac706881fbb21c856a9f4732bdd5cc9ab31",
+              "action": "defer",
+              "profile_evidence": [],
+              "antecedents": [],
+              "revision": 0
+            }
+          ],
+          "source_start": 0,
+          "source_end": 1
+        },
+        {
+          "id": "5afc47e756cf2e909d7a19f337643f8c38fec47b7b2a0502fa006b92e6b06afa",
+          "surface": "it",
+          "start": 8,
+          "end": 10,
+          "node": "s1.z2",
+          "decisions": [
+            {
+              "reason": "unanchored pronoun",
+              "candidates": [],
+              "evidence": "7ab2b66c40dc89e00b623c66e94abac706881fbb21c856a9f4732bdd5cc9ab31",
+              "action": "defer",
+              "profile_evidence": [],
+              "antecedents": [],
+              "revision": 0
+            }
+          ],
+          "source_start": 8,
+          "source_end": 10
+        }
+      ]
+    }
+  ],
+  "fresh_segments_per_second": 0.5231010951983376,
+  "fresh_p95_seconds": 6.889614708001318,
+  "swap_end": "total = 5120.00M  used = 4238.06M  free = 881.94M  (encrypted)",
+  "peak_sampled_combined_rss_MiB": 3265.453125,
+  "scale": {
+    "segments": 10000,
+    "cached_segments_per_second": 40.48953688304278,
+    "p95_cached_seconds": 0.03808300000309828,
+    "probes": [
+      {
+        "gap": 1,
+        "rank": 1,
+        "correct": true,
+        "evidence": true
+      },
+      {
+        "gap": 100,
+        "rank": 1,
+        "correct": true,
+        "evidence": true
+      },
+      {
+        "gap": 10000,
+        "rank": 1,
+        "correct": true,
+        "evidence": true
+      }
+    ],
+    "collection": "eval-scale-971996385cf94d538a5ae09dd24bcdd1"
+  },
+  "runtime": {
+    "date": "2026-12-02",
+    "server": "Neo4j Community 2026.09.0, isolated Homebrew installation on loopback",
+    "ram_GiB": 8,
+    "reranker": {
+      "gliner": "0.2.27",
+      "transformers": "5.25.1",
+      "torch": "2.15.0"
+    }
+  },
+  "repeat": {
+    "scores": {
+      "rules": {
+        "mentions": 16,
+        "accepted": 0,
+        "wrong_links": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 16
+      },
+      "coref": {
+        "mentions": 16,
+        "accepted": 0,
+        "wrong_links": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 16
+      },
+      "dense": {
+        "mentions": 16,
+        "accepted": 6,
+        "wrong_links": 0,
+        "precision": 1.0,
+        "coverage": 0.5,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 10
+      },
+      "rerank": {
+        "mentions": 16,
+        "accepted": 9,
+        "wrong_links": 1,
+        "precision": 0.8888888888888888,
+        "coverage": 0.6666666666666666,
+        "recall_at_20": 1.0,
+        "duplicates": 0,
+        "deferrals": 7
+      }
+    },
+    "paired": {
+      "mentions": 16,
+      "accepted": 10,
+      "wrong_links": 2,
+      "precision": 0.8,
+      "coverage": 0.6666666666666666,
+      "recall_at_20": 1.0,
+      "duplicates": 0,
+      "deferrals": 6
+    },
+    "per_stream": {
+      "city": {
+        "rules": {
+          "mentions": 4,
+          "accepted": 0,
+          "wrong_links": 0,
+          "precision": null,
+          "coverage": 0.0,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 4
+        },
+        "coref": {
+          "mentions": 4,
+          "accepted": 0,
+          "wrong_links": 0,
+          "precision": null,
+          "coverage": 0.0,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 4
+        },
+        "dense": {
+          "mentions": 4,
+          "accepted": 2,
+          "wrong_links": 0,
+          "precision": 1.0,
+          "coverage": 0.6666666666666666,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 2
+        },
+        "rerank": {
+          "mentions": 4,
+          "accepted": 2,
+          "wrong_links": 0,
+          "precision": 1.0,
+          "coverage": 0.6666666666666666,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 2
+        }
+      },
+      "medical": {
+        "rules": {
+          "mentions": 4,
+          "accepted": 0,
+          "wrong_links": 0,
+          "precision": null,
+          "coverage": 0.0,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 4
+        },
+        "coref": {
+          "mentions": 4,
+          "accepted": 0,
+          "wrong_links": 0,
+          "precision": null,
+          "coverage": 0.0,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 4
+        },
+        "dense": {
+          "mentions": 4,
+          "accepted": 2,
+          "wrong_links": 0,
+          "precision": 1.0,
+          "coverage": 0.6666666666666666,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 2
+        },
+        "rerank": {
+          "mentions": 4,
+          "accepted": 2,
+          "wrong_links": 0,
+          "precision": 1.0,
+          "coverage": 0.6666666666666666,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 2
+        }
+      },
+      "stage": {
+        "rules": {
+          "mentions": 4,
+          "accepted": 0,
+          "wrong_links": 0,
+          "precision": null,
+          "coverage": 0.0,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 4
+        },
+        "coref": {
+          "mentions": 4,
+          "accepted": 0,
+          "wrong_links": 0,
+          "precision": null,
+          "coverage": 0.0,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 4
+        },
+        "dense": {
+          "mentions": 4,
+          "accepted": 1,
+          "wrong_links": 0,
+          "precision": 1.0,
+          "coverage": 0.3333333333333333,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 3
+        },
+        "rerank": {
+          "mentions": 4,
+          "accepted": 2,
+          "wrong_links": 0,
+          "precision": 1.0,
+          "coverage": 0.6666666666666666,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 2
+        }
+      },
+      "field": {
+        "rules": {
+          "mentions": 4,
+          "accepted": 0,
+          "wrong_links": 0,
+          "precision": null,
+          "coverage": 0.0,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 4
+        },
+        "coref": {
+          "mentions": 4,
+          "accepted": 0,
+          "wrong_links": 0,
+          "precision": null,
+          "coverage": 0.0,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 4
+        },
+        "dense": {
+          "mentions": 4,
+          "accepted": 1,
+          "wrong_links": 0,
+          "precision": 1.0,
+          "coverage": 0.3333333333333333,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 3
+        },
+        "rerank": {
+          "mentions": 4,
+          "accepted": 3,
+          "wrong_links": 1,
+          "precision": 0.6666666666666666,
+          "coverage": 0.6666666666666666,
+          "recall_at_20": 1.0,
+          "duplicates": 0,
+          "deferrals": 1
+        }
+      }
+    },
+    "coverage_gain_interval": [
+      0.0,
+      0.3333333333333333
+    ],
+    "fresh_gold": {
+      "spans": 12,
+      "aligned": 12,
+      "correct_role": 12,
+      "references": 6,
+      "correct_links": 5,
+      "unidentified": 3,
+      "spurious_links": 0
+    },
+    "fresh_segments_per_second": 0.5400920482132721,
+    "fresh_p95_seconds": 6.557860416996846,
+    "peak_sampled_combined_rss_MiB": 3185.21875
+  },
+  "sustained_fresh": {
+    "segments": 32,
+    "seconds": 96.79306374999942,
+    "segments_per_second": 0.33060220185457445,
+    "p95_seconds": 4.524339249997865,
+    "statuses": {
+      "ok": 32
+    },
+    "collection": "eval-throughput-80b460fb8f6648c8bd1bced0b0c8c8ff"
+  }
+}

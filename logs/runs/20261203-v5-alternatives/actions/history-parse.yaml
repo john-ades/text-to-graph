@@ -1,0 +1,8 @@
+command: zsh logs/runs/20261203-v5-alternatives/actions/history-parse.sh
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: 15-25 minutes
+poll_seconds: 45
+logs: build/v5-alternatives/dev4.log and build/v5-alternatives/parse.log
+success: two archived two-arm replays and all 204 sentence inputs have cached native predictions
+resume: inspect outputs, run missing arms or resume parser from its atomic cache
+status: completed

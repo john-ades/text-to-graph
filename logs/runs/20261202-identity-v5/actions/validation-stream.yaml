@@ -1,0 +1,9 @@
+command: zsh logs/runs/20261202-identity-v5/actions/validation-stream.sh
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: 5-12 minutes
+poll_seconds: 45
+logs: build/identity-v5/validation-stream/run.log
+success: four arms on two previously unused complete news documents and blinded review
+failure: exception, stalled cache or incomplete source receipts
+resume: inspect logs and continue with verified sentence parse cache
+status: completed

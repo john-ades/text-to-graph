@@ -1,0 +1,44 @@
+{
+  "research_type": "design-decision",
+  "depth": "light after frontier scout",
+  "reason": "The user asks for an internal comparison and instrumented local evidence; external sources only establish task and annotation definitions.",
+  "queries": [
+    "2025 2026 chronological long term entity disambiguation incremental cross document entity linking temporal coreference benchmark entity memory antecedent retrieval precision recall GUM ECB+",
+    "incremental cross-document event and entity coreference resolution streaming entity linking NIL candidate recall benchmarks long distance GUM corpus entity coreference Zeldes primary",
+    "site:aclanthology.org 2025 2026 long document coreference retrieval entity memory distance antecedent long-tail degradation ambiguity",
+    "site:aclanthology.org lifelong incremental entity linking abstention namesakes temporal drift benchmark names changes accuracy tail entities",
+    "GUM Georgetown University Multilayer corpus coreference annotations entity identity bridging wikification corpus official",
+    "site:aclanthology.org entity disambiguation candidate retrieval recall upper bound ambiguity wrong links long tail coreference evaluation"
+  ],
+  "sources": [
+    "https://aclanthology.org/2021.acl-long.364/",
+    "https://gucorpling.org/gum/annotations.html",
+    "https://lrec.elra.info/lrec2026-main-328"
+  ],
+  "memory_skip_reason": "Project experience search returned no records. Direct historical reports and rollout summaries were inspected.",
+  "object_followup": {
+    "purpose": "GUM supplied dated people only. Freeze two pairs of real physical namesakes before running final guarded replay. Source passages and years are recorded in replay/cohort.json. The four queries and two bare-name controls are supplemental and do not alter the primary cohort.",
+    "queries": [
+      "NASA space shuttle Endeavour Apollo 15 command module Endeavour Challenger Apollo 17 lunar module different equipment NASA history",
+      "NASA Challenger STS-6 1983 press kit and 40 years ago first flight",
+      "NASA Apollo 17 Challenger lunar module 2002 Apollo 17 heads home 2022",
+      "NASA space shuttle Endeavour last mission 2011 anniversary 2022",
+      "NASA Apollo 15 command module Endeavour launch caption splashdown command module"
+    ],
+    "bibliographic_check": {
+      "title": "Where No Man Has Gone Before: A History of Apollo Lunar Exploration Missions",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4214/cover.html",
+      "year": 1989
+    }
+  },
+  "paired_comparison_followup": {
+    "research_type": "design-decision",
+    "inputs": "Same frozen 1,000-registration panel in the finalized run, 35 positive queries. Previous frontier scout on chronological entity retrieval retained.",
+    "incremental_query": "end to end entity linking mention detection candidate retrieval recall at k gold mentions disambiguation evaluation ELQ BLINK ACL paper dense entity retrieval candidate recall end-to-end entity linking",
+    "sources": [
+      "https://aclanthology.org/K18-1050/",
+      "https://en.wikinews.org/wiki/Warhol%27s_photo_legacy_spread_by_university_exhibits"
+    ],
+    "scope": "Project metrics and paired sensitivity calculated from saved per-case rankings only."
+  }
+}

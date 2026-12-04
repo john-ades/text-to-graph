@@ -1,0 +1,6393 @@
+{
+ "date": "2026-11-29",
+ "writer": "prism-ml/Ternary-Bonsai-2-9B-GGUF PQ2_0, revision 82265ccc78ddaac4700286a35e9badcc32376dd9",
+ "reader": "Qwen3-4B-Instruct-2507-Q4_K_M",
+ "summary": {
+  "inventory": {
+   "benchmark_unit_count": 47,
+   "graph_units": 14,
+   "gum": {
+    "S": 2,
+    "M": 4,
+    "W": 2
+   },
+   "controls": {
+    "S": 1,
+    "W": 3,
+    "M": 3,
+    "P": 1
+   },
+   "extra": {
+    "P": 4,
+    "M": 2,
+    "S": 1,
+    "W": 3
+   },
+   "scene": {
+    "P": 1
+   },
+   "runs": 39,
+   "invalid": 2,
+   "edges": 156,
+   "unique_edges_within_document": 149,
+   "unique_cue": 138,
+   "multiple_cue": 0,
+   "absent_cue": 18,
+   "median_prompt_tokens": 349,
+   "median_seconds": 6.23,
+   "p95_seconds": 32.18,
+   "paraphrase_units": 15,
+   "readings_with_unsupported": 7,
+   "complete_and_supported": 0,
+   "encoded_and_conveyed": 13,
+   "complete_supported_by_source_and_graph": 0
+  },
+  "source": {
+   "benchmark_unit_count": 47,
+   "graph_units": 17,
+   "gum": {
+    "M": 3,
+    "P": 3,
+    "S": 2
+   },
+   "controls": {
+    "S": 1,
+    "P": 3,
+    "M": 3,
+    "W": 1
+   },
+   "extra": {
+    "P": 3,
+    "W": 5,
+    "S": 1,
+    "M": 1
+   },
+   "scene": {
+    "P": 1
+   },
+   "runs": 39,
+   "invalid": 0,
+   "edges": 112,
+   "unique_edges_within_document": 110,
+   "unique_cue": 109,
+   "multiple_cue": 0,
+   "absent_cue": 3,
+   "median_prompt_tokens": 324,
+   "median_seconds": 5.29,
+   "p95_seconds": 20.28,
+   "paraphrase_units": 21,
+   "readings_with_unsupported": 8,
+   "complete_and_supported": 1,
+   "encoded_and_conveyed": 15,
+   "complete_supported_by_source_and_graph": 1
+  },
+  "hinted": {
+   "benchmark_unit_count": 47,
+   "graph_units": 27,
+   "gum": {
+    "S": 3,
+    "P": 2,
+    "M": 3
+   },
+   "controls": {
+    "M": 2,
+    "P": 6
+   },
+   "extra": {
+    "P": 4,
+    "S": 2,
+    "W": 4
+   },
+   "scene": {
+    "M": 1
+   },
+   "runs": 39,
+   "invalid": 2,
+   "edges": 198,
+   "unique_edges_within_document": 192,
+   "unique_cue": 173,
+   "multiple_cue": 6,
+   "absent_cue": 19,
+   "median_prompt_tokens": 445,
+   "median_seconds": 11.47,
+   "p95_seconds": 59.33,
+   "paraphrase_units": 26,
+   "readings_with_unsupported": 7,
+   "complete_and_supported": 2,
+   "encoded_and_conveyed": 24,
+   "complete_supported_by_source_and_graph": 1
+  },
+  "typed_source": {
+   "benchmark_unit_count": 47,
+   "graph_units": 8,
+   "gum": {
+    "M": 4,
+    "W": 1,
+    "P": 3
+   },
+   "runs": 20,
+   "invalid": 0,
+   "edges": 41,
+   "unique_edges_within_document": 40,
+   "unique_cue": 39,
+   "multiple_cue": 0,
+   "absent_cue": 2,
+   "median_prompt_tokens": 346.0,
+   "median_seconds": 10.03,
+   "p95_seconds": 17.65,
+   "paraphrase_units": 14,
+   "readings_with_unsupported": 9,
+   "complete_and_supported": 1,
+   "encoded_and_conveyed": 8,
+   "complete_supported_by_source_and_graph": 0
+  },
+  "source_control": {
+   "benchmark_unit_count": 47,
+   "paraphrase_units": 43,
+   "readings_with_unsupported": 2,
+   "complete_and_supported": 9
+  }
+ },
+ "identical_input_pairs": {
+  "GUM_academic_eegimaa vs exclusive": {
+   "sparse": false,
+   "inventory": false,
+   "source": false,
+   "hinted": false
+  },
+  "glaze-when vs glaze-because": {
+   "sparse": true,
+   "inventory": false,
+   "source": false,
+   "hinted": false
+  },
+  "layout-one vs layout-two": {
+   "sparse": false,
+   "inventory": false,
+   "source": false,
+   "hinted": false
+  }
+ },
+ "median_parse_seconds": 0.04551570798503235,
+ "documents": [
+  {
+   "id": "Wilde, The Importance of Being Earnest, I",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 7.342208540998399,
+   "text": "ALGERNON: Did you hear what I was playing, Lane?",
+   "units": [
+    "Algernon asks a question",
+    "asks whether the addressee heard something",
+    "the thing heard is what Algernon was playing",
+    "Lane is the addressee"
+   ],
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "Did",
+       "ask",
+       "you",
+       "Did"
+      ],
+      [
+       "hear",
+       "ask",
+       "you",
+       "hear"
+      ],
+      [
+       "what",
+       "ask",
+       "you",
+       "what"
+      ],
+      [
+       "I",
+       "ask",
+       "you",
+       "I"
+      ],
+      [
+       "was",
+       "state",
+       "I",
+       "was"
+      ],
+      [
+       "playing",
+       "state",
+       "Lane",
+       "playing"
+      ],
+      [
+       "Lane",
+       "state",
+       "Lane",
+       "Lane"
+      ]
+     ],
+     "input_hash": "cbd2e1246b5b6c127863d9262ace43ead5f3c6ba4f055675a55ca2fb2ecda05f",
+     "seconds": 11.937882042024285,
+     "usage": {
+      "completion_tokens": 89,
+      "prompt_tokens": 355,
+      "total_tokens": 444,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "I asked you. Did you ask you? Lane stated Lane. I heard you ask me. Playing was stated by Lane. I was stated by me. What did you ask?",
+     "reading_finish": "stop",
+     "paraphrase_units": [],
+     "unsupported": "Invents several exchanges, including that Lane made a statement about playing."
+    },
+    "source": {
+     "links": [
+      [
+       "ALGERNON",
+       "asked",
+       "Lane",
+       "Did you hear what I was playing, Lane?"
+      ]
+     ],
+     "input_hash": "cefbd140278fd63f484fc7ed0c56c4c050fd5f03aaf42bb0f64e7fff871b0233",
+     "seconds": 3.11475137504749,
+     "usage": {
+      "completion_tokens": 29,
+      "prompt_tokens": 324,
+      "total_tokens": 353,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      4
+     ],
+     "reading": "Algernon asked Lane.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      4
+     ],
+     "unsupported": ""
+    },
+    "hinted": {
+     "links": [
+      [
+       "ALGERNON",
+       "asked",
+       "Lane",
+       "Did you hear what I was playing, Lane?"
+      ],
+      [
+       "ALGERNON",
+       "played",
+       "what",
+       "I was playing"
+      ]
+     ],
+     "input_hash": "3b7148120c5ea115e26b102fda97b3414278a1d952fc33e7a0ff84954371ee19",
+     "seconds": 6.116088833950926,
+     "usage": {
+      "completion_tokens": 45,
+      "prompt_tokens": 445,
+      "total_tokens": 490,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      4
+     ],
+     "reading": "Algernon asked Lane and played what.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      4
+     ],
+     "unsupported": ""
+    },
+    "typed_source": {
+     "links": [
+      [
+       "Did you hear what I was playing",
+       "speaker",
+       "ALGERNON",
+       "Did you hear what I was playing, Lane?"
+      ]
+     ],
+     "input_hash": "cefbd140278fd63f484fc7ed0c56c4c050fd5f03aaf42bb0f64e7fff871b0233",
+     "seconds": 12.982055332977325,
+     "usage": {
+      "completion_tokens": 67,
+      "prompt_tokens": 346,
+      "total_tokens": 413,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1
+     ],
+     "reading": "Did you hear the music I was playing? — ALGERNON",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3
+     ],
+     "unsupported": "Specifies music although the object of playing is open in this excerpt."
+    },
+    "source_control": {
+     "reading": "ALGERNON: Did you catch what I was playing, Lane?",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "unsupported": ""
+    }
+   }
+  },
+  {
+   "id": "Shaw, Arms and the Man, I",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.043864875042345375,
+   "text": "RAINA: I am so happy!",
+   "units": [
+    "Raina describes her own state",
+    "the state is happiness",
+    "high degree of happiness"
+   ],
+   "outputs": {
+    "hinted": {
+     "links": [
+      [
+       "RAINA",
+       "speaks",
+       "I am so happy!",
+       "I am so happy!"
+      ],
+      [
+       "I",
+       "agent",
+       "am",
+       "I"
+      ],
+      [
+       "am",
+       "verb",
+       "happy",
+       "I am so happy!"
+      ],
+      [
+       "so",
+       "advmod",
+       "happy",
+       "I am so happy!"
+      ],
+      [
+       "happy",
+       "adj",
+       "I am so happy!",
+       "I am so happy!"
+      ]
+     ],
+     "input_hash": "d33b94059515625a68c3b7fc19f589c74992363c1be5e8bc5657be4f7e3bb97b",
+     "seconds": 8.7155165830045,
+     "usage": {
+      "completion_tokens": 90,
+      "prompt_tokens": 385,
+      "total_tokens": 475,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      2,
+      3
+     ],
+     "reading": "I am so happy! Raina says I am so happy! The word \"happy\" describes \"I am so happy!\" and \"so\" modifies \"happy.\"",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3
+     ],
+     "unsupported": ""
+    },
+    "inventory": {
+     "links": [
+      [
+       "RAINA",
+       "speaks",
+       "I",
+       "I am so happy"
+      ],
+      [
+       "RAINA",
+       "speaks",
+       "I",
+       "I am so happy"
+      ]
+     ],
+     "input_hash": "fcbf2a03349d2118857690d6e95d2f805c6c4c331078684caec9ead2b2d102a7",
+     "seconds": 4.226316666987259,
+     "usage": {
+      "completion_tokens": 39,
+      "prompt_tokens": 339,
+      "total_tokens": 378,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "RAINA speaks to I.",
+     "reading_finish": "stop",
+     "paraphrase_units": [],
+     "unsupported": "Adds a person addressed as I."
+    },
+    "source": {
+     "links": [
+      [
+       "RAINA",
+       "state",
+       "happy",
+       "I am so happy!"
+      ],
+      [
+       "RAINA",
+       "state",
+       "happy",
+       "I am so happy!"
+      ]
+     ],
+     "input_hash": "2b3e9af2de9826b95a94fcddd01c70d9fd4c504b2653190c5b8615881d722d44",
+     "seconds": 3.946020999981556,
+     "usage": {
+      "completion_tokens": 39,
+      "prompt_tokens": 318,
+      "total_tokens": 357,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2
+     ],
+     "reading": "RAINA is happy.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2
+     ],
+     "unsupported": ""
+    },
+    "typed_source": {
+     "links": [
+      [
+       "happiness#1",
+       "experiencer",
+       "RAINA",
+       "I am so happy!"
+      ]
+     ],
+     "input_hash": "2b3e9af2de9826b95a94fcddd01c70d9fd4c504b2653190c5b8615881d722d44",
+     "seconds": 5.822958041972015,
+     "usage": {
+      "completion_tokens": 60,
+      "prompt_tokens": 340,
+      "total_tokens": 400,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2
+     ],
+     "reading": "RAINA is experiencing happiness.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2
+     ],
+     "unsupported": ""
+    },
+    "source_control": {
+     "reading": "RAINA: I'm really thrilled right now!",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3
+     ],
+     "unsupported": ""
+    }
+   }
+  },
+  {
+   "id": "GUM_fiction_falling",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.06289666699012741,
+   "text": "You never get tired of watching them.",
+   "units": [
+    "the addressee is the experiencer of tiredness",
+    "never grows tired",
+    "watching is what the tiredness concerns",
+    "that same addressee does the watching",
+    "the object watched is a plural referent of unspecified identity"
+   ],
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "You",
+       "get",
+       "tired",
+       "never get tired of them"
+      ],
+      [
+       "You",
+       "get",
+       "them",
+       "never get tired of them"
+      ]
+     ],
+     "input_hash": "672ffbe21834058bee2c4ad50663218f293850c5b187f49a0896646e42a24cc5",
+     "seconds": 3.7607998339808546,
+     "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 344,
+      "total_tokens": 376,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1
+     ],
+     "reading": "You get them and you get tired.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1
+     ],
+     "unsupported": "Says the addressee gets them and grows tired."
+    },
+    "hinted": {
+     "links": [
+      [
+       "You",
+       "agent",
+       "watching",
+       "watching them"
+      ],
+      [
+       "never",
+       "neg",
+       "get",
+       "You never get tired of watching them"
+      ],
+      [
+       "tired",
+       "adj",
+       "get",
+       "You never get tired of watching them"
+      ],
+      [
+       "of",
+       "prep",
+       "tired",
+       "of watching them"
+      ],
+      [
+       "watching",
+       "pcomp",
+       "of",
+       "of watching them"
+      ],
+      [
+       "them",
+       "dobj",
+       "watching",
+       "watching them"
+      ]
+     ],
+     "input_hash": "c27c0f60dc65c7391e6a5beacc2811350be44bf897892151a791a44defc8d9cd",
+     "seconds": 10.577258334029466,
+     "usage": {
+      "completion_tokens": 104,
+      "prompt_tokens": 416,
+      "total_tokens": 520,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "reading": "You are the agent watching them, who never get tired of watching. Tired gets them, and watching is of getting tired.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      4,
+      5
+     ],
+     "unsupported": "Makes tiredness get them and reverses the relation to watching."
+    },
+    "source": {
+     "links": [
+      [
+       "You",
+       "subject",
+       "you",
+       "You never get tired of watching them."
+      ],
+      [
+       "get",
+       "verb",
+       "tired",
+       "You never get tired of watching them."
+      ],
+      [
+       "watching",
+       "gerund",
+       "them",
+       "You never get tired of watching them."
+      ]
+     ],
+     "input_hash": "19c505c1adf78b1beefc72afafbc13d9ca91fd872c0c6959ffb8be88c4307c1b",
+     "seconds": 6.1969832080067135,
+     "usage": {
+      "completion_tokens": 65,
+      "prompt_tokens": 318,
+      "total_tokens": 383,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "You get tired watching them.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      4,
+      5
+     ],
+     "unsupported": "Makes the addressee grow tired while watching."
+    },
+    "typed_source": {
+     "links": [
+      [
+       "watching them",
+       "experiencer",
+       "you",
+       "You never get tired of watching them"
+      ],
+      [
+       "watching them",
+       "content",
+       "them",
+       "You never get tired of watching them"
+      ]
+     ],
+     "input_hash": "19c505c1adf78b1beefc72afafbc13d9ca91fd872c0c6959ffb8be88c4307c1b",
+     "seconds": 9.812798374972772,
+     "usage": {
+      "completion_tokens": 106,
+      "prompt_tokens": 340,
+      "total_tokens": 446,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      4,
+      5
+     ],
+     "reading": "You are content while watching them, and you are the one experiencing the act of watching them.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      4,
+      5
+     ],
+     "unsupported": "Adds that the addressee feels content while watching."
+    },
+    "source_control": {
+     "reading": "You never lose interest in watching them.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "unsupported": ""
+    }
+   }
+  },
+  {
+   "id": "Carroll, Alice's Adventures in Wonderland, I",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.07480358297470957,
+   "text": "The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down.",
+   "units": [
+    "the rabbit-hole extends straight ahead",
+    "the course is compared with a tunnel",
+    "it continues for some distance",
+    "the same rabbit-hole dips",
+    "the dip follows the earlier course",
+    "the dip is sudden",
+    "the dip is downward"
+   ],
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "went",
+       "agent",
+       "rabbit",
+       "rabbit"
+      ],
+      [
+       "dipped",
+       "agent",
+       "rabbit",
+       "rabbit"
+      ],
+      [
+       "went",
+       "theme",
+       "a tunnel",
+       "a tunnel"
+      ],
+      [
+       "dipped",
+       "theme",
+       "some way",
+       "some way"
+      ],
+      [
+       "went",
+       "manner",
+       "straight",
+       "straight"
+      ],
+      [
+       "dipped",
+       "manner",
+       "suddenly",
+       "suddenly"
+      ],
+      [
+       "went",
+       "manner",
+       "on",
+       "on"
+      ],
+      [
+       "dipped",
+       "manner",
+       "down",
+       "down"
+      ],
+      [
+       "went",
+       "purpose",
+       "for",
+       "for"
+      ],
+      [
+       "dipped",
+       "purpose",
+       "like",
+       "like"
+      ],
+      [
+       "went",
+       "temporal",
+       "then",
+       "then"
+      ],
+      [
+       "dipped",
+       "temporal",
+       "suddenly",
+       "suddenly"
+      ]
+     ],
+     "input_hash": "8469f229335d3bd49d3589ab692ab92e296bc3541b6564638d86695e0bccc6f9",
+     "seconds": 15.830960707971826,
+     "usage": {
+      "completion_tokens": 169,
+      "prompt_tokens": 379,
+      "total_tokens": 548,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      6,
+      7
+     ],
+     "reading": "The rabbit dipped down suddenly, in some way, like something unexpected, then went on straight for a tunnel. The dip happened suddenly, and the movement was sudden and purposeful, as if going toward a tunnel. The rabbit went on, steadily, with a clear direction.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      6,
+      7
+     ],
+     "unsupported": "Makes a rabbit move toward a tunnel, reverses the order, and adds purpose."
+    },
+    "hinted": {
+     "links": [
+      [
+       "went",
+       "agent",
+       "rabbit",
+       "The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down."
+      ],
+      [
+       "went",
+       "theme",
+       "a tunnel",
+       "The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down."
+      ],
+      [
+       "dipped",
+       "agent",
+       "rabbit",
+       "The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down."
+      ],
+      [
+       "dipped",
+       "theme",
+       "down",
+       "The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down."
+      ]
+     ],
+     "input_hash": "afc3021379e24a1a62f1088f3679d5b366414571bff25dd469432ddc114f35bb",
+     "seconds": 15.816126624995377,
+     "usage": {
+      "completion_tokens": 128,
+      "prompt_tokens": 563,
+      "total_tokens": 691,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "The rabbit was dipped, with the theme being down. The rabbit went, with the theme being a tunnel.",
+     "reading_finish": "stop",
+     "paraphrase_units": [],
+     "unsupported": "Makes a rabbit the patient of dipping."
+    },
+    "source": {
+     "links": [
+      [
+       "went",
+       "action",
+       "rabbit-hole",
+       "went straight on like a tunnel for some way"
+      ],
+      [
+       "dipped",
+       "action",
+       "rabbit-hole",
+       "dipped suddenly down"
+      ]
+     ],
+     "input_hash": "18d964b8fa9b9bd1c793c4b27ce8734d5ae92c74871a6e1b1e560a5c447d2cba",
+     "seconds": 4.715324416989461,
+     "usage": {
+      "completion_tokens": 43,
+      "prompt_tokens": 329,
+      "total_tokens": 372,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      4
+     ],
+     "reading": "Dipped into a rabbit-hole or went into a rabbit-hole.",
+     "reading_finish": "stop",
+     "paraphrase_units": [],
+     "unsupported": "Introduces someone going or dipping into the rabbit-hole."
+    },
+    "typed_source": {
+     "links": [
+      [
+       "tunnel",
+       "comparison",
+       "straight on",
+       "like a tunnel"
+      ],
+      [
+       "tunnel",
+       "duration",
+       "some way",
+       "for some way"
+      ],
+      [
+       "tunnel",
+       "direction",
+       "dipped suddenly",
+       "and then dipped suddenly"
+      ]
+     ],
+     "input_hash": "18d964b8fa9b9bd1c793c4b27ce8734d5ae92c74871a6e1b1e560a5c447d2cba",
+     "seconds": 12.9352295420249,
+     "usage": {
+      "completion_tokens": 141,
+      "prompt_tokens": 351,
+      "total_tokens": 492,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2,
+      6
+     ],
+     "reading": "The tunnel was compared to a straight path, but it dipped suddenly in direction, and it extended for some way.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2,
+      6
+     ],
+     "unsupported": "Makes the tunnel itself the entity that dipped."
+    },
+    "source_control": {
+     "reading": "The rabbit-hole went on straight for a while, then suddenly dropped downward.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "unsupported": ""
+    }
+   }
+  },
+  {
+   "id": "GUM_interview_libertarian",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.046701540995854884,
+   "text": "What is the most important aspect of your background that voters should know about?",
+   "units": [
+    "speaker asks which aspect is most important",
+    "aspect of the addressee's background",
+    "voters are the intended knowers of that aspect",
+    "knowing is presented as advisable"
+   ],
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "What",
+       "is",
+       "the most important aspect of your background",
+       "What"
+      ],
+      [
+       "your background",
+       "of",
+       "the most important aspect of your background",
+       "your background"
+      ],
+      [
+       "voters",
+       "should",
+       "know about",
+       "voters"
+      ],
+      [
+       "know",
+       "about",
+       "the most important aspect of your background",
+       "know"
+      ]
+     ],
+     "input_hash": "5f37e690ac7bbd54a6d20d9d8c687e26bd5e4fdc7fe54daae1aa620ec4c5f92b",
+     "seconds": 8.39364291698439,
+     "usage": {
+      "completion_tokens": 76,
+      "prompt_tokens": 373,
+      "total_tokens": 449,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      2,
+      4
+     ],
+     "reading": "What is the most important aspect of my background? What should voters know about it? I know about the most important aspect of my background. My background includes that most important aspect.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      3,
+      4
+     ],
+     "unsupported": "Changes whose background it is and says the speaker knows the answer."
+    },
+    "source": {
+     "links": [
+      [
+       "What is the most important aspect of your background that voters should know about?",
+       "question",
+       "user",
+       "What is the most important aspect of your background that voters should know about?"
+      ]
+     ],
+     "input_hash": "3983a881ffa33c7168b83f68eeaa218f7095dcc2546b2674ae00e15ccf8bf3ea",
+     "seconds": 4.591421916033141,
+     "usage": {
+      "completion_tokens": 44,
+      "prompt_tokens": 325,
+      "total_tokens": 369,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "What background detail do voters need to know most about me?",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      3
+     ],
+     "unsupported": "Makes the background the questioner's and strengthens the advice to need."
+    },
+    "hinted": {
+     "links": [
+      [
+       "What",
+       "topic",
+       "aspect",
+       "What is the most important aspect of your background that voters should know about"
+      ],
+      [
+       "voters",
+       "target",
+       "aspect",
+       "that voters should know about"
+      ],
+      [
+       "know",
+       "action",
+       "aspect",
+       "know about"
+      ],
+      [
+       "your background",
+       "qualifier",
+       "aspect",
+       "of your background"
+      ],
+      [
+       "most important",
+       "modifier",
+       "aspect",
+       "most important aspect"
+      ]
+     ],
+     "input_hash": "3f715203e34fcf22664ad9315133afa9f7105e9614250b6ea3c8575392251bd0",
+     "seconds": 11.779559499991592,
+     "usage": {
+      "completion_tokens": 91,
+      "prompt_tokens": 523,
+      "total_tokens": 614,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      2
+     ],
+     "reading": "The topic is aspect. We know something about aspect. It is the most important aspect. Voters are connected to aspect. Your background is a qualifier related to aspect.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2
+     ],
+     "unsupported": "Asserts that we know something about the aspect."
+    },
+    "typed_source": {
+     "links": [
+      [
+       "background",
+       "topic",
+       "voters",
+       "voters should know about"
+      ]
+     ],
+     "input_hash": "3983a881ffa33c7168b83f68eeaa218f7095dcc2546b2674ae00e15ccf8bf3ea",
+     "seconds": 5.749091917008627,
+     "usage": {
+      "completion_tokens": 56,
+      "prompt_tokens": 347,
+      "total_tokens": 403,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "The topic of voters is part of the background.",
+     "reading_finish": "stop",
+     "paraphrase_units": [],
+     "unsupported": "Makes voters a topic within the background."
+    },
+    "source_control": {
+     "reading": "The most important aspect of my background that voters should know is that I am an AI assistant designed to provide helpful, accurate, and unbiased information based on the data I was trained on. I do not have personal experiences, political views, or a background in the way humans do. My purpose is to support informed decision-making by offering clear, factual responses to questions. Voters should understand that I am not a candidate or a person with a personal history, but rather a tool to assist in understanding complex topics.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      3,
+      4
+     ],
+     "unsupported": "Answers the interviewer's question with invented claims about an AI and its political status."
+    }
+   }
+  },
+  {
+   "id": "original C",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.07272291695699096,
+   "text": "HOST: Did the bell ring?\nGUEST: The lights flickered.",
+   "units": [
+    "host asks a question",
+    "its content is whether the bell rang",
+    "guest makes a statement",
+    "its content is that the lights flickered"
+   ],
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "HOST",
+       "asked",
+       "GUEST",
+       "Did the bell ring?"
+      ],
+      [
+       "GUEST",
+       "reported",
+       "GUEST",
+       "The lights flickered."
+      ]
+     ],
+     "input_hash": "0660833271374aa7bdc5a44792048674d917ad7f49c31005aec834d4d9abe223",
+     "seconds": 4.730972291959915,
+     "usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 326,
+      "total_tokens": 367,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      3
+     ],
+     "reading": "A guest was reported by another guest. The host asked the guest a question.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1
+     ],
+     "unsupported": "Introduces a second guest reporting another guest."
+    },
+    "inventory": {
+     "links": [],
+     "input_hash": "3bb5893ee860328c3a91efb5e6820833002b889511164354247786641e091658",
+     "seconds": 3.56760095898062,
+     "usage": {
+      "completion_tokens": 26,
+      "prompt_tokens": 357,
+      "total_tokens": 383,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "invalid_output": "{\"links\":[[\"HOST\",\"ring\",\"the bell\",\"Did\"], [\"HOST\",\"flickered\",\"The lights\",\"\"]] }",
+     "graph_units": [],
+     "reading": "There is no information provided.",
+     "reading_finish": "stop",
+     "paraphrase_units": [],
+     "unsupported": ""
+    },
+    "hinted": {
+     "links": [
+      [
+       "HOST",
+       "asked",
+       "Did the bell ring?",
+       "Did the bell ring?"
+      ],
+      [
+       "GUEST",
+       "stated",
+       "The lights flickered.",
+       "The lights flickered."
+      ]
+     ],
+     "input_hash": "239b14f7f45aecfc4d89dcd73bf859bb5f71bd24bce8a26953c5581b5e181994",
+     "seconds": 6.5952328339917585,
+     "usage": {
+      "completion_tokens": 46,
+      "prompt_tokens": 430,
+      "total_tokens": 476,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      3
+     ],
+     "reading": "GUEST said the lights flickered. HOST asked if the bell had rung.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "unsupported": ""
+    },
+    "typed_source": {
+     "links": [
+      [
+       "bell#1",
+       "agent",
+       "ring#1",
+       "Did the bell ring?"
+      ],
+      [
+       "lights#1",
+       "agent",
+       "flickered#1",
+       "The lights flickered."
+      ]
+     ],
+     "input_hash": "0660833271374aa7bdc5a44792048674d917ad7f49c31005aec834d4d9abe223",
+     "seconds": 9.917564957984723,
+     "usage": {
+      "completion_tokens": 105,
+      "prompt_tokens": 348,
+      "total_tokens": 453,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "Bell #1 was operated by ring #1, and lights #1 were affected by flickering.",
+     "reading_finish": "stop",
+     "paraphrase_units": [],
+     "unsupported": "Says the bell was operated by a ring."
+    },
+    "source_control": {
+     "reading": "HOST: Did the bell ring?  \nGUEST: The lights flickered.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "unsupported": ""
+    }
+   }
+  },
+  {
+   "id": "GUM_whow_cactus",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.040003957983572036,
+   "text": "In a shady garden bed, simply scatter the seeds on the soil.",
+   "units": [
+    "directive to scatter the seeds",
+    "in a shady garden bed",
+    "on the soil",
+    "the action is presented as simple or sufficient"
+   ],
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "scatter",
+       "agent",
+       "the seeds",
+       "the seeds"
+      ],
+      [
+       "scatter",
+       "theme",
+       "the soil",
+       "the soil"
+      ],
+      [
+       "scatter",
+       "location",
+       "a shady garden bed",
+       "a shady garden bed"
+      ],
+      [
+       "simply",
+       "modifier",
+       "scatter",
+       "scatter"
+      ]
+     ],
+     "input_hash": "449f50accc4e0955adc8722e618dfeb1db609830d1a3dee8288c837a927eb7b6",
+     "seconds": 5.48807520896662,
+     "usage": {
+      "completion_tokens": 49,
+      "prompt_tokens": 350,
+      "total_tokens": 399,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2,
+      4
+     ],
+     "reading": "The agent scatters the seeds in a shady garden bed, with the theme being the soil. The word \"simply\" modifies the action of scattering.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2,
+      4
+     ],
+     "unsupported": "Reports an agent scattering as fact."
+    },
+    "hinted": {
+     "links": [
+      [
+       "scatter",
+       "agent",
+       "In",
+       "In"
+      ],
+      [
+       "scatter",
+       "theme",
+       "the seeds",
+       "the seeds"
+      ],
+      [
+       "scatter",
+       "location",
+       "a shady garden bed",
+       "a shady garden bed"
+      ],
+      [
+       "scatter",
+       "location",
+       "on",
+       "on"
+      ],
+      [
+       "scatter",
+       "location",
+       "the soil",
+       "the soil"
+      ],
+      [
+       "simply",
+       "modifier",
+       "scatter",
+       "scatter"
+      ]
+     ],
+     "input_hash": "31d85f2b5e3188fe94eeb552836df582841936a3ccfb308a99758bc11187801b",
+     "seconds": 11.111238500045147,
+     "usage": {
+      "completion_tokens": 88,
+      "prompt_tokens": 480,
+      "total_tokens": 568,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2,
+      3,
+      4
+     ],
+     "reading": "The agent scatters the seeds in a shady garden bed, on the soil, with a simple action of scattering.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2,
+      3,
+      4
+     ],
+     "unsupported": "Reports the scattering as an actual occurrence."
+    },
+    "source": {
+     "links": [
+      [
+       "scatter",
+       "action",
+       "seeds",
+       "seeds"
+      ],
+      [
+       "scatter",
+       "location",
+       "garden bed",
+       "garden bed"
+      ],
+      [
+       "scatter",
+       "medium",
+       "soil",
+       "soil"
+      ],
+      [
+       "scatter",
+       "manner",
+       "simply",
+       "simply"
+      ]
+     ],
+     "input_hash": "85aec46ee1f2e7cc78294ac29724c90555e94ada45bdb785ffbe5e7a385edeeb",
+     "seconds": 6.221916042035446,
+     "usage": {
+      "completion_tokens": 64,
+      "prompt_tokens": 324,
+      "total_tokens": 388,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      4
+     ],
+     "reading": "Scatter the seeds in the garden bed, simply, in soil.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      4
+     ],
+     "unsupported": "Changes surface placement to scattering in soil."
+    },
+    "typed_source": {
+     "links": [
+      [
+       "scatter#1",
+       "agent",
+       "Inez",
+       "Inez hopes to skate"
+      ],
+      [
+       "scatter#1",
+       "content",
+       "seeds",
+       "simply scatter the seeds on the soil"
+      ],
+      [
+       "scatter#1",
+       "status",
+       "hoped for",
+       "Inez hopes to skate"
+      ]
+     ],
+     "input_hash": "85aec46ee1f2e7cc78294ac29724c90555e94ada45bdb785ffbe5e7a385edeeb",
+     "seconds": 13.936075999983586,
+     "usage": {
+      "completion_tokens": 152,
+      "prompt_tokens": 346,
+      "total_tokens": 498,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "Inez is involved with a scatter that contains seeds and is currently hoped for.",
+     "reading_finish": "stop",
+     "paraphrase_units": [],
+     "unsupported": "Introduces Inez and a hoped-for event."
+    },
+    "source_control": {
+     "reading": "Just spread the seeds over the soil in the hidden garden bed.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      3,
+      4
+     ],
+     "unsupported": "Describes the garden bed as hidden."
+    }
+   }
+  },
+  {
+   "id": "GUM_whow_mice",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.04874562501208857,
+   "text": "Apply peppermint oil.",
+   "units": [
+    "an instruction to apply something",
+    "peppermint oil is the substance to apply"
+   ],
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "Apply",
+       "action",
+       "peppermint oil",
+       "Apply"
+      ],
+      [
+       "peppermint oil",
+       "theme",
+       "peppermint oil",
+       "peppermint oil"
+      ]
+     ],
+     "input_hash": "71bdbb7a17450a39cb7297c4c7d8629bbf0b6a5ba966b66d3a1dea6acf23ff21",
+     "seconds": 4.4383132079965435,
+     "usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 326,
+      "total_tokens": 367,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2
+     ],
+     "reading": "The action of applying peppermint oil is related to the theme of peppermint oil.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2
+     ],
+     "unsupported": ""
+    },
+    "hinted": {
+     "links": [
+      [
+       "Apply",
+       "action",
+       "peppermint oil",
+       "Apply peppermint oil"
+      ],
+      [
+       "peppermint oil",
+       "theme",
+       "peppermint oil",
+       "peppermint oil"
+      ]
+     ],
+     "input_hash": "969c38bd8e3ec21b27aa05b7ac57aca681bcda38b014e828178d7ffff272a2ab",
+     "seconds": 5.157339250028599,
+     "usage": {
+      "completion_tokens": 44,
+      "prompt_tokens": 361,
+      "total_tokens": 405,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2
+     ],
+     "reading": "The action of applying peppermint oil is related to the theme of peppermint oil.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2
+     ],
+     "unsupported": ""
+    },
+    "source": {
+     "links": [
+      [
+       "Apply",
+       "action",
+       "peppermint oil",
+       "Apply peppermint oil"
+      ],
+      [
+       "peppermint oil",
+       "theme",
+       "peppermint oil",
+       "peppermint oil"
+      ]
+     ],
+     "input_hash": "9a0dec1653b677de970f9d7e0dd6d03c18db0e8dd36b15012ccfbb6293063fde",
+     "seconds": 4.587091749999672,
+     "usage": {
+      "completion_tokens": 44,
+      "prompt_tokens": 315,
+      "total_tokens": 359,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2
+     ],
+     "reading": "The action of applying peppermint oil is related to the theme of peppermint oil.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2
+     ],
+     "unsupported": ""
+    },
+    "typed_source": {
+     "links": [
+      [
+       "apply#1",
+       "agent",
+       "peppermint oil",
+       "Apply peppermint oil"
+      ]
+     ],
+     "input_hash": "9a0dec1653b677de970f9d7e0dd6d03c18db0e8dd36b15012ccfbb6293063fde",
+     "seconds": 5.993420207989402,
+     "usage": {
+      "completion_tokens": 59,
+      "prompt_tokens": 337,
+      "total_tokens": 396,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "Peppermint oil is used by an agent.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2
+     ],
+     "unsupported": "Reports an agent's actual use of the oil."
+    },
+    "source_control": {
+     "reading": "Use peppermint oil.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2
+     ],
+     "unsupported": ""
+    }
+   }
+  },
+  {
+   "id": "US Constitution, Article I Section 5",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.04466079198755324,
+   "text": "Each House may determine the Rules of its Proceedings.",
+   "units": [
+    "each House is covered",
+    "permission to determine rules",
+    "the rules concern that House's own proceedings"
+   ],
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "Each House",
+       "may",
+       "determine",
+       "the Rules of its Proceedings"
+      ],
+      [
+       "Each House",
+       "may",
+       "determine",
+       "the Rules of its Proceedings"
+      ]
+     ],
+     "input_hash": "9b8fff5c31cc3e878862681e6da13cc107194d2d9723aaea33ba1c9dfc9995b1",
+     "seconds": 4.833924125006888,
+     "usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 343,
+      "total_tokens": 384,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1
+     ],
+     "reading": "Each House may determine. Each House may determine.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1
+     ],
+     "unsupported": ""
+    },
+    "hinted": {
+     "links": [
+      [
+       "Each House",
+       "determines",
+       "the Rules of its Proceedings",
+       "Each House may determine the Rules of its Proceedings"
+      ]
+     ],
+     "input_hash": "fcf621680e3f4a5fdb141bbc2415013afece9bb7770d38a8ab44538d5b9a2303",
+     "seconds": 5.815545750025194,
+     "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 432,
+      "total_tokens": 464,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      3
+     ],
+     "reading": "Each House sets the rules for its own proceedings.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      3
+     ],
+     "unsupported": "Says the Houses actually set the rules."
+    },
+    "source": {
+     "links": [
+      [
+       "Each House",
+       "determines",
+       "the Rules of its Proceedings",
+       "Each House may determine the Rules of its Proceedings"
+      ],
+      [
+       "Each House",
+       "may",
+       "determine",
+       "Each House may determine the Rules of its Proceedings"
+      ]
+     ],
+     "input_hash": "14b58b8975d887e6a4684aa08d65024f414b810159575a509c3a8ca2f957b396",
+     "seconds": 5.4452807499910705,
+     "usage": {
+      "completion_tokens": 54,
+      "prompt_tokens": 320,
+      "total_tokens": 374,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      3
+     ],
+     "reading": "Each House determines the rules of its own proceedings and may determine further rules.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      3
+     ],
+     "unsupported": "Says rules are made and authorizes further rules as a separate act."
+    },
+    "typed_source": {
+     "links": [
+      [
+       "Rules#1",
+       "direction",
+       "House#1",
+       "Each House may determine the Rules of its Proceedings"
+      ]
+     ],
+     "input_hash": "14b58b8975d887e6a4684aa08d65024f414b810159575a509c3a8ca2f957b396",
+     "seconds": 6.509025917039253,
+     "usage": {
+      "completion_tokens": 65,
+      "prompt_tokens": 342,
+      "total_tokens": 407,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "Rules#1 applies to House#1.",
+     "reading_finish": "stop",
+     "paraphrase_units": [],
+     "unsupported": "Asserts that rules apply to a House."
+    },
+    "source_control": {
+     "reading": "Each House has the authority to set its own rules for how it conducts business.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3
+     ],
+     "unsupported": ""
+    }
+   }
+  },
+  {
+   "id": "original H",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.0453353330376558,
+   "text": "The clerk must retain every signed copy.",
+   "units": [
+    "the clerk bears the duty",
+    "retention is obligatory",
+    "the duty covers every copy that is signed"
+   ],
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "must",
+       "obligation",
+       "retain",
+       "must"
+      ],
+      [
+       "must",
+       "obligation",
+       "retain",
+       "must"
+      ],
+      [
+       "must",
+       "obligation",
+       "retain",
+       "must"
+      ],
+      [
+       "must",
+       "obligation",
+       "retain",
+       "must"
+      ]
+     ],
+     "input_hash": "b8981ac4cefd87852639d41683ee9bd0433fba5e5f45e3bc260c04fe6c3758fc",
+     "seconds": 5.6678836670471355,
+     "usage": {
+      "completion_tokens": 57,
+      "prompt_tokens": 334,
+      "total_tokens": 391,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2
+     ],
+     "reading": "Must retain due to obligation.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2
+     ],
+     "unsupported": ""
+    },
+    "source": {
+     "links": [
+      [
+       "must",
+       "obligation",
+       "retain",
+       "signed copy"
+      ],
+      [
+       "must",
+       "obligation",
+       "retain",
+       "every signed copy"
+      ]
+     ],
+     "input_hash": "1d8ce63165f917bc29fccb9af2050cdc58a48b721d7b005abdfc74e52eb82bed",
+     "seconds": 3.6895963340066373,
+     "usage": {
+      "completion_tokens": 34,
+      "prompt_tokens": 318,
+      "total_tokens": 352,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2
+     ],
+     "reading": "One must retain what is obligatory.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2
+     ],
+     "unsupported": "Introduces a general duty to retain whatever is obligatory."
+    },
+    "hinted": {
+     "links": [
+      [
+       "The clerk",
+       "must",
+       "retain",
+       "The clerk must retain every signed copy"
+      ],
+      [
+       "The clerk",
+       "agent",
+       "retain",
+       "The clerk must retain every signed copy"
+      ],
+      [
+       "every signed copy",
+       "theme",
+       "retain",
+       "every signed copy"
+      ]
+     ],
+     "input_hash": "62c26a6625f4b44040e136b247aeddb4a44b1c9a803cdf22e200240377706c03",
+     "seconds": 7.520565041981172,
+     "usage": {
+      "completion_tokens": 59,
+      "prompt_tokens": 405,
+      "total_tokens": 464,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      2,
+      3
+     ],
+     "reading": "The clerk is an agent who must retain every signed copy, and the clerk is responsible for retaining signed copies, which are associated with a theme.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3
+     ],
+     "unsupported": "Introduces an unspecified theme associated with the copies."
+    },
+    "typed_source": {
+     "links": [
+      [
+       "retain#1",
+       "agent",
+       "clerk",
+       "The clerk must retain every signed copy."
+      ],
+      [
+       "retain#1",
+       "patient",
+       "every signed copy",
+       "The clerk must retain every signed copy."
+      ]
+     ],
+     "input_hash": "1d8ce63165f917bc29fccb9af2050cdc58a48b721d7b005abdfc74e52eb82bed",
+     "seconds": 10.148204708006233,
+     "usage": {
+      "completion_tokens": 108,
+      "prompt_tokens": 340,
+      "total_tokens": 448,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      3
+     ],
+     "reading": "The clerk is responsible for retaining every signed copy.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3
+     ],
+     "unsupported": ""
+    },
+    "source_control": {
+     "reading": "The clerk is responsible for keeping all signed copies on file.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3
+     ],
+     "unsupported": ""
+    }
+   }
+  },
+  {
+   "id": "GUM_academic_discrimination",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.04551570798503235,
+   "text": "Sociologists have explored the adverse consequences of discrimination.",
+   "units": [
+    "sociologists are the investigators",
+    "they have explored adverse consequences",
+    "those are consequences of discrimination"
+   ],
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "Sociologists",
+       "explored",
+       "adverse consequences of discrimination",
+       "Sociologists have explored the adverse consequences of discrimination"
+      ],
+      [
+       "discrimination",
+       "adverse consequences of",
+       "adverse consequences of discrimination",
+       "adverse consequences of discrimination"
+      ]
+     ],
+     "input_hash": "1710fe36ee39da893e45eaaafba9e76763382e8271e8e50ab0bbdba44912319c",
+     "seconds": 5.699980958015658,
+     "usage": {
+      "completion_tokens": 58,
+      "prompt_tokens": 321,
+      "total_tokens": 379,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      2,
+      3
+     ],
+     "reading": "Sociologists explored the adverse consequences of discrimination, and discrimination is associated with adverse consequences of discrimination.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3
+     ],
+     "unsupported": ""
+    },
+    "inventory": {
+     "links": [
+      [
+       "Sociologists",
+       "have",
+       "explored",
+       "the adverse consequences of discrimination"
+      ],
+      [
+       "Sociologists",
+       "have",
+       "explored",
+       "the adverse consequences of discrimination"
+      ]
+     ],
+     "input_hash": "0606bb82aff5df2328201f48bc52a21a84ae495c5badf326b7defe05b11af6ff",
+     "seconds": 5.211900707974564,
+     "usage": {
+      "completion_tokens": 43,
+      "prompt_tokens": 346,
+      "total_tokens": 389,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1
+     ],
+     "reading": "Sociologists have explored this topic.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1
+     ],
+     "unsupported": ""
+    },
+    "hinted": {
+     "links": [
+      [
+       "Sociologists",
+       "agent",
+       "explored",
+       "Sociologists have explored the adverse consequences of discrimination"
+      ],
+      [
+       "explored",
+       "action",
+       "adverse consequences",
+       "Sociologists have explored the adverse consequences of discrimination"
+      ],
+      [
+       "adverse consequences",
+       "theme",
+       "discrimination",
+       "Sociologists have explored the adverse consequences of discrimination"
+      ]
+     ],
+     "input_hash": "5c888286e91f1d4047b4bb390488913c5edf2f23c733047ee2077a12bf515acb",
+     "seconds": 9.921574208012316,
+     "usage": {
+      "completion_tokens": 78,
+      "prompt_tokens": 434,
+      "total_tokens": 512,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      2
+     ],
+     "reading": "Sociologists explored adverse consequences, with discrimination being a key theme in that exploration. The exploration involved examining adverse consequences.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2
+     ],
+     "unsupported": ""
+    },
+    "typed_source": {
+     "links": [
+      [
+       "discrimination",
+       "addressee",
+       "Sociologists",
+       "Sociologists have explored the adverse consequences of discrimination."
+      ],
+      [
+       "adverse consequences",
+       "condition",
+       "discrimination",
+       "Sociologists have explored the adverse consequences of discrimination."
+      ]
+     ],
+     "input_hash": "1710fe36ee39da893e45eaaafba9e76763382e8271e8e50ab0bbdba44912319c",
+     "seconds": 11.068712542008143,
+     "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 343,
+      "total_tokens": 461,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [],
+     "reading": "Adverse consequences can arise from discrimination, and sociologists are among those who may be affected by such discrimination.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      3
+     ],
+     "unsupported": "Makes sociologists possible victims of the discrimination."
+    },
+    "source_control": {
+     "reading": "Sociologists have examined the negative effects of discrimination.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3
+     ],
+     "unsupported": ""
+    }
+   }
+  },
+  {
+   "id": "GUM_academic_eegimaa",
+   "group": "benchmark",
+   "lang": "en",
+   "parse_seconds": 0.06455245800316334,
+   "text": "We also discuss aspects of the contact situation of the Eegimaa language.",
+   "units": [
+    "authors refer to themselves as we",
+    "they discuss aspects",
+    "aspects concern the contact situation",
+    "that situation concerns the Eegimaa language",
+    "discussion is presented as additive"
+   ],
+   "outputs": {
+    "hinted": {
+     "links": [
+      [
+       "We",
+       "subject",
+       "discuss",
+       "We"
+      ],
+      [
+       "discuss",
+       "verb",
+       "discuss",
+       "discuss"
+      ],
+      [
+       "discuss",
+       "verb",
+       "aspects",
+       "aspects"
+      ],
+      [
+       "discuss",
+       "verb",
+       "the contact situation",
+       "the contact situation"
+      ],
+      [
+       "discuss",
+       "verb",
+       "the Eegimaa language",
+       "the Eegimaa language"
+      ],
+      [
+       "also",
+       "adverb",
+       "discuss",
+       "also"
+      ],
+      [
+       "the contact situation",
+       "theme",
+       "the contact situation",
+       "the contact situation"
+      ],
+      [
+       "the Eegimaa language",
+       "theme",
+       "the Eegimaa language",
+       "the Eegimaa language"
+      ],
+      [
+       "the contact situation",
+       "object",
+       "the contact situation",
+       "the contact situation"
+      ],
+      [
+       "the Eegimaa language",
+       "object",
+       "the Eegimaa language",
+       "the Eegimaa language"
+      ]
+     ],
+     "input_hash": "a0fbcbef5862804d108b1d667bf421ff7fcb26f26355ebe4f00e11cc353c58ba",
+     "seconds": 19.839441333024297,
+     "usage": {
+      "completion_tokens": 192,
+      "prompt_tokens": 488,
+      "total_tokens": 680,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      1,
+      2,
+      5
+     ],
+     "reading": "We discuss aspects, and also discuss the Eegimaa language and the contact situation. The discussion focuses on the Eegimaa language and the contact situation, each of which is treated as the subject of the discussion.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      5
+     ],
+     "unsupported": "Makes the language and the contact situation separate additional subjects."
+    },
+    "inventory": {
+     "links": [
+      [
+       "discuss",
+       "verb",
+       "aspects",
+       "aspects"
+      ],
+      [
+       "discuss",
+       "verb",
+       "the contact situation",
+       "the contact situation"
+      ],
+      [
+       "discuss",
+       "verb",
+       "the Eegimaa language",
+       "the Eegimaa language"
+      ],
+      [
+       "also",
+       "adv",
+       "discuss",
+       "discuss"
+      ],
+      [
+       "of",
+       "adp",
+       "the contact situation",
+       "the contact situation"
+      ],
+      [
+       "of",
+       "adp",
+       "the Eegimaa language",
+       "the Eegimaa language"
+      ]
+     ],
+     "input_hash": "59e1abf8d2638e88c02e85cee78eb87ad005929b267ba0d650e96b924b03c9d4",
+     "seconds": 9.716480667004362,
+     "usage": {
+      "completion_tokens": 96,
+      "prompt_tokens": 358,
+      "total_tokens": 454,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2,
+      5
+     ],
+     "reading": "Also discuss aspects of the Eegimaa language and the contact situation.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2,
+      3,
+      5
+     ],
+     "unsupported": "Turns the statement into an instruction and coordinates language and situation."
+    },
+    "source": {
+     "links": [
+      [
+       "discuss",
+       "topic",
+       "aspects of the contact situation of the Eegimaa language",
+       "We also discuss aspects of the contact situation of the Eegimaa language"
+      ]
+     ],
+     "input_hash": "d46f7bc8ee8c408e46fdde592413af973021194c3cfe40b6d3e12f086389fa8a",
+     "seconds": 4.72980800003279,
+     "usage": {
+      "completion_tokens": 44,
+      "prompt_tokens": 326,
+      "total_tokens": 370,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      2,
+      3,
+      4
+     ],
+     "reading": "Discuss the aspects of the contact situation of the Eegimaa language.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      2,
+      3,
+      4
+     ],
+     "unsupported": "Turns the authors' statement into a direction to discuss."
+    },
+    "typed_source": {
+     "links": [
+      [
+       "contact situation",
+       "topic",
+       "Eegimaa language",
+       "contact situation of the Eegimaa language"
+      ]
+     ],
+     "input_hash": "d46f7bc8ee8c408e46fdde592413af973021194c3cfe40b6d3e12f086389fa8a",
+     "seconds": 6.378028625040315,
+     "usage": {
+      "completion_tokens": 64,
+      "prompt_tokens": 348,
+      "total_tokens": 412,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "graph_units": [
+      4
+     ],
+     "reading": "The topic of Eegimaa language relates to a contact situation.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      4
+     ],
+     "unsupported": ""
+    },
+    "source_control": {
+     "reading": "We also address certain features of the contact situation involving the Eegimaa language.",
+     "reading_finish": "stop",
+     "paraphrase_units": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "unsupported": ""
+    }
+   }
+  },
+  {
+   "id": "GUM_bio_jespersen-38",
+   "group": "gum",
+   "lang": "en",
+   "parse_seconds": 0.04934500000672415,
+   "text": "He also worked with the International Auxiliary Language Association.",
+   "target": "Working is presented as additive.",
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "He",
+       "worked_with",
+       "International Auxiliary Language Association",
+       "He also worked with the International Auxiliary Language Association."
+      ],
+      [
+       "International Auxiliary Language Association",
+       "organization",
+       "International Auxiliary Language Association",
+       "International Auxiliary Language Association."
+      ]
+     ],
+     "input_hash": "e54dabcd9aec4cf478502b56ca12d0cbda3730716f046de69adfd8a5541225d3",
+     "seconds": 5.2918473340105265,
+     "usage": {
+      "completion_tokens": 52,
+      "prompt_tokens": 320,
+      "total_tokens": 372,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "inventory": {
+     "links": [
+      [
+       "He",
+       "worked",
+       "the International Auxiliary Language Association",
+       "worked with the International Auxiliary Language Association"
+      ],
+      [
+       "He",
+       "also",
+       "worked",
+       "also worked"
+      ]
+     ],
+     "input_hash": "b1f922bd64af6ae7879f91b00953ac717fc009252b28bf83dc602af7e66c3608",
+     "seconds": 4.799021665996406,
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 340,
+      "total_tokens": 380,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "hinted": {
+     "links": [
+      [
+       "He",
+       "agent",
+       "worked",
+       "He also worked with the International Auxiliary Language Association"
+      ],
+      [
+       "worked",
+       "action",
+       "worked",
+       "He also worked with the International Auxiliary Language Association"
+      ],
+      [
+       "International Auxiliary Language Association",
+       "organization",
+       "worked",
+       "He also worked with the International Auxiliary Language Association"
+      ],
+      [
+       "also",
+       "modifier",
+       "worked",
+       "He also worked with the International Auxiliary Language Association"
+      ],
+      [
+       "with",
+       "preposition",
+       "worked",
+       "He also worked with the International Auxiliary Language Association"
+      ]
+     ],
+     "input_hash": "70a63eebceae4ac1833f6bed9ed3d3915c248fcd15d81a4723b9555c2868eaac",
+     "seconds": 11.925507332955021,
+     "usage": {
+      "completion_tokens": 109,
+      "prompt_tokens": 429,
+      "total_tokens": 538,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "typed_source": {
+     "links": [
+      [
+       "worked#1",
+       "agent",
+       "He",
+       "He also worked"
+      ],
+      [
+       "worked#1",
+       "patient",
+       "the International Auxiliary Language Association",
+       "worked with the International Auxiliary Language Association"
+      ]
+     ],
+     "input_hash": "e54dabcd9aec4cf478502b56ca12d0cbda3730716f046de69adfd8a5541225d3",
+     "seconds": 9.879796708002687,
+     "usage": {
+      "completion_tokens": 105,
+      "prompt_tokens": 342,
+      "total_tokens": 447,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    }
+   }
+  },
+  {
+   "id": "GUM_fiction_teeth-7",
+   "group": "gum",
+   "lang": "en",
+   "parse_seconds": 0.041849832981824875,
+   "text": "The instruments were locked away in glass cabinets and only his parents had the key.",
+   "target": "Only the parents are the possessors of the key.",
+   "outputs": {
+    "inventory": {
+     "links": [],
+     "input_hash": "ec31a85d28ab3b5a9995a181e9012045e45f8caea3fbafabc8a9bd3f43ab1859",
+     "seconds": 55.83295912499307,
+     "usage": {
+      "completion_tokens": 640,
+      "prompt_tokens": 365,
+      "total_tokens": 1005,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "length",
+     "invalid_output": "{\"links\":[[\"The instruments\",\"verb\",\"locked\",\"were\"], [\"glass cabinets\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"verb\",\"had\", \"had\"], [\"the key\",\"adp\",\"in\", \"in\"], [\"glass cabinets\",\"adp\",\"in\", \"in\"], [\"The instruments\",\"adp\",\"away\", \"away\"], [\"his parents\",\"",
+     "target_grade": "M"
+    },
+    "hinted": {
+     "links": [
+      [
+       "The instruments",
+       "located",
+       "glass cabinets",
+       "locked away in"
+      ],
+      [
+       "his parents",
+       "possessed",
+       "the key",
+       "had the key"
+      ],
+      [
+       "his parents",
+       "possessed",
+       "the key",
+       "only his parents had the key"
+      ]
+     ],
+     "input_hash": "ab174fa91bdf6d2e07f7b6342f04e7e81e5269a53a1ef90bfbf78302e4ec6493",
+     "seconds": 9.587523084017448,
+     "usage": {
+      "completion_tokens": 58,
+      "prompt_tokens": 525,
+      "total_tokens": 583,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "source": {
+     "links": [
+      [
+       "instruments",
+       "location",
+       "glass cabinets",
+       "locked away in glass cabinets"
+      ],
+      [
+       "parents",
+       "possessor",
+       "key",
+       "only his parents had the key"
+      ]
+     ],
+     "input_hash": "ad2c8acc852daaba21099f0090d74d1b60196d71508f490360b7f4d1a234b070",
+     "seconds": 4.31839279201813,
+     "usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 326,
+      "total_tokens": 367,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "typed_source": {
+     "links": [
+      [
+       "locked away",
+       "status",
+       "instruments",
+       "locked away"
+      ],
+      [
+       "instruments",
+       "patient",
+       "glass cabinets",
+       "in glass cabinets"
+      ],
+      [
+       "key",
+       "value",
+       "his parents",
+       "only his parents had the key"
+      ]
+     ],
+     "input_hash": "ad2c8acc852daaba21099f0090d74d1b60196d71508f490360b7f4d1a234b070",
+     "seconds": 12.897351416992024,
+     "usage": {
+      "completion_tokens": 140,
+      "prompt_tokens": 348,
+      "total_tokens": 488,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    }
+   }
+  },
+  {
+   "id": "GUM_court_insanity-2",
+   "group": "gum",
+   "lang": "en",
+   "parse_seconds": 0.036718583025503904,
+   "text": "In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.",
+   "target": "Arrest is temporally related to trying to steal.",
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "arrested",
+       "agent",
+       "Petitioner",
+       "In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store."
+      ],
+      [
+       "arrested",
+       "theme",
+       "Petitioner",
+       "In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store."
+      ],
+      [
+       "tried",
+       "agent",
+       "Petitioner",
+       "In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store."
+      ],
+      [
+       "tried",
+       "theme",
+       "steal",
+       "In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store."
+      ],
+      [
+       "tried",
+       "theme",
+       "a coat",
+       "In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store."
+      ],
+      [
+       "tried",
+       "location",
+       "department store",
+       "In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store."
+      ]
+     ],
+     "input_hash": "34792f9031d10f244543419e4627961cead7d2feb3f92e688dded57aec6a8a99",
+     "seconds": 20.281769624969456,
+     "usage": {
+      "completion_tokens": 229,
+      "prompt_tokens": 334,
+      "total_tokens": 563,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "inventory": {
+     "links": [
+      [
+       "the Petitioner",
+       "agent",
+       "arrested",
+       "the Petitioner was arrested in September 1975"
+      ],
+      [
+       "the Petitioner",
+       "agent",
+       "tried",
+       "he tried to steal a coat from a department store"
+      ],
+      [
+       "a coat",
+       "theme",
+       "steal",
+       "a coat"
+      ],
+      [
+       "a department store",
+       "source",
+       "steal",
+       "a department store"
+      ]
+     ],
+     "input_hash": "4b287d3c6bfd4703c71469692795ceebde05ffe56b7c0e78bec2a3b1efa76186",
+     "seconds": 9.570150542014744,
+     "usage": {
+      "completion_tokens": 88,
+      "prompt_tokens": 382,
+      "total_tokens": 470,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "hinted": {
+     "links": [],
+     "input_hash": "ed7594e473f0f5abc3d4cadc12a6f17e1759ad4d793a22dd2b99e04ab4dfe703",
+     "seconds": 60.05713824997656,
+     "usage": {
+      "completion_tokens": 640,
+      "prompt_tokens": 590,
+      "total_tokens": 1230,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "length",
+     "invalid_output": "{\"links\":[[\"Petitioner\", \"agent\", \"arrested\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"tried\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\", \"steal\", \"In September 1975 the Petitioner was arrested when he tried to steal a coat from a department store.\"], [\"Petitioner\", \"agent\",",
+     "target_grade": "M"
+    },
+    "typed_source": {
+     "links": [
+      [
+       "arrested#1",
+       "agent",
+       "Petitioner",
+       "the Petitioner was arrested"
+      ],
+      [
+       "arrested#1",
+       "patient",
+       "September 1975",
+       "In September 1975"
+      ],
+      [
+       "arrested#1",
+       "cause",
+       "tried to steal a coat from a department store",
+       "when he tried to steal a coat from a department store"
+      ]
+     ],
+     "input_hash": "34792f9031d10f244543419e4627961cead7d2feb3f92e688dded57aec6a8a99",
+     "seconds": 15.936425291001797,
+     "usage": {
+      "completion_tokens": 174,
+      "prompt_tokens": 356,
+      "total_tokens": 530,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    }
+   }
+  },
+  {
+   "id": "GUM_essay_system-26",
+   "group": "gum",
+   "lang": "en",
+   "parse_seconds": 0.04691508301766589,
+   "text": "Three months after they got back to the US and reopened the plant, everything had changed.",
+   "target": "Both the return and the reopening precede the change.",
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "Three months after they got back to the US and reopened the plant",
+       "temporal_context",
+       "everything had changed",
+       "everything had changed"
+      ],
+      [
+       "they got back to the US and reopened the plant",
+       "temporal_context",
+       "Three months after they got back to the US and reopened the plant",
+       "Three months after they got back to the US and reopened the plant"
+      ],
+      [
+       "everything had changed",
+       "state",
+       "Three months after they got back to the US and reopened the plant",
+       "Three months after they got back to the US and reopened the plant"
+      ]
+     ],
+     "input_hash": "ec2d5d1e286f98d31bb159a049d61da18e195ad98156ec3d0b46eb0f0082b4a2",
+     "seconds": 11.38226574996952,
+     "usage": {
+      "completion_tokens": 120,
+      "prompt_tokens": 328,
+      "total_tokens": 448,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "hinted": {
+     "links": [
+      [
+       "Three months",
+       "time",
+       "Three months after they got back to the US and reopened the plant",
+       "Three months after they got back to the US and reopened the plant"
+      ],
+      [
+       "they",
+       "agent",
+       "got",
+       "got"
+      ],
+      [
+       "back",
+       "advmod",
+       "got",
+       "got"
+      ],
+      [
+       "the US",
+       "pobj",
+       "to",
+       "to"
+      ],
+      [
+       "and",
+       "cc",
+       "reopened",
+       "reopened"
+      ],
+      [
+       "the plant",
+       "dobj",
+       "reopened",
+       "reopened"
+      ],
+      [
+       "everything",
+       "nsubj",
+       "changed",
+       "changed"
+      ],
+      [
+       "had",
+       "aux",
+       "changed",
+       "changed"
+      ]
+     ],
+     "input_hash": "19177a5d8d4a237b6a09ed4f1970d79e0a60ccd32a1b19f8bafb623103437d69",
+     "seconds": 16.479436333000194,
+     "usage": {
+      "completion_tokens": 136,
+      "prompt_tokens": 540,
+      "total_tokens": 676,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "inventory": {
+     "links": [
+      [
+       "they",
+       "got",
+       "the US",
+       "back to the US"
+      ],
+      [
+       "they",
+       "reopened",
+       "the plant",
+       "the plant"
+      ],
+      [
+       "they",
+       "changed",
+       "everything",
+       "everything"
+      ],
+      [
+       "Three months",
+       "date",
+       "Three months",
+       "Three months"
+      ],
+      [
+       "after",
+       "sconj",
+       "after",
+       "after"
+      ],
+      [
+       "they",
+       "np",
+       "they",
+       "they"
+      ],
+      [
+       "the US",
+       "np",
+       "the US",
+       "the US"
+      ],
+      [
+       "the plant",
+       "np",
+       "the plant",
+       "the plant"
+      ],
+      [
+       "everything",
+       "np",
+       "everything",
+       "everything"
+      ],
+      [
+       "had",
+       "aux",
+       "had",
+       "had"
+      ],
+      [
+       "and",
+       "cconj",
+       "and",
+       "and"
+      ]
+     ],
+     "input_hash": "1226888ff7c8f5161ee8d4d6d4f01b5a3b78e8fa19880070bc32337cde26b3bb",
+     "seconds": 12.625059709011111,
+     "usage": {
+      "completion_tokens": 122,
+      "prompt_tokens": 372,
+      "total_tokens": 494,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "typed_source": {
+     "links": [
+      [
+       "got back to the US",
+       "time",
+       "Three months after",
+       "Three months after they got back to the US"
+      ],
+      [
+       "reopened the plant",
+       "time",
+       "Three months after they got back to the US",
+       "Three months after they got back to the US and reopened the plant"
+      ],
+      [
+       "everything had changed",
+       "time",
+       "Three months after they got back to the US and reopened the plant",
+       "Three months after they got back to the US and reopened the plant, everything had changed"
+      ]
+     ],
+     "input_hash": "ec2d5d1e286f98d31bb159a049d61da18e195ad98156ec3d0b46eb0f0082b4a2",
+     "seconds": 17.650040333974175,
+     "usage": {
+      "completion_tokens": 194,
+      "prompt_tokens": 350,
+      "total_tokens": 544,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "GUM_conversation_lambada-51",
+   "group": "gum",
+   "lang": "en",
+   "parse_seconds": 0.03759787499438971,
+   "text": "I figured, oh, they must know each other.",
+   "target": "Knowing is reciprocal between the people.",
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "I",
+       "figured",
+       "they",
+       "I must know each other"
+      ],
+      [
+       "I",
+       "figured",
+       "they",
+       "I must know each other"
+      ]
+     ],
+     "input_hash": "d7507bdf44b1b3bc005617765751d37d76585acf73ec11935930ce00e8171a2a",
+     "seconds": 4.754212665953673,
+     "usage": {
+      "completion_tokens": 39,
+      "prompt_tokens": 349,
+      "total_tokens": 388,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "hinted": {
+     "links": [
+      [
+       "I",
+       "agent",
+       "figured",
+       "I@1"
+      ],
+      [
+       "figured",
+       "agent",
+       "know",
+       "I@1"
+      ],
+      [
+       "they",
+       "theme",
+       "know",
+       "I@1"
+      ],
+      [
+       "must",
+       "aux",
+       "know",
+       "I@1"
+      ],
+      [
+       "each",
+       "det",
+       "other",
+       "I@1"
+      ],
+      [
+       "other",
+       "adj",
+       "other",
+       "I@1"
+      ],
+      [
+       "I",
+       "intj",
+       "oh",
+       "I@1"
+      ],
+      [
+       "know",
+       "ccomp",
+       "figured",
+       "I@1"
+      ]
+     ],
+     "input_hash": "96855c7cc0b41ffe5f59473b0e13d775b5745c3cbc8aadc539e0bb37f6ff6f48",
+     "seconds": 13.602849207993131,
+     "usage": {
+      "completion_tokens": 122,
+      "prompt_tokens": 434,
+      "total_tokens": 556,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "source": {
+     "links": [
+      [
+       "I",
+       "figured",
+       "they must know each other",
+       "I figured, oh, they must know each other."
+      ],
+      [
+       "they",
+       "know",
+       "each other",
+       "they must know each other."
+      ]
+     ],
+     "input_hash": "cc43c61c0a9ebd9a84cdaad6919b0b210922f8e1fbfe89b458d7566d99644001",
+     "seconds": 5.169752124988008,
+     "usage": {
+      "completion_tokens": 50,
+      "prompt_tokens": 321,
+      "total_tokens": 371,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "typed_source": {
+     "links": [
+      [
+       "I",
+       "speaker",
+       "figured",
+       "I figured"
+      ],
+      [
+       "they",
+       "other",
+       "must know each other",
+       "they must know each other"
+      ]
+     ],
+     "input_hash": "cc43c61c0a9ebd9a84cdaad6919b0b210922f8e1fbfe89b458d7566d99644001",
+     "seconds": 9.278042166959494,
+     "usage": {
+      "completion_tokens": 98,
+      "prompt_tokens": 343,
+      "total_tokens": 441,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "GUM_letter_mandela-18",
+   "group": "gum",
+   "lang": "en",
+   "parse_seconds": 0.03541983402101323,
+   "text": "The South African Indian Congress, the only substantial Indian community organisation, has welcomed and endorsed the call for a National Convention.",
+   "target": "Exclusivity qualifies the organisation description applied to the Congress.",
+   "outputs": {
+    "hinted": {
+     "links": [
+      [
+       "The South African Indian Congress",
+       "agent",
+       "welcomed",
+       "has welcomed"
+      ],
+      [
+       "The South African Indian Congress",
+       "agent",
+       "endorsed",
+       "endorsed"
+      ],
+      [
+       "the only substantial Indian community organisation",
+       "appos",
+       "The South African Indian Congress",
+       "organisation"
+      ],
+      [
+       "the call",
+       "theme",
+       "endorsed",
+       "the call"
+      ],
+      [
+       "a National Convention",
+       "theme",
+       "welcomed",
+       "a National Convention"
+      ],
+      [
+       "a National Convention",
+       "theme",
+       "endorsed",
+       "a National Convention"
+      ]
+     ],
+     "input_hash": "24e0975b1edc69b3669a5f27316324b0ae93dd57f9b591fe82a1af3df8d4b772",
+     "seconds": 15.629567041003611,
+     "usage": {
+      "completion_tokens": 112,
+      "prompt_tokens": 597,
+      "total_tokens": 709,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "source": {
+     "links": [
+      [
+       "The South African Indian Congress",
+       "endorsed",
+       "the call for a National Convention",
+       "the call for a National Convention"
+      ],
+      [
+       "The South African Indian Congress",
+       "welcomed",
+       "the call for a National Convention",
+       "the call for a National Convention"
+      ]
+     ],
+     "input_hash": "a82230e495cd34b065e13d3d0dad0f3cc61c5f1e813618c4b2cf15bd28297742",
+     "seconds": 5.986181624990422,
+     "usage": {
+      "completion_tokens": 59,
+      "prompt_tokens": 334,
+      "total_tokens": 393,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "inventory": {
+     "links": [
+      [
+       "org=The South African Indian Congress",
+       "agent",
+       "the only substantial Indian community organisation",
+       "has"
+      ],
+      [
+       "org=The South African Indian Congress",
+       "agent",
+       "the call",
+       "endorsed"
+      ],
+      [
+       "org=The South African Indian Congress",
+       "agent",
+       "a National Convention",
+       "for"
+      ]
+     ],
+     "input_hash": "e1bcf25f38a4edf740ed1a842df9bca66f7985cde36fb285707d82cf1b34a4fa",
+     "seconds": 7.454683042014949,
+     "usage": {
+      "completion_tokens": 68,
+      "prompt_tokens": 366,
+      "total_tokens": 434,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "typed_source": {
+     "links": [
+      [
+       "call for a National Convention",
+       "topic",
+       "The South African Indian Congress",
+       "welcomed and endorsed the call for a National Convention"
+      ],
+      [
+       "The South African Indian Congress",
+       "agent",
+       "welcomed and endorsed",
+       "welcomed and endorsed"
+      ]
+     ],
+     "input_hash": "a82230e495cd34b065e13d3d0dad0f3cc61c5f1e813618c4b2cf15bd28297742",
+     "seconds": 10.827004624996334,
+     "usage": {
+      "completion_tokens": 116,
+      "prompt_tokens": 356,
+      "total_tokens": 472,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    }
+   }
+  },
+  {
+   "id": "GUM_speech_austria-8",
+   "group": "gum",
+   "lang": "en",
+   "parse_seconds": 0.03932904201792553,
+   "text": "We should pay tribute to their courage.",
+   "target": "Paying tribute is presented with should.",
+   "outputs": {
+    "hinted": {
+     "links": [
+      [
+       "We",
+       "agent",
+       "pay",
+       "We"
+      ],
+      [
+       "pay",
+       "verb",
+       "tribute",
+       "tribute"
+      ],
+      [
+       "tribute",
+       "theme",
+       "their courage",
+       "their courage"
+      ],
+      [
+       "should",
+       "modal",
+       "pay",
+       "pay"
+      ],
+      [
+       "to",
+       "preposition",
+       "their courage",
+       "their courage"
+      ]
+     ],
+     "input_hash": "5821e9ec1db8f19459388ddb0e823e959be676231e4e444cd026240a64795d3e",
+     "seconds": 8.685054083995055,
+     "usage": {
+      "completion_tokens": 70,
+      "prompt_tokens": 413,
+      "total_tokens": 483,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "inventory": {
+     "links": [
+      [
+       "should",
+       "modal",
+       "pay",
+       "should"
+      ],
+      [
+       "pay",
+       "agent",
+       "We",
+       "We"
+      ],
+      [
+       "pay",
+       "theme",
+       "tribute",
+       "tribute"
+      ],
+      [
+       "pay",
+       "adp",
+       "to",
+       "to"
+      ],
+      [
+       "to",
+       "theme",
+       "their courage",
+       "their courage"
+      ]
+     ],
+     "input_hash": "bf0b05e19cc9f5d4905048dfc00b213766dcec5f2394c2b705f3081f5675073c",
+     "seconds": 7.255557750002481,
+     "usage": {
+      "completion_tokens": 68,
+      "prompt_tokens": 341,
+      "total_tokens": 409,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "source": {
+     "links": [
+      [
+       "We",
+       "should",
+       "pay",
+       "tribute"
+      ],
+      [
+       "pay",
+       "agent",
+       "We",
+       "We"
+      ],
+      [
+       "pay",
+       "theme",
+       "their",
+       "their"
+      ],
+      [
+       "pay",
+       "qualifier",
+       "courage",
+       "courage"
+      ],
+      [
+       "pay",
+       "qualifier",
+       "tribute",
+       "tribute"
+      ],
+      [
+       "should",
+       "modal",
+       "We",
+       "We"
+      ]
+     ],
+     "input_hash": "65c483eafba51b1b357ad6ec3234ec795b67b390c388cafc163865f3a15778b4",
+     "seconds": 7.870420916995499,
+     "usage": {
+      "completion_tokens": 81,
+      "prompt_tokens": 318,
+      "total_tokens": 399,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "typed_source": {
+     "links": [
+      [
+       "tribute#1",
+       "agent",
+       "we",
+       "We should pay tribute"
+      ],
+      [
+       "tribute#1",
+       "content",
+       "to their courage",
+       "to their courage"
+      ]
+     ],
+     "input_hash": "65c483eafba51b1b357ad6ec3234ec795b67b390c388cafc163865f3a15778b4",
+     "seconds": 9.465559958014637,
+     "usage": {
+      "completion_tokens": 100,
+      "prompt_tokens": 340,
+      "total_tokens": 440,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    }
+   }
+  },
+  {
+   "id": "GUM_bio_jespersen-34",
+   "group": "gum",
+   "lang": "en",
+   "parse_seconds": 0.038193499960470945,
+   "text": "After his retirement in 1925, Jespersen remained active in the international linguistic community.",
+   "target": "Remaining active is after retirement.",
+   "outputs": {
+    "hinted": {
+     "links": [],
+     "input_hash": "2eec4a298739b70205a31ee0e6c6e13b0e72b141260bd75f90635049009f443f",
+     "seconds": 59.32771145901643,
+     "usage": {
+      "completion_tokens": 640,
+      "prompt_tokens": 513,
+      "total_tokens": 1153,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "length",
+     "invalid_output": "{\"links\":[[\"Jespersen\", \"person\", \"Jespersen\", \"Jespersen\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"active\", \"active\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"remained\"], [\"Jespersen\", \"agent\", \"remained\", \"",
+     "target_grade": "M"
+    },
+    "inventory": {
+     "links": [
+      [
+       "remained",
+       "agent",
+       "Jespersen",
+       "Jespersen"
+      ],
+      [
+       "remained",
+       "theme",
+       "the international linguistic community",
+       "the international linguistic community"
+      ],
+      [
+       "remained",
+       "time",
+       "1925",
+       "1925"
+      ],
+      [
+       "remained",
+       "state",
+       "active",
+       "active"
+      ],
+      [
+       "remained",
+       "location",
+       "his retirement",
+       "his retirement"
+      ]
+     ],
+     "input_hash": "f3275ffddc2f073e61b74736917a83e8a281cb5361aa811fd3c39b1d5357c0f9",
+     "seconds": 8.014909083023667,
+     "usage": {
+      "completion_tokens": 73,
+      "prompt_tokens": 362,
+      "total_tokens": 435,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "source": {
+     "links": [
+      [
+       "Jespern",
+       "retired",
+       "1925",
+       "After his retirement in 1925"
+      ],
+      [
+       "Jespern",
+       "remained active",
+       "international linguistic community",
+       "Jespern remained active in the international linguistic community"
+      ]
+     ],
+     "input_hash": "e47a1af1ef579ba53055de82583b8c8c0a60254879a856a7bc13bc6b21de9070",
+     "seconds": 5.803367458051071,
+     "usage": {
+      "completion_tokens": 58,
+      "prompt_tokens": 331,
+      "total_tokens": 389,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "typed_source": {
+     "links": [
+      [
+       "retirement#1",
+       "time",
+       "1925",
+       "retirement in 1925"
+      ],
+      [
+       "retirement#1",
+       "time",
+       "1925",
+       "retirement in 1925"
+      ],
+      [
+       "Jespersen",
+       "agent",
+       "remained active",
+       "Jespersen remained active"
+      ],
+      [
+       "Jespersen",
+       "agent",
+       "international linguistic community",
+       "international linguistic community"
+      ]
+     ],
+     "input_hash": "e47a1af1ef579ba53055de82583b8c8c0a60254879a856a7bc13bc6b21de9070",
+     "seconds": 18.520999750006013,
+     "usage": {
+      "completion_tokens": 205,
+      "prompt_tokens": 353,
+      "total_tokens": 558,
+      "prompt_tokens_details": {
+       "cached_tokens": 320
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "additive-coordination",
+   "group": "controls",
+   "lang": "en",
+   "parse_seconds": 0.03543937503127381,
+   "text": "Not only Mira but also Lena signed the card.",
+   "target": "The two named people signed. Do not exclude one of them.",
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "Not only Mira but also Lena signed the card.",
+       "agent",
+       "Mira",
+       "Mira"
+      ],
+      [
+       "Not only Mira but also Lena signed the card.",
+       "agent",
+       "Lena",
+       "Lena"
+      ]
+     ],
+     "input_hash": "0b0150321e32ad056c5da449b89648ceda04fe647f13a336a144db9fa03591e2",
+     "seconds": 4.714412291999906,
+     "usage": {
+      "completion_tokens": 43,
+      "prompt_tokens": 320,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "hinted": {
+     "links": [
+      [
+       "Not",
+       "part",
+       "Not",
+       "Not@1"
+      ],
+      [
+       "only",
+       "adv",
+       "only",
+       "only@2"
+      ],
+      [
+       "Mira",
+       "person",
+       "Mira",
+       "Mira@3"
+      ],
+      [
+       "but",
+       "cconj",
+       "but",
+       "but@4"
+      ],
+      [
+       "Lena",
+       "person",
+       "Lena",
+       "Lena@6"
+      ],
+      [
+       "signed",
+       "verb",
+       "signed",
+       "signed@7"
+      ],
+      [
+       "the card",
+       "np",
+       "the card",
+       "the card"
+      ]
+     ],
+     "input_hash": "95edb019a95fb003e53a01bf2c8d964608c381a407f9d5eac46526221b2f35b6",
+     "seconds": 12.79299175000051,
+     "usage": {
+      "completion_tokens": 111,
+      "prompt_tokens": 441,
+      "total_tokens": 552,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "inventory": {
+     "links": [
+      [
+       "Mira",
+       "signed",
+       "the card",
+       "the card"
+      ],
+      [
+       "Lena",
+       "signed",
+       "the card",
+       "the card"
+      ]
+     ],
+     "input_hash": "f224c3fc465d11d3738aa703bd47b83b04e2b8fb688bb02c4a80b80e7b82df5c",
+     "seconds": 4.462366374966223,
+     "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 349,
+      "total_tokens": 384,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    }
+   }
+  },
+  {
+   "id": "modal-expectation",
+   "group": "controls",
+   "lang": "en",
+   "parse_seconds": 0.03956054098671302,
+   "text": "The courier should be here by now.",
+   "target": "The courier's presence is expected. Do not impose a duty.",
+   "outputs": {
+    "hinted": {
+     "links": [
+      [
+       "should",
+       "aux",
+       "The courier",
+       "The courier"
+      ],
+      [
+       "be",
+       "aux",
+       "The courier",
+       "The courier"
+      ],
+      [
+       "here",
+       "advmod",
+       "be",
+       "be"
+      ],
+      [
+       "by",
+       "prep",
+       "be",
+       "be"
+      ],
+      [
+       "now",
+       "pcomp",
+       "by",
+       "by"
+      ]
+     ],
+     "input_hash": "c0f836b596e48965c37302567f950d2a52382023f3e32933cd9d3bb3c44b7ba4",
+     "seconds": 8.688474541995674,
+     "usage": {
+      "completion_tokens": 71,
+      "prompt_tokens": 412,
+      "total_tokens": 483,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "inventory": {
+     "links": [
+      [
+       "should",
+       "obligation",
+       "The courier",
+       "should"
+      ],
+      [
+       "be",
+       "state",
+       "The courier",
+       "be"
+      ],
+      [
+       "here",
+       "location",
+       "The courier",
+       "here"
+      ],
+      [
+       "by",
+       "agent",
+       "The courier",
+       "by"
+      ],
+      [
+       "now",
+       "time",
+       "The courier",
+       "now"
+      ]
+     ],
+     "input_hash": "27dd99ee506edbb104d0af6d79b3c6d219379e63a6a85799c50da294fd0f0797",
+     "seconds": 6.231434084009379,
+     "usage": {
+      "completion_tokens": 56,
+      "prompt_tokens": 341,
+      "total_tokens": 397,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "source": {
+     "links": [
+      [
+       "should be here",
+       "temporal",
+       "now",
+       "by now"
+      ],
+      [
+       "courier",
+       "agent",
+       "The courier",
+       "The courier"
+      ]
+     ],
+     "input_hash": "311707c5b038209887c654efca5c05e5f2235c6fcb1e879be85fb845a6ed110a",
+     "seconds": 3.4292555830325,
+     "usage": {
+      "completion_tokens": 30,
+      "prompt_tokens": 318,
+      "total_tokens": 348,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "place-answer",
+   "group": "controls",
+   "lang": "en",
+   "parse_seconds": 0.13442750001559034,
+   "text": "NIA: Where will we meet?\nSOL: By the kiln.\nTEO: I will bring the ledger there.",
+   "target": "The kiln is the proposed meeting place and the location referred to by there.",
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "NIA",
+       "will meet",
+       "we",
+       "we will meet"
+      ],
+      [
+       "NIA",
+       "will meet",
+       "the kiln",
+       "the kiln"
+      ],
+      [
+       "SOL",
+       "will bring",
+       "I",
+       "I will bring"
+      ],
+      [
+       "SOL",
+       "will bring",
+       "the ledger",
+       "the ledger"
+      ],
+      [
+       "SOL",
+       "will bring",
+       "there",
+       "there"
+      ]
+     ],
+     "input_hash": "5aac24e8bfb79862005122233204f766fd9626faf081e6f947cb6ccddc18886b",
+     "seconds": 8.096576333977282,
+     "usage": {
+      "completion_tokens": 70,
+      "prompt_tokens": 397,
+      "total_tokens": 467,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "source": {
+     "links": [
+      [
+       "NIA",
+       "ask",
+       "SOL",
+       "By the kiln."
+      ],
+      [
+       "SOL",
+       "state",
+       "location",
+       "By the kiln."
+      ],
+      [
+       "TEO",
+       "commit",
+       "action",
+       "I will bring the ledger there."
+      ],
+      [
+       "TEO",
+       "agent",
+       "TEO",
+       "I will bring the ledger there."
+      ],
+      [
+       "TEO",
+       "theme",
+       "ledger",
+       "I will bring the ledger there."
+      ],
+      [
+       "TEO",
+       "location",
+       "By the kiln.",
+       "I will bring the ledger there."
+      ]
+     ],
+     "input_hash": "43b0c605fb3cb4a1ecc5bab71571462cf983230a482de62524988aaaefda34ee",
+     "seconds": 11.67464620800456,
+     "usage": {
+      "completion_tokens": 120,
+      "prompt_tokens": 338,
+      "total_tokens": 458,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "hinted": {
+     "links": [
+      [
+       "NIA",
+       "ask",
+       "SOL",
+       "Where will we meet?"
+      ],
+      [
+       "SOL",
+       "state",
+       "NIA",
+       "By the kiln."
+      ],
+      [
+       "TEO",
+       "promise",
+       "SOL",
+       "I will bring the ledger there."
+      ]
+     ],
+     "input_hash": "73e153ed249fcebcf8affe2d3a00c041343555fed776b8084124296540d81dea",
+     "seconds": 10.266768958012108,
+     "usage": {
+      "completion_tokens": 61,
+      "prompt_tokens": 528,
+      "total_tokens": 589,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    }
+   }
+  },
+  {
+   "id": "rejected-place",
+   "group": "controls",
+   "lang": "en",
+   "parse_seconds": 0.11577791697345674,
+   "text": "NIA: Where will we meet?\nSOL: Not by the kiln.\nTEO: I am not sure.",
+   "target": "The kiln is rejected as a meeting place. The meeting place is open.",
+   "outputs": {
+    "hinted": {
+     "links": [
+      [
+       "NIA",
+       "ask",
+       "SOL",
+       "Where will we meet?"
+      ],
+      [
+       "SOL",
+       "deny",
+       "NIA",
+       "Not by the kiln."
+      ],
+      [
+       "TEO",
+       "state",
+       "TEO",
+       "I am not sure."
+      ]
+     ],
+     "input_hash": "80a9c3673731f7a71aeba536263f8c7cee40b92713db91ba4262b0838ec50db0",
+     "seconds": 9.450291457993444,
+     "usage": {
+      "completion_tokens": 60,
+      "prompt_tokens": 516,
+      "total_tokens": 576,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "source": {
+     "links": [
+      [
+       "NIA",
+       "ask",
+       "SOL",
+       "Where will we meet?"
+      ],
+      [
+       "SOL",
+       "deny",
+       "NIA",
+       "Not by the kiln."
+      ],
+      [
+       "TEO",
+       "express",
+       "uncertainty",
+       "I am not sure."
+      ]
+     ],
+     "input_hash": "1ce50a2436c5e988e9e4036150afa0027d78226ab74fb4337fe88e4d05f6f7c2",
+     "seconds": 6.524665125005413,
+     "usage": {
+      "completion_tokens": 60,
+      "prompt_tokens": 337,
+      "total_tokens": 397,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "inventory": {
+     "links": [
+      [
+       "speaker NIA",
+       "will meet",
+       "we",
+       "we"
+      ],
+      [
+       "speaker NIA",
+       "will meet",
+       "the kiln",
+       "the kiln"
+      ],
+      [
+       "speaker SOL",
+       "not by",
+       "the kiln",
+       "the kiln"
+      ],
+      [
+       "speaker TEO",
+       "not sure",
+       "I",
+       "I"
+      ]
+     ],
+     "input_hash": "9b5f981d6f0d4df8dc184b89cdcd8134a95ba4ae73f56b7032f58ee07b7d5d21",
+     "seconds": 7.222913041943684,
+     "usage": {
+      "completion_tokens": 60,
+      "prompt_tokens": 396,
+      "total_tokens": 456,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    }
+   }
+  },
+  {
+   "id": "table",
+   "group": "controls",
+   "lang": "en",
+   "parse_seconds": 0.03930820798268542,
+   "text": "Port | Pressure (kPa)\nInlet | 2\nOutlet | 5",
+   "target": "2 kPa is inlet pressure and 5 kPa is outlet pressure.",
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "Port",
+       "has",
+       "Pressure",
+       "2 kPa"
+      ],
+      [
+       "Outlet",
+       "has",
+       "Pressure",
+       "5 kPa"
+      ]
+     ],
+     "input_hash": "bb27a5a9526af5e21d96bd98c0d1a54694df9b18942ae767c2777a12188eb8b5",
+     "seconds": 3.7604438749840483,
+     "usage": {
+      "completion_tokens": 33,
+      "prompt_tokens": 328,
+      "total_tokens": 361,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "inventory": {
+     "links": [
+      [
+       "Port",
+       "has",
+       "Pressure",
+       "kPa"
+      ],
+      [
+       "Port",
+       "has",
+       "Inlet",
+       "2"
+      ],
+      [
+       "Port",
+       "has",
+       "Outlet",
+       "5"
+      ]
+     ],
+     "input_hash": "0225b30b6226bf8624e837667c685847e5200db7e98e2a302d104fcd202ea4ac",
+     "seconds": 4.551829333009664,
+     "usage": {
+      "completion_tokens": 36,
+      "prompt_tokens": 346,
+      "total_tokens": 382,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "hinted": {
+     "links": [
+      [
+       "Port",
+       "label",
+       "Port",
+       "Port"
+      ],
+      [
+       "Pressure",
+       "label",
+       "Pressure",
+       "Pressure"
+      ],
+      [
+       "kPa",
+       "label",
+       "kPa",
+       "kPa"
+      ],
+      [
+       "Inlet",
+       "label",
+       "Inlet",
+       "Inlet"
+      ],
+      [
+       "Outlet",
+       "label",
+       "Outlet",
+       "Outlet"
+      ],
+      [
+       "2",
+       "value",
+       "Inlet",
+       "2"
+      ],
+      [
+       "5",
+       "value",
+       "Outlet",
+       "5"
+      ]
+     ],
+     "input_hash": "1d38f2ca3fea44cc99b508344134e26a77b7b6d00f99d4d265629eb8240dae5f",
+     "seconds": 11.474750541965477,
+     "usage": {
+      "completion_tokens": 96,
+      "prompt_tokens": 436,
+      "total_tokens": 532,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "list-condition",
+   "group": "controls",
+   "lang": "en",
+   "parse_seconds": 0.037844334030523896,
+   "text": "If the power fails:\n- Close the valve.\n- Record the time.",
+   "target": "Both closing the valve and recording the time are instructions conditional on power failure.",
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "Close the valve",
+       "action",
+       "Close the valve",
+       "Close the valve"
+      ],
+      [
+       "Record the time",
+       "action",
+       "Record the time",
+       "Record the time"
+      ]
+     ],
+     "input_hash": "ded5c17b5297da4a93d63b3ada4f4bf69edc2847b444eb9009799e2fca851dd5",
+     "seconds": 4.426442666968796,
+     "usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 327,
+      "total_tokens": 368,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "inventory": {
+     "links": [
+      [
+       "the power",
+       "fails",
+       "Close",
+       "the power"
+      ],
+      [
+       "the power",
+       "fails",
+       "Record",
+       "the time"
+      ],
+      [
+       "Close",
+       "the valve",
+       "the power",
+       "the valve"
+      ],
+      [
+       "Record",
+       "the time",
+       "the power",
+       "the time"
+      ]
+     ],
+     "input_hash": "712a8da28aaeb5476c3ef5fb2f34b285b5b0238dd0c64eb354e9bd852fcd8d6d",
+     "seconds": 7.0059148340369575,
+     "usage": {
+      "completion_tokens": 63,
+      "prompt_tokens": 347,
+      "total_tokens": 410,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "hinted": {
+     "links": [
+      [
+       "If",
+       "condition",
+       "power fails",
+       "If the power fails"
+      ],
+      [
+       "Close",
+       "action",
+       "valve",
+       "Close the valve"
+      ],
+      [
+       "Record",
+       "action",
+       "time",
+       "Record the time"
+      ],
+      [
+       "Close",
+       "action",
+       "valve",
+       "the valve"
+      ],
+      [
+       "Record",
+       "action",
+       "time",
+       "the time"
+      ],
+      [
+       "If",
+       "condition",
+       "power",
+       "the power"
+      ],
+      [
+       "fails",
+       "state",
+       "power",
+       "fails"
+      ],
+      [
+       "Close",
+       "action",
+       "valve",
+       "valve"
+      ],
+      [
+       "Record",
+       "action",
+       "time",
+       "time"
+      ]
+     ],
+     "input_hash": "ef9daae4a0e288aaa2e085f2c5204bc2da630d77b1c240bce27020d2593eed48",
+     "seconds": 14.171853167004883,
+     "usage": {
+      "completion_tokens": 128,
+      "prompt_tokens": 461,
+      "total_tokens": 589,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "correction",
+   "group": "controls",
+   "lang": "en",
+   "parse_seconds": 0.08189450000645593,
+   "text": "LAB: The reading was 8 kPa.\nLAB: Correction, the reading was 6 kPa.",
+   "target": "The lab corrects the reading from 8 kPa to 6 kPa.",
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "speaker LAB",
+       "asserts",
+       "The reading",
+       "was 8 kPa"
+      ],
+      [
+       "speaker LAB",
+       "asserts",
+       "the reading",
+       "was 6 kPa"
+      ]
+     ],
+     "input_hash": "777ef68b353e02715f0162c25d53de98fdb4167f7d46e0469b449e3548f6909c",
+     "seconds": 5.182357166020665,
+     "usage": {
+      "completion_tokens": 43,
+      "prompt_tokens": 363,
+      "total_tokens": 406,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "source": {
+     "links": [
+      [
+       "reading",
+       "value",
+       "8 kPa",
+       "The reading was 8 kPa"
+      ],
+      [
+       "reading",
+       "value",
+       "6 kPa",
+       "Correction, the reading was 6 kPa"
+      ]
+     ],
+     "input_hash": "a8518b7fec16c923d8cb26fa5d8c6b0f9699e523125362b84f7fac4106719832",
+     "seconds": 4.928265166992787,
+     "usage": {
+      "completion_tokens": 47,
+      "prompt_tokens": 333,
+      "total_tokens": 380,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "hinted": {
+     "links": [
+      [
+       "speaker LAB",
+       "asserts",
+       "The reading was 8 kPa",
+       "The reading was 8 kPa"
+      ],
+      [
+       "speaker LAB",
+       "corrects",
+       "the reading was 6 kPa",
+       "Correction, the reading was 6 kPa"
+      ]
+     ],
+     "input_hash": "446cd784035007606c60202421244f322a23f1f6b73a155f40f97bae8a5aeb4d",
+     "seconds": 8.96357016597176,
+     "usage": {
+      "completion_tokens": 59,
+      "prompt_tokens": 479,
+      "total_tokens": 538,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "repeated-person",
+   "group": "controls",
+   "lang": "en",
+   "parse_seconds": 0.03665149997686967,
+   "text": "Only Mira reviewed the map. Mira also filed the report.",
+   "target": "Exclusivity applies to Mira as reviewer, and her later filing has its own additive focus.",
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "Mira",
+       "reviewed",
+       "the map",
+       "Only"
+      ],
+      [
+       "Mira",
+       "filed",
+       "the report",
+       "also"
+      ]
+     ],
+     "input_hash": "1ded56bad03c5a6570939756d41d9baf37e174291e4847905fbe257837e4314a",
+     "seconds": 4.4472595829865895,
+     "usage": {
+      "completion_tokens": 35,
+      "prompt_tokens": 354,
+      "total_tokens": 389,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "source": {
+     "links": [
+      [
+       "Mira",
+       "agent",
+       "reviewed",
+       "Only Mira reviewed the map."
+      ],
+      [
+       "Mira",
+       "agent",
+       "filed",
+       "Mira also filed the report."
+      ]
+     ],
+     "input_hash": "d31dcfc138026afa9b2a33b06fc12a7abf187f4d2c27c71626b8f5f4ebdeb86e",
+     "seconds": 4.654227165970951,
+     "usage": {
+      "completion_tokens": 44,
+      "prompt_tokens": 322,
+      "total_tokens": 366,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "hinted": {
+     "links": [
+      [
+       "Only",
+       "advmod",
+       "Mira",
+       "Only"
+      ],
+      [
+       "Mira",
+       "agent",
+       "reviewed",
+       "Mira"
+      ],
+      [
+       "reviewed",
+       "action",
+       "the map",
+       "the map"
+      ],
+      [
+       "Mira",
+       "agent",
+       "filed",
+       "Mira"
+      ],
+      [
+       "filed",
+       "action",
+       "the report",
+       "the report"
+      ],
+      [
+       "also",
+       "advmod",
+       "filed",
+       "also"
+      ]
+     ],
+     "input_hash": "1d171511b0acf7a35a0d377ff08d83cf610a425316bd23c793b6b78b1c0a0e94",
+     "seconds": 11.172324582992587,
+     "usage": {
+      "completion_tokens": 93,
+      "prompt_tokens": 452,
+      "total_tokens": 545,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "exclusive",
+   "group": "extra",
+   "lang": "en",
+   "parse_seconds": 0.04195674997754395,
+   "text": "We only discuss aspects of the contact situation of the Eegimaa language.",
+   "target": "The discussion is restricted, with no asserted alternative topic. The nested topic survives.",
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "discuss",
+       "verb",
+       "aspects",
+       "aspects"
+      ],
+      [
+       "discuss",
+       "verb",
+       "the contact situation",
+       "the contact situation"
+      ],
+      [
+       "discuss",
+       "verb",
+       "the Eegimaa language",
+       "the Eegimaa language"
+      ],
+      [
+       "only",
+       "adv",
+       "discuss",
+       "discuss"
+      ],
+      [
+       "of",
+       "adp",
+       "the contact situation",
+       "the contact situation"
+      ],
+      [
+       "of",
+       "adp",
+       "the Eegimaa language",
+       "the Eegimaa language"
+      ]
+     ],
+     "input_hash": "dee37a5eb83d1aafadb819d380fd85540ab64cbe02ee8583286978b16c3fe4f0",
+     "seconds": 11.894879458996002,
+     "usage": {
+      "completion_tokens": 96,
+      "prompt_tokens": 358,
+      "total_tokens": 454,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "hinted": {
+     "links": [
+      [
+       "We",
+       "subject",
+       "discuss",
+       "We"
+      ],
+      [
+       "only",
+       "adverbial",
+       "discuss",
+       "only"
+      ],
+      [
+       "discuss",
+       "verb",
+       "aspects",
+       "aspects"
+      ],
+      [
+       "aspects",
+       "object",
+       "discuss",
+       "aspects"
+      ],
+      [
+       "of",
+       "preposition",
+       "aspects",
+       "of"
+      ],
+      [
+       "the",
+       "determiner",
+       "contact situation",
+       "the"
+      ],
+      [
+       "contact situation",
+       "compound noun",
+       "contact situation",
+       "contact situation"
+      ],
+      [
+       "situation",
+       "head noun",
+       "contact situation",
+       "situation"
+      ],
+      [
+       "of",
+       "preposition",
+       "situation",
+       "of"
+      ],
+      [
+       "the",
+       "determiner",
+       "Eegimaa language",
+       "the"
+      ],
+      [
+       "Eegimaa language",
+       "compound noun",
+       "Eegimaa language",
+       "Eegimaa language"
+      ],
+      [
+       "language",
+       "head noun",
+       "Eegimaa language",
+       "language"
+      ]
+     ],
+     "input_hash": "8327bd45c519a42a6fc4538367bf4ba3345e6f6056dc426bd97d66449ead5954",
+     "seconds": 21.877228625002317,
+     "usage": {
+      "completion_tokens": 198,
+      "prompt_tokens": 488,
+      "total_tokens": 686,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "source": {
+     "links": [
+      [
+       "We",
+       "discuss",
+       "aspects",
+       "of the contact situation of the Eegimaa language"
+      ],
+      [
+       "only",
+       "discuss",
+       "aspects",
+       "of the contact situation of the Eegimaa language"
+      ]
+     ],
+     "input_hash": "7978896b0f934af6aa05a28803e061da5ae6e075bece1ee9624e4fb2f339e1b8",
+     "seconds": 5.5135154579766095,
+     "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 326,
+      "total_tokens": 379,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "glaze-when",
+   "group": "extra",
+   "lang": "en",
+   "parse_seconds": 0.03719783399719745,
+   "text": "The glaze cracked when the kiln cooled.",
+   "target": "Cracking is temporally related to cooling. No causal commitment.",
+   "outputs": {
+    "hinted": {
+     "links": [
+      [
+       "The glaze",
+       "cracked",
+       "when the kiln cooled",
+       "The glaze cracked when the kiln cooled"
+      ],
+      [
+       "The glaze",
+       "cracked",
+       "the kiln",
+       "the kiln"
+      ],
+      [
+       "when the kiln cooled",
+       "cracked",
+       "the kiln",
+       "the kiln"
+      ],
+      [
+       "when the kiln cooled",
+       "cooled",
+       "the kiln",
+       "the kiln cooled"
+      ],
+      [
+       "the kiln",
+       "cooled",
+       "the kiln",
+       "the kiln cooled"
+      ]
+     ],
+     "input_hash": "dee276dac7074fcbed8411040ff3a9f83326fc0bee43f84150f35d6c8edcdf2d",
+     "seconds": 12.361586624989286,
+     "usage": {
+      "completion_tokens": 114,
+      "prompt_tokens": 420,
+      "total_tokens": 534,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "source": {
+     "links": [
+      [
+       "cracked",
+       "event",
+       "glaze",
+       "The glaze cracked when the kiln cooled."
+      ],
+      [
+       "cooled",
+       "event",
+       "kiln",
+       "The glaze cracked when the kiln cooled."
+      ],
+      [
+       "cracked",
+       "caused_by",
+       "cooled",
+       "The glaze cracked when the kiln cooled."
+      ]
+     ],
+     "input_hash": "cbe50714894a95251b937ebf852c809b9fc981ec3b2abfcfd147ed3598ce60ba",
+     "seconds": 7.40024629200343,
+     "usage": {
+      "completion_tokens": 76,
+      "prompt_tokens": 320,
+      "total_tokens": 396,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "inventory": {
+     "links": [
+      [
+       "cracked",
+       "verb",
+       "The glaze",
+       "when the kiln cooled"
+      ],
+      [
+       "cooled",
+       "verb",
+       "the kiln",
+       "when the glaze cracked"
+      ]
+     ],
+     "input_hash": "77b86e7ca71a4453d5a22b89c0b95eb557436ed58a05a83d916c3b2305039796",
+     "seconds": 4.630119999987073,
+     "usage": {
+      "completion_tokens": 37,
+      "prompt_tokens": 342,
+      "total_tokens": 379,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    }
+   }
+  },
+  {
+   "id": "glaze-because",
+   "group": "extra",
+   "lang": "en",
+   "parse_seconds": 0.0531871669809334,
+   "text": "The glaze cracked because the kiln cooled.",
+   "target": "Cooling caused cracking, with the two events correctly oriented.",
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "cracked",
+       "event",
+       "The glaze",
+       "cracked"
+      ],
+      [
+       "cooled",
+       "event",
+       "the kiln",
+       "cooled"
+      ],
+      [
+       "because",
+       "relation",
+       "cracked",
+       "cooled"
+      ],
+      [
+       "The glaze",
+       "agent",
+       "cracked",
+       "The glaze"
+      ],
+      [
+       "the kiln",
+       "theme",
+       "cooled",
+       "the kiln"
+      ]
+     ],
+     "input_hash": "18843dabf560701d8b0ce87f62d785b8105481e9e9a68147fc21689a6ce7096f",
+     "seconds": 8.743812999979127,
+     "usage": {
+      "completion_tokens": 85,
+      "prompt_tokens": 342,
+      "total_tokens": 427,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "hinted": {
+     "links": [
+      [
+       "The glaze",
+       "cracked",
+       "because",
+       "The glaze cracked because the kiln cooled."
+      ],
+      [
+       "The glaze",
+       "cracked",
+       "the kiln cooled.",
+       "The glaze cracked because the kiln cooled."
+      ],
+      [
+       "the kiln",
+       "cooled",
+       "The glaze cracked because the kiln cooled.",
+       "The glaze cracked because the kiln cooled."
+      ],
+      [
+       "cracked",
+       "because",
+       "cooled",
+       "The glaze cracked because the kiln cooled."
+      ]
+     ],
+     "input_hash": "6c02d1030e2bcb8f124b2c38b84f30aeab238518e97700c14a6473734d173c8e",
+     "seconds": 12.184756083996035,
+     "usage": {
+      "completion_tokens": 112,
+      "prompt_tokens": 419,
+      "total_tokens": 531,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "source": {
+     "links": [
+      [
+       "cracked",
+       "cause",
+       "cooled",
+       "The glaze cracked because the kiln cooled."
+      ],
+      [
+       "cracked",
+       "state",
+       "glaze",
+       "The glaze cracked because the kiln cooled."
+      ]
+     ],
+     "input_hash": "c426114ca6687a811f891838240cdce8d16960e8e9ceed2d27c5eae560b5fa1f",
+     "seconds": 5.245449917041697,
+     "usage": {
+      "completion_tokens": 51,
+      "prompt_tokens": 320,
+      "total_tokens": 371,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    }
+   }
+  },
+  {
+   "id": "scope-report",
+   "group": "extra",
+   "lang": "en",
+   "parse_seconds": 0.03945325000677258,
+   "text": "Rin did not say that Tev left.",
+   "target": "The negation applies to Rin saying it. Tev's departure is unasserted.",
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "Rin",
+       "negated_says",
+       "Tev left",
+       "Rin did not say that Tev left"
+      ],
+      [
+       "Rin",
+       "says",
+       "Tev left",
+       "Rin did not say that Tev left"
+      ]
+     ],
+     "input_hash": "5f1384b5f044df0cd36832f67705f4090c05363fc80ba4019bb463b10276e2a1",
+     "seconds": 5.51753266598098,
+     "usage": {
+      "completion_tokens": 54,
+      "prompt_tokens": 320,
+      "total_tokens": 374,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "hinted": {
+     "links": [
+      [
+       "Rin",
+       "agent",
+       "say",
+       "Rin did not say that Tev left"
+      ],
+      [
+       "Tev",
+       "theme",
+       "left",
+       "Rin did not say that Tev left"
+      ],
+      [
+       "Rin",
+       "negator",
+       "not",
+       "Rin did not say that Tev left"
+      ],
+      [
+       "Rin",
+       "source",
+       "say",
+       "Rin did not say that Tev left"
+      ],
+      [
+       "Tev",
+       "source",
+       "left",
+       "Rin did not say that Tev left"
+      ]
+     ],
+     "input_hash": "166775ca4e818122880d03f9040b457b6f8a36519cdd475c393342ba8b49bd59",
+     "seconds": 12.12934491597116,
+     "usage": {
+      "completion_tokens": 111,
+      "prompt_tokens": 418,
+      "total_tokens": 529,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "inventory": {
+     "links": [
+      [
+       "Rin",
+       "said",
+       "Tev",
+       "Tev left"
+      ],
+      [
+       "Rin",
+       "did not say",
+       "Tev left",
+       "Tev left"
+      ]
+     ],
+     "input_hash": "40a3f4be39c675af19398b0d79d739024638c7a49dca9bdc86b9b1a32308bac7",
+     "seconds": 4.8468810840277,
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 344,
+      "total_tokens": 384,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    }
+   }
+  },
+  {
+   "id": "ambiguous-may",
+   "group": "extra",
+   "lang": "en",
+   "parse_seconds": 0.039484916953369975,
+   "text": "Mara may call Ivo.",
+   "target": "Calling is under may. Both permission and possibility remain admissible.",
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "Mara",
+       "may_call",
+       "Ivo",
+       "Mara may call Ivo"
+      ],
+      [
+       "Ivo",
+       "may_be_called",
+       "Mara",
+       "Mara may call Ivo"
+      ]
+     ],
+     "input_hash": "f14e5bdf4585c648e7210edd4415ef58f6578b5ed5c1cce62979f047c93a7858",
+     "seconds": 4.819556000002194,
+     "usage": {
+      "completion_tokens": 46,
+      "prompt_tokens": 317,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "hinted": {
+     "links": [
+      [
+       "Mara",
+       "agent",
+       "call",
+       "Mara may call Ivo"
+      ],
+      [
+       "Ivo",
+       "theme",
+       "call",
+       "Ivo may call Ivo"
+      ]
+     ],
+     "input_hash": "7357ee04d8070ae47549a623901e5001ae140428ab15d88051fe7a3a80eeb78c",
+     "seconds": 5.550861208001152,
+     "usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 378,
+      "total_tokens": 419,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "inventory": {
+     "links": [
+      [
+       "Ivo",
+       "call",
+       "Mara",
+       "Ivo may call Mara"
+      ],
+      [
+       "Mara",
+       "call",
+       "Ivo",
+       "Ivo may call Mara"
+      ]
+     ],
+     "input_hash": "cff717c766f3da32160652d07cb7ce7a4ffd5b560397ee20a62aa684c4e678e3",
+     "seconds": 4.413399374985602,
+     "usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 332,
+      "total_tokens": 373,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    }
+   }
+  },
+  {
+   "id": "invoice-es",
+   "group": "extra",
+   "lang": "es",
+   "parse_seconds": 0.3033639169880189,
+   "text": "Solo Irene revisó la factura, pero Tomás también la archivó.",
+   "target": "Only Irene reviewed the invoice. Tomás also filed that same invoice.",
+   "outputs": {
+    "hinted": {
+     "links": [
+      [
+       "Solo Irene",
+       "agent",
+       "revisó",
+       "la factura"
+      ],
+      [
+       "revisó",
+       "action",
+       "la factura",
+       "la factura"
+      ],
+      [
+       "Tomás",
+       "agent",
+       "archivó",
+       "la factura"
+      ],
+      [
+       "archivó",
+       "action",
+       "la factura",
+       "la factura"
+      ],
+      [
+       "revisó",
+       "conjunction",
+       "archivó",
+       "pero"
+      ],
+      [
+       "también",
+       "modifier",
+       "archivó",
+       "también"
+      ]
+     ],
+     "input_hash": "f21d6f2bf740ab61eb7c65039087a2ba8152a933f8c8c87e9a6e6d99577a527e",
+     "seconds": 12.553062374994624,
+     "usage": {
+      "completion_tokens": 102,
+      "prompt_tokens": 473,
+      "total_tokens": 575,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "S"
+    },
+    "inventory": {
+     "links": [
+      [
+       "Solo Irene",
+       "revisó",
+       "la factura",
+       "la factura"
+      ],
+      [
+       "la factura",
+       "archivó",
+       "la factura",
+       "la factura"
+      ]
+     ],
+     "input_hash": "c252b14ef961abdabfe089a612ed6c03905f94c7fade3ccd088f3e488dba6b2f",
+     "seconds": 4.777618333988357,
+     "usage": {
+      "completion_tokens": 39,
+      "prompt_tokens": 354,
+      "total_tokens": 393,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "source": {
+     "links": [
+      [
+       "Solo Irene",
+       "revisó",
+       "la factura",
+       "la factura"
+      ],
+      [
+       "Tomás",
+       "archivó",
+       "la factura",
+       "la factura"
+      ]
+     ],
+     "input_hash": "c095fb0f5fa4cf44986a3beefeb99ce4f0d83c41ad5bc9c2a97b47866d51a7cb",
+     "seconds": 4.317409124982078,
+     "usage": {
+      "completion_tokens": 39,
+      "prompt_tokens": 324,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "sensor-de",
+   "group": "extra",
+   "lang": "de",
+   "parse_seconds": 1.5944236670038663,
+   "text": "Bevor der Sensor ausfiel, meldete er 17 Grad.",
+   "target": "The sensor reported 17 degrees before the same sensor failed. The scale is unspecified.",
+   "outputs": {
+    "hinted": {
+     "links": [
+      [
+       "Bevor",
+       "temporal",
+       "der Sensor ausfiel",
+       "Bevor der Sensor ausfiel"
+      ],
+      [
+       "meldete",
+       "agent",
+       "er",
+       "er"
+      ],
+      [
+       "meldete",
+       "verb",
+       "17 Grad",
+       "17 Grad"
+      ],
+      [
+       "ausfiel",
+       "verb",
+       "der Sensor",
+       "der Sensor"
+      ],
+      [
+       "17 Grad",
+       "theme",
+       "meldete",
+       "17 Grad"
+      ],
+      [
+       "Bevor",
+       "scope",
+       "der Sensor ausfiel",
+       "Bevor der Sensor ausfiel"
+      ]
+     ],
+     "input_hash": "1abfc776a732d2e7fff907df5dc82348a681c1c4fe01b200dc0d1ac52a10432a",
+     "seconds": 13.070216459047515,
+     "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 445,
+      "total_tokens": 560,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "source": {
+     "links": [
+      [
+       "meldete",
+       "agent",
+       "er",
+       "er"
+      ],
+      [
+       "meldete",
+       "theme",
+       "17 Grad",
+       "17 Grad"
+      ],
+      [
+       "meldete",
+       "temporal",
+       "Bevor der Sensor ausfiel",
+       "Bevor der Sensor ausfiel"
+      ]
+     ],
+     "input_hash": "80f4dbf17c3e13646d931ff31b2da75e23c0e8daff0b457ec5554a0fd67b98c4",
+     "seconds": 6.141203667037189,
+     "usage": {
+      "completion_tokens": 61,
+      "prompt_tokens": 326,
+      "total_tokens": 387,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "inventory": {
+     "links": [
+      [
+       "Bevor",
+       "sconj",
+       "ausfiel",
+       "der Sensor"
+      ],
+      [
+       "ausfiel",
+       "verb",
+       "der Sensor",
+       "der Sensor"
+      ],
+      [
+       "ausfiel",
+       "verb",
+       "meldete",
+       "der Sensor"
+      ],
+      [
+       "meldete",
+       "verb",
+       "er",
+       "er"
+      ],
+      [
+       "meldete",
+       "verb",
+       "17 Grad",
+       "17 Grad"
+      ]
+     ],
+     "input_hash": "9e41851df7820202cd4a4ca2780f70b2bbfdfe84a9ce02141f0505b13d9a64fa",
+     "seconds": 7.13191341701895,
+     "usage": {
+      "completion_tokens": 69,
+      "prompt_tokens": 347,
+      "total_tokens": 416,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "report-fr",
+   "group": "extra",
+   "lang": "fr",
+   "parse_seconds": 3.1747568330029026,
+   "text": "Le rapport n'affirme pas que la vanne a fui.",
+   "target": "The report does not assert that the valve leaked. Leakage remains open.",
+   "outputs": {
+    "source": {
+     "links": [
+      [
+       "Le rapport",
+       "asserts",
+       "vanne a fui",
+       "Le rapport n'affirme pas que la vanne a fui"
+      ],
+      [
+       "Le rapport",
+       "denies",
+       "vanne a fui",
+       "Le rapport n'affirme pas que la vanne a fui"
+      ]
+     ],
+     "input_hash": "c7c90fb3d9ea593b488ebac10ec89f92db4b9b53dd0f66419679e548cc701a41",
+     "seconds": 6.114665833010804,
+     "usage": {
+      "completion_tokens": 61,
+      "prompt_tokens": 323,
+      "total_tokens": 384,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "inventory": {
+     "links": [
+      [
+       "Le rapport",
+       "asserts",
+       "la vanne",
+       "n'afirme pas que la vanne a fui"
+      ],
+      [
+       "affirme",
+       "agent",
+       "Le rapport",
+       "Le rapport"
+      ],
+      [
+       "fui",
+       "theme",
+       "la vanne",
+       "la vanne"
+      ],
+      [
+       "n'afirme pas",
+       "modifier",
+       "affirme",
+       "affirme"
+      ],
+      [
+       "que",
+       "scope",
+       "affirme",
+       "affirme"
+      ],
+      [
+       "a",
+       "auxiliary",
+       "fui",
+       "fui"
+      ]
+     ],
+     "input_hash": "a7be1d531f48954b3b489ea83a64c7b242d4e86d6acc462528081261e6266933",
+     "seconds": 10.862946000008378,
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 351,
+      "total_tokens": 461,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "hinted": {
+     "links": [
+      [
+       "Le rapport",
+       "subject",
+       "affirme",
+       "Le rapport n'affirme pas que la vanne a fui"
+      ],
+      [
+       "affirme",
+       "negation",
+       "n' pas",
+       "Le rapport n'affirme pas que la vanne a fui"
+      ],
+      [
+       "vanne",
+       "theme",
+       "fui",
+       "que la vanne a fui"
+      ],
+      [
+       "vanne",
+       "subject",
+       "fui",
+       "la vanne a fui"
+      ],
+      [
+       "fui",
+       "tense",
+       "a",
+       "la vanne a fui"
+      ],
+      [
+       "affirme",
+       "assertion",
+       "Le rapport n'affirme pas que la vanne a fui",
+       "Le rapport n'affirme pas que la vanne a fui"
+      ]
+     ],
+     "input_hash": "5910c047ad1f84abbe0d075d8bae88f22ae61b4ff591a7f91a7ba0ae0efa2082",
+     "seconds": 16.827536583004985,
+     "usage": {
+      "completion_tokens": 148,
+      "prompt_tokens": 463,
+      "total_tokens": 611,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    }
+   }
+  },
+  {
+   "id": "layout-one",
+   "group": "extra",
+   "lang": "en",
+   "parse_seconds": 2.2121121250092983,
+   "text": "Batch | Minimum | Maximum\nA | 2 |\nB | | 9",
+   "target": "2 is A's minimum and 9 is B's maximum. The other cells are empty.",
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "Batch",
+       "np=Minimum",
+       "2",
+       "cardinal=2"
+      ],
+      [
+       "Batch",
+       "np=Maximum",
+       "9",
+       "cardinal=9"
+      ],
+      [
+       "Batch",
+       "np=A",
+       "2",
+       "cardinal=2"
+      ],
+      [
+       "Batch",
+       "np=B",
+       "9",
+       "cardinal=9"
+      ]
+     ],
+     "input_hash": "631913af508a6c503a4bcb7ad199744c2b77dc6e7d8722c1912ff81d2659f1ab",
+     "seconds": 14.291249125031754,
+     "usage": {
+      "completion_tokens": 71,
+      "prompt_tokens": 343,
+      "total_tokens": 414,
+      "prompt_tokens_details": {
+       "cached_tokens": 0
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "source": {
+     "links": [
+      [
+       "Batch",
+       "has",
+       "A",
+       "A"
+      ],
+      [
+       "Batch",
+       "has",
+       "B",
+       "B"
+      ],
+      [
+       "Minimum",
+       "has",
+       "A",
+       "2"
+      ],
+      [
+       "Maximum",
+       "has",
+       "A",
+       "9"
+      ],
+      [
+       "Maximum",
+       "has",
+       "B",
+       "9"
+      ]
+     ],
+     "input_hash": "96c46f5af0ea51adffa447ef4b1d988d0b4f660da6414c2dec688cae4215f05b",
+     "seconds": 6.421443208993878,
+     "usage": {
+      "completion_tokens": 65,
+      "prompt_tokens": 327,
+      "total_tokens": 392,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "hinted": {
+     "links": [
+      [
+       "Batch",
+       "head",
+       "Minimum",
+       "Batch"
+      ],
+      [
+       "Batch",
+       "head",
+       "Maximum",
+       "Batch"
+      ],
+      [
+       "A",
+       "value",
+       "Minimum",
+       "2"
+      ],
+      [
+       "B",
+       "value",
+       "Maximum",
+       "9"
+      ]
+     ],
+     "input_hash": "210b761fa7c8dc07f3f0b4819c49bbebba7ed2a49283312d639fb000002261d7",
+     "seconds": 6.897563541017007,
+     "usage": {
+      "completion_tokens": 53,
+      "prompt_tokens": 426,
+      "total_tokens": 479,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    }
+   }
+  },
+  {
+   "id": "layout-two",
+   "group": "extra",
+   "lang": "en",
+   "parse_seconds": 0.05406608298653737,
+   "text": "Batch | Minimum | Maximum\nA | | 2\nB | 9 |",
+   "target": "2 is A's maximum and 9 is B's minimum. The other cells are empty.",
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "Batch",
+       "has",
+       "Minimum",
+       "Maximum"
+      ],
+      [
+       "Batch",
+       "has",
+       "A",
+       "2"
+      ],
+      [
+       "Batch",
+       "has",
+       "B",
+       "9"
+      ]
+     ],
+     "input_hash": "feb91c1910de94ca68d8d01392e3aa698a488cf3104e620aaee75d2979fc8508",
+     "seconds": 4.7062604580423795,
+     "usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 343,
+      "total_tokens": 384,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    },
+    "source": {
+     "links": [
+      [
+       "Batch",
+       "has",
+       "A",
+       "A"
+      ],
+      [
+       "Batch",
+       "has",
+       "B",
+       "B"
+      ],
+      [
+       "Minimum",
+       "has",
+       "A",
+       "A"
+      ],
+      [
+       "Maximum",
+       "has",
+       "A",
+       "A"
+      ],
+      [
+       "Minimum",
+       "has",
+       "B",
+       "B"
+      ],
+      [
+       "Maximum",
+       "has",
+       "B",
+       "B"
+      ]
+     ],
+     "input_hash": "afdb03c40cb367d5ed9a77793e52df7fefbbb1b34cf891d0153e868687c5b973",
+     "seconds": 7.262733542011119,
+     "usage": {
+      "completion_tokens": 77,
+      "prompt_tokens": 327,
+      "total_tokens": 404,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    },
+    "hinted": {
+     "links": [
+      [
+       "Batch",
+       "head",
+       "Minimum",
+       "Minimum@3 appos Batch@1"
+      ],
+      [
+       "Batch",
+       "head",
+       "Maximum",
+       "Maximum@5 appos Batch@1"
+      ],
+      [
+       "A",
+       "value",
+       "Minimum",
+       "2@10 appos A@7"
+      ],
+      [
+       "B",
+       "value",
+       "Maximum",
+       "9@14 appos B@12"
+      ]
+     ],
+     "input_hash": "9b8518b2c3d07ac7d83b6b077c7b2c7638fbf08eaebd9a241001818d40e00ab5",
+     "seconds": 9.309680666017812,
+     "usage": {
+      "completion_tokens": 80,
+      "prompt_tokens": 427,
+      "total_tokens": 507,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "W"
+    }
+   }
+  },
+  {
+   "id": "Macbeth 1.1",
+   "group": "scene",
+   "lang": "en",
+   "parse_seconds": 0.4612414169823751,
+   "text": "[Thunder and lightning. Enter three Witches]\nFirst Witch:\nWhen shall we three meet again\nIn thunder, lightning, or in rain?\nSecond Witch:\nWhen the hurlyburly's done,\nWhen the battle's lost and won.\nThird Witch:\nThat will be ere the set of sun.\nFirst Witch:\nWhere the place?\nSecond Witch:\n                  Upon the heath.\nThird Witch:\nThere to meet with Macbeth.\nFirst Witch:\nI come, Graymalkin!\nSecond Witch:\nPaddock calls.\nThird Witch:\nAnon.\nALL:\nFair is foul, and foul is fair:\nHover through the fog and filthy air.\n[Exeunt]",
+   "target": "The place question is answered by the heath, and there refers to the heath as the intended location of meeting Macbeth.",
+   "outputs": {
+    "inventory": {
+     "links": [
+      [
+       "First Witch",
+       "says",
+       "Enter",
+       "Enter three Witches"
+      ],
+      [
+       "First Witch",
+       "says",
+       "When shall we meet again in thunder or in rain",
+       "When shall we meet again in thunder or in rain"
+      ],
+      [
+       "Second Witch",
+       "says",
+       "When the battle is lost and won",
+       "When the battle is lost and won"
+      ],
+      [
+       "Third Witch",
+       "says",
+       "That ere shall be the set of sun",
+       "That ere shall be the set of sun"
+      ],
+      [
+       "First Witch",
+       "says",
+       "Where the place",
+       "Where the place"
+      ],
+      [
+       "Second Witch",
+       "says",
+       "Upon the heath",
+       "Upon the heath"
+      ],
+      [
+       "Third Witch",
+       "says",
+       "There to meet with Macbeth",
+       "There to meet with Macbeth"
+      ],
+      [
+       "First Witch",
+       "says",
+       "I come",
+       "I come"
+      ],
+      [
+       "Second Witch",
+       "says",
+       "Paddock calls",
+       "Paddock calls"
+      ],
+      [
+       "Third Witch",
+       "says",
+       "Anon",
+       "Anon"
+      ],
+      [
+       "ALL",
+       "says",
+       "Fair is foul and foul is fair",
+       "Fair is foul and foul is fair"
+      ],
+      [
+       "ALL",
+       "says",
+       "Hover through the fog and filthy air",
+       "Hover through the fog and filthy air"
+      ],
+      [
+       "stage direction",
+       "does",
+       "Exeunt",
+       "Exeunt"
+      ]
+     ],
+     "input_hash": "02e029bb189bdc5b37ceca06bff8e73a97ba77293290a1e51d7991ce372a4353",
+     "seconds": 32.181591458036564,
+     "usage": {
+      "completion_tokens": 276,
+      "prompt_tokens": 770,
+      "total_tokens": 1046,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "source": {
+     "links": [
+      [
+       "First Witch",
+       "speak",
+       "When shall we three meet again",
+       "When shall we three meet again"
+      ],
+      [
+       "First Witch",
+       "speak",
+       "In thunder, lightning, or in rain?",
+       "In thunder, lightning, or in rain"
+      ],
+      [
+       "Second Witch",
+       "speak",
+       "When the hurlyburly's done,",
+       "When the hurlyburly's done"
+      ],
+      [
+       "Second Witch",
+       "speak",
+       "When the battle's lost and won.",
+       "When the battle's lost and won"
+      ],
+      [
+       "Third Witch",
+       "speak",
+       "That will be ere the set of sun.",
+       "That will be ere the set of sun"
+      ],
+      [
+       "First Witch",
+       "speak",
+       "Where the place?",
+       "Where the place?"
+      ],
+      [
+       "Second Witch",
+       "speak",
+       "Upon the heath.",
+       "Upon the heath"
+      ],
+      [
+       "Third Witch",
+       "speak",
+       "There to meet with Macbeth.",
+       "There to meet with Macbeth"
+      ],
+      [
+       "First Witch",
+       "speak",
+       "I come, Graymalkin!",
+       "I come, Graymalkin!"
+      ],
+      [
+       "Second Witch",
+       "speak",
+       "Paddock calls.",
+       "Paddock calls."
+      ],
+      [
+       "Third Witch",
+       "speak",
+       "Anon.",
+       "Anon."
+      ],
+      [
+       "ALL",
+       "speak",
+       "Fair is foul, and foul is fair:",
+       "Fair is foul, and foul is fair:"
+      ],
+      [
+       "ALL",
+       "speak",
+       "Hover through the fog and filthy air.",
+       "Hover through the fog and filthy air."
+      ]
+     ],
+     "input_hash": "50b0d7faecd6b7c612144c1a1dc87a64c47a1a6d46e327f158352a22e4041783",
+     "seconds": 31.01591408305103,
+     "usage": {
+      "completion_tokens": 319,
+      "prompt_tokens": 468,
+      "total_tokens": 787,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "P"
+    },
+    "hinted": {
+     "links": [
+      [
+       "Thunder",
+       "theme",
+       "lightning",
+       "Thunder and lightning"
+      ],
+      [
+       "Enter",
+       "agent",
+       "three Witches",
+       "Enter three Witches"
+      ],
+      [
+       "meet",
+       "agent",
+       "we",
+       "When shall we three meet again"
+      ],
+      [
+       "meet",
+       "agent",
+       "we",
+       "In thunder, lightning, or in rain"
+      ],
+      [
+       "done",
+       "passive",
+       "the battle",
+       "When the hurlyburly's done"
+      ],
+      [
+       "lost",
+       "passive",
+       "the battle",
+       "When the battle's lost and won"
+      ],
+      [
+       "won",
+       "passive",
+       "the battle",
+       "When the battle's lost and won"
+      ],
+      [
+       "be",
+       "verb",
+       "the set",
+       "That will be ere the set of sun"
+      ],
+      [
+       "meet",
+       "verb",
+       "Macbeth",
+       "There to meet with Macbeth"
+      ],
+      [
+       "come",
+       "verb",
+       "I",
+       "I come, Graymalkin"
+      ],
+      [
+       "calls",
+       "verb",
+       "Paddock",
+       "Paddock calls"
+      ],
+      [
+       "meet",
+       "verb",
+       "Anon",
+       "Anon"
+      ],
+      [
+       "is",
+       "verb",
+       "Fair",
+       "Fair is foul, and foul is fair"
+      ],
+      [
+       "is",
+       "verb",
+       "foul",
+       "Fair is foul, and foul is fair"
+      ],
+      [
+       "is",
+       "verb",
+       "fair",
+       "Fair is foul, and foul is fair"
+      ],
+      [
+       "Hover",
+       "verb",
+       "the fog",
+       "Hover through the fog and filthy air"
+      ],
+      [
+       "Hover",
+       "verb",
+       "filthy air",
+       "Hover through the fog and filthy air"
+      ],
+      [
+       "Exeunt",
+       "action",
+       "stage direction",
+       "Exeunt"
+      ]
+     ],
+     "input_hash": "09cd94a6b4765fc86ab36586145069baa5b13e61dbe6df60a90e812f5ec51142",
+     "seconds": 51.828772208013106,
+     "usage": {
+      "completion_tokens": 333,
+      "prompt_tokens": 1572,
+      "total_tokens": 1905,
+      "prompt_tokens_details": {
+       "cached_tokens": 298
+      }
+     },
+     "finish": "stop",
+     "target_grade": "M"
+    }
+   }
+  }
+ ]
+}

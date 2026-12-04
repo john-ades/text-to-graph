@@ -1,0 +1,9 @@
+cwd: /Users/john/Developer/text-to-graph
+target: local
+command: zsh logs/runs/20261202-grounding-v4/actions/locked.sh
+estimated_minutes: 18
+poll_seconds: 40
+logs: [build/grounding-v4/candidate-regression.log, build/grounding-v4/locked-parse.log, build/grounding-v4/locked.log]
+success: verify candidate regression then 100 complete paired sources on pinned texts and identical AMRs
+failure: failed gate, exception, absent stream or invalid signature
+resume: reuse atomically cached parses; run paired evaluation on a distinct set of evaluation collections

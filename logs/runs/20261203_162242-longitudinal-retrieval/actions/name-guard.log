@@ -1,0 +1,9 @@
+test_a_standalone_name_cannot_be_linked_by_rank_or_suggested_antecedent (tests.test_namesake_identity.NamesakeChoice) ... ok
+test_reranking_a_first_name_in_an_uninformative_sentence_is_insufficient (tests.test_namesake_identity.NamesakeChoice) ... ok
+test_shared_function_words_do_not_disambiguate_a_name (tests.test_namesake_identity.NamesakeChoice) ... ok
+test_two_distinct_named_entities_and_independent_documents (tests.test_namesake_identity.NamesakePersistence) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.276s
+
+OK

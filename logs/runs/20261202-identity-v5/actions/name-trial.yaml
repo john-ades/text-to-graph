@@ -1,0 +1,9 @@
+command: zsh logs/runs/20261202-identity-v5/actions/name-trial.sh
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: 3-8 minutes
+poll_seconds: 30
+logs: build/identity-v5/name-trial/run.log
+success: full shared replay, paired v5 shadow on 150 inspected works, historical controls
+failure: exception or missing verdicts
+resume: reuse cached parses and resume the failed arm
+status: completed

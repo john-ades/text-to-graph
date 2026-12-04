@@ -1,0 +1,13 @@
+goal: compare coreference models before graph fallback
+stage: comparison and independent confirmation complete
+hypothesis: a stronger coreference model can connect the title to the expanded name in the opening sentence while distinguishing namesakes
+active_action_ids: []
+last_action: scored the registered windows and new matched pairs, replayed the actual writer input and repeated the focal example in a fresh process
+last_observation: raw Maverick supplies the correct sole title antecedent at the opening, but accepted four of twelve explicit namesake controls in the independent exact-span stress test
+next_step: candidate for model-first shadow evaluation with abstention on conflicting source evidence, production promotion withheld
+blockers: []
+todo_done: [project context, baseline trace, model selection, frozen cohorts, all model arms, matched namesake controls, writer preparation replay, cold confirmation, report and figures]
+todo_active: []
+todo_blocked: []
+evidence_refs: [build/coref-first/scores.json, build/coref-first/writer-input.json, build/coref-first/pairs/scores.json, build/coref-first/confirm/maverick.jsonl, logs/runs/20261203-coref-first/reports/coreference.md]
+memory_skip_reason: project-local procedure and insight searches returned no results, so the prior trial and checkpoint were read directly

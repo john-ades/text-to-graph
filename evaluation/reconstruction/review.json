@@ -1,0 +1,674 @@
+{
+  "unit_key": "One-based positions in units.tsv. Ratings are a single manual review. Null means no clear unsupported material assertion was marked.",
+  "units": 47,
+  "summary": {
+    "grounded": {
+      "graph_units": 21,
+      "paraphrase_units": 13,
+      "units_in_both": 13,
+      "outputs_with_unsupported_claim": 11,
+      "all_units_no_unsupported_claim": 0,
+      "all_units_graph_backed_and_no_unsupported_claim": 0
+    },
+    "pilot": {
+      "graph_units": 41,
+      "paraphrase_units": 34,
+      "units_in_both": 32,
+      "outputs_with_unsupported_claim": 9,
+      "all_units_no_unsupported_claim": 2,
+      "all_units_graph_backed_and_no_unsupported_claim": 1
+    }
+  },
+  "documents": [
+    {
+      "source": "Wilde, The Importance of Being Earnest, I",
+      "unit_count": 4,
+      "grounded": {
+        "graph_units": [
+          1,
+          3
+        ],
+        "paraphrase_units": [
+          1
+        ],
+        "unsupported_example": "Changes the question to whether Algernon is playing.",
+        "paraphrase": "Algernon questions whether he is playing. The event of hearing the question is attributed to him, and the act of playing is embedded within that question. However, the exact content of what is being played and the full nature of the \"playing\" event remain unclear."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          2,
+          3
+        ],
+        "paraphrase_units": [
+          1
+        ],
+        "unsupported_example": "Changes the question to whether the addressee is playing.",
+        "paraphrase": "Algernon questions whether you are playing."
+      }
+    },
+    {
+      "source": "Shaw, Arms and the Man, I",
+      "unit_count": 3,
+      "grounded": {
+        "graph_units": [
+          1,
+          2
+        ],
+        "paraphrase_units": [
+          2
+        ],
+        "unsupported_example": null,
+        "paraphrase": "Raina is happy, and she is am."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          2,
+          3
+        ],
+        "paraphrase_units": [
+          2,
+          3
+        ],
+        "unsupported_example": null,
+        "paraphrase": "RAINA is happy, and so happy."
+      }
+    },
+    {
+      "source": "GUM_fiction_falling",
+      "unit_count": 5,
+      "grounded": {
+        "graph_units": [],
+        "paraphrase_units": [],
+        "unsupported_example": "Asserts a separate past watching episode.",
+        "paraphrase": "The speaker says that someone did not get tired, and that someone was watching something. However, it is unclear who performed the action of getting or watching, and the exact nature of the events is not fully specified."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "paraphrase_units": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unsupported_example": null,
+        "paraphrase": "You never get tired of watching them."
+      }
+    },
+    {
+      "source": "Carroll, Alice's Adventures in Wonderland, I",
+      "unit_count": 7,
+      "grounded": {
+        "graph_units": [
+          2,
+          4
+        ],
+        "paraphrase_units": [
+          4
+        ],
+        "unsupported_example": "Introduces a person as the one going.",
+        "paraphrase": "The rabbit-hole dipped, and someone went, for the way, like a tunnel."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "paraphrase_units": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "unsupported_example": "Says that the dip comes first, then contradicts that order.",
+        "paraphrase": "The rabbit-hole dipped down suddenly, then went on straight, like a tunnel, for some way. This happened before the dip."
+      }
+    },
+    {
+      "source": "GUM_interview_libertarian",
+      "unit_count": 4,
+      "grounded": {
+        "graph_units": [
+          1
+        ],
+        "paraphrase_units": [],
+        "unsupported_example": "Adds polar questions about importance and actual knowledge.",
+        "paraphrase": "The speaker is questioning whether the most important aspect has the property of being important, and whether voters know something about it. The exact thing that is being known or the full nature of the relationship between the aspect and the voters remains unclear."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          4
+        ],
+        "paraphrase_units": [
+          3,
+          4
+        ],
+        "unsupported_example": "Asks whether the aspect is important and whether voters should know it. The source asks the interviewee to identify the aspect.",
+        "paraphrase": "The speaker is questioning whether the most important aspect has the property of being important, and whether voters should know it—though it's unclear what exactly is being known or what the object of the \"is\" statement is. The phrase \"most important aspect\" is being modified by \"most,\" and the entire idea is framed as a question about what is most important, particularly in relation to voters."
+      }
+    },
+    {
+      "source": "original C",
+      "unit_count": 4,
+      "grounded": {
+        "graph_units": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "paraphrase_units": [
+          1,
+          2
+        ],
+        "unsupported_example": "Makes the guest the cause of the flickering, then questions that causal claim.",
+        "paraphrase": "The guest caused the lights to flicker, and the host asked if the bell had rung. It's unclear whether the bell actually rang or not, and it's uncertain whether the flickering of the lights was directly caused by the guest or something else. The event of the bell ringing is attributed to the host, but the predicate for that event is unresolved."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "paraphrase_units": [
+          1,
+          2
+        ],
+        "unsupported_example": "Makes the guest the cause of the flickering, then questions that causal claim.",
+        "paraphrase": "The guest caused the lights to flicker, and the host asked if the bell had rung. It's unclear whether the bell actually rang or not, and it's uncertain whether the flickering of the lights was directly caused by the guest or something else. The event of the bell ringing is attributed to the host, but the predicate for that event is unresolved."
+      }
+    },
+    {
+      "source": "GUM_whow_cactus",
+      "unit_count": 4,
+      "grounded": {
+        "graph_units": [
+          1,
+          2,
+          3
+        ],
+        "paraphrase_units": [
+          1,
+          2,
+          3
+        ],
+        "unsupported_example": "Calls a direction to the reader an intention of the speaker.",
+        "paraphrase": "The speaker intends to scatter seeds in a shady garden bed, placing them on the soil. The action is prospective and directive, and the garden bed is described as shady. The specific type of seeds being used is not clearly identified."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "paraphrase_units": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "unsupported_example": "Calls a direction to the reader an intention of the speaker.",
+        "paraphrase": "The speaker intends to scatter seeds in a shady garden bed, placing them on the soil. The action is to be carried out simply, though the exact nature of the seeds being scattered is not specified. The garden bed is described as shady, and the scattering is a prospective, positive directive."
+      }
+    },
+    {
+      "source": "GUM_whow_mice",
+      "unit_count": 2,
+      "grounded": {
+        "graph_units": [
+          1,
+          2
+        ],
+        "paraphrase_units": [
+          2
+        ],
+        "unsupported_example": "Adds a future intention to perform the action on the part of the speaker.",
+        "paraphrase": "The speaker intends to apply peppermint oil in the future, though the exact details of the action are not fully specified."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          2
+        ],
+        "paraphrase_units": [
+          2
+        ],
+        "unsupported_example": "Adds a future intention to perform the action on the part of the speaker.",
+        "paraphrase": "The speaker intends to apply peppermint oil in the future, though the exact details of the action are not fully specified."
+      }
+    },
+    {
+      "source": "US Constitution, Article I Section 5",
+      "unit_count": 3,
+      "grounded": {
+        "graph_units": [],
+        "paraphrase_units": [],
+        "unsupported_example": "Adds an expectation and a future proceeding.",
+        "paraphrase": "The House is expected to determine the Rules, and those Rules will govern a future proceeding. It is unclear who or what will perform this determination, and the nature of the proceeding remains unresolved."
+      },
+      "pilot": {
+        "graph_units": [
+          1
+        ],
+        "paraphrase_units": [],
+        "unsupported_example": "Quantifies over rules and makes proceedings the object of determination.",
+        "paraphrase": "Each of the House's Rules governs the Proceedings, and the House determines the Proceedings. The Proceedings are prospective, and it is unclear whether the determination is positive or negative. The specific nature of the event \"determine\" is unresolved."
+      }
+    },
+    {
+      "source": "original H",
+      "unit_count": 3,
+      "grounded": {
+        "graph_units": [
+          1,
+          2
+        ],
+        "paraphrase_units": [
+          1,
+          2
+        ],
+        "unsupported_example": "Posits a separate completed signing.",
+        "paraphrase": "A clerk is obligated to keep a signed copy. The event of signing is asserted as having occurred, but the identity of the person who signed it is unknown. The event of retaining is prospective and carries a positive obligation, but its exact nature or details are not fully specified."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          2,
+          3
+        ],
+        "paraphrase_units": [
+          1,
+          2,
+          3
+        ],
+        "unsupported_example": "States that every signed copy is retained, in addition to correctly stating the duty.",
+        "paraphrase": "Every signed copy is retained, and the clerk is responsible for this retention. The obligation to retain signed copies is prospective and positive, though the exact meaning of the actions involved remains unclear."
+      }
+    },
+    {
+      "source": "GUM_academic_discrimination",
+      "unit_count": 3,
+      "grounded": {
+        "graph_units": [
+          1,
+          2
+        ],
+        "paraphrase_units": [
+          1
+        ],
+        "unsupported_example": "Makes identification of adverse consequences a result of exploring discrimination.",
+        "paraphrase": "Sociologists explored discrimination, and as a result, adverse consequences were identified."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          2,
+          3
+        ],
+        "paraphrase_units": [
+          1,
+          2,
+          3
+        ],
+        "unsupported_example": null,
+        "paraphrase": "Sociologists explored the adverse consequences of discrimination."
+      }
+    },
+    {
+      "source": "GUM_academic_eegimaa",
+      "unit_count": 5,
+      "grounded": {
+        "graph_units": [
+          2
+        ],
+        "paraphrase_units": [
+          2
+        ],
+        "unsupported_example": "Makes the contact situation a setting and the language itself the object of aspects.",
+        "paraphrase": "The speaker discusses aspects of the Eegimaa language in a contact situation. It is unclear who is doing the discussing, and the specific nature of the discussion remains unresolved."
+      },
+      "pilot": {
+        "graph_units": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "paraphrase_units": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unsupported_example": "Specifies other elements included in the discussion, a possible focus alternative that the sentence leaves open.",
+        "paraphrase": "We discuss aspects of a contact situation of Eegimaa language, also including other elements."
+      }
+    }
+  ],
+  "additional_readings": [
+    {
+      "source": "focus/right",
+      "mode": "supplied",
+      "grounded": "The speaker discusses aspects of the Eegimaa language in a contact situation. It is unclear who is doing the discussing, and the specific nature of the discussion remains unresolved.",
+      "pilot": "We discuss aspects of a contact situation of Eegimaa language, focusing only on that situation."
+    },
+    {
+      "source": "GUM_whow_mice",
+      "mode": "auto",
+      "grounded": "The speaker mentions applying peppermint oil, but the exact nature of the action—such as whether it's a positive or negative act, or what kind of speech act it represents—is unclear. The specific details of the application are not known.",
+      "pilot": "The speaker mentions applying something, but it's unclear what exactly is being applied, how it's being applied, or what kind of action it is. The only thing identified is that peppermint oil is the object of the action, though the nature of the action remains unresolved."
+    },
+    {
+      "source": "Macbeth 1.1",
+      "mode": "supplied",
+      "grounded": "The speaker, representing a general authority, directs that a filthy air will hover through fog over the heath. The First Witch comes, and the Second Witch calls out. The Third Witch will be set in the future, and will have lost, while the battle is lost. The First Witch meets the Third Witch, and the Second Witch meets the Third Witch. The Third Witch will set the battle, and will have won. The three witches are involved in this scene, with the action unfolding in a stormy, foreboding atmosphere.",
+      "pilot": "The speaker, representing a collective voice, directs that the filthy air will hover over the heath, with the First Witch and Macbeth present. The Second Witch calls out, and the Third Witch will be set to meet them again. The First Witch comes into view, and the Second Witch, who has lost her battle, will meet the Third Witch. The Third Witch, in turn, will set the sun and will have won the battle. The scene is marked by thunder and lightning, and the atmosphere is thick with storm and conflict. The exact nature of the events involving the witches and their interactions remains uncertain, though the future presence of the witches and the setting of the sun are clearly intended."
+    }
+  ],
+  "measurements": {
+    "scores": {
+      "supplied": {
+        "full": {
+          "correct": 40,
+          "abstained": 1,
+          "wrong": 3,
+          "withheld": 4
+        },
+        "compact": {
+          "abstained": 48
+        },
+        "grounded_no_excerpts": {
+          "correct": 36,
+          "abstained": 4,
+          "wrong": 4,
+          "withheld": 4
+        }
+      },
+      "auto": {
+        "full": {
+          "correct": 38,
+          "abstained": 3,
+          "wrong": 3,
+          "withheld": 4
+        },
+        "compact": {
+          "abstained": 48
+        },
+        "grounded_no_excerpts": {
+          "correct": 34,
+          "abstained": 6,
+          "wrong": 4,
+          "withheld": 4
+        }
+      }
+    },
+    "empty_compact": 11,
+    "focus_pair_exact_equality": {
+      "nodes": true,
+      "edges": true,
+      "revision": false,
+      "evidence": true,
+      "unresolved": true
+    },
+    "pair_equality": {
+      "focus": {
+        "grounded": true,
+        "pilot": false
+      },
+      "focus-target": {
+        "grounded": true,
+        "pilot": false
+      },
+      "quantity": {
+        "grounded": false,
+        "pilot": false
+      },
+      "connective": {
+        "grounded": true,
+        "pilot": false
+      },
+      "sequence": {
+        "grounded": true,
+        "pilot": false
+      },
+      "manner": {
+        "grounded": true,
+        "pilot": false
+      },
+      "negation-target": {
+        "grounded": false,
+        "pilot": false
+      },
+      "polarity": {
+        "grounded": false,
+        "pilot": false
+      },
+      "patient": {
+        "grounded": false,
+        "pilot": false
+      },
+      "exception": {
+        "grounded": false,
+        "pilot": false
+      },
+      "focus-es": {
+        "grounded": false,
+        "pilot": false
+      },
+      "focus-de": {
+        "grounded": true,
+        "pilot": false
+      },
+      "voice": {
+        "grounded": true,
+        "pilot": true
+      },
+      "wrapping": {
+        "grounded": true,
+        "pilot": true
+      }
+    },
+    "roundtrips": {
+      "full": 9,
+      "grounded": 0,
+      "source_zlib": 12
+    },
+    "median_bytes": {
+      "source_utf8": 53.5,
+      "source_zlib": 59.5,
+      "grounded_zlib": 277.5,
+      "pilot_zlib": 344.0
+    }
+  },
+  "transfer": [
+    {
+      "source": "GUM_bio_jespersen-38",
+      "grounded": "missing",
+      "pilot": "supported",
+      "observation": "The additive marker attaches to working."
+    },
+    {
+      "source": "GUM_fiction_teeth-7",
+      "grounded": "partial",
+      "pilot": "supported",
+      "observation": "The parents are already possessors. The pilot attaches exclusivity to the parents. The target checks who had the key, not whose parents they are."
+    },
+    {
+      "source": "GUM_court_insanity-2",
+      "grounded": "missing",
+      "pilot": "supported",
+      "observation": "Arrest now has a WHEN edge to trying, which already governs the attempted theft."
+    },
+    {
+      "source": "GUM_essay_system-26",
+      "grounded": "missing",
+      "pilot": "partial",
+      "observation": "Change follows the return. The second conjunct, reopening the plant, has no ordering edge."
+    },
+    {
+      "source": "GUM_conversation_lambada-51",
+      "grounded": "missing",
+      "pilot": "wrong",
+      "observation": "The pilot interprets each other as a universal quantifier over other. Both versions also give must an obligation reading here."
+    },
+    {
+      "source": "GUM_letter_mandela-18",
+      "grounded": "partial",
+      "pilot": "partial",
+      "observation": "An isolated description includes only, but its appositive link to the Congress is absent."
+    },
+    {
+      "source": "GUM_speech_austria-8",
+      "grounded": "missing",
+      "pilot": "supported",
+      "observation": "The pilot attaches should to paying tribute."
+    },
+    {
+      "source": "GUM_bio_jespersen-34",
+      "grounded": "supported",
+      "pilot": "supported",
+      "observation": "The native graph already has retirement BEFORE remained, with active as the value."
+    },
+    {
+      "source": "additive-coordination",
+      "grounded": "partial",
+      "pilot": "partial",
+      "observation": "Only Mira is bound as a subject. The second participant in the correlative construction is missing."
+    },
+    {
+      "source": "modal-expectation",
+      "grounded": "wrong",
+      "pilot": "partial",
+      "observation": "The grounded graph asserts presence. The pilot keeps should, here and by now with open modal force."
+    },
+    {
+      "source": "place-answer",
+      "grounded": "missing",
+      "pilot": "partial",
+      "observation": "The pilot attaches there to bringing the ledger. Its place referent and the earlier answer remain disconnected."
+    },
+    {
+      "source": "rejected-place",
+      "grounded": "missing",
+      "pilot": "missing",
+      "observation": "Neither version encodes the place rejection. The final speaker’s uncertainty is attached to a different event."
+    },
+    {
+      "source": "table",
+      "grounded": "missing",
+      "pilot": "missing",
+      "observation": "The grounded and pilot views have no edges."
+    },
+    {
+      "source": "list-condition",
+      "grounded": "wrong",
+      "pilot": "wrong",
+      "observation": "Recording takes closing as CONTENT, and neither instruction inherits the heading condition."
+    },
+    {
+      "source": "correction",
+      "grounded": "partial",
+      "pilot": "partial",
+      "observation": "Both values are attributed to LAB. The newer claim does not supersede the earlier one in either graph."
+    },
+    {
+      "source": "repeated-person",
+      "grounded": "missing",
+      "pilot": "partial",
+      "observation": "The exclusive marker attaches to the shared person participating in both events. Only the additive marker has a unique event owner."
+    }
+  ],
+  "intended_contrasts": [
+    {
+      "pair": "focus",
+      "grounded": false,
+      "pilot": true,
+      "criterion": "Additive or exclusive FOCUS_MARKER on discuss. The precise focus alternative remains open."
+    },
+    {
+      "pair": "focus-target",
+      "grounded": false,
+      "pilot": true,
+      "criterion": "The exclusive operator attaches to Mira (subject) on the left and Lena (object) on the right."
+    },
+    {
+      "pair": "quantity",
+      "grounded": false,
+      "pilot": true,
+      "criterion": "The retain OBJECT role carries universal each or existential some. A change in a nominal copy hypothesis also changes the baseline JSON."
+    },
+    {
+      "pair": "connective",
+      "grounded": false,
+      "pilot": true,
+      "criterion": "Matrix dimming has WHEN or BECAUSE to the motor starting."
+    },
+    {
+      "pair": "sequence",
+      "grounded": false,
+      "pilot": true,
+      "criterion": "Inspection has BEFORE or AFTER to sealing."
+    },
+    {
+      "pair": "manner",
+      "grounded": false,
+      "pilot": true,
+      "criterion": "Descent has slowly or rapidly as its modifier."
+    },
+    {
+      "pair": "negation-target",
+      "grounded": true,
+      "pilot": true,
+      "criterion": "The left negates promising, the right negates leaving."
+    },
+    {
+      "pair": "polarity",
+      "grounded": true,
+      "pilot": true,
+      "criterion": "Repair has positive or negative polarity."
+    },
+    {
+      "pair": "patient",
+      "grounded": true,
+      "pilot": true,
+      "criterion": "The repair object is bell or clock."
+    },
+    {
+      "pair": "exception",
+      "grounded": true,
+      "pilot": true,
+      "criterion": "The opening of the hatch is a condition or an exception on sounding."
+    },
+    {
+      "pair": "focus-es",
+      "grounded": false,
+      "pilot": false,
+      "criterion": "The pilot represents the additive marker alone. A change in a nominal informe hypothesis also changes the baseline JSON."
+    },
+    {
+      "pair": "focus-de",
+      "grounded": false,
+      "pilot": true,
+      "criterion": "Prüfen carries the additive or exclusive operator."
+    }
+  ]
+}

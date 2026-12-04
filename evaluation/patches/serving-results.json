@@ -1,0 +1,869 @@
+{
+  "noun_schema_development": {
+    "full": {
+      "batches": 23,
+      "hits": 23,
+      "predictions": 37,
+      "elapsed": 123.15537850101828,
+      "median": 4.066621208010474
+    },
+    "compact": {
+      "batches": 23,
+      "hits": 25,
+      "predictions": 33,
+      "elapsed": 121.95831762696616,
+      "median": 4.412853082991205
+    }
+  },
+  "language_tests": {
+    "before": {
+      "single": {
+        "cases": 28,
+        "correct": 16
+      },
+      "mixed": {
+        "cases": 6,
+        "correct": 6
+      }
+    },
+    "after": {
+      "single": {
+        "cases": 28,
+        "correct": 20
+      },
+      "mixed": {
+        "cases": 6,
+        "correct": 6
+      }
+    }
+  },
+  "routing_cases": [
+    {
+      "kind": "single",
+      "text": "Mira rang the bell.",
+      "accepted": [
+        "en"
+      ],
+      "before": [
+        "ru"
+      ],
+      "after": [
+        "ru"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Tom fed a cat at noon.",
+      "accepted": [
+        "en"
+      ],
+      "before": [
+        "en"
+      ],
+      "after": [
+        "en"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Clara closed the gate before the storm reached the village.",
+      "accepted": [
+        "en"
+      ],
+      "before": [
+        "en"
+      ],
+      "after": [
+        "en"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Nora toca un tambor.",
+      "accepted": [
+        "es"
+      ],
+      "before": [
+        "es"
+      ],
+      "after": [
+        "es"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Luis pintó la puerta.",
+      "accepted": [
+        "es"
+      ],
+      "before": [
+        "es"
+      ],
+      "after": [
+        "es"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Pedro cierra las ventanas cuando empieza a llover.",
+      "accepted": [
+        "es"
+      ],
+      "before": [
+        "es"
+      ],
+      "after": [
+        "es"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Isabel abre un libro en la plaza.",
+      "accepted": [
+        "es"
+      ],
+      "before": [
+        "es"
+      ],
+      "after": [
+        "es"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Mila a rangé la carte.",
+      "accepted": [
+        "fr"
+      ],
+      "before": [
+        "fr"
+      ],
+      "after": [
+        "fr"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Luc lit un roman.",
+      "accepted": [
+        "fr"
+      ],
+      "before": [
+        "es"
+      ],
+      "after": [
+        "es"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Les voisins ont réparé la clôture après la tempête.",
+      "accepted": [
+        "fr"
+      ],
+      "before": [
+        "fr"
+      ],
+      "after": [
+        "fr"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Sara dobra um pano.",
+      "accepted": [
+        "pt"
+      ],
+      "before": [
+        "pt"
+      ],
+      "after": [
+        "pt"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Rita limpa a mesa.",
+      "accepted": [
+        "pt"
+      ],
+      "before": [
+        "it"
+      ],
+      "after": [
+        "pt"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "A professora abriu a janela enquanto os alunos escreviam.",
+      "accepted": [
+        "pt"
+      ],
+      "before": [
+        "pt"
+      ],
+      "after": [
+        "pt"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Freja maler et hus.",
+      "accepted": [
+        "da"
+      ],
+      "before": [
+        "fr"
+      ],
+      "after": [
+        "fr"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Maja siger, at uret går forkert.",
+      "accepted": [
+        "da"
+      ],
+      "before": [
+        "en"
+      ],
+      "after": [
+        "da"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "På stationen venter passagererne stadig på toget.",
+      "accepted": [
+        "da"
+      ],
+      "before": [
+        "no"
+      ],
+      "after": [
+        "no"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Ida sier at døren er åpen.",
+      "accepted": [
+        "no"
+      ],
+      "before": [
+        "no"
+      ],
+      "after": [
+        "no"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Per kjøper en avis.",
+      "accepted": [
+        "no"
+      ],
+      "before": [
+        "no"
+      ],
+      "after": [
+        "no"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Barna leker utenfor mens bestefar lager middag.",
+      "accepted": [
+        "no"
+      ],
+      "before": [
+        "en"
+      ],
+      "after": [
+        "no"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Sinta membeli tiket kereta api.",
+      "accepted": [
+        "id"
+      ],
+      "before": [
+        "ms"
+      ],
+      "after": [
+        "ms"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Apakah jadwal kereta sudah berubah?",
+      "accepted": [
+        "id"
+      ],
+      "before": [
+        "id"
+      ],
+      "after": [
+        "id"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Petugas mengumumkan bahwa loket akan ditutup besok.",
+      "accepted": [
+        "id"
+      ],
+      "before": [
+        "id"
+      ],
+      "after": [
+        "id"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Aina membeli tiket bas.",
+      "accepted": [
+        "ms"
+      ],
+      "before": [
+        "nl"
+      ],
+      "after": [
+        "id"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Adakah kaunter itu masih dibuka?",
+      "accepted": [
+        "ms"
+      ],
+      "before": [
+        "id"
+      ],
+      "after": [
+        "ms"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Pemandu memberitahu bahawa jalan raya itu sesak.",
+      "accepted": [
+        "ms"
+      ],
+      "before": [
+        "ms"
+      ],
+      "after": [
+        "ms"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Ali minum air.",
+      "accepted": [
+        "id",
+        "ms"
+      ],
+      "before": [
+        "en"
+      ],
+      "after": [
+        "en"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Siti membaca buku.",
+      "accepted": [
+        "id",
+        "ms"
+      ],
+      "before": [
+        "ms"
+      ],
+      "after": [
+        "id"
+      ]
+    },
+    {
+      "kind": "single",
+      "text": "Ida ser en film.",
+      "accepted": [
+        "da",
+        "no"
+      ],
+      "before": [
+        "es"
+      ],
+      "after": [
+        "es"
+      ]
+    },
+    {
+      "kind": "mixed",
+      "text": "The station closed early because heavy rain had flooded the platforms.",
+      "accepted": [
+        "en"
+      ],
+      "before": [
+        "en"
+      ],
+      "after": [
+        "en"
+      ]
+    },
+    {
+      "kind": "mixed",
+      "text": "Les voyageurs ont attendu le prochain train dans le café du quartier.",
+      "accepted": [
+        "fr"
+      ],
+      "before": [
+        "fr"
+      ],
+      "after": [
+        "fr"
+      ]
+    },
+    {
+      "kind": "mixed",
+      "text": "Los músicos ensayaron toda la mañana para el concierto del viernes.",
+      "accepted": [
+        "es"
+      ],
+      "before": [
+        "es"
+      ],
+      "after": [
+        "es"
+      ]
+    },
+    {
+      "kind": "mixed",
+      "text": "A cantora explicou que os bilhetes para amanhã já estavam esgotados.",
+      "accepted": [
+        "pt"
+      ],
+      "before": [
+        "pt"
+      ],
+      "after": [
+        "pt"
+      ]
+    },
+    {
+      "kind": "mixed",
+      "text": "Toget kører ikke længere, fordi der er faldet et stort træ på skinnerne.",
+      "accepted": [
+        "da"
+      ],
+      "before": [
+        "da"
+      ],
+      "after": [
+        "da"
+      ]
+    },
+    {
+      "kind": "mixed",
+      "text": "Passasjerene venter på bussen som skal kjøre dem videre til byen.",
+      "accepted": [
+        "no"
+      ],
+      "before": [
+        "no"
+      ],
+      "after": [
+        "no"
+      ]
+    }
+  ],
+  "timing": {
+    "before": [
+      {
+        "workload": "short",
+        "text": "Who lent the camera to Inez?",
+        "first_seconds": 9.037253458984196
+      },
+      {
+        "workload": "short",
+        "batch": 1,
+        "median": 0.04038566700182855,
+        "p95": 0.07805905900313519,
+        "calls": [
+          {
+            "nuextract": 0,
+            "nominal_events": 0,
+            "transfer_sense": 0
+          }
+        ],
+        "bytes": [
+          4972
+        ]
+      },
+      {
+        "workload": "short",
+        "batch": 2,
+        "median": 0.0397655830020085,
+        "p95": 0.0568827580078505,
+        "calls": [
+          {
+            "nuextract": 0,
+            "nominal_events": 0,
+            "transfer_sense": 0
+          }
+        ],
+        "bytes": [
+          4972
+        ]
+      },
+      {
+        "workload": "noun_heavy",
+        "text": "The committee discussed the cancellation, postponement, inspection, renovation, reopening, and sale of the gallery after the review of the permit.",
+        "first_seconds": 15.107183334010188
+      },
+      {
+        "workload": "noun_heavy",
+        "text": "The council discussed the closure, inspection, and reopening of the bridge after the review of the engineer's report.",
+        "first_seconds": 7.731806000025244
+      },
+      {
+        "workload": "noun_heavy",
+        "text": "The association announced the postponement of the election following a debate about the audit and the cancellation of the agreement.",
+        "first_seconds": 9.346561167010805
+      },
+      {
+        "workload": "noun_heavy",
+        "batch": 1,
+        "median": 8.972081292013172,
+        "p95": 9.951961408997885,
+        "calls": [
+          {
+            "nuextract": 0,
+            "nominal_events": 2,
+            "transfer_sense": 0
+          },
+          {
+            "nuextract": 0,
+            "nominal_events": 1,
+            "transfer_sense": 0
+          },
+          {
+            "nuextract": 1,
+            "nominal_events": 1,
+            "transfer_sense": 0
+          }
+        ],
+        "bytes": [
+          18003,
+          15786,
+          16298
+        ]
+      },
+      {
+        "workload": "noun_heavy",
+        "batch": 2,
+        "median": 17.591903207998257,
+        "p95": 19.174898349982687,
+        "calls": [
+          {
+            "nuextract": 0,
+            "nominal_events": 2,
+            "transfer_sense": 0
+          },
+          {
+            "nuextract": 0,
+            "nominal_events": 1,
+            "transfer_sense": 0
+          },
+          {
+            "nuextract": 1,
+            "nominal_events": 1,
+            "transfer_sense": 0
+          }
+        ],
+        "bytes": [
+          18003,
+          15786,
+          16298
+        ]
+      }
+    ],
+    "after": [
+      {
+        "workload": "short",
+        "text": "Who lent the camera to Inez?",
+        "first_seconds": 9.019832582998788
+      },
+      {
+        "workload": "short",
+        "batch": 1,
+        "median": 0.03781112498836592,
+        "p95": 0.10321340779191815,
+        "calls": [
+          {
+            "nuextract": 0,
+            "nominal_events": 0,
+            "transfer_sense": 0
+          }
+        ],
+        "bytes": [
+          5004
+        ]
+      },
+      {
+        "workload": "short",
+        "batch": 2,
+        "median": 0.03887812502216548,
+        "p95": 0.05699399139266461,
+        "calls": [
+          {
+            "nuextract": 0,
+            "nominal_events": 0,
+            "transfer_sense": 0
+          }
+        ],
+        "bytes": [
+          5004
+        ]
+      },
+      {
+        "workload": "noun_heavy",
+        "text": "The committee discussed the cancellation, postponement, inspection, renovation, reopening, and sale of the gallery after the review of the permit.",
+        "first_seconds": 14.992969249986345
+      },
+      {
+        "workload": "noun_heavy",
+        "text": "The council discussed the closure, inspection, and reopening of the bridge after the review of the engineer's report.",
+        "first_seconds": 7.64866425000946
+      },
+      {
+        "workload": "noun_heavy",
+        "text": "The association announced the postponement of the election following a debate about the audit and the cancellation of the agreement.",
+        "first_seconds": 9.594299792021047
+      },
+      {
+        "workload": "noun_heavy",
+        "batch": 1,
+        "median": 9.258444750012131,
+        "p95": 10.677292416000274,
+        "calls": [
+          {
+            "nuextract": 0,
+            "nominal_events": 2,
+            "transfer_sense": 0
+          },
+          {
+            "nuextract": 0,
+            "nominal_events": 1,
+            "transfer_sense": 0
+          },
+          {
+            "nuextract": 1,
+            "nominal_events": 1,
+            "transfer_sense": 0
+          }
+        ],
+        "bytes": [
+          18003,
+          15786,
+          17302
+        ]
+      },
+      {
+        "workload": "noun_heavy",
+        "batch": 2,
+        "median": 19.884892999980366,
+        "p95": 21.81740645020618,
+        "calls": [
+          {
+            "nuextract": 0,
+            "nominal_events": 2,
+            "transfer_sense": 0
+          },
+          {
+            "nuextract": 0,
+            "nominal_events": 1,
+            "transfer_sense": 0
+          },
+          {
+            "nuextract": 1,
+            "nominal_events": 1,
+            "transfer_sense": 0
+          }
+        ],
+        "bytes": [
+          18003,
+          15786,
+          17302
+        ]
+      }
+    ]
+  },
+  "held_out": {
+    "before": {
+      "counts": {
+        "correct_roles": 19,
+        "expected_roles": 19,
+        "emitted_roles": 19,
+        "unsupported_projections": 0,
+        "emitted_projections": 10,
+        "missing_projections": 0,
+        "unknown_events": 5,
+        "events": 13,
+        "false_merges": 0,
+        "missed_links": 0,
+        "identity_pairs": 3
+      },
+      "cases": [
+        {
+          "domain": "publishing",
+          "language": "en",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        },
+        {
+          "domain": "commerce",
+          "language": "en",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        },
+        {
+          "domain": "operations",
+          "language": "en",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        },
+        {
+          "domain": "reporting",
+          "language": "en",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        },
+        {
+          "domain": "museum-fr",
+          "language": "fr",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        },
+        {
+          "domain": "museum-es",
+          "language": "es",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        }
+      ],
+      "cached_cold_first_document_seconds": 16.828,
+      "warm_median_seconds": 4.415,
+      "peak_rss_mib": 3333
+    },
+    "after": {
+      "counts": {
+        "correct_roles": 19,
+        "expected_roles": 19,
+        "emitted_roles": 19,
+        "unsupported_projections": 0,
+        "emitted_projections": 10,
+        "missing_projections": 0,
+        "unknown_events": 4,
+        "events": 12,
+        "false_merges": 0,
+        "missed_links": 0,
+        "identity_pairs": 3
+      },
+      "cases": [
+        {
+          "domain": "publishing",
+          "language": "en",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        },
+        {
+          "domain": "commerce",
+          "language": "en",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        },
+        {
+          "domain": "operations",
+          "language": "en",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        },
+        {
+          "domain": "reporting",
+          "language": "en",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        },
+        {
+          "domain": "museum-fr",
+          "language": "fr",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        },
+        {
+          "domain": "museum-es",
+          "language": "es",
+          "status": "complete",
+          "missing_roles": [],
+          "extra_roles": []
+        }
+      ],
+      "cached_cold_first_document_seconds": 16.085,
+      "warm_median_seconds": 5.178,
+      "peak_rss_mib": 3334
+    }
+  },
+  "parser_coverage": {
+    "before": {
+      "cases": 89,
+      "parsed": 89
+    },
+    "after": {
+      "cases": 89,
+      "parsed": 89
+    }
+  },
+  "projection_audit": {
+    "before": [],
+    "after": []
+  },
+  "report_content_review": {
+    "before": {
+      "reviewed": 8,
+      "unsupported": 0
+    },
+    "after": {
+      "reviewed": 12,
+      "unsupported": 1,
+      "unsupported_edge": [
+        "annunciato",
+        "CONTENT",
+        "venerdì"
+      ]
+    },
+    "scope": "All CONTENT edges from REPORT events across the 32 reserved news sentences."
+  },
+  "unit_tests": [
+    "55",
+    "OK"
+  ]
+}

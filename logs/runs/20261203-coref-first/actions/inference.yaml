@@ -1,0 +1,9 @@
+cwd: /Users/john/Developer/text-to-graph
+command: bash logs/runs/20261203-coref-first/actions/run.sh
+expected_duration: 3–15 minutes
+poll_interval_seconds: 25
+log: build/coref-first/inference.log
+success_signal: validated results for four arms with 60 rows each
+failure_signal: traceback or process exits before all arm outputs are complete
+resume: resolve the error, re-run the script to skip complete arms and rerun the interrupted arm
+status: completed

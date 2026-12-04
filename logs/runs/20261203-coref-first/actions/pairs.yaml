@@ -1,0 +1,15 @@
+objective: prospectively test whether exact full-name spans alone permit safe acceptance before graph fallback
+design: 12 matched positive/negative pairs, six identical names and six middle-name expansions, with both mentions at the start of distinct sentences
+arms: [fcoref, maverick]
+scoring: each cluster containing both exact pre-registered person spans is accepted, all others would pass to fallback
+gate: no wrong positive on distinct-person cases, report correct positive yield and matched-pair contrasts
+selection: post-discovery hypothesis from the first controls, frozen before these predictions
+cwd: /Users/john/Developer/text-to-graph
+command: bash logs/runs/20261203-coref-first/actions/pairs.sh
+expected_duration: 1–3 minutes
+poll_interval_seconds: 20
+log: build/coref-first/pairs.log
+success_signal: 24 predictions per arm, with fixed labels
+failure_signal: traceback or missing cases
+resume: rerun verified inputs with corresponding isolated environment
+status: completed

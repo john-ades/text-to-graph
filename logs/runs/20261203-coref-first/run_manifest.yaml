@@ -1,0 +1,20 @@
+mode: detailed
+target: local
+objective: Test whether stronger coreference models identify the composer on the first possible update, before graph fallback.
+primary_target: At least two alternative checkpoints run on the exact heading and lead with no future text, gold mentions, database, or alias rules.
+promotion_gates:
+  - Evaluate the unchanged captured F-Coref baseline, stock LingMess and Maverick MES OntoNotes.
+  - Compare every model on the same prefrozen name and namesake controls and independent source windows even if it misses the opening.
+  - Recommend a model for graph integration only if it links the exact opening, retains supported links on independent windows, and has no new wrong links on explicit namesake controls.
+non_regression_guards: [same source text and ordering, frozen labels, preserve graph and production defaults, report incorrect links and abstentions separately]
+backup_policy: Retain the existing v5 runs and record raw offsets for every model and input.
+stop_allowed_only_if: [all comparison outputs scored and explained, documented unrecoverable local runtime blocker]
+graph_policy: model-only measurement at the point of ingest, before any graph fallback
+registered_inputs: working/frozen-inputs.sha256
+primary_format: current single-space join of raw source segments
+secondary_format: Maverick with the existing source segment boundaries supplied to its public sentence-tokenized API, same words and model weights
+biography_metric: exact character-span pair plus a separately reported match covering the last name token on both sides in distinct source-local mentions, inspect enclosing spans
+namesake_metric: count any cluster covering the final name token of each labeled person in two distinct respective segments, even if spans are broader than the exact names
+general_metric: micro counts of linked pairs of exactly annotated person spans across the two sentences, with precision, recall, unsupported pairs and baseline decisions gained or lost
+scope: 1 Dvořák opening, 14 other GUM biography openings, 12 constructed distinct-person controls, 32 other-source GUM windows, and 1 later Dvořák diagnostic
+additional_arm: Stanza word-level OntoNotes, chosen after seeing the LingMess opening miss and before seeing Stanza outcomes; score on the same frozen inputs

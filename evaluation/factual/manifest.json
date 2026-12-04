@@ -1,0 +1,16 @@
+{
+  "baseline_src_sha256": "7cbe1bb59198b6a73b56e79ab26138cb0a1258c748c16325728efa5512a7c22f",
+  "candidate_src_sha256": "ee664f815a260c8e0286faabf366133fc0842f3dd41fc5a435f771a89e8aa0e5",
+  "files": {
+    "evaluation/factual/check.py": "e9fa52bacd08818301b98809fe658301a36e947395e8bb54fec3ac8542ecf6be",
+    "evaluation/factual/queries.json": "538364e38bb5dde67bf4b696dec8753dc6cf7b6c5329ff11e340539c7911e737",
+    "evaluation/factual/corpus.py": "00b7f28a6e5b3eeefea3998810436b4913e6cd54d96d44ac3f6c18e171503205",
+    "evaluation/factual/calibrate.py": "c50f06a88f3f365af3696d90531d5d6502e4addca7e71bfde710a924c532473e",
+    "evaluation/factual/route_prior.py": "6013d958bd6a1336878e8ffcc214e2549c5581937c648fe6104a8dd36995f2dc",
+    "evaluation/factual/route_test.py": "8ff523a7f140acb2ca3c078bee29590b66533993c4a6708810f8203136c4da3b",
+    "evaluation/patches/comparison.json": "eab2a7682e1533ca894b46e16cc149e38f049c06198a922841079b2105286368",
+    "evaluation/patches/stories.json": "6d26786b12924e899b435d61b7d3dd2cccfcb6b383570b67fae6a936004f9da1",
+    "evaluation/patches/story-audit.json": "73661323939ee976a782b365c16cd8e20d65e76372eedcd0849e5e3f20485829",
+    "evaluation/patches/serving-results.json": "ca4c2c2c00d160cc8f7aee707b3d55516e9d063c08e6e7ac06e885b11818f918"
+  }
+}

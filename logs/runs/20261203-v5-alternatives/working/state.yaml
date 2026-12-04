@@ -1,0 +1,17 @@
+goal: implement and evaluate the alternative identity policy locally
+stage: implementation and registered evaluation complete
+release: withheld
+hypothesis: grounded names and contextual readings can recover supported links in a shared graph
+last_action: scored all twelve held-out collections, audited committed delta counts and HTTP receipts, generated report and figure, stopped the isolated service
+last_observation: full policy 93/101 supported on six new works; v4 112/122 and frozen v5 67/74. Forty supported v4 targets lost, twenty-one gained. One supported cross-source identity in both the candidate and v4.
+next_step: candidate remains opt-in; a new experiment can use title-to-lead middle-name expansion and explicit referential scope as development hypotheses
+blockers: []
+active_action_ids: []
+todo_done: [implementation, interventions, historical controls, held-out replays, dual blind reviews, adjudication, graph and HTTP receipts, release decision]
+todo_active: []
+todo_blocked: []
+evidence_refs: [build/v5-alternatives/release-gates.json, build/v5-alternatives/committed-streams.json, build/v5-alternatives/http.json, logs/runs/20261203-v5-alternatives/reports/implementation-and-evaluation.md]
+memory_skip_reason: project-local procedure and insight retrieval returned no relevant hits; current-run evidence and archived receipts were used
+dvorak_followup:
+  finding: AMRBART extracted both person names. F-Coref proposed both spans but returned no opening cluster, then linked the first later surname to the heading. Experimental v5 deferred on the duplicate people it had created.
+  evidence: build/v5-alternatives/dvorak-coreference-diagnostic.json

@@ -1,0 +1,9 @@
+command: TTG_RESOLVER_VERSION=5 TTG_V5_POLICY=alternatives .venv/bin/python -B logs/runs/20261203-v5-alternatives/actions/http_evidence_probe.py
+cwd: /Users/john/Developer/text-to-graph
+logs: build/v5-alternatives/http.log
+expected_duration: 0.5-3 minutes
+poll_seconds: 30
+success: normal AMRBART and API endpoints return the country witness, identical retry receipt and historical cutoff
+resume: check the observed mention and parse if a target is withheld
+status: completed
+outcome: independent country witness, identical receipt, as-of cutoff and alternatives policy all verified via the HTTP interface

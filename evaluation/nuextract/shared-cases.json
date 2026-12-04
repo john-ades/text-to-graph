@@ -1,0 +1,112 @@
+{
+  "en": [
+    ["Lara lent a map to Hugo.", "Lara", "Hugo", "map"],
+    ["Did Lara lend a map to Hugo?", "Lara", "Hugo", "map"],
+    ["Nina says that Lara lent a map to Hugo.", "Lara", "Hugo", "map", "Nina"],
+    ["Nina denies that Lara lent a map to Hugo.", "Lara", "Hugo", "map", "Nina"],
+    ["Nina asks whether Lara lent a map to Hugo.", "Lara", "Hugo", "map", "Nina"],
+    ["Nina asks whether Hugo lent a map to Lara.", "Hugo", "Lara", "map", "Nina"],
+    ["Lara joined the institute as treasurer.", "Lara", "institute", "treasurer"],
+    ["Lara visited the institute as a guest.", "visited"]
+  ],
+  "fr": [
+    ["Lucie a prêté une carte à Bruno.", "Lucie", "Bruno", "carte"],
+    ["Est-ce que Lucie a prêté une carte à Bruno ?", "Lucie", "Bruno", "carte"],
+    ["Emma dit que Lucie a prêté une carte à Bruno.", "Lucie", "Bruno", "carte", "Emma"],
+    ["Emma nie que Lucie ait prêté une carte à Bruno.", "Lucie", "Bruno", "carte", "Emma"],
+    ["Emma demande si Lucie a prêté une carte à Bruno.", "Lucie", "Bruno", "carte", "Emma"],
+    ["Emma demande si Bruno a prêté une carte à Lucie.", "Bruno", "Lucie", "carte", "Emma"],
+    ["Lucie a rejoint le laboratoire comme directrice.", "Lucie", "laboratoire", "directrice"],
+    ["Lucie a visité le laboratoire comme invitée.", "visité"]
+  ],
+  "es": [
+    ["Julia prestó un mapa a Diego.", "Julia", "Diego", "mapa"],
+    ["¿Julia prestó un mapa a Diego?", "Julia", "Diego", "mapa"],
+    ["Rosa dice que Julia prestó un mapa a Diego.", "Julia", "Diego", "mapa", "Rosa"],
+    ["Rosa niega que Julia prestara un mapa a Diego.", "Julia", "Diego", "mapa", "Rosa"],
+    ["Rosa pregunta si Julia prestó un mapa a Diego.", "Julia", "Diego", "mapa", "Rosa"],
+    ["Rosa pregunta si Diego prestó un mapa a Julia.", "Diego", "Julia", "mapa", "Rosa"],
+    ["Julia se incorporó al instituto como secretaria.", "Julia", "instituto", "secretaria"],
+    ["Julia visitó el instituto como invitada.", "visitó"]
+  ],
+  "de": [
+    ["Nora verleiht eine Karte an Felix.", "Nora", "Felix", "Karte"],
+    ["Verleiht Nora eine Karte an Felix?", "Nora", "Felix", "Karte"],
+    ["Ute sagt, dass Nora eine Karte an Felix verleiht.", "Nora", "Felix", "Karte", "Ute"],
+    ["Ute bestreitet, dass Nora eine Karte an Felix verleiht.", "Nora", "Felix", "Karte", "Ute"],
+    ["Ute fragt, ob Nora eine Karte an Felix verleiht.", "Nora", "Felix", "Karte", "Ute"],
+    ["Ute fragt, ob Felix eine Karte an Nora verleiht.", "Felix", "Nora", "Karte", "Ute"],
+    ["Nora trat dem Verein als Trainerin bei.", "Nora", "Verein", "Trainerin"],
+    ["Nora besuchte den Verein als Gast.", "besuchte"]
+  ],
+  "ar": [
+    ["أعارت هند خريطة إلى خالد.", "هند", "خالد", "خريطة"],
+    ["هل أعارت هند خريطة إلى خالد؟", "هند", "خالد", "خريطة"],
+    ["تقول منى إن هند أعارت خريطة إلى خالد.", "هند", "خالد", "خريطة", "منى"],
+    ["تنفي منى أن هند أعارت خريطة إلى خالد.", "هند", "خالد", "خريطة", "منى"],
+    ["تسأل منى هل أعارت هند خريطة إلى خالد.", "هند", "خالد", "خريطة", "منى"],
+    ["تسأل منى هل أعار خالد خريطة إلى هند.", "خالد", "هند", "خريطة", "منى"],
+    ["انضمت هند إلى الفريق بصفتها مدربة.", "هند", "الفريق", "مدربة"],
+    ["زارت هند الفريق بصفتها ضيفة.", "زارت"]
+  ],
+  "da": [
+    ["Ida låner et kort til Lars.", "Ida", "Lars", "kort"],
+    ["Låner Ida et kort til Lars?", "Ida", "Lars", "kort"],
+    ["Maja siger, at Ida låner et kort til Lars.", "Ida", "Lars", "kort", "Maja"],
+    ["Maja benægter, at Ida låner et kort til Lars.", "Ida", "Lars", "kort", "Maja"],
+    ["Maja spørger, om Ida låner et kort til Lars.", "Ida", "Lars", "kort", "Maja"],
+    ["Maja spørger, om Lars låner et kort til Ida.", "Lars", "Ida", "kort", "Maja"],
+    ["Ida tiltrådte som leder i foreningen.", "Ida", "foreningen", "leder"],
+    ["Ida besøgte foreningen som gæst.", "besøgte"]
+  ],
+  "id": [
+    ["Rina meminjamkan peta kepada Dedi.", "Rina", "Dedi", "peta"],
+    ["Apakah Rina meminjamkan peta kepada Dedi?", "Rina", "Dedi", "peta"],
+    ["Maya mengatakan bahwa Rina meminjamkan peta kepada Dedi.", "Rina", "Dedi", "peta", "Maya"],
+    ["Maya menyangkal bahwa Rina meminjamkan peta kepada Dedi.", "Rina", "Dedi", "peta", "Maya"],
+    ["Maya bertanya apakah Rina meminjamkan peta kepada Dedi.", "Rina", "Dedi", "peta", "Maya"],
+    ["Maya bertanya apakah Dedi meminjamkan peta kepada Rina.", "Dedi", "Rina", "peta", "Maya"],
+    ["Rina bergabung dengan koperasi sebagai sekretaris.", "Rina", "koperasi", "sekretaris"],
+    ["Rina mengunjungi koperasi sebagai tamu.", "mengunjungi"]
+  ],
+  "it": [
+    ["Elisa presta una mappa a Marco.", "Elisa", "Marco", "mappa"],
+    ["Elisa presta una mappa a Marco?", "Elisa", "Marco", "mappa"],
+    ["Rita dice che Elisa presta una mappa a Marco.", "Elisa", "Marco", "mappa", "Rita"],
+    ["Rita nega che Elisa presti una mappa a Marco.", "Elisa", "Marco", "mappa", "Rita"],
+    ["Rita chiede se Elisa presta una mappa a Marco.", "Elisa", "Marco", "mappa", "Rita"],
+    ["Rita chiede se Marco presta una mappa a Elisa.", "Marco", "Elisa", "mappa", "Rita"],
+    ["Elisa è entrata nella cooperativa come tesoriera.", "Elisa", "cooperativa", "tesoriera"],
+    ["Elisa ha visitato la cooperativa come ospite.", "visitato"]
+  ],
+  "ms": [
+    ["Amin meminjamkan peta kepada Lina.", "Amin", "Lina", "peta"],
+    ["Adakah Amin meminjamkan peta kepada Lina?", "Amin", "Lina", "peta"],
+    ["Sara berkata bahawa Amin meminjamkan peta kepada Lina.", "Amin", "Lina", "peta", "Sara"],
+    ["Sara menafikan bahawa Amin meminjamkan peta kepada Lina.", "Amin", "Lina", "peta", "Sara"],
+    ["Sara bertanya sama ada Amin meminjamkan peta kepada Lina.", "Amin", "Lina", "peta", "Sara"],
+    ["Sara bertanya sama ada Lina meminjamkan peta kepada Amin.", "Lina", "Amin", "peta", "Sara"],
+    ["Amin menyertai kelab sebagai jurulatih.", "Amin", "kelab", "jurulatih"],
+    ["Amin melawat kelab sebagai tetamu.", "melawat"]
+  ],
+  "pt": [
+    ["Lúcia empresta um mapa a Rui.", "Lúcia", "Rui", "mapa"],
+    ["Lúcia empresta um mapa a Rui?", "Lúcia", "Rui", "mapa"],
+    ["Marta diz que Lúcia empresta um mapa a Rui.", "Lúcia", "Rui", "mapa", "Marta"],
+    ["Marta nega que Lúcia empreste um mapa a Rui.", "Lúcia", "Rui", "mapa", "Marta"],
+    ["Marta pergunta se Lúcia empresta um mapa a Rui.", "Lúcia", "Rui", "mapa", "Marta"],
+    ["Marta pergunta se Rui empresta um mapa a Lúcia.", "Rui", "Lúcia", "mapa", "Marta"],
+    ["Lúcia ingressou na associação como secretária.", "Lúcia", "associação", "secretária"],
+    ["Lúcia visitou a associação como convidada.", "visitou"]
+  ],
+  "ru": [
+    ["Ирина одолжила Олегу карту.", "Ирина", "Олегу", "карту"],
+    ["Ирина одолжила Олегу карту?", "Ирина", "Олегу", "карту"],
+    ["Нина говорит, что Ирина одолжила Олегу карту.", "Ирина", "Олегу", "карту", "Нина"],
+    ["Нина отрицает, что Ирина одолжила Олегу карту.", "Ирина", "Олегу", "карту", "Нина"],
+    ["Нина спрашивает, одолжила ли Ирина Олегу карту.", "Ирина", "Олегу", "карту", "Нина"],
+    ["Нина спрашивает, одолжил ли Олег Ирине карту.", "Олег", "Ирине", "карту", "Нина"],
+    ["Ирина вступила в клуб в качестве тренера.", "Ирина", "клуб", "тренера"],
+    ["Ирина посетила клуб в качестве гостя.", "посетила"]
+  ]
+}

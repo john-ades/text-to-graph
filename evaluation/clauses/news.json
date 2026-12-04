@@ -1,0 +1,730 @@
+[
+  {
+    "lang": "en",
+    "article": "9549",
+    "sentence": "4",
+    "text": "Apple reports that Tiger , the code name for this release , includes over 200 new features and new versions of application software such as e-mail client Mail , web browser Safari , and multi-person audio / video / text messaging client iChat .",
+    "gold": [
+      [
+        [
+          [
+            6,
+            13
+          ]
+        ],
+        [
+          [
+            60,
+            68
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "article": "118175",
+    "sentence": "2",
+    "text": "After a plan to bail out three large American auto companies failed to pass the Senate this week , the White House has said that it is considering using some of the US$ 700 billion earmarked to rescue the banking industry to bail out the automakers .",
+    "gold": [
+      [
+        [
+          [
+            119,
+            123
+          ]
+        ],
+        [
+          [
+            135,
+            146
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            135,
+            146
+          ]
+        ],
+        [
+          [
+            147,
+            152
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "article": "118175",
+    "sentence": "3",
+    "text": "The White House says that the collapse of the automakers would be a terrible setback that could destroy the economy .",
+    "gold": [
+      [
+        [
+          [
+            16,
+            20
+          ]
+        ],
+        [
+          [
+            63,
+            65
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "article": "118175",
+    "sentence": "4",
+    "text": "`` Under normal economic conditions we would prefer that markets determine the ultimate fate of private firms .",
+    "gold": [
+      [
+        [
+          [
+            45,
+            51
+          ]
+        ],
+        [
+          [
+            65,
+            74
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            65,
+            74
+          ]
+        ],
+        [
+          [
+            88,
+            92
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "article": "118175",
+    "sentence": "5",
+    "text": "However , given the current weakened state of the US economy , we will consider other options if necessary - including use of the TARP Troubled Assets Relief Program ] programme - to prevent a collapse of troubled automakers , '' said Dana Perino , the White House Press Secretary .",
+    "gold": [
+      [
+        [
+          [
+            230,
+            234
+          ]
+        ],
+        [
+          [
+            71,
+            79
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "article": "126878",
+    "sentence": "2",
+    "text": "The United States automobile manufacturing firm General Motors announced on Wednesday that most of its bondholders did not exchange GM 's US$ 27 billion debt for a ten percent share in the company 's stock .",
+    "gold": [
+      [
+        [
+          [
+            63,
+            72
+          ]
+        ],
+        [
+          [
+            123,
+            131
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "article": "126878",
+    "sentence": "4",
+    "text": "U.S. President Barack Obama 's administration said it would not give more financial aid to the firm unless 90 % of GM 's bondholders would agree on compromises that would significantly reduce the firm 's costs .",
+    "gold": [
+      [
+        [
+          [
+            46,
+            50
+          ]
+        ],
+        [
+          [
+            64,
+            68
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            139,
+            144
+          ]
+        ],
+        [
+          [
+            148,
+            159
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "article": "126878",
+    "sentence": "5",
+    "text": "`` The principal amount of notes tendered was substantially less than the amount required by GM to satisfy the debt reduction requirement , '' GM said in a statement .",
+    "gold": [
+      [
+        [
+          [
+            146,
+            150
+          ]
+        ],
+        [
+          [
+            42,
+            45
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "en",
+    "article": "31706",
+    "sentence": "2",
+    "text": "The Ford Motor Company , the second-largest car manufacturer in America , will cut 30,000 jobs and 14 plants as part of a restructuring plan to relieve Ford after a US$ 1.6 billion loss last year in North American sales .",
+    "gold": [
+      [
+        [
+          [
+            136,
+            140
+          ]
+        ],
+        [
+          [
+            144,
+            151
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "9549",
+    "sentence": "4",
+    "text": "Apple informa que Tiger , el nombre del código de esta versión , incluye más de 200 prestaciones nuevas y nuevas versiones del software de aplicaciones como el cliente de correo electrónico Mail , el navegador web Safari , e iChat , el cliente de mensajería de audio / vídeo / texto con varias personas .",
+    "gold": [
+      [
+        [
+          [
+            6,
+            13
+          ]
+        ],
+        [
+          [
+            65,
+            72
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "118175",
+    "sentence": "2",
+    "text": "Después de que no se aprobara en el senado un plan para rescatar tres grandes empresas automovilísticas americanas , la Casa Blanca ha dicho que está considerando usar parte de los 700.000 millones de US$ reservados para el rescate de la industria bancaria para rescatar los fabricantes de coches .",
+    "gold": [
+      [
+        [
+          [
+            135,
+            140
+          ]
+        ],
+        [
+          [
+            150,
+            162
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            150,
+            162
+          ]
+        ],
+        [
+          [
+            163,
+            167
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "118175",
+    "sentence": "3",
+    "text": "La Casa Blanca ha dicho que el colapso de los fabricantes de coches sería un contratiempo que podría destruir la economía .",
+    "gold": [
+      [
+        [
+          [
+            18,
+            23
+          ]
+        ],
+        [
+          [
+            68,
+            73
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "118175",
+    "sentence": "4",
+    "text": "\" Bajo circunstancias económicas normales , hubiéramos preferido que los mercados determinaran el destino final de las empresas privadas .",
+    "gold": [
+      [
+        [
+          [
+            55,
+            64
+          ]
+        ],
+        [
+          [
+            82,
+            94
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            82,
+            94
+          ]
+        ],
+        [
+          [
+            98,
+            105
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "118175",
+    "sentence": "5",
+    "text": "Sin embargo , en el actual estado de debilidad de la economía de los EEUU , consideraremos otras opciones si resulta necesario ; incluida la utilización del programa TARP ( Troubled Assets Relief Program ) , para prevenir el colapso de los fabricantes de coches que están llenos de problemas \" , ha dicho Dana Perino , secretaria de prensa de la Casa Blanca .",
+    "gold": [
+      [
+        [
+          [
+            299,
+            304
+          ]
+        ],
+        [
+          [
+            76,
+            90
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "126878",
+    "sentence": "2",
+    "text": "La empresa de fabricación de automóviles de Estados Unidos General Motors anunció el miércoles que la mayoría de sus tenedores de bonos no cambiaron la deuda de 27.000 millones de US$ de GM por un diez por ciento de acciones de la empresa .",
+    "gold": [
+      [
+        [
+          [
+            74,
+            81
+          ]
+        ],
+        [
+          [
+            139,
+            148
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "126878",
+    "sentence": "4",
+    "text": "La administración del presidente de los EEUU Barack Obama ha dicho que no dará más ayuda financiera a la empresa a menos que el 90 % de los tenedores de bonos de GM acepten compromisos que reduzcan significativamente los costes de la empresa .",
+    "gold": [
+      [
+        [
+          [
+            61,
+            66
+          ]
+        ],
+        [
+          [
+            74,
+            78
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            165,
+            172
+          ]
+        ],
+        [
+          [
+            173,
+            184
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "126878",
+    "sentence": "5",
+    "text": "\" La principal cantidad de pagarés ofrecidos fue sustancialmente inferior a la cantidad requerida por GM para satisfacer el requisito de reducción de deuda \" , dijo GM en una declaración .",
+    "gold": [
+      [
+        [
+          [
+            160,
+            164
+          ]
+        ],
+        [
+          [
+            45,
+            48
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "es",
+    "article": "31706",
+    "sentence": "2",
+    "text": "La Ford Motor Company , segundo fabricante de coches de América , recortará 30.000 puestos de trabajo y 14 plantas , dentro se su plan de reestructuración para aliviar a Ford tras perder 1.600 millones de US$ en ventas el año pasado en Norteamérica .",
+    "gold": [
+      [
+        [
+          [
+            130,
+            134
+          ]
+        ],
+        [
+          [
+            160,
+            167
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "9549",
+    "sentence": "4",
+    "text": "Apple annuncia che Tiger , il nome in codice di questa versione , comprende oltre 200 nuove funzionalità e nuove versioni del software applicativo , tra cui il client di posta elettronica Mail , il browser web Safari e il client di messaggistica audio / video / testo per più partecipanti iChat .",
+    "gold": [
+      [
+        [
+          [
+            6,
+            14
+          ]
+        ],
+        [
+          [
+            66,
+            75
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "118175",
+    "sentence": "2",
+    "text": "Dopo la mancata approvazione al Senato del piano per salvare tre grandi società automobilistiche questa settimana , la Casa Bianca ha dichiarato di stare valutando il possibile utilizzo di parte dei 700 miliardi di dollari stanziati per salvare il settore bancario destinandoli alle case automobilistiche .",
+    "gold": [
+      [
+        [
+          [
+            134,
+            144
+          ]
+        ],
+        [
+          [
+            154,
+            163
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            154,
+            163
+          ]
+        ],
+        [
+          [
+            177,
+            185
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "118175",
+    "sentence": "3",
+    "text": "La Casa Bianca sostiene che il crollo delle case automobilistiche costituirebbe una terribile battuta d' arresto , capace di distruggere l' economia .",
+    "gold": [
+      [
+        [
+          [
+            15,
+            23
+          ]
+        ],
+        [
+          [
+            66,
+            79
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "118175",
+    "sentence": "4",
+    "text": "\" In condizioni economiche normali , preferiamo che siano i mercati a determinare la sorte delle imprese private .",
+    "gold": [
+      [
+        [
+          [
+            37,
+            47
+          ]
+        ],
+        [
+          [
+            70,
+            81
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            70,
+            81
+          ]
+        ],
+        [
+          [
+            85,
+            90
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "118175",
+    "sentence": "5",
+    "text": "Tuttavia , visto lo stato attuale di indebolimento dell' economia statunitense , prenderemo in considerazione altre opzioni , se necessario , compreso l' uso del programma TARP [ Troubled Assets Relief Program ] , per evitare il crollo delle case automobilistiche in difficoltà \" ha dichiarato Dana Perino , addetto stampa della Casa Bianca .",
+    "gold": [
+      [
+        [
+          [
+            283,
+            293
+          ]
+        ],
+        [
+          [
+            81,
+            91
+          ],
+          [
+            92,
+            94
+          ],
+          [
+            95,
+            109
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "126878",
+    "sentence": "2",
+    "text": "La casa automobilistica statunitense General Motors ha annunciato mercoledì che la maggior parte dei suoi obbligazionisti ha rifiutato di scambiare il debito di GM pari a 27 miliardi di dollari con una quota del dieci per cento di azioni della società .",
+    "gold": [
+      [
+        [
+          [
+            55,
+            65
+          ]
+        ],
+        [
+          [
+            138,
+            147
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "126878",
+    "sentence": "4",
+    "text": "L' amministrazione del presidente americano Barack Obama ha rifiutato la concessione di ulteriori aiuti finanziari per la società , a meno che il 90 % degli obbligazionisti di GM avesse raggiunto un accordo in merito ai compromessi finalizzati a ridurre significativamente i costi dell' impresa .",
+    "gold": [
+      [
+        [
+          [
+            60,
+            69
+          ]
+        ],
+        [
+          [
+            73,
+            84
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            199,
+            206
+          ]
+        ],
+        [
+          [
+            220,
+            231
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "126878",
+    "sentence": "5",
+    "text": "\" Il valore nominale delle obbligazioni sottoscritte è risultato sostanzialmente inferiore all' importo richiesto da GM per soddisfare il requisito di riduzione del debito \" ha dichiarato GM in un comunicato .",
+    "gold": [
+      [
+        [
+          [
+            177,
+            187
+          ]
+        ],
+        [
+          [
+            55,
+            64
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "lang": "it",
+    "article": "31706",
+    "sentence": "2",
+    "text": "Ford Motor Company , il secondo principale produttore di automobili in America , taglierà 30.000 posti di lavoro e 14 stabilimenti nell' ambito di un piano di ristrutturazione per risollevare Ford dalla perdita di 1,6 miliardi di dollari , riscontrata lo scorso anno nelle vendite del Nord America .",
+    "gold": [
+      [
+        [
+          [
+            150,
+            155
+          ]
+        ],
+        [
+          [
+            180,
+            191
+          ]
+        ]
+      ]
+    ]
+  }
+]

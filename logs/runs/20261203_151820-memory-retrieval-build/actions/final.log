@@ -1,0 +1,56 @@
+Added 0 AMR tokens
+Mira thanked the engineer who repaired pump P-17. True 110.52751549999812
+Traceback (most recent call last):
+  File "/Users/john/Developer/text-to-graph/evaluation/retrieval/evaluate.py", line 199, in <module>
+    "represented": len(target_ids) >= len(gold),
+  File "/Users/john/Developer/text-to-graph/evaluation/retrieval/evaluate.py", line 67, in main
+    finally:
+  File "/Users/john/Developer/text-to-graph/src/text_to_graph/retrieval.py", line 63, in search_memory
+    return search_memory_impl(
+  File "/Users/john/Developer/text-to-graph/src/text_to_graph/retrieval_search.py", line 513, in search_memory_impl
+    f"{qn['local']} {v}"
+  File "/Users/john/Developer/text-to-graph/src/text_to_graph/retrieval_search.py", line 170, in _search_seeds
+    if previous and not _equivalent(previous[0], endpoints[0]):
+  File "/Users/john/Developer/text-to-graph/src/text_to_graph/retrieval_index.py", line 205, in search
+    queries = list(queries)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/src/text_to_graph/retrieval_models.py", line 149, in dense
+    hidden = model(**inputs).last_hidden_state[:, 0]
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 1020, in forward
+    encoder_outputs = self.encoder(
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 610, in forward
+    layer_outputs = layer_module(
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 495, in forward
+    self_attention_outputs = self.attention(
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 425, in forward
+    self_outputs = self.self(
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/transformers/models/bert/modeling_bert.py", line 306, in forward
+    key_layer = self.transpose_for_scores(self.key(hidden_states))
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/john/Developer/text-to-graph/.venv/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 125, in forward
+    return F.linear(input, self.weight, self.bias)
+KeyboardInterrupt

@@ -1,0 +1,9 @@
+command: zsh logs/runs/20261203-v5-alternatives/actions/windows.sh
+cwd: /Users/john/Developer/text-to-graph
+expected_duration: 8-20 minutes
+poll_seconds: 30
+logs: build/v5-alternatives/windows.log
+success: three complete window splits, seven extended regression groups and complete database test suite
+resume: inspect completed split and group counts; run remaining steps against isolated database
+status: completed
+outcome: all 150 windows, seven regression groups and the final 61-test database suite completed

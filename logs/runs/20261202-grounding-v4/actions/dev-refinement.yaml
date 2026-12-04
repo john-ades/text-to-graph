@@ -1,0 +1,8 @@
+cwd: /Users/john/Developer/text-to-graph
+command: source build/grounding-v4/env.sh && .venv/bin/python evaluation/persistence/grounding_dev.py evaluate --manifest build/grounding-v4/manifest.json --cache build/grounding-v4/dev-parses.json --output build/grounding-v4/dev-refined.json
+estimated_minutes: 2
+poll_seconds: 20
+log: build/grounding-v4/dev-refined.log
+success: 30 complete paired streams; apply same development gates
+failure: exception or nonzero exit
+resume: review final completed source and restart isolated evaluation

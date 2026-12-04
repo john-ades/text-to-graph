@@ -1,0 +1,25 @@
+genre	lang	source	text	trigger	role1	answer1	role2	answer2	status
+drama	en	Wilde, The Importance of Being Earnest, I	ALGERNON: Did you hear what I was playing, Lane?	hear	subject	you	speaker	ALGERNON	questioned
+drama	en	Shaw, Arms and the Man, I	RAINA: I am so happy!	happy	subject	I	speaker	RAINA	asserted
+drama	es	original A	ELENA: Trae la lámpara.	Trae	object	lámpara	speaker	ELENA	directive
+drama	de	original B	MARTA: Ich öffne den Vorhang.	öffne	subject	Ich	speaker	MARTA	asserted
+fiction	en	GUM_fiction_falling	You never get tired of watching them.	watching	subject	You	object	them	embedded
+fiction	en	Carroll, Alice's Adventures in Wonderland, I	The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down.	dipped	subject	rabbit-hole	object	-	asserted
+fiction	es	Cervantes, Don Quijote, I.1	En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo.	vivía	subject	hidalgo	object	-	asserted
+fiction	de	Kafka, Die Verwandlung, I	Er lag auf seinem panzerartig harten Rücken.	lag	subject	Er	object	-	asserted
+transcript	en	GUM_interview_libertarian	What is the most important aspect of your background that voters should know about?	know	subject	voters	speaker	-	embedded
+transcript	en	original C	HOST: Did the bell ring?\nGUEST: The lights flickered.	flickered	subject	lights	speaker	GUEST	asserted
+transcript	es	original D	ANA: ¿Quién llamó?\nLUIS: Llamó mi vecina.	Llamó	subject	vecina	speaker	LUIS	asserted
+transcript	de	original E	LEA: Wer schließt die Tür?	schließt	object	Tür	speaker	LEA	questioned
+instructions	en	GUM_whow_cactus	In a shady garden bed, simply scatter the seeds on the soil.	scatter	object	seeds	speaker	-	directive
+instructions	en	GUM_whow_mice	Apply peppermint oil.	Apply	object	oil	speaker	-	directive
+instructions	es	original F	Dobla la esquina del papel antes de marcar el centro.	Dobla	object	esquina	speaker	-	directive
+instructions	de	original G	Falte das Blatt zweimal.	Falte	object	Blatt	speaker	-	directive
+policy	en	US Constitution, Article I Section 5	Each House may determine the Rules of its Proceedings.	determine	subject	House	object	Rules	permission
+policy	en	original H	The clerk must retain every signed copy.	retain	subject	clerk	object	copy	obligation
+policy	es	Constitución Española, art. 12	Los españoles son mayores de edad a los dieciocho años.	mayores	subject	españoles	speaker	-	asserted
+policy	de	Grundgesetz, Art. 1 Abs. 1	Die Würde des Menschen ist unantastbar.	unantastbar	subject	Würde	speaker	-	asserted
+science	en	GUM_academic_discrimination	Sociologists have explored the adverse consequences of discrimination.	explored	subject	Sociologists	object	consequences	asserted
+science	en	GUM_academic_eegimaa	We also discuss aspects of the contact situation of the Eegimaa language.	discuss	subject	We	object	aspects	asserted
+science	es	original I	Las sales cristalizaron cuando descendió la temperatura.	cristalizaron	subject	sales	object	-	asserted
+science	de	original J	Das Spektrum könnte eine zweite Linie enthalten.	enthalten	subject	Spektrum	object	Linie	possibility

@@ -1,0 +1,11 @@
+target: local
+cwd: /Users/john/Developer/text-to-graph
+command: .venv/bin/python evaluation/persistence/grounding_dev.py parse --manifest build/grounding-v4/manifest.json --cache build/grounding-v4/dev-parses.json
+estimated_minutes: 12
+poll_seconds: 30
+log: build/grounding-v4/dev-parse.log
+success: 30 completed source windows then evaluate both writers on identical parses
+failure: process exit or stale parse cache
+resume: rerun command with existing cache
+evaluate_command: source build/grounding-v4/env.sh && .venv/bin/python evaluation/persistence/grounding_dev.py evaluate --manifest build/grounding-v4/manifest.json --cache build/grounding-v4/dev-parses.json --output build/grounding-v4/dev.json
+evaluate_log: build/grounding-v4/dev.log

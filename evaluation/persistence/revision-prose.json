@@ -1,0 +1,294 @@
+{
+  "attribution": "LitBank, David Bamman and collaborators. CC BY 4.0. Tokenized excerpts and coreference annotations; adjacent-sentence selection and local offsets derived here.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "passages": [
+    {
+      "work": "105_persuasion_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/105_persuasion_brat.ann",
+      "texts": [
+        "To Lady Russell , indeed , she was a most dear and highly valued god-daughter , favourite , and friend .",
+        "Lady Russell loved them all ; but it was only in Anne that she could fancy the mother to revive again ."
+      ],
+      "antecedent": "Lady Russell",
+      "target": "she",
+      "antecedent_span": [
+        3,
+        15
+      ],
+      "target_span": [
+        59,
+        62
+      ],
+      "source_offsets": [
+        5725,
+        5830
+      ],
+      "chain": "one_very_intimate_friend-34",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "110_tess_of_the_durbervilles_a_pure_woman_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/110_tess_of_the_durbervilles_a_pure_woman_brat.ann",
+      "texts": [
+        "In a few minutes a youth appeared in the distance , walking in the same direction as that which had been pursued by Durbeyfield .",
+        "The latter , on seeing him , held up his hand , and the lad quickened his pace and came near ."
+      ],
+      "antecedent": "Durbeyfield",
+      "target": "his",
+      "antecedent_span": [
+        116,
+        127
+      ],
+      "target_span": [
+        37,
+        40
+      ],
+      "source_offsets": [
+        6544,
+        6674
+      ],
+      "chain": "Jack_Durbeyfield-0",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "11231_bartleby_the_scrivener_a_story_of_wallstreet_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/11231_bartleby_the_scrivener_a_story_of_wallstreet_brat.ann",
+      "texts": [
+        "Bartleby was one of those beings of whom nothing is ascertainable , except from the original sources , and in his case those are very small .",
+        "What my own astonished eyes saw of Bartleby , _ that _ is all I know of him , except , indeed , one vague report which will appear in the sequel ."
+      ],
+      "antecedent": "Bartleby",
+      "target": "him",
+      "antecedent_span": [
+        0,
+        8
+      ],
+      "target_span": [
+        72,
+        75
+      ],
+      "source_offsets": [
+        897,
+        1039
+      ],
+      "chain": "Bartleby-8",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "113_the_secret_garden_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/113_the_secret_garden_brat.ann",
+      "texts": [
+        "Nothing was done in its regular order and several of the native servants seemed missing , while those whom Mary saw slunk or hurried about with ashy and scared faces .",
+        "But no one would tell her anything and her Ayah did not come ."
+      ],
+      "antecedent": "Mary",
+      "target": "her",
+      "antecedent_span": [
+        107,
+        111
+      ],
+      "target_span": [
+        22,
+        25
+      ],
+      "source_offsets": [
+        2380,
+        2548
+      ],
+      "chain": "MARY_LENNOX-0",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "1155_the_secret_adversary_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/1155_the_secret_adversary_brat.ann",
+      "texts": [
+        "\u201c Now then , \u201d said Tommy , \u201c where shall we go ? \u201d",
+        "The very faint anxiety which underlay his tone did not escape the astute ears of Miss Prudence Cowley , known to her intimate friends for some mysterious reason as \u201c Tuppence . \u201d"
+      ],
+      "antecedent": "Tommy",
+      "target": "his",
+      "antecedent_span": [
+        20,
+        25
+      ],
+      "target_span": [
+        38,
+        41
+      ],
+      "source_offsets": [
+        3711,
+        3763
+      ],
+      "chain": "TOMMY-22",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "11_alices_adventures_in_wonderland_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/11_alices_adventures_in_wonderland_brat.ann",
+      "texts": [
+        "( Alice had no idea what Latitude was , or Longitude either , but thought they were nice grand words to say . )",
+        "Presently she began again ."
+      ],
+      "antecedent": "Alice",
+      "target": "she",
+      "antecedent_span": [
+        2,
+        7
+      ],
+      "target_span": [
+        10,
+        13
+      ],
+      "source_offsets": [
+        3359,
+        3471
+      ],
+      "chain": "Alice-1",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "1206_the_flying_u_ranch_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/1206_the_flying_u_ranch_brat.ann",
+      "texts": [
+        "The Happy Family laughed at the idea ; laughed so loud that Miguel left his lonely splendor and swung over to them , ostensibly to borrow a match .",
+        "\u201c What 's the joke ? \u201d he inquired languidly , his chin thrust out and his eyes upon the match blazing at the end of his cigarette ."
+      ],
+      "antecedent": "Miguel",
+      "target": "he",
+      "antecedent_span": [
+        60,
+        66
+      ],
+      "target_span": [
+        23,
+        25
+      ],
+      "source_offsets": [
+        9578,
+        9726
+      ],
+      "chain": "Mr__Rapponi-6",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "120_treasure_island_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/120_treasure_island_brat.ann",
+      "texts": [
+        "The voices stopped at once , all but Dr. Livesey 's ; he went on as before speaking clear and kind and drawing briskly at his pipe between every word or two .",
+        "The captain glared at him for a while , flapped his hand again , glared still harder , and at last broke out with a villainous , low oath , \" Silence , there , between decks ! \""
+      ],
+      "antecedent": "Dr. Livesey",
+      "target": "him",
+      "antecedent_span": [
+        37,
+        48
+      ],
+      "target_span": [
+        22,
+        25
+      ],
+      "source_offsets": [
+        10012,
+        10171
+      ],
+      "chain": "Dr__Livesey-3",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "1245_night_and_day_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/1245_night_and_day_brat.ann",
+      "texts": [
+        "Katharine , as she shook hands with him , asked him , in her own mind , \u201c Now , do you think we \u2019re enjoying ourselves enormously ? \u201d",
+        "... \u201c Mr. Denham , mother , \u201d she said aloud , for she saw that her mother had forgotten his name ."
+      ],
+      "antecedent": "Katharine",
+      "target": "she",
+      "antecedent_span": [
+        0,
+        9
+      ],
+      "target_span": [
+        30,
+        33
+      ],
+      "source_offsets": [
+        1674,
+        1808
+      ],
+      "chain": "Katherine-1",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "12677_personality_plus_some_experiences_of_emma_mcchesney_and_her_son_jock_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/12677_personality_plus_some_experiences_of_emma_mcchesney_and_her_son_jock_brat.ann",
+      "texts": [
+        "Jock McChesney , looking as fresh and clear-eyed as only twenty-one and a cold shower can make one look , stood in the doorway of his mother 's bedroom .",
+        "His toilette had halted abruptly at the bathrobe stage ."
+      ],
+      "antecedent": "Jock McChesney",
+      "target": "His",
+      "antecedent_span": [
+        0,
+        14
+      ],
+      "target_span": [
+        0,
+        3
+      ],
+      "source_offsets": [
+        2956,
+        3110
+      ],
+      "chain": "Jock_McChesney-22",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "1342_pride_and_prejudice_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/1342_pride_and_prejudice_brat.ann",
+      "texts": [
+        "\u201c My dear Mr. Bennet , \u201d said his lady to him one day , \u201c have you heard that Netherfield Park is let at last ? \u201d",
+        "Mr. Bennet replied that he had not ."
+      ],
+      "antecedent": "Mr. Bennet",
+      "target": "he",
+      "antecedent_span": [
+        10,
+        20
+      ],
+      "target_span": [
+        24,
+        26
+      ],
+      "source_offsets": [
+        392,
+        506
+      ],
+      "chain": "Mr_Bennet-6",
+      "earliest_sentence": 2
+    },
+    {
+      "work": "145_middlemarch_brat",
+      "source": "https://github.com/dbamman/litbank/blob/3e50db0ffc033d7ccbb94f4d88f6b99210328ed8/coref/brat/145_middlemarch_brat.ann",
+      "texts": [
+        "Yet those who approached Dorothea , though prejudiced against her by this alarming hearsay , found that she had a charm unaccountably reconcilable with it .",
+        "Most men thought her bewitching when she was on horseback ."
+      ],
+      "antecedent": "Dorothea",
+      "target": "her",
+      "antecedent_span": [
+        25,
+        33
+      ],
+      "target_span": [
+        17,
+        20
+      ],
+      "source_offsets": [
+        7036,
+        7193
+      ],
+      "chain": "Dorothea-0",
+      "earliest_sentence": 2
+    }
+  ]
+}
